@@ -12,3 +12,8 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Koffiji Cafe](./koffiji-cafe.html) — Falmouth, Cornwall
 - [Jan Strawford Heating and Plumbing](./jan-strawford-heating-plumbing.html) — Truro, Cornwall
 - [J Davey Plumbing & Heating](./j-davey-plumbing-heating.html) — Truro, Cornwall
+- [The Hideaway Cafe](./the-hideaway-cafe.html) — Faraday Mill, Plymouth
+- [Elvira's Cafe](./elviras-cafe.html) — Stonehouse, Plymouth
+- [ASN Plumbing & Heating](./asn-plumbing-heating.html) — Plymouth
+- [Gas and Heating Southwest](./gas-and-heating-southwest.html) — Plymouth & surrounding areas
+- [Halo Hairdressing](./halo-hairdressing.html) — Crownhill, Plymouth

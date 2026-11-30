@@ -17,3 +17,8 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [ASN Plumbing & Heating](./asn-plumbing-heating.html) — Plymouth
 - [Gas and Heating Southwest](./gas-and-heating-southwest.html) — Plymouth & surrounding areas
 - [Halo Hairdressing](./halo-hairdressing.html) — Crownhill, Plymouth
+- [Barber Wright](./barber-wright.html) — Hooe, Plymstock, Plymouth
+- [Rogers Barber Shop](./rogers-barber-shop.html) — How Street, Plymouth
+- [Pore and Polish Advanced Skin Therapy](./pore-and-polish.html) — Drake Mill Business Park, Plymouth
+- [The Ground Coffee House](./the-ground-coffee-house.html) — Armada Way, Plymouth
+- [Leaky Blinders Plumbing & Maintenance](./leaky-blinders-plumbing.html) — Plymouth

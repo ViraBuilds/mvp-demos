@@ -1,4 +1,4 @@
-# MVP Website Demos
+# MVP website demos
 
 Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses.
 
@@ -22,3 +22,8 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Pore and Polish Advanced Skin Therapy](./pore-and-polish.html) — Drake Mill Business Park, Plymouth
 - [The Ground Coffee House](./the-ground-coffee-house.html) — Armada Way, Plymouth
 - [Leaky Blinders Plumbing & Maintenance](./leaky-blinders-plumbing.html) — Plymouth
+- [Q Barber](./q-barber.html) — Torwood Street, Torquay
+- [Kalipso Cafe](./kalipso-cafe.html) — Fleet Street, Torquay
+- [The Chopping Board Café](./chopping-board-cafe.html) — Babbacombe, Torquay
+- [Carpe Dièm Unisex Hair Studio](./carpe-diem-hair-studio.html) — Havelock Road, Torquay
+- [Blossom Hair & Beauty Studio](./blossom-hair-beauty-studio.html) — Union Street, Torquay

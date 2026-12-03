@@ -27,3 +27,8 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [The Chopping Board Café](./chopping-board-cafe.html) — Babbacombe, Torquay
 - [Carpe Dièm Unisex Hair Studio](./carpe-diem-hair-studio.html) — Havelock Road, Torquay
 - [Blossom Hair & Beauty Studio](./blossom-hair-beauty-studio.html) — Union Street, Torquay
+- [Stay Sharp Barber Shop](./stay-sharp-barber-shop.html) — Dartmouth Road, Goodrington, Paignton
+- [Horrill Plumbing & Heating](./horrill-plumbing-heating.html) — Oldenburg Park, Paignton
+- [D Knight Plumbing & Heating](./d-knight-plumbing-heating.html) — Laurie Avenue, Newton Abbot
+- [Noble Plumbing and Heating](./noble-plumbing-heating.html) — Buttercup Way, Newton Abbot
+- [Robert Coysh-Williams](./robert-coysh-williams.html) — Abbotsbury Road, Newton Abbot

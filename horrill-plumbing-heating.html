@@ -2,349 +2,367 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Horrill Plumbing & Heating — Gas Safe plumbing & heating — Paignton's local experts. Oldenburg Park, Paignton.">
-  <title>Horrill Plumbing & Heating — Gas Safe plumbing & heating — Paignton's local experts.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horrill Plumbing &amp; Heating | Gas Safe Registered | Paignton, Devon</title>
+  <meta name="description" content="Horrill Plumbing & Heating — Gas Safe registered plumbing and heating in Paignton, Devon. Gas boilers, central heating, gas cookers and hobs, gas fires, gas pipework and heating controls. Call 01803 690340.">
+  <meta name="theme-color" content="#07203A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307203A'/%3E%3Cpath d='M32 12c8 9 12 15 12 21a12 12 0 0 1-24 0c0-6 4-12 12-21z' fill='%2314B8A6'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
   <style>
-/* MVP Website Starter — styles.css
-   Plain CSS, no build step, no framework. Edit colours in :root below. */
-
-:root {
-  --bg: #faf7f2;
-  --surface: #ffffff;
-  --surface-alt: #f0e9df;
-  --text: #1d1a16;
-  --muted: #6b6259;
-  --accent: #20507a;        /* deep green — change to match the business */
-  --accent-hover: #16382a;
-  --accent-text: #ffffff;
-  --border: #e2d9cb;
-  --radius: 12px;
-  --max-width: 960px;
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --navy-950:#051829; --navy-900:#07203A; --navy-800:#0A2A4A; --navy-700:#10406B;
+  --teal:#0D9488; --teal-bright:#2DD4BF; --teal-soft:#99F6E4;
+  --mist:#F3F8FA; --card:#FFFFFF; --ink:#0C1B2A; --muted:#5A7186; --line:#DCE9F0;
 }
-
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  line-height: 1.6;
-  color: var(--text);
-  background: var(--bg);
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--mist);color:var(--ink);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:clip}
+::selection{background:var(--teal);color:#fff}
+a{color:inherit;text-decoration:none}
+.container{width:100%;max-width:1140px;margin:0 auto;padding:0 24px}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--teal);color:#fff;padding:10px 18px;font-weight:700;z-index:99}
+.skip-link:focus{left:12px;top:12px}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+h1,h2,h3{line-height:1.15;font-weight:800;letter-spacing:-.015em}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-bright)}
+.section{padding:96px 0;scroll-margin-top:84px}
+.section-head{max-width:620px;margin-bottom:52px}
+.section-head h2{font-size:clamp(1.9rem,4vw,2.5rem);margin:14px 0 12px;color:var(--ink)}
+.section-head p{color:var(--muted)}
+.section.on-light{background:var(--mist)}
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px;position:relative}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand-mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(140deg,var(--navy-800),var(--teal));display:flex;align-items:center;justify-content:center;color:#fff;flex:none}
+.brand-text{line-height:1.15;min-width:0}
+.brand-name{font-weight:800;font-size:1.02rem;letter-spacing:.01em;color:var(--navy-900);white-space:nowrap}
+.brand-tag{font-size:.72rem;font-weight:600;color:var(--muted);letter-spacing:.05em}
+.site-nav{display:flex;align-items:center;gap:26px}
+.site-nav a{font-size:.88rem;font-weight:700;color:#33506A;transition:color .2s}
+.site-nav a:hover{color:var(--teal)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--navy-900);color:#fff!important;padding:11px 18px;border-radius:999px;font-size:.88rem;font-weight:700}
+.nav-cta:hover{background:var(--navy-700)}
+.nav-toggle-input{position:absolute;opacity:0;pointer-events:none}
+.nav-toggle-label{display:none;cursor:pointer;padding:10px;color:var(--navy-900)}
+.burger{display:block;width:22px;height:2px;background:currentColor;position:relative}
+.burger::before,.burger::after{content:"";position:absolute;left:0;width:22px;height:2px;background:currentColor}
+.burger::before{top:-7px}.burger::after{top:7px}
+.nav-toggle-input:checked ~ .nav-toggle-label .burger{background:transparent}
+.nav-toggle-input:checked ~ .nav-toggle-label .burger::before{top:0;transform:rotate(45deg)}
+.nav-toggle-input:checked ~ .nav-toggle-label .burger::after{top:0;transform:rotate(-45deg)}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:12px;font-weight:800;font-size:.96rem;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-teal{background:var(--teal);color:#fff;box-shadow:0 10px 26px rgba(13,148,136,.3)}
+.btn-teal:hover{background:#0B857A}
+.btn-outline{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.btn-outline:hover{border-color:var(--teal-bright);color:var(--teal-bright)}
+.btn-navy{background:var(--navy-900);color:#fff;box-shadow:0 10px 26px rgba(7,32,58,.25)}
+.btn-navy:hover{background:var(--navy-700)}
+/* ---------- hero ---------- */
+.hero{position:relative;background:linear-gradient(150deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:46px 46px;
+  -webkit-mask-image:radial-gradient(720px 560px at 78% 30%,#000 30%,transparent 75%);
+  mask-image:radial-gradient(720px 560px at 78% 30%,#000 30%,transparent 75%)}
+.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.16),transparent 68%);bottom:-260px;right:-120px}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .9fr;gap:56px;align-items:center;padding:96px 24px 100px}
+.hero h1{font-size:clamp(2.4rem,5.4vw,3.7rem);margin:20px 0 18px;color:#fff}
+.hero h1 .accent{color:var(--teal-bright)}
+.hero .lede{color:#B9CDDD;font-size:1.06rem;max-width:540px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.trust-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:24px 26px;display:flex;flex-direction:column;gap:18px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.trust-row{display:flex;align-items:flex-start;gap:14px;padding-bottom:16px;border-bottom:1px dashed rgba(255,255,255,.16)}
+.trust-row:last-child{border-bottom:none;padding-bottom:0}
+.trust-row .t-icon{width:40px;height:40px;flex:none;border-radius:10px;background:rgba(45,212,191,.12);display:flex;align-items:center;justify-content:center;color:var(--teal-bright)}
+.trust-row .t-icon svg{width:19px;height:19px}
+.trust-row h3{font-size:.98rem;color:#fff;margin-bottom:2px}
+.trust-row p{font-size:.85rem;color:#AFC6D6}
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 28px;position:relative;transition:transform .2s,box-shadow .2s}
+.svc-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--teal-bright));border-radius:16px 16px 0 0;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.svc-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(7,32,58,.12)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-icon{width:50px;height:50px;border-radius:13px;background:linear-gradient(140deg,rgba(13,148,136,.12),rgba(45,212,191,.12));display:flex;align-items:center;justify-content:center;color:var(--teal);margin-bottom:16px}
+.svc-icon svg{width:24px;height:24px}
+.svc-card h3{font-size:1.08rem;color:var(--navy-900);margin-bottom:8px}
+.svc-card p{font-size:.92rem;color:var(--muted)}
+.quote-note{display:flex;align-items:center;gap:12px;margin-top:30px;background:#E7F3F1;border:1px solid #CBE9E4;border-radius:14px;padding:16px 20px;font-size:.96rem;font-weight:600;color:var(--ink)}
+.quote-note svg{width:20px;height:20px;flex:none;color:var(--teal)}
+/* ---------- booking band ---------- */
+.band{background:linear-gradient(130deg,var(--navy-950),var(--navy-800) 70%);color:#fff;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.14),transparent 68%);top:-200px;left:-120px}
+.band-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding:64px 24px}
+.band h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin-bottom:12px}
+.band .hours-line{display:inline-flex;align-items:center;gap:10px;margin-top:14px;color:#AFC6D6;font-size:.95rem}
+.band .hours-line svg{width:17px;height:17px;color:var(--teal-bright)}
+.band .hours-line strong{color:var(--teal-soft)}
+.band-cta{text-align:right;display:flex;flex-direction:column;gap:14px;align-items:flex-end}
+.band-phone{font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:800;color:#fff;letter-spacing:.01em}
+.band-phone:hover{color:var(--teal-bright)}
+.band-sub{font-size:.85rem;color:#8FA9BC}
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:stretch}
+.contact-list{display:flex;flex-direction:column;gap:16px}
+.contact-row{display:flex;align-items:flex-start;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;transition:transform .2s,box-shadow .2s}
+.contact-row:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(7,32,58,.1)}
+.contact-row .c-icon{width:44px;height:44px;flex:none;border-radius:11px;background:linear-gradient(140deg,var(--navy-800),var(--teal));display:flex;align-items:center;justify-content:center;color:#fff}
+.contact-row .c-icon svg{width:20px;height:20px}
+.contact-row h3{font-size:.95rem;color:var(--navy-900);margin-bottom:3px}
+.contact-row p{font-size:.95rem;color:var(--muted)}
+.contact-row a.big{color:var(--navy-800);font-weight:800;font-size:1.05rem;overflow-wrap:anywhere}
+.contact-row a.big:hover{color:var(--teal)}
+.quote-panel{background:linear-gradient(150deg,var(--navy-900),var(--navy-700));color:#fff;border-radius:18px;padding:34px 32px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.quote-panel::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.18),transparent 68%);top:-120px;right:-80px}
+.quote-panel .eyebrow{color:var(--teal-bright)}
+.quote-panel h3{font-size:1.5rem}
+.quote-panel p{color:#B9CDDD;font-size:.97rem;position:relative;z-index:1}
+.quote-panel .btn{align-self:flex-start;margin-top:6px;position:relative;z-index:1}
+/* ---------- footer ---------- */
+.footer{background:var(--navy-950);color:#8FA9BC;padding:64px 0 36px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:44px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.08)}
+.footer h4{color:#fff;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.footer .brand{margin-bottom:14px}
+.footer p,.footer a{font-size:.92rem}
+.footer a:hover{color:var(--teal-bright)}
+.footer ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:26px;font-size:.85rem;color:rgba(175,198,214,.65)}
+.gasafe-tag{display:inline-flex;align-items:center;gap:8px;color:var(--teal-soft);font-weight:700;font-size:.9rem}
+.gasafe-tag svg{width:17px;height:17px;color:var(--teal-bright)}
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .nav-toggle-label{display:block}
+  .site-nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;padding:14px 24px 24px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 24px 40px rgba(7,32,58,.12)}
+  .site-nav a{padding:12px 4px;border-bottom:1px solid var(--mist);font-size:.95rem;color:var(--ink)}
+  .site-nav .nav-cta{margin-top:14px;justify-content:center;border-bottom:none}
+  .nav-toggle-input:checked ~ .site-nav{display:flex}
+  .hero-inner{grid-template-columns:1fr;gap:40px;padding:80px 24px 88px}
+  .trust-card{max-width:520px}
+  .svc-grid{grid-template-columns:repeat(2,1fr)}
+  .band-inner{grid-template-columns:1fr;gap:26px}
+  .band-cta{align-items:flex-start;text-align:left}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
 }
-
-.container { max-width: var(--max-width); margin: 0 auto; padding: 0 1.25rem; }
-.container.narrow { max-width: 680px; }
-
-h1, h2 { line-height: 1.2; margin: 0 0 0.75rem; }
-h1 { font-size: clamp(2rem, 6vw, 3rem); }
-h2 { font-size: 1.6rem; }
-p { margin: 0 0 1rem; }
-a { color: var(--accent); }
-a:hover { color: var(--accent-hover); }
-
-/* Header */
-.site-header {
-  position: sticky;
-  top: 0;
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
-  z-index: 10;
+@media (max-width:640px){
+  .section{padding:72px 0}
+  .svc-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:32px}
+  .quote-panel{padding:30px 26px}
+  .brand-tag{display:none}
 }
-.header-inner {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
 }
-.brand { font-weight: 800; font-size: 1.15rem; color: var(--text); text-decoration: none; }
-.main-nav { margin-left: auto; display: flex; gap: 1rem; flex-wrap: wrap; }
-.main-nav a { color: var(--text); text-decoration: none; font-weight: 600; }
-.main-nav a:hover { color: var(--accent); }
-.header-cta { white-space: nowrap; }
-
-/* Buttons */
-.btn {
-  display: inline-block;
-  padding: 0.65rem 1.25rem;
-  border-radius: 999px;
-  font-weight: 700;
-  text-decoration: none;
-  border: 2px solid var(--accent);
-}
-.btn-primary { background: var(--accent); color: var(--accent-text); }
-.btn-primary:hover { background: var(--accent-hover); color: var(--accent-text); }
-.btn-secondary { background: transparent; color: var(--accent); }
-.btn-secondary:hover { background: var(--accent); color: var(--accent-text); }
-
-/* Hero */
-.hero { background: var(--accent); color: #ffffff; padding: 4rem 0 3.5rem; }
-.hero-inner { max-width: 680px; }
-.eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.85rem; opacity: 0.85; margin-bottom: 0.5rem; }
-.hero h1 { color: #ffffff; }
-.hero-sub { font-size: 1.15rem; opacity: 0.95; }
-.hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin: 1.5rem 0 1rem; }
-.hero .btn-secondary { border-color: #ffffff; color: #ffffff; }
-.hero .btn-secondary:hover { background: #ffffff; color: var(--accent); }
-.hero-note { opacity: 0.85; margin-bottom: 0; }
-
-/* Sections */
-.section { padding: 3rem 0; }
-.section-alt { background: var(--surface-alt); }
-.section-intro { color: var(--muted); }
-
-/* Services */
-.services-list { list-style: none; margin: 0; padding: 0; }
-.services-list li {
-  display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-  padding: 0.8rem 0;
-  border-bottom: 1px solid var(--border);
-}
-.service-name { font-weight: 700; }
-.service-dots { flex: 1; border-bottom: 2px dotted var(--border); transform: translateY(-4px); }
-.service-price { font-weight: 800; white-space: nowrap; }
-.services-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
-
-/* Hours */
-.hours-table { border-collapse: collapse; width: 100%; max-width: 480px; }
-.hours-table th, .hours-table td { text-align: left; padding: 0.6rem 0; border-bottom: 1px solid var(--border); }
-.hours-table td { text-align: right; }
-.hours-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
-
-/* Contact */
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-.contact-block address, address { font-style: normal; }
-.contact-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
-
-/* Footer */
-.site-footer { padding: 2rem 0; border-top: 1px solid var(--border); }
-.footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-.footer-inner p { margin: 0; }
-.footer-note { color: var(--muted); font-size: 0.9rem; }
-
-/* Mobile */
-@media (max-width: 640px) {
-  .header-cta { display: none; }
-  .main-nav { gap: 0.75rem; font-size: 0.95rem; }
-  .contact-grid { grid-template-columns: 1fr; }
-  .section { padding: 2.25rem 0; }
-  .hero { padding: 3rem 0 2.5rem; }
-}
-
-</style>
+  </style>
 </head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" data-config="businessName">Horrill Plumbing & Heating</a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#services">Services</a>
-        <a href="#hours">Hours</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="btn btn-primary header-cta" href="#contact" data-config-href="bookingUrl">Book now</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow" data-config="location">Oldenburg Park, Paignton</p>
-        <h1 data-config="tagline">Gas Safe plumbing & heating — Paignton's local experts.</h1>
-        <p class="hero-sub" data-config="heroText">Gas Safe registered plumbing and heating in Paignton — boilers, central heating, cookers and gas fires, fitted and serviced by Christopher Horrill.</p>
+<body id="top">
+<a class="skip-link" href="#services">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Horrill Plumbing &amp; Heating — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Horrill Plumbing &amp; Heating</span><br>
+        <span class="brand-tag">Gas Safe registered · Paignton, Devon</span>
+      </span>
+    </a>
+    <input class="nav-toggle-input" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+    <label class="nav-toggle-label" for="nav-toggle"><span class="burger"></span></label>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#booking">Booking</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="tel:+441803690340">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        01803 690340
+      </a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          Gas Safe Registered — Paignton, Devon
+        </p>
+        <h1>Plumbing &amp; heating you can <span class="accent">trust</span>.</h1>
+        <p class="lede">Horrill Plumbing &amp; Heating is a Gas Safe registered plumbing and heating business based in Paignton, Devon — working on gas boilers, central heating, gas cookers and hobs, gas fires, gas pipework and heating controls.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact" data-config-href="bookingUrl">Book an appointment</a>
-          <a class="btn btn-secondary" href="#services">See prices</a>
+          <a class="btn btn-teal" href="tel:+441803690340">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call 01803 690340
+          </a>
+          <a class="btn btn-outline" href="#contact">Ask for a quote</a>
         </div>
-        <p class="hero-note">Walk-ins welcome &middot; <span data-config="phoneDisplay">01803 690340</span></p>
       </div>
-    </section>
-
-    <!-- Services & prices -->
-    <section id="services" class="section">
-      <div class="container">
-        <h2>Services &amp; prices</h2>
-        <p class="section-intro">Simple, fixed prices. No surprises at the till.</p>
-        <ul class="services-list" id="servicesList">
-          <!-- Filled in from SITE_CONFIG.services in script.js -->
-          <li><span class="service-name">Gas Boilers</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-          <li><span class="service-name">Central Heating</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-          <li><span class="service-name">Gas Cookers & Hobs</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-          <li><span class="service-name">Gas Fires</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-          <li><span class="service-name">Gas Pipework</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-          <li><span class="service-name">Heating Controls</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-        </ul>
-        <p class="services-note" data-config="servicesNote">Gas Safe registered — domestic and commercial. Call or email for a free quote.</p>
+      <aside class="trust-card" aria-label="At a glance">
+        <div class="trust-row">
+          <span class="t-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div><h3>Gas Safe Registered</h3><p>Gas work carried out by a registered business.</p></div>
+        </div>
+        <div class="trust-row">
+          <span class="t-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div><h3>Based in Paignton</h3><p>15 Oldenburg Park, Paignton TQ3 2UA.</p></div>
+        </div>
+        <div class="trust-row">
+          <span class="t-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+          <div><h3>Call to book</h3><p>Opening hours aren't listed — ring us to arrange a visit.</p></div>
+        </div>
+        <div class="trust-row">
+          <span class="t-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></span>
+          <div><h3>Ask for a quote</h3><p>Every job is priced on its own merits.</p></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+  <section id="services" class="section on-light">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">What we cover</p>
+        <h2>Services</h2>
+        <p>Gas, boilers, heating and controls — all handled by a Gas Safe registered business.</p>
       </div>
-    </section>
-
-    <!-- Hours -->
-    <section id="hours" class="section section-alt">
-      <div class="container">
-        <h2>Opening hours</h2>
-        <table class="hours-table" id="hoursTable">
-          <!-- Filled in from SITE_CONFIG.hours in script.js -->
-          
-        </table>
-        <p class="hours-note" data-config="hoursNote">Call to book — no fixed hours published.</p>
+      <div class="svc-grid">
+        <article class="svc-card">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M9 6h6"/><path d="M12 11c1.4 1.2 2.2 2.2 2.2 3.3A2.2 2.2 0 0 1 12 16.5a2.2 2.2 0 0 1-2.2-2.2c0-1.1.8-2.1 2.2-3.3z"/></svg></span>
+          <h3>Gas Boilers</h3>
+          <p>Gas boiler installation, servicing and repair work.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v12a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V3"/><path d="M8 3v11"/><path d="M12 3v11"/><path d="M16 3v11"/><path d="M4 21h16"/></svg></span>
+          <h3>Central Heating</h3>
+          <p>Central heating systems kept running properly.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="9" rx="2"/><circle cx="8" cy="7.5" r="1.4"/><circle cx="12" cy="7.5" r="1.4"/><circle cx="16" cy="7.5" r="1.4"/><rect x="4" y="15" width="16" height="6" rx="2"/><path d="M8 18h8"/></svg></span>
+          <h3>Gas Cookers &amp; Hobs</h3>
+          <p>Gas cookers and hobs installed and connected safely.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 16.5c1.9 0 3-1.2 3-2.9 0-1.4-.8-2.4-1.6-3.3-.4-.5-.8-1-1-1.6-.2-.4-.6-.4-.8 0-.4 1-1 1.8-1.6 2.5-.7.9-1.6 1.9-1.6 3 0 1.7 1.7 2.3 3.6 2.3z"/></svg></span>
+          <h3>Gas Fires</h3>
+          <p>Gas fires fitted and maintained.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h8a6 6 0 0 1 6 6v8"/><path d="M3 3v4"/><path d="M21 21h-4"/><path d="M3 11h4"/><path d="M13 21h4"/></svg></span>
+          <h3>Gas Pipework</h3>
+          <p>Gas pipework installed, checked and repaired.</p>
+        </article>
+        <article class="svc-card">
+          <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg></span>
+          <h3>Heating Controls</h3>
+          <p>Thermostats, timers and heating controls.</p>
+        </article>
       </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section">
-      <div class="container narrow">
-        <h2>About us</h2>
-        <p data-config="aboutText">Horrill Plumbing & Heating is a Gas Safe registered plumbing and heating business in Paignton, run by Christopher Horrill. Qualified for domestic and commercial gas work — boilers, central heating, cookers and gas fires, fitted and serviced with friendly local service.</p>
+      <p class="quote-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+        Pricing depends on the job — <strong>&nbsp;ask for a quote.</strong>
+      </p>
+    </div>
+  </section>
+  <section id="booking" class="band">
+    <div class="container band-inner">
+      <div>
+        <h2>Call to book</h2>
+        <p style="color:#AFC6D6;max-width:480px">Opening hours aren't published — the quickest way to get in the diary is a quick call.</p>
+        <p class="hours-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Opening hours: <strong>&nbsp;call to book</strong>
+        </p>
       </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section section-alt">
-      <div class="container">
-        <h2>Find us &amp; get in touch</h2>
-        <div class="contact-grid">
-          <address class="contact-block">
-            <p><strong data-config="businessName">Horrill Plumbing & Heating</strong><br>
-            <span data-config="address">15 Oldenburg Park, Paignton TQ3 2UA</span></p>
-            <p>Phone: <a href="tel:+441803690340" data-config-href="phoneHref" data-config="phoneDisplay">01803 690340</a><br>
-            Email: <a href="mailto:horrill.plumbing@hotmail.co.uk" data-config-href="emailHref" data-config="email">horrill.plumbing@hotmail.co.uk</a></p>
-          </address>
-          <div class="contact-block">
-            <p>Prefer to book ahead?</p>
-            <a class="btn btn-primary" href="#" data-config-href="bookingUrl">Book online</a>
-            <p class="contact-note">No booking system yet? Replace the booking link in the config with your phone number or a free booking page (for example Booksy or Fresha) — see the README.</p>
+      <div class="band-cta">
+        <a class="band-phone" href="tel:+441803690340">01803 690340</a>
+        <p class="band-sub">One call, straight to the business.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Contact</h2>
+        <p>Ring or email with the job, and take it from there.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-list">
+          <div class="contact-row">
+            <span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div><h3>Phone</h3><a class="big" href="tel:+441803690340">01803 690340</a></div>
+          </div>
+          <div class="contact-row">
+            <span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg></span>
+            <div><h3>Email</h3><a class="big" href="mailto:horrill.plumbing@hotmail.co.uk">horrill.plumbing@hotmail.co.uk</a></div>
+          </div>
+          <div class="contact-row">
+            <span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <h3>Address</h3>
+              <p>15 Oldenburg Park, Paignton TQ3 2UA</p>
+              <p style="margin-top:4px"><a href="https://www.google.com/maps/search/?api=1&amp;query=15%20Oldenburg%20Park%2C%20Paignton%20TQ3%202UA" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700;font-size:.88rem">Open in Maps</a></p>
+            </div>
           </div>
         </div>
+        <aside class="quote-panel">
+          <p class="eyebrow">Pricing</p>
+          <h3>Ask for a quote</h3>
+          <p>No fixed price list here — tell us what needs doing and ask for a quote. Calls and emails go straight to the business, not a call centre.</p>
+          <a class="btn btn-teal" href="tel:+441803690340">Call to get a quote</a>
+        </aside>
       </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> <span data-config="businessName">Horrill Plumbing & Heating</span>. All rights reserved.</p>
-      <p class="footer-note">Website built with the <a href="https://github.com/ViraBuilds/mvp-website-starter">MVP Website Starter</a> template.</p>
     </div>
-  </footer>
-
-  <script>
-/* ============================================================================
-   MVP WEBSITE STARTER — ★ EDIT THIS ONE OBJECT TO CUSTOMISE THE WHOLE SITE ★
-   ----------------------------------------------------------------------------
-   Everything business-specific lives in SITE_CONFIG below. Change the values
-   here and the whole page updates — no need to edit index.html.
-
-   How to customise:
-   1. businessName / tagline / heroText / aboutText — your words.
-   2. services — one line per service: { name: "...", price: "£..." }.
-      Add or delete lines to add or remove services.
-   3. hours — one line per row: { days: "...", time: "..." }.
-      Use "Closed" for days the business is shut.
-   4. address / phone / email / bookingUrl — your real details.
-      - phoneDisplay is what visitors see, e.g. "01271 123 456".
-      - phoneHref must start with "tel:" and have no spaces, e.g. "tel:+441271123456".
-      - emailHref must start with "mailto:", e.g. "mailto:hello@yourshop.co.uk".
-      - bookingUrl: a link to your booking page (Booksy, Fresha, Calendly…).
-        If you have no booking page yet, put your phone link there instead,
-        e.g. "tel:+441271123456", or "#" to disable the button.
-   5. Colours: edit the --accent colour in styles.css (:root at the top).
-   ========================================================================== */
-
-const SITE_CONFIG = {
-  businessName: "Horrill Plumbing & Heating",
-  location: "Oldenburg Park, Paignton",
-  tagline: "Gas Safe plumbing & heating — Paignton's local experts.",
-  heroText: "Gas Safe registered plumbing and heating in Paignton — boilers, central heating, cookers and gas fires, fitted and serviced by Christopher Horrill.",
-  aboutText: "Horrill Plumbing & Heating is a Gas Safe registered plumbing and heating business in Paignton, run by Christopher Horrill. Qualified for domestic and commercial gas work — boilers, central heating, cookers and gas fires, fitted and serviced with friendly local service.",
-  services: [
-    { name: "Gas Boilers", price: "Ask for a quote" },
-    { name: "Central Heating", price: "Ask for a quote" },
-    { name: "Gas Cookers & Hobs", price: "Ask for a quote" },
-    { name: "Gas Fires", price: "Ask for a quote" },
-    { name: "Gas Pipework", price: "Ask for a quote" },
-    { name: "Heating Controls", price: "Ask for a quote" },
-  ],
-  servicesNote: "Gas Safe registered — domestic and commercial. Call or email for a free quote.",
-  hours: [
-  ],
-  hoursNote: "Call to book — no fixed hours published.",
-  address: "15 Oldenburg Park, Paignton TQ3 2UA",
-  phoneDisplay: "01803 690340",
-  phoneHref: "tel:+441803690340",
-  email: "horrill.plumbing@hotmail.co.uk",
-  emailHref: "mailto:horrill.plumbing@hotmail.co.uk",
-  bookingUrl: "#contact",
-};
-
-/* --- Everything below this line is plumbing. You do not need to edit it. --- */
-
-(function applyConfig(config) {
-  "use strict";
-
-  // Page title and meta description follow the business name + location.
-  document.title = config.businessName + " — " + config.tagline;
-  var meta = document.querySelector('meta[name="description"]');
-  if (meta) {
-    meta.setAttribute("content", config.businessName + " — " + config.tagline + " " + config.location + ".");
-  }
-
-  // Plain text fields: any element with data-config="key" gets config[key].
-  document.querySelectorAll("[data-config]").forEach(function (el) {
-    var key = el.getAttribute("data-config");
-    if (config[key] !== undefined) el.textContent = config[key];
-  });
-
-  // Links: any element with data-config-href="key" gets config[key] as its href.
-  document.querySelectorAll("[data-config-href]").forEach(function (el) {
-    var key = el.getAttribute("data-config-href");
-    if (config[key] !== undefined) el.setAttribute("href", config[key]);
-  });
-
-  // Services list, rebuilt from config.services.
-  var servicesList = document.getElementById("servicesList");
-  if (servicesList && Array.isArray(config.services)) {
-    servicesList.innerHTML = "";
-    config.services.forEach(function (service) {
-      var li = document.createElement("li");
-      var name = document.createElement("span");
-      name.className = "service-name";
-      name.textContent = service.name;
-      var dots = document.createElement("span");
-      dots.className = "service-dots";
-      dots.setAttribute("aria-hidden", "true");
-      var price = document.createElement("span");
-      price.className = "service-price";
-      price.textContent = service.price;
-      li.append(name, dots, price);
-      servicesList.appendChild(li);
-    });
-  }
-
-  // Opening-hours table, rebuilt from config.hours.
-  var hoursTable = document.getElementById("hoursTable");
-  if (hoursTable && Array.isArray(config.hours)) {
-    hoursTable.innerHTML = "";
-    config.hours.forEach(function (row) {
-      var tr = document.createElement("tr");
-      var th = document.createElement("th");
-      th.setAttribute("scope", "row");
-      th.textContent = row.days;
-      var td = document.createElement("td");
-      td.textContent = row.time;
-      tr.append(th, td);
-      hoursTable.appendChild(tr);
-    });
-  }
-
-  // Footer year always shows the current year.
-  var yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
-})(SITE_CONFIG);
-
-</script>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" style="color:#fff">Horrill Plumbing &amp; Heating</span>
+          </span>
+        </a>
+        <p style="margin-top:12px">Plumbing &amp; heating in Paignton, Devon.</p>
+        <p style="margin-top:14px"><span class="gasafe-tag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          Gas Safe registered
+        </span></p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+441803690340">01803 690340</a></li>
+          <li><a href="mailto:horrill.plumbing@hotmail.co.uk">horrill.plumbing@hotmail.co.uk</a></li>
+          <li>15 Oldenburg Park,<br>Paignton TQ3 2UA</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#booking">Booking</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Horrill Plumbing &amp; Heating — Paignton, Devon</span>
+      <span>Gas · Boilers · Heating · Controls</span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

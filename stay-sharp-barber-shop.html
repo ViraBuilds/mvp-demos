@@ -1,355 +1,389 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Stay Sharp Barber Shop — Sharp cuts, honest prices — Goodrington's friendly neighbourhood barber. Dartmouth Road, Goodrington, Paignton.">
-  <title>Stay Sharp Barber Shop — Sharp cuts, honest prices — Goodrington's friendly neighbourhood barber.</title>
-  <style>
-/* MVP Website Starter — styles.css
-   Plain CSS, no build step, no framework. Edit colours in :root below. */
-
-:root {
-  --bg: #faf7f2;
-  --surface: #ffffff;
-  --surface-alt: #f0e9df;
-  --text: #1d1a16;
-  --muted: #6b6259;
-  --accent: #1f6f5c;        /* deep green — change to match the business */
-  --accent-hover: #16382a;
-  --accent-text: #ffffff;
-  --border: #e2d9cb;
-  --radius: 12px;
-  --max-width: 960px;
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stay Sharp Barber Shop | Paignton, Devon</title>
+<meta name="description" content="Stay Sharp Barber Shop in Goodrington, Paignton. Men's haircuts, skin fades, beard trims, hot towel shaves and head shaves. Rated 5.0 from 53 reviews. Call 01803 414140.">
+<meta name="theme-color" content="#0A0805">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230A0805'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' fill='%23C9A44C' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0A0805; --bg-2:#100C07; --panel:#16110A; --panel-2:#1D170D;
+  --gold:#C9A44C; --gold-soft:#E9CE93; --gold-dim:rgba(201,164,76,.4);
+  --cream:#F3ECDD; --muted:#A99B83; --line:rgba(201,164,76,.18);
 }
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;background:var(--bg);color:var(--cream);line-height:1.7;font-size:16px}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:repeating-linear-gradient(90deg,rgba(201,164,76,.03) 0 1px,transparent 1px 140px)}
+::selection{background:var(--gold);color:#0A0805}
+img,svg{display:inline-block;vertical-align:middle}
+a{color:inherit;text-decoration:none}
+.container{width:100%;max-width:1120px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--gold);color:#0A0805;padding:10px 18px;font-weight:700;z-index:99}
+.skip-link:focus{left:12px;top:12px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.eyebrow{font-size:.75rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600;line-height:1.15}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);color:var(--cream)}
+.gold-text{background:linear-gradient(100deg,#B9903F 0%,#E9CE93 45%,#C9A44C 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.section{padding:96px 0;position:relative;z-index:2;scroll-margin-top:88px}
+.section-alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:640px;margin-bottom:52px}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.section-head h2{margin:14px 0 12px}
+.section-note{color:var(--muted)}
+.rule{width:64px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin-top:6px}
+.center .rule{margin:14px auto 0;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
 
-* { box-sizing: border-box; }
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(10,8,5,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px;position:relative}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:38px;height:38px;border:1px solid var(--gold-dim);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);background:radial-gradient(circle at 30% 30%,rgba(201,164,76,.18),transparent 70%)}
+.brand-name{font-family:'Playfair Display',serif;font-weight:700;font-size:1.15rem;letter-spacing:.1em}
+.site-nav{display:flex;align-items:center;gap:28px}
+.site-nav a{font-size:.86rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.site-nav a:hover{color:var(--gold-soft)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold-dim);color:var(--gold-soft);padding:10px 18px;border-radius:999px;font-size:.88rem;font-weight:700;letter-spacing:.02em}
+.nav-cta:hover{background:rgba(201,164,76,.12);border-color:var(--gold)}
+.nav-toggle-input{position:absolute;opacity:0;pointer-events:none}
+.nav-toggle-label{display:none;cursor:pointer;padding:10px;color:var(--gold-soft)}
+.burger{display:block;width:22px;height:2px;background:currentColor;position:relative;transition:background .2s}
+.burger::before,.burger::after{content:"";position:absolute;left:0;width:22px;height:2px;background:currentColor}
+.burger::before{top:-7px}.burger::after{top:7px}
+.nav-toggle-input:checked ~ .nav-toggle-label .burger{background:transparent}
+.nav-toggle-input:checked ~ .nav-toggle-label .burger::before{top:0;transform:rotate(45deg)}
+.nav-toggle-input:checked ~ .nav-toggle-label .burger::after{top:0;transform:rotate(-45deg)}
 
-body {
-  margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  line-height: 1.6;
-  color: var(--text);
-  background: var(--bg);
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 28px;border-radius:999px;font-weight:700;font-size:.95rem;letter-spacing:.02em;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(120deg,#B9903F,#E9CE93 55%,#C9A44C);color:#120D05;box-shadow:0 10px 26px rgba(201,164,76,.28)}
+.btn-gold:hover{box-shadow:0 14px 34px rgba(201,164,76,.32)}
+.btn-ghost{border:1px solid var(--gold-dim);color:var(--gold-soft)}
+.btn-ghost:hover{background:rgba(201,164,76,.1);border-color:var(--gold)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:92vh;min-height:92svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:130px 0 90px;overflow:hidden;z-index:2}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(640px 400px at 50% 16%,rgba(201,164,76,.16),transparent 70%)}
+.hero-frame{position:absolute;inset:clamp(14px,3vw,30px);border:1px solid rgba(201,164,76,.15);pointer-events:none}
+.hero-frame::before,.hero-frame::after{content:"";position:absolute;width:28px;height:28px;border:0 solid var(--gold)}
+.hero-frame::before{top:-1px;left:-1px;border-top-width:1px;border-left-width:1px}
+.hero-frame::after{bottom:-1px;right:-1px;border-bottom-width:1px;border-right-width:1px}
+.hero-inner{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;gap:22px}
+.hero-inner > *{animation:rise .7s ease both}
+.hero-inner > *:nth-child(2){animation-delay:.08s}
+.hero-inner > *:nth-child(3){animation-delay:.16s}
+.hero-inner > *:nth-child(4){animation-delay:.24s}
+.hero-inner > *:nth-child(5){animation-delay:.32s}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero-title{font-size:clamp(3.6rem,12vw,7.4rem);font-weight:700;line-height:1;letter-spacing:.01em}
+.hero-eyebrow .amp{font-family:'Playfair Display',serif;font-style:italic;text-transform:none;letter-spacing:0}
+.rating{display:inline-flex;align-items:center;gap:12px;padding:10px 20px;border:1px solid var(--gold-dim);border-radius:999px;background:rgba(10,8,5,.55)}
+.stars{display:inline-flex;gap:3px;color:var(--gold-soft)}
+.stars svg{width:15px;height:15px;fill:currentColor}
+.rating-text{font-size:.88rem;font-weight:600;color:var(--muted);letter-spacing:.04em}
+.rating-text strong{color:var(--gold-soft);font-weight:800}
+.hero-lede{max-width:560px;color:var(--muted);font-size:1.05rem}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:6px}
+
+/* ---------- services ---------- */
+.service-list{list-style:none;border-top:1px solid var(--line)}
+.service-list li{display:grid;grid-template-columns:88px 1fr auto;align-items:center;gap:20px;padding:30px 18px;border-bottom:1px solid var(--line);transition:background .25s,padding-left .25s}
+.service-list li:hover{background:linear-gradient(90deg,rgba(201,164,76,.09),transparent 60%);padding-left:26px}
+.svc-num{font-family:'Playfair Display',serif;font-style:italic;font-size:1.5rem;color:var(--gold);opacity:.9}
+.svc-body h3{font-size:clamp(1.35rem,2.6vw,1.8rem);margin-bottom:4px}
+.svc-body p{color:var(--muted);font-size:.95rem;max-width:520px}
+.svc-icon{color:var(--gold-dim);transition:color .25s}
+.service-list li:hover .svc-icon{color:var(--gold)}
+.svc-icon svg{width:26px;height:26px}
+
+/* ---------- shop / rating ---------- */
+.shop-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+.shop-text p{color:var(--muted);margin-top:16px}
+.shop-text h2{margin:14px 0 4px}
+.shop-text .lead{color:var(--cream);font-size:1.08rem}
+.rating-card{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:46px 36px;text-align:center;position:relative}
+.rating-card::before{content:"";position:absolute;inset:10px;border:1px solid rgba(201,164,76,.12);border-radius:14px;pointer-events:none}
+.rating-big{font-family:'Playfair Display',serif;font-size:4.6rem;font-weight:700;line-height:1}
+.rating-card .stars{margin:14px 0 6px;justify-content:center;display:flex}
+.rating-caption{color:var(--muted);font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+
+/* ---------- hours ---------- */
+.hours-wrap{max-width:680px}
+.hours-card{background:linear-gradient(170deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:42px 44px}
+.hours-row{display:flex;align-items:baseline;gap:6px;padding:16px 0;border-bottom:1px solid rgba(201,164,76,.12)}
+.hours-row:last-child{border-bottom:none;padding-bottom:0}
+.hours-row:first-child{padding-top:0}
+.hours-row .day{font-family:'Playfair Display',serif;font-size:1.12rem;color:var(--cream)}
+.hours-row .dots{flex:1;border-bottom:1px dotted rgba(201,164,76,.35);margin:0 14px;transform:translateY(-4px)}
+.hours-row .time{font-weight:700;color:var(--gold-soft);letter-spacing:.03em;white-space:nowrap}
+.hours-row.closed .time{color:var(--muted);font-style:italic;font-weight:500}
+.hours-note{text-align:center;color:var(--muted);margin-top:22px;font-size:.92rem}
+.hours-note strong{color:var(--gold-soft)}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.contact-card{background:linear-gradient(165deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:30px 28px;transition:transform .2s,border-color .2s}
+.contact-card:hover{transform:translateY(-4px);border-color:var(--gold-dim)}
+.contact-card .icon{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold-dim);display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:16px}
+.contact-card .icon svg{width:20px;height:20px}
+.contact-card h3{font-size:1.25rem}
+.contact-card p{color:var(--muted);font-size:.95rem}
+.contact-card a.value{color:var(--gold-soft);font-weight:700;word-break:break-word}
+.contact-card a.value:hover{text-decoration:underline;text-underline-offset:4px}
+.maps-link{font-size:.85rem;font-weight:700;color:var(--gold);letter-spacing:.06em;text-transform:uppercase}
+.maps-link:hover{color:var(--gold-soft)}
+
+/* ---------- footer ---------- */
+.footer{border-top:1px solid var(--line);padding:64px 0 42px;text-align:center;background:var(--bg-2);position:relative;z-index:2}
+.footer-mark{width:52px;height:52px;margin:0 auto 18px;border:1px solid var(--gold-dim);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);font-family:'Playfair Display',serif;font-weight:700;font-size:1.3rem}
+.footer-name{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--cream)}
+.footer-lines{color:var(--muted);font-size:.92rem;margin-top:12px}
+.footer-lines a{color:var(--gold-soft)}
+.footer-lines a:hover{text-decoration:underline;text-underline-offset:4px}
+.footer-hours{margin-top:14px;font-size:.85rem;color:rgba(169,155,131,.75);letter-spacing:.05em}
+.footer-bottom{margin-top:36px;padding-top:22px;border-top:1px solid rgba(201,164,76,.12);font-size:.82rem;color:rgba(169,155,131,.7)}
+
+/* ---------- responsive ---------- */
+@media (max-width:920px){
+  .nav-toggle-label{display:block}
+  .site-nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;padding:14px 24px 24px;background:rgba(10,8,5,.97);border-bottom:1px solid var(--line)}
+  .site-nav a{padding:12px 4px;border-bottom:1px dashed rgba(201,164,76,.14);font-size:.95rem}
+  .site-nav .nav-cta{border:1px solid var(--gold-dim);margin-top:14px;justify-content:center}
+  .nav-toggle-input:checked ~ .site-nav{display:flex}
 }
-
-.container { max-width: var(--max-width); margin: 0 auto; padding: 0 1.25rem; }
-.container.narrow { max-width: 680px; }
-
-h1, h2 { line-height: 1.2; margin: 0 0 0.75rem; }
-h1 { font-size: clamp(2rem, 6vw, 3rem); }
-h2 { font-size: 1.6rem; }
-p { margin: 0 0 1rem; }
-a { color: var(--accent); }
-a:hover { color: var(--accent-hover); }
-
-/* Header */
-.site-header {
-  position: sticky;
-  top: 0;
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
-  z-index: 10;
+@media (max-width:860px){
+  .shop-grid{grid-template-columns:1fr;gap:40px}
+  .contact-grid{grid-template-columns:1fr}
 }
-.header-inner {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
+@media (max-width:640px){
+  .section{padding:72px 0}
+  .service-list li{grid-template-columns:56px 1fr;gap:8px 14px;padding:24px 6px}
+  .service-list li:hover{padding-left:10px}
+  .svc-icon{display:none}
+  .svc-num{font-size:1.2rem}
+  .hours-card{padding:32px 26px}
+  .hours-row .dots{margin:0 8px}
+  .hero{min-height:86vh;min-height:86svh}
 }
-.brand { font-weight: 800; font-size: 1.15rem; color: var(--text); text-decoration: none; }
-.main-nav { margin-left: auto; display: flex; gap: 1rem; flex-wrap: wrap; }
-.main-nav a { color: var(--text); text-decoration: none; font-weight: 600; }
-.main-nav a:hover { color: var(--accent); }
-.header-cta { white-space: nowrap; }
-
-/* Buttons */
-.btn {
-  display: inline-block;
-  padding: 0.65rem 1.25rem;
-  border-radius: 999px;
-  font-weight: 700;
-  text-decoration: none;
-  border: 2px solid var(--accent);
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
 }
-.btn-primary { background: var(--accent); color: var(--accent-text); }
-.btn-primary:hover { background: var(--accent-hover); color: var(--accent-text); }
-.btn-secondary { background: transparent; color: var(--accent); }
-.btn-secondary:hover { background: var(--accent); color: var(--accent-text); }
-
-/* Hero */
-.hero { background: var(--accent); color: #ffffff; padding: 4rem 0 3.5rem; }
-.hero-inner { max-width: 680px; }
-.eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.85rem; opacity: 0.85; margin-bottom: 0.5rem; }
-.hero h1 { color: #ffffff; }
-.hero-sub { font-size: 1.15rem; opacity: 0.95; }
-.hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin: 1.5rem 0 1rem; }
-.hero .btn-secondary { border-color: #ffffff; color: #ffffff; }
-.hero .btn-secondary:hover { background: #ffffff; color: var(--accent); }
-.hero-note { opacity: 0.85; margin-bottom: 0; }
-
-/* Sections */
-.section { padding: 3rem 0; }
-.section-alt { background: var(--surface-alt); }
-.section-intro { color: var(--muted); }
-
-/* Services */
-.services-list { list-style: none; margin: 0; padding: 0; }
-.services-list li {
-  display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-  padding: 0.8rem 0;
-  border-bottom: 1px solid var(--border);
-}
-.service-name { font-weight: 700; }
-.service-dots { flex: 1; border-bottom: 2px dotted var(--border); transform: translateY(-4px); }
-.service-price { font-weight: 800; white-space: nowrap; }
-.services-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
-
-/* Hours */
-.hours-table { border-collapse: collapse; width: 100%; max-width: 480px; }
-.hours-table th, .hours-table td { text-align: left; padding: 0.6rem 0; border-bottom: 1px solid var(--border); }
-.hours-table td { text-align: right; }
-.hours-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
-
-/* Contact */
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-.contact-block address, address { font-style: normal; }
-.contact-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
-
-/* Footer */
-.site-footer { padding: 2rem 0; border-top: 1px solid var(--border); }
-.footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-.footer-inner p { margin: 0; }
-.footer-note { color: var(--muted); font-size: 0.9rem; }
-
-/* Mobile */
-@media (max-width: 640px) {
-  .header-cta { display: none; }
-  .main-nav { gap: 0.75rem; font-size: 0.95rem; }
-  .contact-grid { grid-template-columns: 1fr; }
-  .section { padding: 2.25rem 0; }
-  .hero { padding: 3rem 0 2.5rem; }
-}
-
 </style>
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#services">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" data-config="businessName">Stay Sharp Barber Shop</a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Stay Sharp Barber Shop — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+        </span>
+        <span class="brand-name">Stay&nbsp;Sharp</span>
+      </a>
+      <input class="nav-toggle-input" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+      <label class="nav-toggle-label" for="nav-toggle"><span class="burger"></span></label>
+      <nav class="site-nav" aria-label="Primary">
         <a href="#services">Services</a>
+        <a href="#shop">The Shop</a>
         <a href="#hours">Hours</a>
-        <a href="#about">About</a>
         <a href="#contact">Contact</a>
+        <a class="nav-cta" href="tel:+441803414140">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          01803 414140
+        </a>
       </nav>
-      <a class="btn btn-primary header-cta" href="#contact" data-config-href="bookingUrl">Book now</a>
     </div>
   </header>
-
-  <main id="top">
-    <!-- Hero -->
+  <main>
     <section class="hero">
+      <div class="hero-frame" aria-hidden="true"></div>
       <div class="container hero-inner">
-        <p class="eyebrow" data-config="location">Dartmouth Road, Goodrington, Paignton</p>
-        <h1 data-config="tagline">Sharp cuts, honest prices — Goodrington's friendly neighbourhood barber.</h1>
-        <p class="hero-sub" data-config="heroText">A friendly, unhurried barber shop in Goodrington — skin fades, hot towel shaves and beard trims from Dalian & the team, with easy online booking.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact" data-config-href="bookingUrl">Book an appointment</a>
-          <a class="btn btn-secondary" href="#services">See prices</a>
+        <p class="eyebrow hero-eyebrow">Barber Shop <span class="amp">&amp;</span> Paignton <span class="amp">&amp;</span> Devon</p>
+        <h1 class="hero-title"><span class="gold-text">Stay Sharp</span></h1>
+        <div class="rating" role="img" aria-label="Rated 5.0 from 53 reviews">
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <span class="rating-text"><strong>5.0</strong> &nbsp;·&nbsp; 53 reviews</span>
         </div>
-        <p class="hero-note">Walk-ins welcome &middot; <span data-config="phoneDisplay">01803 414140</span></p>
+        <p class="hero-lede">Men's haircuts, skin fades, beard trims and traditional hot towel shaves — from Barber Dalian &amp; the team, here in Goodrington.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="tel:+441803414140">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call 01803 414140
+          </a>
+          <a class="btn btn-ghost" href="mailto:staysharptorbay@gmail.com">Email the shop</a>
+        </div>
       </div>
     </section>
-
-    <!-- Services & prices -->
-    <section id="services" class="section">
+    <section id="services" class="section section-alt">
       <div class="container">
-        <h2>Services &amp; prices</h2>
-        <p class="section-intro">Simple, fixed prices. No surprises at the till.</p>
-        <ul class="services-list" id="servicesList">
-          <!-- Filled in from SITE_CONFIG.services in script.js -->
-          <li><span class="service-name">Men's Haircut</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask in shop</span></li>
-          <li><span class="service-name">Skin Fade</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask in shop</span></li>
-          <li><span class="service-name">Beard Trim</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask in shop</span></li>
-          <li><span class="service-name">Hot Towel Shave</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask in shop</span></li>
-          <li><span class="service-name">Head Shave</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask in shop</span></li>
-        </ul>
-        <p class="services-note" data-config="servicesNote">Walk-ins welcome. Call to book — or book online via Nearcut.</p>
+        <div class="section-head">
+          <p class="eyebrow">What we do</p>
+          <h2>Services</h2>
+          <div class="rule"></div>
+          <p class="section-note" style="margin-top:16px">The full menu — every service, done properly.</p>
+        </div>
+        <ol class="service-list">
+          <li>
+            <span class="svc-num">01</span>
+            <div class="svc-body">
+              <h3>Men's Haircut</h3>
+              <p>A considered, well-finished men's cut.</p>
+            </div>
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            </span>
+          </li>
+          <li>
+            <span class="svc-num">02</span>
+            <div class="svc-body">
+              <h3>Skin Fade</h3>
+              <p>Clean, blended fade work — sharp to the last detail.</p>
+            </div>
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            </span>
+          </li>
+          <li>
+            <span class="svc-num">03</span>
+            <div class="svc-body">
+              <h3>Beard Trim</h3>
+              <p>Shape, line and tidy for a well-kept beard.</p>
+            </div>
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            </span>
+          </li>
+          <li>
+            <span class="svc-num">04</span>
+            <div class="svc-body">
+              <h3>Hot Towel Shave</h3>
+              <p>The traditional ritual — hot towels and a close finish.</p>
+            </div>
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            </span>
+          </li>
+          <li>
+            <span class="svc-num">05</span>
+            <div class="svc-body">
+              <h3>Head Shave</h3>
+              <p>A smooth, clean head shave.</p>
+            </div>
+            <span class="svc-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+            </span>
+          </li>
+        </ol>
       </div>
     </section>
-
-    <!-- Hours -->
+    <section id="shop" class="section">
+      <div class="container shop-grid">
+        <div class="shop-text">
+          <p class="eyebrow">The shop</p>
+          <h2>Barber Dalian <span class="gold-text">&amp;</span> the team</h2>
+          <div class="rule"></div>
+          <p class="lead">Stay Sharp sits on Dartmouth Road in Goodrington, Paignton — the kind of barber shop where the craft still comes first.</p>
+          <p>Five services on the board, a 5.0 rating behind the counter, and Barber Dalian &amp; the team in the chairs — a proper neighbourhood barber shop.</p>
+        </div>
+        <aside class="rating-card" aria-label="Shop rating">
+          <p class="rating-big gold-text">5.0</p>
+          <span class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </span>
+          <p class="rating-caption">Rated 5.0&nbsp;·&nbsp;53 reviews</p>
+        </aside>
+      </div>
+    </section>
     <section id="hours" class="section section-alt">
-      <div class="container">
-        <h2>Opening hours</h2>
-        <table class="hours-table" id="hoursTable">
-          <!-- Filled in from SITE_CONFIG.hours in script.js -->
-          <tr><th scope="row">Monday – Wednesday</th><td>9:00am – 5:00pm</td></tr>
-          <tr><th scope="row">Thursday – Friday</th><td>9:00am – 7:00pm</td></tr>
-          <tr><th scope="row">Saturday</th><td>8:00am – 2:00pm</td></tr>
-          <tr><th scope="row">Sunday</th><td>Closed</td></tr>
-        </table>
-        <p class="hours-note" data-config="hoursNote">Closed Sundays.</p>
+      <div class="container hours-wrap">
+        <div class="section-head center">
+          <p class="eyebrow">When we're open</p>
+          <h2>Opening Hours</h2>
+          <div class="rule"></div>
+        </div>
+        <div class="hours-card">
+          <div class="hours-row">
+            <span class="day">Monday – Wednesday</span><span class="dots"></span><span class="time">9:00am – 5:00pm</span>
+          </div>
+          <div class="hours-row">
+            <span class="day">Thursday – Friday</span><span class="dots"></span><span class="time">9:00am – 7:00pm</span>
+          </div>
+          <div class="hours-row">
+            <span class="day">Saturday</span><span class="dots"></span><span class="time">8:00am – 2:00pm</span>
+          </div>
+          <div class="hours-row closed">
+            <span class="day">Sunday</span><span class="dots"></span><span class="time">Closed</span>
+          </div>
+        </div>
+        <p class="hours-note">Open late on <strong>Thursdays and Fridays</strong> — until 7:00pm.</p>
       </div>
     </section>
-
-    <!-- About -->
-    <section id="about" class="section">
-      <div class="container narrow">
-        <h2>About us</h2>
-        <p data-config="aboutText">Stay Sharp Barber Shop is a well-loved barber shop on Dartmouth Road, Goodrington, rated 5.0 stars from 53 reviews. Skilled cuts, honest prices and a friendly chair — walk in, sit down, leave looking sharp. Book online via Nearcut.</p>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="section">
       <div class="container">
-        <h2>Find us &amp; get in touch</h2>
+        <div class="section-head">
+          <p class="eyebrow">Get in touch</p>
+          <h2>Contact</h2>
+          <div class="rule"></div>
+        </div>
         <div class="contact-grid">
-          <address class="contact-block">
-            <p><strong data-config="businessName">Stay Sharp Barber Shop</strong><br>
-            <span data-config="address">111 Dartmouth Rd, Goodrington, Paignton TQ4 6NF</span></p>
-            <p>Phone: <a href="tel:+441803414140" data-config-href="phoneHref" data-config="phoneDisplay">01803 414140</a><br>
-            Email: <a href="mailto:staysharptorbay@gmail.com" data-config-href="emailHref" data-config="email">staysharptorbay@gmail.com</a></p>
-          </address>
-          <div class="contact-block">
-            <p>Prefer to book ahead?</p>
-            <a class="btn btn-primary" href="#" data-config-href="bookingUrl">Book online</a>
-            <p class="contact-note">No booking system yet? Replace the booking link in the config with your phone number or a free booking page (for example Booksy or Fresha) — see the README.</p>
+          <div class="contact-card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <h3>Visit the shop</h3>
+            <p>111 Dartmouth Rd,<br>Goodrington, Paignton<br>TQ4 6NF</p>
+            <a class="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=111%20Dartmouth%20Rd%2C%20Goodrington%2C%20Paignton%20TQ4%206NF" target="_blank" rel="noopener">Open in Maps →</a>
+          </div>
+          <div class="contact-card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <h3>Call the shop</h3>
+            <p>Ring through during opening hours and the team will pick up.</p>
+            <a class="value" href="tel:+441803414140">01803 414140</a>
+          </div>
+          <div class="contact-card">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
+            </span>
+            <h3>Email us</h3>
+            <p>For bookings, questions or anything else — drop the shop a line.</p>
+            <a class="value" href="mailto:staysharptorbay@gmail.com">staysharptorbay@gmail.com</a>
           </div>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> <span data-config="businessName">Stay Sharp Barber Shop</span>. All rights reserved.</p>
-      <p class="footer-note">Website built with the <a href="https://github.com/ViraBuilds/mvp-website-starter">MVP Website Starter</a> template.</p>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-mark" aria-hidden="true">SS</div>
+      <p class="footer-name">Stay Sharp Barber Shop</p>
+      <p class="footer-lines">
+        111 Dartmouth Rd, Goodrington, Paignton TQ4 6NF<br>
+        <a href="tel:+441803414140">01803 414140</a> &nbsp;·&nbsp; <a href="mailto:staysharptorbay@gmail.com">staysharptorbay@gmail.com</a>
+      </p>
+      <p class="footer-hours">Mon–Wed 9–5 &nbsp;·&nbsp; Thu–Fri 9–7 &nbsp;·&nbsp; Sat 8–2 &nbsp;·&nbsp; Sun closed</p>
+      <p class="footer-bottom">© 2026 Stay Sharp Barber Shop — Paignton, Devon</p>
     </div>
   </footer>
-
-  <script>
-/* ============================================================================
-   MVP WEBSITE STARTER — ★ EDIT THIS ONE OBJECT TO CUSTOMISE THE WHOLE SITE ★
-   ----------------------------------------------------------------------------
-   Everything business-specific lives in SITE_CONFIG below. Change the values
-   here and the whole page updates — no need to edit index.html.
-
-   How to customise:
-   1. businessName / tagline / heroText / aboutText — your words.
-   2. services — one line per service: { name: "...", price: "£..." }.
-      Add or delete lines to add or remove services.
-   3. hours — one line per row: { days: "...", time: "..." }.
-      Use "Closed" for days the business is shut.
-   4. address / phone / email / bookingUrl — your real details.
-      - phoneDisplay is what visitors see, e.g. "01271 123 456".
-      - phoneHref must start with "tel:" and have no spaces, e.g. "tel:+441271123456".
-      - emailHref must start with "mailto:", e.g. "mailto:hello@yourshop.co.uk".
-      - bookingUrl: a link to your booking page (Booksy, Fresha, Calendly…).
-        If you have no booking page yet, put your phone link there instead,
-        e.g. "tel:+441271123456", or "#" to disable the button.
-   5. Colours: edit the --accent colour in styles.css (:root at the top).
-   ========================================================================== */
-
-const SITE_CONFIG = {
-  businessName: "Stay Sharp Barber Shop",
-  location: "Dartmouth Road, Goodrington, Paignton",
-  tagline: "Sharp cuts, honest prices — Goodrington's friendly neighbourhood barber.",
-  heroText: "A friendly, unhurried barber shop in Goodrington — skin fades, hot towel shaves and beard trims from Dalian & the team, with easy online booking.",
-  aboutText: "Stay Sharp Barber Shop is a well-loved barber shop on Dartmouth Road, Goodrington, rated 5.0 stars from 53 reviews. Skilled cuts, honest prices and a friendly chair — walk in, sit down, leave looking sharp. Book online via Nearcut.",
-  services: [
-    { name: "Men's Haircut", price: "Ask in shop" },
-    { name: "Skin Fade", price: "Ask in shop" },
-    { name: "Beard Trim", price: "Ask in shop" },
-    { name: "Hot Towel Shave", price: "Ask in shop" },
-    { name: "Head Shave", price: "Ask in shop" },
-  ],
-  servicesNote: "Walk-ins welcome. Call to book — or book online via Nearcut.",
-  hours: [
-    { days: "Monday – Wednesday", time: "9:00am – 5:00pm" },
-    { days: "Thursday – Friday", time: "9:00am – 7:00pm" },
-    { days: "Saturday", time: "8:00am – 2:00pm" },
-    { days: "Sunday", time: "Closed" },
-  ],
-  hoursNote: "Closed Sundays.",
-  address: "111 Dartmouth Rd, Goodrington, Paignton TQ4 6NF",
-  phoneDisplay: "01803 414140",
-  phoneHref: "tel:+441803414140",
-  email: "staysharptorbay@gmail.com",
-  emailHref: "mailto:staysharptorbay@gmail.com",
-  bookingUrl: "https://stay-sharp.nearcut.com/",
-};
-
-/* --- Everything below this line is plumbing. You do not need to edit it. --- */
-
-(function applyConfig(config) {
-  "use strict";
-
-  // Page title and meta description follow the business name + location.
-  document.title = config.businessName + " — " + config.tagline;
-  var meta = document.querySelector('meta[name="description"]');
-  if (meta) {
-    meta.setAttribute("content", config.businessName + " — " + config.tagline + " " + config.location + ".");
-  }
-
-  // Plain text fields: any element with data-config="key" gets config[key].
-  document.querySelectorAll("[data-config]").forEach(function (el) {
-    var key = el.getAttribute("data-config");
-    if (config[key] !== undefined) el.textContent = config[key];
-  });
-
-  // Links: any element with data-config-href="key" gets config[key] as its href.
-  document.querySelectorAll("[data-config-href]").forEach(function (el) {
-    var key = el.getAttribute("data-config-href");
-    if (config[key] !== undefined) el.setAttribute("href", config[key]);
-  });
-
-  // Services list, rebuilt from config.services.
-  var servicesList = document.getElementById("servicesList");
-  if (servicesList && Array.isArray(config.services)) {
-    servicesList.innerHTML = "";
-    config.services.forEach(function (service) {
-      var li = document.createElement("li");
-      var name = document.createElement("span");
-      name.className = "service-name";
-      name.textContent = service.name;
-      var dots = document.createElement("span");
-      dots.className = "service-dots";
-      dots.setAttribute("aria-hidden", "true");
-      var price = document.createElement("span");
-      price.className = "service-price";
-      price.textContent = service.price;
-      li.append(name, dots, price);
-      servicesList.appendChild(li);
-    });
-  }
-
-  // Opening-hours table, rebuilt from config.hours.
-  var hoursTable = document.getElementById("hoursTable");
-  if (hoursTable && Array.isArray(config.hours)) {
-    hoursTable.innerHTML = "";
-    config.hours.forEach(function (row) {
-      var tr = document.createElement("tr");
-      var th = document.createElement("th");
-      th.setAttribute("scope", "row");
-      th.textContent = row.days;
-      var td = document.createElement("td");
-      td.textContent = row.time;
-      tr.append(th, td);
-      hoursTable.appendChild(tr);
-    });
-  }
-
-  // Footer year always shows the current year.
-  var yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
-})(SITE_CONFIG);
-
-</script>
 </body>
 </html>

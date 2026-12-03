@@ -2,345 +2,352 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="D Knight Plumbing & Heating — Gas Safe plumbing & heating — Newton Abbot's local engineer. Laurie Avenue, Newton Abbot.">
-  <title>D Knight Plumbing & Heating — Gas Safe plumbing & heating — Newton Abbot's local engineer.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>D Knight Plumbing &amp; Heating | Darren Knight — Gas Safe Engineer | Newton Abbot</title>
+  <meta name="description" content="D Knight Plumbing & Heating — Darren Knight, Gas Safe engineer in Newton Abbot, Devon. Gas installations, gas servicing, plumbing services and central heating. Out-of-hours help available — call 01626 356508.">
+  <meta name="theme-color" content="#181310">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23181310'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='30' font-weight='700' fill='%23F5A623' text-anchor='middle'%3EDK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-/* MVP Website Starter — styles.css
-   Plain CSS, no build step, no framework. Edit colours in :root below. */
-
-:root {
-  --bg: #faf7f2;
-  --surface: #ffffff;
-  --surface-alt: #f0e9df;
-  --text: #1d1a16;
-  --muted: #6b6259;
-  --accent: #20507a;        /* deep green — change to match the business */
-  --accent-hover: #16382a;
-  --accent-text: #ffffff;
-  --border: #e2d9cb;
-  --radius: 12px;
-  --max-width: 960px;
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#181310; --bg-2:#1E1813; --panel:#241C15; --panel-2:#2B221A;
+  --ember:#F5A623; --ember-2:#E86A17; --ember-soft:#FFC46B;
+  --cream:#F4EBDF; --muted:#B0A18E; --line:#3B2F22;
 }
-
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  line-height: 1.6;
-  color: var(--text);
-  background: var(--bg);
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--cream);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+::selection{background:var(--ember);color:#181310}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.display{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.container{width:100%;max-width:1140px;margin:0 auto;padding:0 24px}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--ember);color:#181310;padding:10px 18px;font-weight:700;z-index:99}
+.skip-link:focus{left:12px;top:12px}
+:focus-visible{outline:2px solid var(--ember);outline-offset:3px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:'Space Grotesk',sans-serif;font-size:.76rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--ember-soft);border:1px solid rgba(245,166,35,.35);border-radius:999px;padding:8px 16px}
+.eyebrow svg{width:14px;height:14px}
+.section{padding:96px 0;scroll-margin-top:84px;position:relative}
+.section-alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:640px;margin-bottom:52px}
+.section-head h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:18px 0 12px;color:var(--cream)}
+.section-head p{color:var(--muted)}
+.ember-text{background:linear-gradient(100deg,var(--ember) 10%,var(--ember-soft) 55%,var(--ember-2));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(24,19,16,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:74px;position:relative}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,var(--ember),var(--ember-2));display:flex;align-items:center;justify-content:center;color:#181310;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:.95rem;flex:none}
+.brand-text{line-height:1.2}
+.brand-name{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.05rem;color:var(--cream);white-space:nowrap}
+.brand-tag{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+.site-nav{display:flex;align-items:center;gap:26px}
+.site-nav a{font-family:'Space Grotesk',sans-serif;font-size:.9rem;font-weight:600;color:var(--muted);transition:color .2s}
+.site-nav a:hover{color:var(--ember-soft)}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--ember);color:#181310!important;padding:10px 18px;border-radius:10px;font-weight:700!important;transition:filter .2s}
+.nav-cta:hover{filter:brightness(1.08)}
+.nav-toggle-input{position:absolute;opacity:0;pointer-events:none}
+.nav-toggle-label{display:none;cursor:pointer;padding:10px;color:var(--ember-soft)}
+.burger{display:block;width:22px;height:2px;background:currentColor;position:relative}
+.burger::before,.burger::after{content:"";position:absolute;left:0;width:22px;height:2px;background:currentColor;transition:transform .2s,top .2s}
+.burger::before{top:-7px}.burger::after{top:7px}
+.nav-toggle-input:checked ~ .nav-toggle-label .burger{background:transparent}
+.nav-toggle-input:checked ~ .nav-toggle-label .burger::before{top:0;transform:rotate(45deg)}
+.nav-toggle-input:checked ~ .nav-toggle-label .burger::after{top:0;transform:rotate(-45deg)}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:12px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:.95rem;transition:transform .2s,filter .2s,background .2s,border-color .2s;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-ember{background:linear-gradient(120deg,var(--ember),var(--ember-2));color:#181310;box-shadow:0 12px 30px rgba(232,106,23,.28)}
+.btn-ember:hover{filter:brightness(1.07)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--ember);color:var(--ember-soft)}
+.btn-dark{background:#181310;color:var(--ember-soft)}
+.btn-dark:hover{filter:brightness(1.15)}
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:
+  radial-gradient(680px 440px at 88% -10%,rgba(245,166,35,.14),transparent 70%),
+  radial-gradient(520px 380px at -10% 110%,rgba(232,106,23,.1),transparent 70%),
+  var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(245,166,35,.05) 0 1px,transparent 1px 26px);opacity:.5;pointer-events:none}
+.watermark{position:absolute;right:-30px;bottom:-70px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(11rem,26vw,20rem);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(245,166,35,.12);pointer-events:none;user-select:none}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center;padding:104px 24px 110px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.04;margin:22px 0 18px;color:var(--cream)}
+.hero h1 .block{display:block}
+.hero .lede{color:var(--muted);font-size:1.05rem;max-width:520px}
+.hero .lede strong{color:var(--cream);font-weight:600}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero-side{display:flex;flex-direction:column;gap:18px}
+.side-card{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:16px;padding:26px 28px;display:flex;gap:16px;align-items:flex-start;transition:border-color .25s,transform .25s}
+.side-card:hover{border-color:rgba(245,166,35,.5);transform:translateY(-3px)}
+.side-card.hot{background:linear-gradient(160deg,#33210f,#2b1c10);border-color:rgba(245,166,35,.45)}
+.side-icon{width:46px;height:46px;flex:none;border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--ember);background:rgba(245,166,35,.12)}
+.side-card.hot .side-icon{background:linear-gradient(135deg,var(--ember),var(--ember-2));color:#181310}
+.side-icon svg{width:22px;height:22px}
+.side-card h3{font-size:1.02rem;margin-bottom:4px;color:var(--cream)}
+.side-card p{font-size:.9rem;color:var(--muted)}
+.side-card .mini-cta{display:inline-block;margin-top:8px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:.9rem;color:var(--ember-soft)}
+.side-card .mini-cta:hover{color:var(--ember)}
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.svc-card{background:linear-gradient(165deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:34px 32px;position:relative;overflow:hidden;transition:transform .25s,border-color .25s}
+.svc-card::after{content:"";position:absolute;inset:0;background:radial-gradient(300px 160px at 100% 0%,rgba(245,166,35,.1),transparent 70%);opacity:0;transition:opacity .3s}
+.svc-card:hover{transform:translateY(-5px);border-color:rgba(245,166,35,.5)}
+.svc-card:hover::after{opacity:1}
+.svc-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.svc-num{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:.85rem;color:var(--muted);letter-spacing:.18em}
+.svc-icon{width:50px;height:50px;border-radius:13px;background:linear-gradient(135deg,rgba(245,166,35,.2),rgba(232,106,23,.14));color:var(--ember);display:flex;align-items:center;justify-content:center}
+.svc-icon svg{width:24px;height:24px}
+.svc-card h3{font-size:1.3rem;margin-bottom:10px}
+.svc-card p{color:var(--muted);font-size:.95rem;position:relative;z-index:1}
+.quote-pill{display:inline-flex;align-items:center;gap:8px;margin-top:20px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.06em;color:var(--ember-soft);border:1px dashed rgba(245,166,35,.4);border-radius:999px;padding:7px 14px;position:relative;z-index:1}
+.quote-pill svg{width:14px;height:14px}
+/* ---------- out-of-hours strip ---------- */
+.ooh{background:linear-gradient(110deg,var(--ember-2) 0%,var(--ember) 60%,var(--ember-soft));color:#221503;position:relative;overflow:hidden}
+.ooh::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.14) 0 1px,transparent 1px 22px);opacity:.35}
+.ooh-inner{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding:44px 24px}
+.ooh h2{font-size:clamp(1.4rem,3.2vw,2rem);line-height:1.2}
+.ooh p{font-weight:600;opacity:.85;font-size:.95rem;margin-top:4px}
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:stretch}
+.contact-rows{display:flex;flex-direction:column;gap:16px}
+.c-row{display:flex;align-items:flex-start;gap:16px;background:linear-gradient(165deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:22px 24px;transition:transform .2s,border-color .2s}
+.c-row:hover{transform:translateY(-3px);border-color:rgba(245,166,35,.45)}
+.c-icon{width:46px;height:46px;flex:none;border-radius:12px;background:linear-gradient(135deg,var(--ember),var(--ember-2));color:#181310;display:flex;align-items:center;justify-content:center}
+.c-icon svg{width:20px;height:20px}
+.c-row h3{font-size:.95rem;color:var(--muted);margin-bottom:4px;font-weight:600}
+.c-row a.big{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.08rem;color:var(--cream)}
+.c-row a.big:hover{color:var(--ember-soft)}
+.c-row p{color:var(--muted);font-size:.95rem}
+.book-card{background:linear-gradient(160deg,#2f1d0e,#241709);border:1px solid rgba(245,166,35,.4);border-radius:18px;padding:36px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.book-card h3{font-size:1.5rem;color:var(--cream)}
+.book-card p{color:var(--muted);font-size:.95rem}
+.book-card .big-phone{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:700;color:var(--ember-soft)}
+.book-card .big-phone:hover{color:var(--ember)}
+/* ---------- footer ---------- */
+.footer{border-top:1px solid var(--line);background:var(--bg-2);padding:56px 0 36px}
+.footer-inner{display:flex;justify-content:space-between;gap:36px;flex-wrap:wrap;align-items:flex-start}
+.footer-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.footer p{color:var(--muted);font-size:.9rem}
+.footer a{color:var(--ember-soft)}
+.footer a:hover{color:var(--ember)}
+.footer-bottom{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.82rem;color:rgba(176,161,142,.75)}
+/* ---------- responsive ---------- */
+@media (max-width:960px){
+  .nav-toggle-label{display:block}
+  .site-nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:2px;padding:14px 24px 24px;background:#1E1813;border-bottom:1px solid var(--line);box-shadow:0 24px 40px rgba(0,0,0,.4)}
+  .site-nav a{padding:12px 4px;border-bottom:1px dashed var(--line);font-size:.95rem}
+  .site-nav .nav-cta{margin-top:14px;justify-content:center;border-bottom:none}
+  .nav-toggle-input:checked ~ .site-nav{display:flex}
+  .hero-inner{grid-template-columns:1fr;gap:40px;padding:80px 24px 90px}
+  .hero-side{max-width:560px}
+  .contact-grid{grid-template-columns:1fr}
 }
-
-.container { max-width: var(--max-width); margin: 0 auto; padding: 0 1.25rem; }
-.container.narrow { max-width: 680px; }
-
-h1, h2 { line-height: 1.2; margin: 0 0 0.75rem; }
-h1 { font-size: clamp(2rem, 6vw, 3rem); }
-h2 { font-size: 1.6rem; }
-p { margin: 0 0 1rem; }
-a { color: var(--accent); }
-a:hover { color: var(--accent-hover); }
-
-/* Header */
-.site-header {
-  position: sticky;
-  top: 0;
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
-  z-index: 10;
+@media (max-width:640px){
+  .section{padding:72px 0}
+  .svc-grid{grid-template-columns:1fr}
+  .brand-tag{display:none}
+  .watermark{font-size:9rem;bottom:-40px}
+  .ooh-inner{flex-direction:column;align-items:flex-start}
 }
-.header-inner {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
 }
-.brand { font-weight: 800; font-size: 1.15rem; color: var(--text); text-decoration: none; }
-.main-nav { margin-left: auto; display: flex; gap: 1rem; flex-wrap: wrap; }
-.main-nav a { color: var(--text); text-decoration: none; font-weight: 600; }
-.main-nav a:hover { color: var(--accent); }
-.header-cta { white-space: nowrap; }
-
-/* Buttons */
-.btn {
-  display: inline-block;
-  padding: 0.65rem 1.25rem;
-  border-radius: 999px;
-  font-weight: 700;
-  text-decoration: none;
-  border: 2px solid var(--accent);
-}
-.btn-primary { background: var(--accent); color: var(--accent-text); }
-.btn-primary:hover { background: var(--accent-hover); color: var(--accent-text); }
-.btn-secondary { background: transparent; color: var(--accent); }
-.btn-secondary:hover { background: var(--accent); color: var(--accent-text); }
-
-/* Hero */
-.hero { background: var(--accent); color: #ffffff; padding: 4rem 0 3.5rem; }
-.hero-inner { max-width: 680px; }
-.eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.85rem; opacity: 0.85; margin-bottom: 0.5rem; }
-.hero h1 { color: #ffffff; }
-.hero-sub { font-size: 1.15rem; opacity: 0.95; }
-.hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin: 1.5rem 0 1rem; }
-.hero .btn-secondary { border-color: #ffffff; color: #ffffff; }
-.hero .btn-secondary:hover { background: #ffffff; color: var(--accent); }
-.hero-note { opacity: 0.85; margin-bottom: 0; }
-
-/* Sections */
-.section { padding: 3rem 0; }
-.section-alt { background: var(--surface-alt); }
-.section-intro { color: var(--muted); }
-
-/* Services */
-.services-list { list-style: none; margin: 0; padding: 0; }
-.services-list li {
-  display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-  padding: 0.8rem 0;
-  border-bottom: 1px solid var(--border);
-}
-.service-name { font-weight: 700; }
-.service-dots { flex: 1; border-bottom: 2px dotted var(--border); transform: translateY(-4px); }
-.service-price { font-weight: 800; white-space: nowrap; }
-.services-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
-
-/* Hours */
-.hours-table { border-collapse: collapse; width: 100%; max-width: 480px; }
-.hours-table th, .hours-table td { text-align: left; padding: 0.6rem 0; border-bottom: 1px solid var(--border); }
-.hours-table td { text-align: right; }
-.hours-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
-
-/* Contact */
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
-.contact-block address, address { font-style: normal; }
-.contact-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem; }
-
-/* Footer */
-.site-footer { padding: 2rem 0; border-top: 1px solid var(--border); }
-.footer-inner { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-.footer-inner p { margin: 0; }
-.footer-note { color: var(--muted); font-size: 0.9rem; }
-
-/* Mobile */
-@media (max-width: 640px) {
-  .header-cta { display: none; }
-  .main-nav { gap: 0.75rem; font-size: 0.95rem; }
-  .contact-grid { grid-template-columns: 1fr; }
-  .section { padding: 2.25rem 0; }
-  .hero { padding: 3rem 0 2.5rem; }
-}
-
-</style>
+  </style>
 </head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" data-config="businessName">D Knight Plumbing & Heating</a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#services">Services</a>
-        <a href="#hours">Hours</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <a class="btn btn-primary header-cta" href="#contact" data-config-href="bookingUrl">Book now</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-inner">
-        <p class="eyebrow" data-config="location">Laurie Avenue, Newton Abbot</p>
-        <h1 data-config="tagline">Gas Safe plumbing & heating — Newton Abbot's local engineer.</h1>
-        <p class="hero-sub" data-config="heroText">Gas Safe registered plumbing and heating in Newton Abbot — gas installations, servicing and plumbing from Darren Knight. Out-of-hours help available.</p>
+<body id="top">
+<a class="skip-link" href="#services">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="D Knight Plumbing &amp; Heating — home">
+      <span class="brand-mark" aria-hidden="true">DK</span>
+      <span class="brand-text">
+        <span class="brand-name">D Knight Plumbing &amp; Heating</span><br>
+        <span class="brand-tag">Darren Knight · Gas Safe engineer · Newton Abbot</span>
+      </span>
+    </a>
+    <input class="nav-toggle-input" type="checkbox" id="nav-toggle" aria-label="Toggle navigation">
+    <label class="nav-toggle-label" for="nav-toggle"><span class="burger"></span></label>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="tel:+441626356508">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        01626 356508
+      </a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <span class="watermark" aria-hidden="true">DK</span>
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          Gas Safe engineer — Newton Abbot, Devon
+        </p>
+        <h1>
+          <span class="block">D Knight</span>
+          <span class="block ember-text">Plumbing &amp; Heating.</span>
+        </h1>
+        <p class="lede">Darren Knight — Gas Safe engineer in Newton Abbot, Devon. <strong>Gas installations, gas servicing, plumbing services and central heating,</strong> carried out with care.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact" data-config-href="bookingUrl">Book an appointment</a>
-          <a class="btn btn-secondary" href="#services">See prices</a>
+          <a class="btn btn-ember" href="tel:+441626356508">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Darren — 01626 356508
+          </a>
+          <a class="btn btn-ghost" href="mailto:jodaelke4@gmail.com">Email Darren</a>
         </div>
-        <p class="hero-note">Walk-ins welcome &middot; <span data-config="phoneDisplay">01626 356508</span></p>
       </div>
-    </section>
-
-    <!-- Services & prices -->
-    <section id="services" class="section">
-      <div class="container">
-        <h2>Services &amp; prices</h2>
-        <p class="section-intro">Simple, fixed prices. No surprises at the till.</p>
-        <ul class="services-list" id="servicesList">
-          <!-- Filled in from SITE_CONFIG.services in script.js -->
-          <li><span class="service-name">Gas Installations</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-          <li><span class="service-name">Gas Servicing</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-          <li><span class="service-name">Plumbing Services</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-          <li><span class="service-name">Central Heating</span><span class="service-dots" aria-hidden="true"></span><span class="service-price">Ask for a quote</span></li>
-        </ul>
-        <p class="services-note" data-config="servicesNote">Gas Safe registered — domestic and commercial. Call or email for a free quote.</p>
-      </div>
-    </section>
-
-    <!-- Hours -->
-    <section id="hours" class="section section-alt">
-      <div class="container">
-        <h2>Opening hours</h2>
-        <table class="hours-table" id="hoursTable">
-          <!-- Filled in from SITE_CONFIG.hours in script.js -->
-          
-        </table>
-        <p class="hours-note" data-config="hoursNote">Out-of-hours help available — call to arrange.</p>
-      </div>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="section">
-      <div class="container narrow">
-        <h2>About us</h2>
-        <p data-config="aboutText">D Knight Plumbing & Heating is a Gas Safe registered business in Newton Abbot, run by Darren Knight. Domestic and commercial gas installations, servicing and plumbing — a friendly local engineer, with out-of-hours help available.</p>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section section-alt">
-      <div class="container">
-        <h2>Find us &amp; get in touch</h2>
-        <div class="contact-grid">
-          <address class="contact-block">
-            <p><strong data-config="businessName">D Knight Plumbing & Heating</strong><br>
-            <span data-config="address">18 Laurie Ave, Newton Abbot TQ12 1NW</span></p>
-            <p>Phone: <a href="tel:+441626356508" data-config-href="phoneHref" data-config="phoneDisplay">01626 356508</a><br>
-            Email: <a href="mailto:jodaelke4@gmail.com" data-config-href="emailHref" data-config="email">jodaelke4@gmail.com</a></p>
-          </address>
-          <div class="contact-block">
-            <p>Prefer to book ahead?</p>
-            <a class="btn btn-primary" href="#" data-config-href="bookingUrl">Book online</a>
-            <p class="contact-note">No booking system yet? Replace the booking link in the config with your phone number or a free booking page (for example Booksy or Fresha) — see the README.</p>
+      <aside class="hero-side">
+        <div class="side-card hot">
+          <span class="side-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </span>
+          <div>
+            <h3>Out-of-hours help available</h3>
+            <p>Call to arrange — Darren will get you booked in.</p>
+            <a class="mini-cta" href="tel:+441626356508">Call to arrange →</a>
           </div>
         </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>&copy; <span id="year">2026</span> <span data-config="businessName">D Knight Plumbing & Heating</span>. All rights reserved.</p>
-      <p class="footer-note">Website built with the <a href="https://github.com/ViraBuilds/mvp-website-starter">MVP Website Starter</a> template.</p>
+        <div class="side-card">
+          <span class="side-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </span>
+          <div>
+            <h3>Gas Safe registered engineer</h3>
+            <p>Gas work done properly, safely and to standard.</p>
+          </div>
+        </div>
+        <div class="side-card">
+          <span class="side-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg>
+          </span>
+          <div>
+            <h3>Ask for a quote</h3>
+            <p>Ring through with the job and ask for a quote.</p>
+          </div>
+        </div>
+      </aside>
     </div>
-  </footer>
-
-  <script>
-/* ============================================================================
-   MVP WEBSITE STARTER — ★ EDIT THIS ONE OBJECT TO CUSTOMISE THE WHOLE SITE ★
-   ----------------------------------------------------------------------------
-   Everything business-specific lives in SITE_CONFIG below. Change the values
-   here and the whole page updates — no need to edit index.html.
-
-   How to customise:
-   1. businessName / tagline / heroText / aboutText — your words.
-   2. services — one line per service: { name: "...", price: "£..." }.
-      Add or delete lines to add or remove services.
-   3. hours — one line per row: { days: "...", time: "..." }.
-      Use "Closed" for days the business is shut.
-   4. address / phone / email / bookingUrl — your real details.
-      - phoneDisplay is what visitors see, e.g. "01271 123 456".
-      - phoneHref must start with "tel:" and have no spaces, e.g. "tel:+441271123456".
-      - emailHref must start with "mailto:", e.g. "mailto:hello@yourshop.co.uk".
-      - bookingUrl: a link to your booking page (Booksy, Fresha, Calendly…).
-        If you have no booking page yet, put your phone link there instead,
-        e.g. "tel:+441271123456", or "#" to disable the button.
-   5. Colours: edit the --accent colour in styles.css (:root at the top).
-   ========================================================================== */
-
-const SITE_CONFIG = {
-  businessName: "D Knight Plumbing & Heating",
-  location: "Laurie Avenue, Newton Abbot",
-  tagline: "Gas Safe plumbing & heating — Newton Abbot's local engineer.",
-  heroText: "Gas Safe registered plumbing and heating in Newton Abbot — gas installations, servicing and plumbing from Darren Knight. Out-of-hours help available.",
-  aboutText: "D Knight Plumbing & Heating is a Gas Safe registered business in Newton Abbot, run by Darren Knight. Domestic and commercial gas installations, servicing and plumbing — a friendly local engineer, with out-of-hours help available.",
-  services: [
-    { name: "Gas Installations", price: "Ask for a quote" },
-    { name: "Gas Servicing", price: "Ask for a quote" },
-    { name: "Plumbing Services", price: "Ask for a quote" },
-    { name: "Central Heating", price: "Ask for a quote" },
-  ],
-  servicesNote: "Gas Safe registered — domestic and commercial. Call or email for a free quote.",
-  hours: [
-  ],
-  hoursNote: "Out-of-hours help available — call to arrange.",
-  address: "18 Laurie Ave, Newton Abbot TQ12 1NW",
-  phoneDisplay: "01626 356508",
-  phoneHref: "tel:+441626356508",
-  email: "jodaelke4@gmail.com",
-  emailHref: "mailto:jodaelke4@gmail.com",
-  bookingUrl: "#contact",
-};
-
-/* --- Everything below this line is plumbing. You do not need to edit it. --- */
-
-(function applyConfig(config) {
-  "use strict";
-
-  // Page title and meta description follow the business name + location.
-  document.title = config.businessName + " — " + config.tagline;
-  var meta = document.querySelector('meta[name="description"]');
-  if (meta) {
-    meta.setAttribute("content", config.businessName + " — " + config.tagline + " " + config.location + ".");
-  }
-
-  // Plain text fields: any element with data-config="key" gets config[key].
-  document.querySelectorAll("[data-config]").forEach(function (el) {
-    var key = el.getAttribute("data-config");
-    if (config[key] !== undefined) el.textContent = config[key];
-  });
-
-  // Links: any element with data-config-href="key" gets config[key] as its href.
-  document.querySelectorAll("[data-config-href]").forEach(function (el) {
-    var key = el.getAttribute("data-config-href");
-    if (config[key] !== undefined) el.setAttribute("href", config[key]);
-  });
-
-  // Services list, rebuilt from config.services.
-  var servicesList = document.getElementById("servicesList");
-  if (servicesList && Array.isArray(config.services)) {
-    servicesList.innerHTML = "";
-    config.services.forEach(function (service) {
-      var li = document.createElement("li");
-      var name = document.createElement("span");
-      name.className = "service-name";
-      name.textContent = service.name;
-      var dots = document.createElement("span");
-      dots.className = "service-dots";
-      dots.setAttribute("aria-hidden", "true");
-      var price = document.createElement("span");
-      price.className = "service-price";
-      price.textContent = service.price;
-      li.append(name, dots, price);
-      servicesList.appendChild(li);
-    });
-  }
-
-  // Opening-hours table, rebuilt from config.hours.
-  var hoursTable = document.getElementById("hoursTable");
-  if (hoursTable && Array.isArray(config.hours)) {
-    hoursTable.innerHTML = "";
-    config.hours.forEach(function (row) {
-      var tr = document.createElement("tr");
-      var th = document.createElement("th");
-      th.setAttribute("scope", "row");
-      th.textContent = row.days;
-      var td = document.createElement("td");
-      td.textContent = row.time;
-      tr.append(th, td);
-      hoursTable.appendChild(tr);
-    });
-  }
-
-  // Footer year always shows the current year.
-  var yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
-})(SITE_CONFIG);
-
-</script>
+  </section>
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">The work</p>
+        <h2>Services</h2>
+        <p>Gas, plumbing and central heating — one engineer, one point of contact.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc-card">
+          <div class="svc-top">
+            <span class="svc-num">/ 01</span>
+            <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.4 0 7-2.8 7-6.7 0-3.3-2-5.6-3.6-7.6-.9-1.1-1.9-2.4-2.4-3.7-.3-.8-1.3-.9-1.7-.1C10.3 6.3 9 8.1 7.9 9.6 6.7 11.2 5 13.2 5 15.3 5 19.2 7.6 22 12 22z"/></svg></span>
+          </div>
+          <h3>Gas Installations</h3>
+          <p>Gas appliances and pipework, installed safely by a Gas Safe engineer.</p>
+          <span class="quote-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Ask for a quote</span>
+        </article>
+        <article class="svc-card">
+          <div class="svc-top">
+            <span class="svc-num">/ 02</span>
+            <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          </div>
+          <h3>Gas Servicing</h3>
+          <p>Servicing to keep gas appliances safe and sound.</p>
+          <span class="quote-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Ask for a quote</span>
+        </article>
+        <article class="svc-card">
+          <div class="svc-top">
+            <span class="svc-num">/ 03</span>
+            <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
+          </div>
+          <h3>Plumbing Services</h3>
+          <p>Plumbing work around the home, done properly.</p>
+          <span class="quote-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Ask for a quote</span>
+        </article>
+        <article class="svc-card">
+          <div class="svc-top">
+            <span class="svc-num">/ 04</span>
+            <span class="svc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v12a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V3"/><path d="M8 3v11"/><path d="M12 3v11"/><path d="M16 3v11"/><path d="M4 21h16"/></svg></span>
+          </div>
+          <h3>Central Heating</h3>
+          <p>Heating systems installed, serviced and repaired.</p>
+          <span class="quote-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg>Ask for a quote</span>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="ooh">
+    <div class="container ooh-inner">
+      <div>
+        <h2>Out-of-hours help available — call to arrange.</h2>
+        <p>Problems don't keep office hours. Ring Darren and get it arranged.</p>
+      </div>
+      <a class="btn btn-dark" href="tel:+441626356508">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        01626 356508
+      </a>
+    </div>
+  </section>
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Contact</h2>
+        <p>Ring, email or knock — Darren is the point of contact for everything.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-rows">
+          <div class="c-row">
+            <span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div><h3>Phone</h3><a class="big" href="tel:+441626356508">01626 356508</a></div>
+          </div>
+          <div class="c-row">
+            <span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg></span>
+            <div><h3>Email</h3><a class="big" href="mailto:jodaelke4@gmail.com">jodaelke4@gmail.com</a></div>
+          </div>
+          <div class="c-row">
+            <span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <h3>Address</h3>
+              <p>18 Laurie Ave, Newton Abbot TQ12 1NW</p>
+              <p style="margin-top:6px"><a href="https://www.google.com/maps/search/?api=1&amp;query=18%20Laurie%20Ave%2C%20Newton%20Abbot%20TQ12%201NW" target="_blank" rel="noopener" style="color:var(--ember-soft);font-weight:700;font-size:.88rem">Open in Maps</a></p>
+            </div>
+          </div>
+        </div>
+        <aside class="book-card">
+          <h3>Book Darren</h3>
+          <p>Whether it's a gas job, plumbing work or the heating — the first step is the same: give Darren a call and ask for a quote.</p>
+          <a class="big-phone" href="tel:+441626356508">01626 356508</a>
+          <p>Out-of-hours help available — call to arrange.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">DK</span>
+          <span class="brand-name" style="font-family:'Space Grotesk',sans-serif;font-weight:700;color:var(--cream)">D Knight Plumbing &amp; Heating</span>
+        </div>
+        <p>Darren Knight — Gas Safe engineer<br>18 Laurie Ave, Newton Abbot TQ12 1NW</p>
+      </div>
+      <div>
+        <p><a href="tel:+441626356508">01626 356508</a><br><a href="mailto:jodaelke4@gmail.com">jodaelke4@gmail.com</a></p>
+        <p style="margin-top:12px">Out-of-hours help available — call to arrange.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 D Knight Plumbing &amp; Heating — Newton Abbot, Devon</span>
+      <span>Gas Installations · Gas Servicing · Plumbing · Central Heating</span>
+    </div>
+  </div>
+</footer>
 </body>
 </html>

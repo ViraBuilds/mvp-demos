@@ -32,3 +32,8 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [D Knight Plumbing & Heating](./d-knight-plumbing-heating.html) — Laurie Avenue, Newton Abbot
 - [Noble Plumbing and Heating](./noble-plumbing-heating.html) — Buttercup Way, Newton Abbot
 - [Robert Coysh-Williams](./robert-coysh-williams.html) — Abbotsbury Road, Newton Abbot
+- [DADD-CO Plumbing & Heating](./dadd-co-plumbing-heating.html) — Bovey Tracey, Devon
+- [TD Heating & Plumbing](./td-heating-plumbing.html) — Newton Abbot, Devon
+- [Matthew Drew Heating & Plumbing](./matthew-drew-heating-plumbing.html) — Teignmouth, Devon
+- [The Clock Tower Coffee Shop](./clock-tower-coffee-shop.html) — Newton Abbot, Devon
+- [M J Collins Plumbing and Heating Engineers](./m-j-collins-plumbing-heating.html) — Torquay, Devon

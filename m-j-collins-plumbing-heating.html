@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>M J Collins Plumbing and Heating Engineers — Torquay, Devon</title>
+<meta name="description" content="M J Collins Plumbing and Heating Engineers — Gas Safe registered, No. 178074. Gas boilers, central heating, gas cookers &amp; hobs, gas pipework and heating controls. 3 Princes Road West, Torquay TQ1 1PB. Call 07966 500589.">
+<style>
+  :root{
+    --plum-900:#2a1240;
+    --plum-950:#1f0c31;
+    --violet-700:#5b21b6;
+    --violet-600:#6d28d9;
+    --violet-500:#7c3aed;
+    --violet-400:#8b5cf6;
+    --lilac:#ede9fe;
+    --lilac-2:#e2dcf8;
+    --mist:#f5f3fa;
+    --paper:#ffffff;
+    --ink:#241a35;
+    --muted:#6b6280;
+    --line:#e5e0f0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--mist);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+  svg{display:block}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 1.5rem}
+  .icon{width:18px;height:18px;flex:none}
+
+  /* ---------- header ---------- */
+  .site-header{position:sticky;top:0;z-index:50;background:rgba(245,243,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:70px}
+  .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none}
+  .brand-mark{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--violet-500),var(--violet-700));color:#fff;display:grid;place-items:center;font-weight:800;font-size:.95rem;letter-spacing:.03em}
+  .brand-name{font-weight:800;font-size:1.05rem;line-height:1.15;letter-spacing:-.01em}
+  .brand-name small{display:block;font-size:.63rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--violet-600)}
+  .nav-links{display:flex;align-items:center;gap:1.5rem;list-style:none}
+  .nav-links a{font-size:.92rem;font-weight:600;color:var(--muted);text-decoration:none;transition:color .2s}
+  .nav-links a:hover{color:var(--violet-600)}
+  .nav-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--violet-600);color:#fff;font-weight:700;font-size:.88rem;padding:.6rem 1.15rem;border-radius:999px;text-decoration:none;transition:background .2s,transform .15s}
+  .nav-cta:hover{background:var(--violet-700);transform:translateY(-1px)}
+
+  /* ---------- hero card ---------- */
+  .hero{padding:2.2rem 0 0}
+  .hero-card{position:relative;background:linear-gradient(130deg,#3b0d73 0%,var(--violet-700) 48%,var(--violet-500) 100%);border-radius:30px;color:#f3efff;padding:clamp(2.8rem,6vw,4.4rem);overflow:hidden;box-shadow:0 24px 60px rgba(70,25,150,.28)}
+  .hero-card::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(520px 260px at 88% 8%,rgba(139,92,246,.5),transparent 65%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 36px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 36px)}
+  .hero-card::after{content:"";position:absolute;right:-90px;bottom:-110px;width:300px;height:300px;border-radius:50%;border:1.5px solid rgba(255,255,255,.14)}
+  .hero-content{position:relative;max-width:640px}
+  .gs-badge{display:inline-flex;align-items:center;gap:.55rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.5rem 1.05rem;font-size:.82rem;font-weight:700;letter-spacing:.04em;margin-bottom:1.4rem}
+  .gs-badge .icon{color:#d8ccff}
+  .hero h1{font-family:'Trebuchet MS','Segoe UI',Tahoma,sans-serif;font-size:clamp(2.3rem,5.4vw,3.6rem);line-height:1.08;font-weight:700;letter-spacing:-.02em;margin-bottom:1.2rem}
+  .hero h1 span{display:block;color:#d8ccff;font-size:.62em;font-weight:400;letter-spacing:.01em;margin-top:.35rem}
+  .hero .lead{font-size:1.06rem;color:#ddd3f5;max-width:540px;margin-bottom:2rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.7rem}
+  .btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.6rem;border-radius:14px;font-weight:700;font-size:.96rem;text-decoration:none;transition:transform .15s,background .2s,border-color .2s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-white{background:#fff;color:var(--violet-700);box-shadow:0 10px 24px rgba(20,5,50,.3)}
+  .btn-white:hover{background:#f1ecfe}
+  .btn-glass{border:1.5px solid rgba(255,255,255,.45);color:#f3efff}
+  .btn-glass:hover{border-color:#d8ccff;color:#d8ccff}
+  .hero-chips{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
+  .chip{display:inline-flex;align-items:center;gap:.5rem;font-size:.83rem;color:#ddd3f5;border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:.45rem .95rem}
+  .chip .icon{color:#d8ccff}
+
+  /* ---------- glance tiles ---------- */
+  .glance{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.6rem}
+  .tile{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1.4rem 1.5rem;display:flex;align-items:flex-start;gap:.9rem;box-shadow:0 4px 14px rgba(42,18,64,.06)}
+  .tile .t-icon{flex:none;width:42px;height:42px;border-radius:12px;background:var(--lilac);color:var(--violet-600);display:grid;place-items:center}
+  .tile .t-icon .icon{width:20px;height:20px}
+  .tile b{display:block;font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.2rem}
+  .tile span{font-size:.94rem;font-weight:600;line-height:1.45}
+
+  /* ---------- sections ---------- */
+  .section{padding:clamp(3.4rem,7vw,5.4rem) 0}
+  .section-head{max-width:640px;margin-bottom:2.4rem}
+  .label{font-size:.72rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--violet-600);margin-bottom:.7rem}
+  .section h2{font-family:'Trebuchet MS','Segoe UI',Tahoma,sans-serif;font-size:clamp(1.75rem,3.5vw,2.4rem);font-weight:700;letter-spacing:-.02em;line-height:1.15;margin-bottom:.7rem}
+  .section-head p{color:var(--muted);font-size:1.02rem}
+
+  /* ---------- bento services ---------- */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+  .svc{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:1.8rem;box-shadow:0 3px 12px rgba(42,18,64,.05);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column}
+  .svc:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(42,18,64,.11)}
+  .svc.feature{grid-column:span 2;background:linear-gradient(135deg,var(--violet-700),var(--violet-500));color:#f3efff;border:none;justify-content:space-between}
+  .svc-num{flex:none;width:44px;height:44px;border-radius:12px;background:var(--lilac);color:var(--violet-600);display:grid;place-items:center;font-weight:800;font-size:.92rem;margin-bottom:1.1rem}
+  .svc.feature .svc-num{background:rgba(255,255,255,.16);color:#d8ccff}
+  .svc h3{font-family:'Trebuchet MS','Segoe UI',Tahoma,sans-serif;font-size:1.2rem;font-weight:700;letter-spacing:-.01em;margin-bottom:.45rem}
+  .svc p{color:var(--muted);font-size:.95rem}
+  .svc.feature p{color:#ddd3f5}
+  .svc-foot{margin-top:auto;padding-top:1.1rem;display:inline-flex;align-items:center;gap:.45rem;font-size:.84rem;font-weight:700;color:var(--violet-600)}
+  .svc.feature .svc-foot{color:#d8ccff}
+
+  /* ---------- booking strip ---------- */
+  .booking{margin-top:0}
+  .booking-band{background:var(--lilac);border:2px dashed var(--violet-400);border-radius:20px;padding:1.7rem 2rem;display:flex;align-items:center;justify-content:space-between;gap:1.3rem;flex-wrap:wrap}
+  .booking-band .bb-left{display:flex;align-items:center;gap:1.1rem}
+  .bb-icon{flex:none;width:50px;height:50px;border-radius:50%;background:#fff;color:var(--violet-600);display:grid;place-items:center}
+  .bb-icon .icon{width:22px;height:22px}
+  .booking-band b{display:block;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--violet-700);margin-bottom:.25rem}
+  .booking-band .bb-text{font-size:1.18rem;font-weight:700;letter-spacing:-.01em}
+
+  /* ---------- about ---------- */
+  .about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:stretch}
+  .about-text p{color:#4a4160;margin-bottom:1.05rem}
+  .about-points{list-style:none;margin-top:1.2rem;display:grid;gap:.75rem}
+  .about-points li{display:flex;gap:.7rem;align-items:flex-start;font-weight:600;font-size:.95rem}
+  .about-points .icon{color:var(--violet-600);margin-top:.2rem}
+  .gs-panel{border-radius:26px;background:linear-gradient(160deg,var(--plum-900),#461873);color:#f3efff;padding:2.4rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.8rem;position:relative;overflow:hidden}
+  .gs-panel::after{content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;background:rgba(139,92,246,.2)}
+  .gs-panel h3{display:flex;align-items:center;gap:.6rem;font-size:1.15rem;font-weight:700}
+  .gs-panel h3 .icon{color:#c9b8ff}
+  .gs-num{font-family:'Trebuchet MS','Segoe UI',Tahoma,sans-serif;font-size:clamp(3rem,6vw,4.2rem);font-weight:700;letter-spacing:.04em;line-height:1;color:#d8ccff}
+  .gs-panel .gs-sub{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:#b9a6e8;margin-top:.5rem}
+  .gs-panel .addr{font-size:.98rem;font-weight:600;line-height:1.55;color:#ddd3f5}
+  .btn-lilac{background:#d8ccff;color:var(--plum-900);display:inline-flex;align-items:center;gap:.55rem;padding:.8rem 1.4rem;border-radius:12px;font-weight:700;font-size:.9rem;text-decoration:none;transition:transform .15s,background .2s}
+  .btn-lilac:hover{transform:translateY(-2px);background:#e7dfff}
+
+  /* ---------- contact ---------- */
+  .contact-card{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:clamp(2rem,4.5vw,3rem);display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;box-shadow:0 6px 24px rgba(42,18,64,.07)}
+  .contact-main .label{margin-bottom:.8rem}
+  .contact-main h2{font-family:'Trebuchet MS','Segoe UI',Tahoma,sans-serif;font-size:clamp(1.7rem,3.2vw,2.2rem);font-weight:700;letter-spacing:-.02em;margin-bottom:.7rem}
+  .contact-main .sub{color:var(--muted);font-size:1rem;margin-bottom:1.8rem;max-width:380px}
+  .contact-btns{display:grid;gap:.9rem;max-width:400px}
+  .btn-violet{background:var(--violet-600);color:#fff;justify-content:center;box-shadow:0 10px 24px rgba(109,40,217,.3)}
+  .btn-violet:hover{background:var(--violet-700)}
+  .btn-outline{border:1.5px solid var(--violet-600);color:var(--violet-700);justify-content:center}
+  .btn-outline:hover{background:var(--lilac)}
+  .info{border-left:1px solid var(--line);padding-left:2.2rem;display:flex;flex-direction:column;gap:1.15rem}
+  .info-row{display:flex;gap:.85rem;align-items:flex-start}
+  .info-row .icon{color:var(--violet-600);margin-top:.25rem}
+  .info-row b{display:block;font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:.15rem}
+  .info-row span,.info-row a{font-size:.97rem;font-weight:600;line-height:1.5}
+  .info-row a{color:var(--ink);text-decoration:none}
+  .info-row a:hover{color:var(--violet-600)}
+  .info-row .map-link{display:inline-flex;align-items:center;gap:.4rem;font-size:.85rem;color:var(--violet-600);margin-top:.2rem}
+  .info-row .map-link:hover{text-decoration:underline}
+
+  /* ---------- footer ---------- */
+  .site-footer{background:var(--plum-950);color:#b9a6e8;padding:2.3rem 0;font-size:.86rem}
+  .footer-inner{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  .site-footer a{color:#e7dfff;text-decoration:none;font-weight:600}
+  .site-footer a:hover{color:#fff}
+
+  :focus-visible{outline:2px solid var(--violet-500);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:940px){
+    .svc-grid{grid-template-columns:1fr 1fr}
+    .svc.feature{grid-column:span 2}
+    .about-grid{grid-template-columns:1fr}
+    .contact-card{grid-template-columns:1fr;gap:2rem}
+    .info{border-left:none;padding-left:0;border-top:1px solid var(--line);padding-top:1.6rem}
+    .glance{grid-template-columns:1fr}
+  }
+  @media (max-width:760px){
+    .nav-links{display:none}
+  }
+  @media (max-width:580px){
+    .nav-cta .tel-text{display:none}
+    .nav-cta{padding:.6rem .8rem}
+    .hero-card{border-radius:22px;padding:2.1rem 1.6rem}
+    .svc-grid{grid-template-columns:1fr}
+    .svc.feature{grid-column:span 1}
+    .btn{width:100%;justify-content:center}
+    .hero-actions,.contact-btns{width:100%}
+    .booking-band{padding:1.5rem}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark">MJ</span>
+      <span class="brand-name">M J Collins<small>Plumbing and Heating Engineers</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="tel:+447966500589" aria-label="Call M J Collins Plumbing and Heating Engineers on 07966 500589">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="tel-text">07966 500589</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-card">
+        <div class="hero-content">
+          <p class="gs-badge">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            Gas Safe registered · No. 178074
+          </p>
+          <h1>M J Collins <span>Plumbing and Heating Engineers</span></h1>
+          <p class="lead">Plumbing and heating work in Torquay, Devon, from a Gas Safe registered business. Call to book a job and ask for a quote.</p>
+          <div class="hero-actions">
+            <a class="btn btn-white" href="tel:+447966500589">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call 07966 500589
+            </a>
+            <a class="btn btn-glass" href="mailto:mjctqy@aol.com">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6 12 13 2 6"/></svg>
+              Email M J Collins
+            </a>
+          </div>
+          <ul class="hero-chips">
+            <li class="chip">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              3 Princes Road West, Torquay TQ1 1PB
+            </li>
+            <li class="chip">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+              Ask for a quote
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="glance">
+        <div class="tile">
+          <span class="t-icon">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div><b>Location</b><span>3 Princes Road West, Torquay TQ1 1PB</span></div>
+        </div>
+        <div class="tile">
+          <span class="t-icon">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </span>
+          <div><b>Registration</b><span>Gas Safe No. 178074</span></div>
+        </div>
+        <div class="tile">
+          <span class="t-icon">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+          </span>
+          <div><b>Pricing</b><span>Ask for a quote</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Services</p>
+        <h2>The standard domestic Gas Safe set</h2>
+        <p>Gas and heating work around the home — every job is quoted, so ask for a quote.</p>
+      </div>
+      <div class="svc-grid">
+        <article class="svc feature">
+          <div>
+            <span class="svc-num">01</span>
+            <h3>Gas Boilers</h3>
+            <p>Gas boiler work, carried out by a Gas Safe registered business — registration number 178074.</p>
+          </div>
+          <span class="svc-foot">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            Ask for a quote
+          </span>
+        </article>
+        <article class="svc">
+          <div>
+            <span class="svc-num">02</span>
+            <h3>Central Heating</h3>
+            <p>Central heating systems — call to discuss the work you need.</p>
+          </div>
+          <span class="svc-foot">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            Ask for a quote
+          </span>
+        </article>
+        <article class="svc">
+          <div>
+            <span class="svc-num">03</span>
+            <h3>Gas Cookers &amp; Hobs</h3>
+            <p>Work on gas cookers and hobs.</p>
+          </div>
+          <span class="svc-foot">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            Ask for a quote
+          </span>
+        </article>
+        <article class="svc">
+          <div>
+            <span class="svc-num">04</span>
+            <h3>Gas Pipework</h3>
+            <p>Work on gas pipework.</p>
+          </div>
+          <span class="svc-foot">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            Ask for a quote
+          </span>
+        </article>
+        <article class="svc">
+          <div>
+            <span class="svc-num">05</span>
+            <h3>Heating Controls</h3>
+            <p>Work on heating controls.</p>
+          </div>
+          <span class="svc-foot">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.83z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            Ask for a quote
+          </span>
+        </article>
+      </div>
+      <div class="booking section" id="booking">
+        <div class="booking-band">
+          <div class="bb-left">
+            <span class="bb-icon">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <div>
+              <b>Booking</b>
+              <span class="bb-text">Call to book — no fixed hours published.</span>
+            </div>
+          </div>
+          <a class="btn btn-violet" href="tel:+447966500589">Call 07966 500589</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <p class="label">About</p>
+        <h2>A Gas Safe registered business in Torquay</h2>
+        <p>M J Collins Plumbing and Heating Engineers is a plumbing and heating business based at 3 Princes Road West, Torquay, Devon.</p>
+        <p>The work covers gas boilers, central heating, gas cookers and hobs, gas pipework and heating controls — the standard domestic Gas Safe set.</p>
+        <p>No fixed hours are published, so call to book. For pricing, just ask for a quote.</p>
+        <ul class="about-points">
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Gas Safe registered — No. 178074
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Based in Torquay, Devon TQ1 1PB
+          </li>
+          <li>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            Call 07966 500589 to book
+          </li>
+        </ul>
+      </div>
+      <aside class="gs-panel">
+        <div>
+          <h3>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            Gas Safe registered
+          </h3>
+          <p class="gs-num">178074</p>
+          <p class="gs-sub">Registration Number</p>
+        </div>
+        <div>
+          <p class="addr">3 Princes Road West,<br>Torquay TQ1 1PB</p>
+          <a class="btn-lilac" href="https://www.google.com/maps/search/?api=1&amp;query=3%20Princes%20Road%20West%2C%20Torquay%20TQ1%201PB" target="_blank" rel="noopener">
+            Open in Google Maps
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <div class="contact-main">
+          <p class="label">Contact</p>
+          <h2>Get in touch</h2>
+          <p class="sub">Call to book a job, or email with the details and ask for a quote.</p>
+          <div class="contact-btns">
+            <a class="btn btn-violet" href="tel:+447966500589">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call 07966 500589
+            </a>
+            <a class="btn btn-outline" href="mailto:mjctqy@aol.com">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6 12 13 2 6"/></svg>
+              mjctqy@aol.com
+            </a>
+          </div>
+        </div>
+        <div class="info">
+          <div class="info-row">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><b>Address</b><span>3 Princes Road West, Torquay TQ1 1PB</span>
+              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=3%20Princes%20Road%20West%2C%20Torquay%20TQ1%201PB" target="_blank" rel="noopener">View on map
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="info-row">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <div><b>Phone</b><a href="tel:+447966500589">07966 500589</a></div>
+          </div>
+          <div class="info-row">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6 12 13 2 6"/></svg>
+            <div><b>Email</b><a href="mailto:mjctqy@aol.com">mjctqy@aol.com</a></div>
+          </div>
+          <div class="info-row">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            <div><b>Gas Safe</b><span>Registration No. 178074</span></div>
+          </div>
+          <div class="info-row">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div><b>Booking</b><span>Call to book — no fixed hours published.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 M J Collins Plumbing and Heating Engineers</p>
+    <p>3 Princes Road West, Torquay TQ1 1PB · <a href="tel:+447966500589">07966 500589</a> · <a href="mailto:mjctqy@aol.com">mjctqy@aol.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>

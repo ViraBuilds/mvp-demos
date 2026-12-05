@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hieros Barbershop · Barber in Torquay</title>
+<style>
+:root{--bg:#1b1815;--bg2:#241f1b;--card:#2b2520;--gold:#c9a24b;--glt:#ecd29a;--ink:#f3ecdd;--sub:#b9a98c;--line:rgba(201,162,75,.28);--dark:#14110e}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Georgia,serif}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+.ribbon{height:7px;background:repeating-linear-gradient(45deg,var(--gold) 0 14px,#8a6d2f 14px 28px)}
+header{background:linear-gradient(180deg,var(--bg2),var(--bg));border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.06em;font-size:15px}
+.mono{width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--glt);font-size:13px}
+nav a{color:var(--sub);text-decoration:none;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-left:22px}
+nav a:hover{color:var(--glt)}
+@media(max-width:640px){nav{display:none}}
+.hero{position:relative;text-align:center;padding:60px 20px 52px;background:radial-gradient(ellipse at 50% -10%,rgba(201,162,75,.22),transparent 60%)}
+.pole{position:absolute;top:14%;width:14px;height:130px;border-radius:8px;background:repeating-linear-gradient(45deg,var(--gold) 0 10px,#f3ecdd 10px 20px,#8a6d2f 20px 30px);opacity:.9;box-shadow:0 0 0 3px rgba(0,0,0,.25)}
+.pole.l{left:7%}.pole.r{right:7%}
+@media(max-width:760px){.pole{display:none}}
+.kicker{color:var(--gold);letter-spacing:.35em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(34px,6vw,56px);letter-spacing:.02em;margin:10px 0 4px}
+h1 span{color:var(--glt)}
+.rule{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--gold);font-size:18px;margin:6px 0 10px}
+.rule::before,.rule::after{content:"";height:1px;width:min(120px,24vw)}
+.rule::before{background:linear-gradient(90deg,transparent,var(--gold))}
+.rule::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.tag{color:var(--sub);font-style:italic}
+.stars{margin-top:16px;color:var(--glt);letter-spacing:3px;font-size:17px}
+.stars small{display:block;color:var(--sub);font-size:13px;margin-top:2px}
+.cta-row{margin-top:26px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 26px;border-radius:2px;text-decoration:none;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.solid{background:linear-gradient(180deg,var(--glt),var(--gold));color:#1b1815;font-weight:700}
+.ghost{border:1px solid var(--gold);color:var(--glt)}
+.btn:hover{filter:brightness(1.1)}
+section{padding:42px 0}
+.lab{display:flex;align-items:center;gap:10px;color:var(--gold);letter-spacing:.3em;text-transform:uppercase;font-size:12px;margin-bottom:16px}
+.lab::after{content:"";flex:1;height:1px;background:var(--line)}
+.card{background:linear-gradient(180deg,var(--card),#251f1a);border:1px solid var(--line);border-left:3px solid var(--gold);padding:22px 24px;border-radius:3px}
+.quote{font-size:18px;font-style:italic}
+.quote b{color:var(--glt);font-style:normal}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:26px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.svc,.hours{list-style:none}
+.svc li{display:flex;align-items:center;gap:12px;padding:12px 4px;border-bottom:1px dashed var(--line);font-size:16px}
+.sc{color:var(--gold);font-size:13px;width:26px;height:26px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;flex:none}
+.hours li{display:flex;justify-content:space-between;gap:12px;padding:12px 2px;border-bottom:1px dashed var(--line)}
+.time{color:var(--glt);white-space:nowrap}
+.note{color:var(--sub);font-size:13px;margin-top:12px;font-style:italic}
+.visit{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.vc{background:var(--bg2);border:1px solid var(--line);border-radius:3px;padding:18px}
+.vc .k{color:var(--gold);font-size:11px;letter-spacing:.25em;text-transform:uppercase;margin-bottom:8px}
+.vc a,.vc p{color:var(--ink);text-decoration:none;font-size:16px;word-break:break-word}
+.strip{background:linear-gradient(90deg,#8a6d2f,var(--gold) 45%,#8a6d2f);text-align:center;padding:26px 20px}
+.strip .in{color:#1b1815;font-size:19px;font-style:italic;margin-bottom:12px}
+.strip a{display:inline-block;background:var(--dark);color:var(--glt);padding:12px 28px;border-radius:2px;text-decoration:none;letter-spacing:.15em;text-transform:uppercase;font-size:14px}
+footer{color:var(--sub);text-align:center;font-size:13px;padding:26px 20px 30px;letter-spacing:.05em}
+</style>
+</head>
+<body>
+<div class="ribbon"></div>
+<header><div class="wrap nav">
+<div class="brand"><span class="mono">HB</span>HIEROS BARBERSHOP</div>
+<nav><a href="#services">Services</a><a href="#hours">Hours</a><a href="#visit">Visit</a></nav>
+</div></header>
+<div class="hero">
+<div class="pole l"></div><div class="pole r"></div>
+<div class="kicker">Barber · Torquay</div>
+<h1>Hieros <span>Barbershop</span></h1>
+<div class="rule">✂</div>
+<p class="tag">Sharp cuts, high standards.</p>
+<div class="stars">★★★★★<small>5.0 rating · 54 reviews</small></div>
+<div class="cta-row">
+<a class="btn solid" href="tel:07983555866">Call to Book</a>
+<a class="btn ghost" href="mailto:lukesbarbers@gmail.com">Email the Shop</a>
+</div></div>
+<section id="about"><div class="wrap">
+<div class="lab">The Barber</div>
+<div class="card"><p class="quote"><b>Barber Luke has returned from working on Oxford Street, London</b> — sharp cuts, high standards, right here in Torquay.</p></div>
+</div></section>
+<section id="services"><div class="wrap grid">
+<div><div class="lab">Services</div><div class="card"><ul class="svc">
+<li><span class="sc">✂</span>Skin Fade</li>
+<li><span class="sc">✂</span>Restyle</li>
+<li><span class="sc">✂</span>Shape-Up</li>
+<li><span class="sc">✂</span>Hot Towel Shave</li>
+<li><span class="sc">✂</span>Head Shave</li>
+</ul></div></div>
+<div id="hours"><div class="lab">Opening Hours</div><div class="card"><ul class="hours">
+<li><span class="day">Tuesday–Friday</span><span class="time">9:30am–5:30pm</span></li>
+<li><span class="day">Saturday</span><span class="time">9:30am–3:00pm</span></li>
+</ul><p class="note">Call ahead to secure your chair.</p></div></div>
+</div></section>
+<section id="visit"><div class="wrap">
+<div class="lab">Find Us</div>
+<div class="visit">
+<div class="vc"><div class="k">Address</div><p>59 Belgrave Rd,<br>Torquay TQ2 5HZ</p></div>
+<div class="vc"><div class="k">Phone</div><a href="tel:07983555866">07983 555866</a></div>
+<div class="vc"><div class="k">Email</div><a href="mailto:lukesbarbers@gmail.com">lukesbarbers@gmail.com</a></div>
+</div></div></section>
+<div class="strip"><div class="in">Ready for a fresh cut?</div><a href="tel:07983555866">Call 07983 555866</a></div>
+<footer>Hieros Barbershop · 59 Belgrave Rd, Torquay TQ2 5HZ<br>Tuesday–Friday 9:30am–5:30pm · Saturday 9:30am–3:00pm</footer>
+</body>
+</html>

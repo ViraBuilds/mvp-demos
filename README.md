@@ -37,3 +37,9 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Matthew Drew Heating & Plumbing](./matthew-drew-heating-plumbing.html) — Teignmouth, Devon
 - [The Clock Tower Coffee Shop](./clock-tower-coffee-shop.html) — Newton Abbot, Devon
 - [M J Collins Plumbing and Heating Engineers](./m-j-collins-plumbing-heating.html) — Torquay, Devon
+
+- [Hieros Barbershop](./hieros-barbershop.html) — Belgrave Road, Torquay
+- [Crew Barbers](./crew-barbers.html) — Forest Road, Torquay
+- [The Barber of Wellswood](./barber-of-wellswood.html) — Ilsham Road, Wellswood, Torquay
+- [Blume](./blume-coffee-shop.html) — Collaton Road, Shiphay, Torquay
+- [English Riviera Cafe](./english-riviera-cafe.html) — Market Street, Torquay

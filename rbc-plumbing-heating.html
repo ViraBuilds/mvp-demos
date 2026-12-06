@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBC Plumbing Heating &amp; Renewables | Axminster &amp; Chard area</title>
+<meta name="description" content="RBC Plumbing Heating & Renewables — Gas Safe registered plumbing, heating and renewables for the Axminster & Chard area.">
+<style>
+:root{--char:#1e242c;--char2:#171c23;--green:#3aa765;--green-l:#7fd49f;--bg:#f5f8f5;--muted:#5b6b60;--card:#ffffff;--line:#dde7dd;--ink:#1d2a22}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header{background:var(--char2);position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(127,212,159,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand-mark{width:40px;height:40px;border-radius:11px;background:var(--green);display:flex;align-items:center;justify-content:center;color:#fff;flex:none}
+.brand-mark svg{width:20px;height:20px}
+.brand span{font-weight:700;font-size:1rem;line-height:1.3}
+.brand small{display:block;font-size:.66rem;font-weight:600;color:#8fa39a;letter-spacing:.1em;text-transform:uppercase}
+.callpill{display:inline-flex;align-items:center;gap:9px;background:var(--green);color:#fff;font-weight:700;font-size:.86rem;padding:11px 18px;border-radius:999px;text-decoration:none;transition:all .18s ease}
+.callpill:hover{background:#46b873}
+.callpill svg{width:16px;height:16px}
+.hero{background:var(--char);color:#fff;position:relative;overflow:hidden;padding:84px 0 80px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:44px 44px}
+.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(58,167,101,.22),transparent 65%);top:-160px;right:-140px}
+.hero-inner{position:relative}
+.label{font-size:.72rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--green-l)}
+.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;margin:16px 0 18px;letter-spacing:-.01em;max-width:720px}
+.hero h1 em{font-style:normal;color:var(--green-l)}
+.hero .sub{color:#a8b6ab;font-size:1.06rem;max-width:560px}
+.hero .sub b{color:#fff;font-weight:600}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.95rem;padding:14px 26px;border-radius:12px;text-decoration:none;border:2px solid transparent;transition:all .18s ease}
+.btn svg{width:17px;height:17px}
+.btn--green{background:var(--green);color:#fff}
+.btn--green:hover{background:#46b873;transform:translateY(-2px)}
+.btn--o{border-color:rgba(127,212,159,.5);color:var(--green-l)}
+.btn--o:hover{border-color:var(--green-l)}
+.hero-pills{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(127,212,159,.45);border-radius:999px;padding:9px 16px;font-size:.82rem;font-weight:600;color:var(--green-l)}
+.pill svg{width:16px;height:16px}
+section{padding:72px 0}
+.sec-head{max-width:640px;margin:0 auto 44px;text-align:center}
+.sec-head .label{color:var(--green)}
+.sec-head h2{color:var(--ink);font-size:clamp(1.75rem,3.8vw,2.4rem);margin-top:12px}
+.sec-head p{color:var(--muted);margin-top:10px}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:14px;padding:30px 26px;box-shadow:0 3px 14px rgba(29,42,34,.06)}
+.svc .ico{width:50px;height:50px;border-radius:13px;background:#e7f4eb;color:var(--green);display:flex;align-items:center;justify-content:center}
+.svc .ico svg{width:24px;height:24px}
+.svc h3{font-size:1.15rem;margin:16px 0 8px}
+.svc p{font-size:.92rem;color:var(--muted)}
+.about-card{background:var(--char);color:#b7c4ba;border-radius:22px;padding:44px;display:grid;grid-template-columns:1.1fr .9fr;gap:38px;align-items:center}
+@media(max-width:840px){.about-card{grid-template-columns:1fr;padding:32px}}
+.about-card h2{color:#fff;font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:14px}
+.about-card p{margin-bottom:12px}
+.about-card p b{color:#fff}
+.facts{list-style:none;display:grid;gap:13px}
+.facts li{display:flex;gap:13px;align-items:flex-start;font-size:.94rem;background:rgba(255,255,255,.05);border:1px solid rgba(127,212,159,.3);border-radius:12px;padding:14px 16px}
+.facts svg{width:19px;height:19px;color:var(--green-l);flex:none;margin-top:3px}
+.facts b{color:#fff}
+.cta{background:linear-gradient(120deg,#2f8f56,var(--green));border-radius:22px;padding:44px;text-align:center;color:#fff;margin-top:56px}
+.cta h2{font-size:clamp(1.5rem,3.4vw,2.1rem);margin-bottom:10px}
+.cta p{opacity:.92;margin-bottom:24px}
+.btn--white{background:#fff;color:#1d5c38}
+.btn--white:hover{transform:translateY(-2px)}
+.c-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.c-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px 26px;text-decoration:none;color:var(--ink);display:block;transition:all .18s ease}
+a.c-card:hover{border-color:var(--green)}
+.c-card .ico{width:48px;height:48px;border-radius:13px;background:#e7f4eb;color:var(--green);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.c-card .ico svg{width:22px;height:22px}
+.c-card h3{font-size:1rem}
+.c-card p{margin-top:6px;font-weight:600;color:#22633e;font-size:.96rem;word-break:break-word}
+footer{background:var(--char2);color:#8fa39a;padding:38px 0;font-size:.9rem;border-top:3px solid var(--green)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.foot .brand span{font-size:.96rem}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap}
+.foot-links a{color:var(--green-l);text-decoration:none;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.copy{margin-top:20px;font-size:.78rem;color:#5f6f66}
+</style>
+</head>
+<body id="top">
+<svg style="display:none" aria-hidden="true">
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.56-5.54 4-7"/></symbol>
+</svg>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><svg><use href="#i-leaf"/></svg></span>
+      <span>RBC Plumbing Heating &amp; Renewables<small>Axminster &amp; Chard area</small></span>
+    </a>
+    <a class="callpill" href="tel:+447951060864"><svg><use href="#i-phone"/></svg>07951 060864</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="label">Serving the Axminster &amp; Chard area</span>
+      <h1>RBC Plumbing Heating <em>&amp; Renewables</em></h1>
+      <p class="sub"><b>Gas Safe registered</b> plumbing, heating and renewables for the <b>Axminster &amp; Chard area</b>.</p>
+      <div class="hero-btns">
+        <a class="btn btn--green" href="tel:+447951060864"><svg><use href="#i-phone"/></svg>Call 07951 060864</a>
+        <a class="btn btn--o" href="mailto:rbc@plumbingandheatinginfo.co.uk"><svg><use href="#i-mail"/></svg>Email us</a>
+      </div>
+      <div class="hero-pills">
+        <span class="pill"><svg><use href="#i-shield"/></svg>Gas Safe registered</span>
+        <span class="pill"><svg><use href="#i-pin"/></svg>Axminster &amp; Chard area</span>
+      </div>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Services</span>
+        <h2>Three trades, one call</h2>
+        <p>Plumbing, heating and renewables for homes and businesses across the Axminster &amp; Chard area.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc">
+          <span class="ico"><svg><use href="#i-drop"/></svg></span>
+          <h3>Plumbing</h3>
+          <p>General plumbing work for the Axminster &amp; Chard area.</p>
+        </div>
+        <div class="svc">
+          <span class="ico"><svg><use href="#i-flame"/></svg></span>
+          <h3>Heating</h3>
+          <p>All kinds of heating work.</p>
+        </div>
+        <div class="svc">
+          <span class="ico"><svg><use href="#i-leaf"/></svg></span>
+          <h3>Renewables</h3>
+          <p>Renewable technology for local homes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap">
+      <div class="about-card">
+        <div>
+          <h2>Warm homes, greener thinking</h2>
+          <p>RBC Plumbing Heating &amp; Renewables serves the <b>Axminster &amp; Chard area</b> with <b>plumbing, heating and renewables</b> work.</p>
+          <p>We&rsquo;re <b>Gas Safe registered</b> &mdash; give us a call on <b>07951 060864</b> or send an email and we&rsquo;ll take it from there.</p>
+        </div>
+        <ul class="facts">
+          <li><svg><use href="#i-shield"/></svg><span><b>Gas Safe registered</b></span></li>
+          <li><svg><use href="#i-pin"/></svg><span>Serving the <b>Axminster &amp; Chard area</b></span></li>
+          <li><svg><use href="#i-check"/></svg><span><b>Plumbing, heating &amp; renewables</b></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Contact</span>
+        <h2>Get in touch</h2>
+      </div>
+      <div class="c-grid">
+        <a class="c-card" href="tel:+447951060864">
+          <span class="ico"><svg><use href="#i-phone"/></svg></span>
+          <h3>Call us</h3><p>07951 060864</p>
+        </a>
+        <a class="c-card" href="mailto:rbc@plumbingandheatinginfo.co.uk">
+          <span class="ico"><svg><use href="#i-mail"/></svg></span>
+          <h3>Email us</h3><p>rbc@plumbingandheatinginfo.co.uk</p>
+        </a>
+        <div class="c-card">
+          <span class="ico"><svg><use href="#i-pin"/></svg></span>
+          <h3>Area covered</h3><p>Axminster &amp; Chard area</p>
+        </div>
+      </div>
+      <div class="cta">
+        <h2>Plumbing, heating or renewables?</h2>
+        <p>Call RBC on 07951 060864 or drop us an email.</p>
+        <a class="btn btn--white" href="tel:+447951060864"><svg><use href="#i-phone"/></svg>Call now</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><svg><use href="#i-leaf"/></svg></span>
+      <span>RBC Plumbing Heating &amp; Renewables<small>Axminster &amp; Chard area</small></span>
+    </a>
+    <div class="foot-links">
+      <a href="tel:+447951060864">Call</a>
+      <a href="mailto:rbc@plumbingandheatinginfo.co.uk">Email</a>
+      <a href="#services">Services</a>
+    </div>
+  </div>
+  <div class="wrap"><p class="copy">&copy; 2026 RBC Plumbing Heating &amp; Renewables &middot; Axminster &amp; Chard area</p></div>
+</footer>
+</body>
+</html>

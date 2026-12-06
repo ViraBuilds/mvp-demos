@@ -43,3 +43,8 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [The Barber of Wellswood](./barber-of-wellswood.html) — Ilsham Road, Wellswood, Torquay
 - [Blume](./blume-coffee-shop.html) — Collaton Road, Shiphay, Torquay
 - [English Riviera Cafe](./english-riviera-cafe.html) — Market Street, Torquay
+- [Slays Barbers](./slays-barbers.html) — Seaton, Devon
+- [Michael Scadding Plumbing & Heating](./michael-scadding-plumbing.html) — Bridport, Dorset
+- [Chris MacDermott Plumbing and Heating](./chris-macdermott-plumbing.html) — Sidmouth, Devon
+- [Nigel Brock Plumbing and Heating](./nigel-brock-plumbing.html) — Dartmouth, Devon
+- [RBC Plumbing Heating & Renewables](./rbc-plumbing-heating.html) — Axminster & Chard area

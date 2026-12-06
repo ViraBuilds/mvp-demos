@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nigel Brock Plumbing and Heating | Dartmouth, Devon</title>
+<meta name="description" content="Nigel Brock Plumbing and Heating — Gas Safe registered plumbing, heating and gas work in Dartmouth, Devon.">
+<style>
+:root{--blue:#0d3859;--deep:#092a44;--sand:#f3ecdc;--sand2:#e7dabf;--ink:#152e42;--muted:#58718a;--white:#fffdf7;--border:#e3d7bd}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;background:var(--sand);color:var(--ink);line-height:1.65}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header{background:var(--deep);position:sticky;top:0;z-index:40;border-bottom:3px solid var(--sand2)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.brand-mark{width:40px;height:40px;border-radius:50%;background:var(--sand);color:var(--blue);display:flex;align-items:center;justify-content:center;flex:none}
+.brand-mark svg{width:20px;height:20px}
+.brand span{font-weight:700;font-size:1rem;line-height:1.3}
+.brand small{display:block;font-size:.66rem;font-weight:600;color:#b8cbdc;letter-spacing:.14em;text-transform:uppercase}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap}
+.nav-links a{color:#c6d6e6;text-decoration:none;font-size:.88rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.nav-links a:hover{color:var(--sand)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.92rem;padding:14px 26px;text-decoration:none;border:2px solid transparent;transition:all .18s ease}
+.btn svg{width:17px;height:17px}
+.btn--sand{background:var(--sand);border-color:var(--sand);color:var(--blue)}
+.btn--sand:hover{background:#fff;border-color:#fff}
+.btn--o-sand{border-color:rgba(243,236,220,.55);color:var(--sand)}
+.btn--o-sand:hover{border-color:var(--sand)}
+.btn--small{padding:10px 16px;font-size:.82rem}
+.hero{background:linear-gradient(170deg,var(--blue) 0%,var(--deep) 85%);color:#fff;position:relative;overflow:hidden;padding:86px 0 130px}
+.hero .anchor-bg{position:absolute;right:-60px;bottom:-90px;width:400px;height:400px;color:rgba(243,236,220,.09)}
+.hero-inner{position:relative;max-width:720px}
+.label{font-size:.72rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--sand2)}
+.hero h1{font-weight:800;font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;margin:16px 0 18px;letter-spacing:-.01em}
+.hero .sub{color:#cbdaea;font-size:1.06rem;max-width:560px}
+.hero .sub b{color:#fff;font-weight:600}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.wave{display:block;width:100%;height:90px}
+.trust-strip{padding:8px 0 8px}
+.trust-strip .wrap{display:flex;justify-content:center;gap:clamp(22px,5vw,64px);flex-wrap:wrap;padding:20px 0}
+.t-item{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--blue);font-size:.94rem}
+.t-item svg{width:22px;height:22px;color:var(--blue);flex:none}
+section{padding:70px 0}
+.sec-head{max-width:640px;margin:0 auto 44px;text-align:center}
+.sec-head h2{font-weight:800;color:var(--blue);font-size:clamp(1.75rem,3.8vw,2.4rem);margin-top:12px}
+.sec-head p{color:var(--muted);margin-top:10px}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.svc{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:30px 26px;box-shadow:0 3px 14px rgba(13,56,89,.07)}
+.svc .ico{width:52px;height:52px;border-radius:50%;background:var(--blue);color:var(--sand);display:flex;align-items:center;justify-content:center}
+.svc .ico svg{width:24px;height:24px}
+.svc h3{font-weight:800;color:var(--blue);font-size:1.15rem;margin:16px 0 8px;letter-spacing:.02em}
+.svc p{font-size:.92rem;color:var(--muted)}
+.about{background:var(--white);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+@media(max-width:840px){.about-grid{grid-template-columns:1fr}}
+.about h2{color:var(--blue);font-weight:800;font-size:clamp(1.6rem,3.4vw,2.2rem);margin-bottom:14px}
+.about p{margin-bottom:14px;color:var(--muted)}
+.about p b{color:var(--ink)}
+.facts{list-style:none;display:grid;gap:14px}
+.facts li{background:var(--sand);border:1px solid var(--border);border-radius:12px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start;font-size:.95rem}
+.facts svg{width:20px;height:20px;color:var(--blue);flex:none;margin-top:3px}
+.facts b{color:var(--blue)}
+.contact{background:linear-gradient(180deg,var(--blue),var(--deep));color:#fff}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#b9cbdc}
+.c-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.c-card{background:var(--sand);border-radius:14px;padding:30px 26px;text-decoration:none;color:var(--ink);display:block;transition:all .18s ease}
+a.c-card:hover{background:#fff}
+.c-card .ico{width:48px;height:48px;border-radius:50%;background:var(--blue);color:var(--sand);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.c-card .ico svg{width:22px;height:22px}
+.c-card h3{font-weight:800;color:var(--blue);font-size:1rem;letter-spacing:.02em}
+.c-card p{margin-top:6px;font-weight:600;color:var(--ink);font-size:.98rem;word-break:break-word}
+footer{background:var(--deep);color:#9fb4c7;padding:38px 0;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.foot .brand span{font-size:.98rem}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap}
+.foot-links a{color:var(--sand);text-decoration:none;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.copy{margin-top:20px;font-size:.78rem;color:#6e8aa1}
+</style>
+</head>
+<body id="top">
+<svg style="display:none" aria-hidden="true">
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+<symbol id="i-anchor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="3"/><path d="M12 22V8M5 12H2a10 10 0 0 0 20 0h-3"/></symbol>
+</svg>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><svg><use href="#i-anchor"/></svg></span>
+      <span>Nigel Brock<small>Plumbing and Heating &middot; Dartmouth</small></span>
+    </a>
+    <a class="btn btn--sand btn--small" href="tel:+441803834511"><svg><use href="#i-phone"/></svg>Call 01803 834511</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <svg class="anchor-bg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="3"/><path d="M12 22V8M5 12H2a10 10 0 0 0 20 0h-3"/></svg>
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="label">Plumbing &amp; heating &mdash; Dartmouth, Devon</span>
+        <h1>Nigel Brock Plumbing and Heating</h1>
+        <p class="sub"><b>Gas Safe registered</b> plumbing, heating and gas work in <b>Dartmouth, Devon</b>.</p>
+        <div class="hero-btns">
+          <a class="btn btn--sand" href="tel:+441803834511"><svg><use href="#i-phone"/></svg>Call 01803 834511</a>
+          <a class="btn btn--o-sand" href="mailto:NigelBrock@hotmail.co.uk"><svg><use href="#i-mail"/></svg>Email us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 55C180 90 360 15 540 45 720 75 900 20 1080 45 1220 62 1330 50 1440 35L1440 90 0 90Z" fill="#f3ecdc"/></svg>
+  <div class="trust-strip">
+    <div class="wrap">
+      <span class="t-item"><svg><use href="#i-shield"/></svg>Gas Safe registered</span>
+      <span class="t-item"><svg><use href="#i-pin"/></svg>Based in Dartmouth, Devon</span>
+    </div>
+  </div>
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What we do</h2>
+        <p>Three trades, done properly &mdash; plumbing, heating and gas work.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc">
+          <span class="ico"><svg><use href="#i-drop"/></svg></span>
+          <h3>Plumbing</h3>
+          <p>General plumbing work.</p>
+        </div>
+        <div class="svc">
+          <span class="ico"><svg><use href="#i-flame"/></svg></span>
+          <h3>Heating</h3>
+          <p>Heating work for homes around Dartmouth.</p>
+        </div>
+        <div class="svc">
+          <span class="ico"><svg><use href="#i-shield"/></svg></span>
+          <h3>Gas work</h3>
+          <p>Gas work carried out as a Gas Safe registered business.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2>From the heart of Dartmouth</h2>
+        <p>Nigel Brock Plumbing and Heating is a plumbing and heating business based in <b>Dartmouth, Devon</b>. We&rsquo;re <b>Gas Safe registered</b>, and our work covers <b>plumbing, heating and gas work</b>.</p>
+        <p>Give us a call on <b>01803 834511</b> to talk through the job &mdash; or send an email and we&rsquo;ll get back to you.</p>
+      </div>
+      <ul class="facts">
+        <li><svg><use href="#i-shield"/></svg><span><b>Gas Safe registered</b></span></li>
+        <li><svg><use href="#i-pin"/></svg><span>Based in <b>Dartmouth, Devon</b></span></li>
+        <li><svg><use href="#i-check"/></svg><span><b>Plumbing, heating &amp; gas work</b></span></li>
+      </ul>
+    </div>
+  </section>
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Get in touch</h2>
+        <p>Call or email Nigel about your plumbing, heating or gas work.</p>
+      </div>
+      <div class="c-grid">
+        <a class="c-card" href="tel:+441803834511">
+          <span class="ico"><svg><use href="#i-phone"/></svg></span>
+          <h3>Call us</h3><p>01803 834511</p>
+        </a>
+        <a class="c-card" href="mailto:NigelBrock@hotmail.co.uk">
+          <span class="ico"><svg><use href="#i-mail"/></svg></span>
+          <h3>Email us</h3><p>NigelBrock@hotmail.co.uk</p>
+        </a>
+        <div class="c-card">
+          <span class="ico"><svg><use href="#i-pin"/></svg></span>
+          <h3>Find us</h3><p>Dartmouth, Devon</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><svg><use href="#i-anchor"/></svg></span>
+      <span>Nigel Brock<small>Plumbing and Heating &middot; Dartmouth, Devon</small></span>
+    </a>
+    <div class="foot-links">
+      <a href="tel:+441803834511">Call</a>
+      <a href="mailto:NigelBrock@hotmail.co.uk">Email</a>
+      <a href="#services">Services</a>
+    </div>
+  </div>
+  <div class="wrap"><p class="copy">&copy; 2026 Nigel Brock Plumbing and Heating &middot; Dartmouth, Devon</p></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chris MacDermott Plumbing and Heating | Sidmouth, Devon</title>
+<meta name="description" content="Chris MacDermott Plumbing and Heating — Gas Safe registered plumbing and heating in Sidmouth, Devon. Central heating, boilers, heat pumps, bathrooms, kitchens and emergency call outs.">
+<style>
+:root{--teal:#0d7a6e;--teal-deep:#07554d;--teal-mid:#0a6a60;--mint:#e7f4f0;--mint-2:#d4ebe4;--ink:#1d2b2e;--muted:#5d6f6f;--card:#ffffff;--accent:#35c9a7;--border:#d5e5df}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#f4f9f7;line-height:1.65}
+h1,h2,h3{color:var(--ink);letter-spacing:-.01em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.95);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--teal),var(--accent));color:#fff;display:flex;align-items:center;justify-content:center;flex:none}
+.brand-mark svg{width:22px;height:22px}
+.brand b{font-size:1rem;display:block;line-height:1.2}
+.brand small{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.nav-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.nav-links a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600}
+.nav-links a:hover{color:var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--teal),var(--accent));color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;padding:14px 26px;border-radius:999px;transition:all .18s ease;box-shadow:0 8px 20px rgba(13,122,110,.28)}
+.btn svg{width:17px;height:17px}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(13,122,110,.34)}
+.btn--ghost{background:#fff;color:var(--teal);border:2px solid var(--mint-2);box-shadow:none}
+.btn--ghost:hover{border-color:var(--teal)}
+.btn--small{padding:10px 18px;font-size:.84rem}
+.hero{background:linear-gradient(150deg,#ffffff 0%,var(--mint) 55%,var(--mint-2) 100%);overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(53,201,167,.2),rgba(53,201,167,0) 70%);right:-150px;top:-190px}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;padding:82px 0 88px}
+@media(max-width:880px){.hero-inner{grid-template-columns:1fr;padding:58px 0 62px}}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--border);color:var(--teal);font-weight:700;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;padding:8px 15px;border-radius:999px}
+.pill svg{width:13px;height:13px}
+.hero h1{font-size:clamp(2.3rem,5.4vw,3.6rem);line-height:1.1;margin:22px 0 18px}
+.hero h1 em{font-style:normal;color:var(--teal)}
+.hero .sub{color:var(--muted);max-width:540px;font-size:1.05rem}
+.hero .sub b{color:var(--ink);font-weight:600}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.panel{background:#fff;border:1px solid var(--border);border-radius:22px;padding:14px 24px;box-shadow:0 18px 40px rgba(7,85,77,.1)}
+.panel-row{display:flex;gap:16px;align-items:center;padding:15px 0;border-bottom:1px solid var(--mint)}
+.panel-row:last-child{border-bottom:0}
+.panel-ico{width:44px;height:44px;border-radius:13px;background:var(--mint);color:var(--teal);display:flex;align-items:center;justify-content:center;flex:none}
+.panel-ico svg{width:21px;height:21px}
+.panel-row b{display:block;font-size:.96rem}
+.panel-row span{color:var(--muted);font-size:.88rem}
+section{padding:78px 0}
+.label{color:var(--teal);font-weight:800;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase}
+.sec-head{text-align:center;max-width:660px;margin:0 auto 46px}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.6rem);margin:12px 0 0}
+.sec-head p{color:var(--muted);margin-top:12px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.svc{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:28px 26px;transition:all .18s ease}
+.svc:hover{border-color:var(--teal);transform:translateY(-3px);box-shadow:0 14px 30px rgba(7,85,77,.1)}
+.svc .ico{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--teal),var(--accent));color:#fff;display:flex;align-items:center;justify-content:center}
+.svc .ico svg{width:23px;height:23px}
+.svc h3{font-size:1.12rem;margin:18px 0 8px}
+.svc p{color:var(--muted);font-size:.92rem}
+.about{background:linear-gradient(150deg,var(--teal-mid),var(--teal-deep));color:#d8ece7}
+.about h2{color:#fff}
+.about .label{color:#8fe3cf}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+@media(max-width:840px){.about-grid{grid-template-columns:1fr}}
+.about p{margin-bottom:14px}
+.about p b{color:#fff;font-weight:600}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:520px){.facts{grid-template-columns:1fr}}
+.fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:20px}
+.fact svg{width:24px;height:24px;color:#8fe3cf}
+.fact b{display:block;color:#fff;margin-top:12px}
+.fact span{font-size:.88rem;color:#b9d9d2}
+.hours-card{background:#fff;border:1px solid var(--border);border-radius:22px;box-shadow:0 14px 34px rgba(7,85,77,.08);padding:36px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;max-width:700px;margin:0 auto}
+@media(max-width:560px){.hours-card{grid-template-columns:1fr}}
+.hours-ico{width:60px;height:60px;border-radius:18px;background:var(--mint);color:var(--teal);display:flex;align-items:center;justify-content:center}
+.hours-ico svg{width:28px;height:28px}
+.hours-card h3{font-size:1.3rem}
+.hours-card table{width:100%;border-collapse:collapse;margin-top:12px}
+.hours-card td{padding:11px 0;border-bottom:1px solid var(--mint);font-size:.96rem}
+.hours-card tr:last-child td{border-bottom:0}
+.hours-card .day{font-weight:700}
+.hours-card td:last-child{text-align:right;color:var(--teal);font-weight:700}
+.c-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.c-card{background:#fff;border:1px solid var(--border);border-radius:18px;padding:28px 26px;text-decoration:none;color:var(--ink);display:block;transition:all .18s ease}
+a.c-card:hover{border-color:var(--teal);transform:translateY(-2px)}
+.c-card .ico{width:48px;height:48px;border-radius:50%;background:var(--mint);color:var(--teal);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.c-card .ico svg{width:22px;height:22px}
+.c-card h3{font-size:1.05rem}
+.c-card p{color:var(--teal);font-weight:700;margin-top:6px;word-break:break-word}
+footer{background:var(--teal-deep);color:#a9cfc8;padding:38px 0;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+footer .brand b{color:#fff}
+footer .brand small{color:#8fe3cf}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;font-size:.86rem}
+.foot-links a{color:#d8ece7;text-decoration:none}
+.foot-links a:hover{color:#fff}
+.copy{margin-top:22px;font-size:.8rem;color:#7fb3aa}
+</style>
+</head>
+<body id="top">
+<svg style="display:none" aria-hidden="true">
+<symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+<symbol id="i-therm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></symbol>
+<symbol id="i-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+</svg>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><svg><use href="#i-drop"/></svg></span>
+      <span><b>Chris MacDermott</b><small>Plumbing and Heating &middot; Sidmouth</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn--small" href="tel:+447866485926"><svg><use href="#i-phone"/></svg>07866 485926</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="pill"><svg><use href="#i-shield"/></svg>Plumbing &amp; Heating &mdash; Sidmouth, Devon</span>
+        <h1>Chris MacDermott <em>Plumbing and Heating</em></h1>
+        <p class="sub"><b>Gas Safe registered</b> plumbing and heating in Sidmouth, Devon &mdash; from <b>central heating and boilers</b> to <b>heat pumps, bathrooms, kitchens and emergency call outs</b>.</p>
+        <div class="hero-btns">
+          <a class="btn" href="tel:+447866485926"><svg><use href="#i-phone"/></svg>Call 07866 485926</a>
+          <a class="btn btn--ghost" href="mailto:chrismacdermott@gmail.com"><svg><use href="#i-mail"/></svg>Email us</a>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-row"><span class="panel-ico"><svg><use href="#i-shield"/></svg></span><div><b>Gas Safe registered</b><span>Registered for gas work</span></div></div>
+        <div class="panel-row"><span class="panel-ico"><svg><use href="#i-pin"/></svg></span><div><b>Based in Sidmouth</b><span>Devon</span></div></div>
+        <div class="panel-row"><span class="panel-ico"><svg><use href="#i-clock"/></svg></span><div><b>Opening hours</b><span>Mon &ndash; Fri, 8:00am &ndash; 6:00pm</span></div></div>
+        <div class="panel-row"><span class="panel-ico"><svg><use href="#i-phone"/></svg></span><div><b>Call us</b><span>07866 485926</span></div></div>
+      </div>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Services</span>
+        <h2>What we do</h2>
+        <p>Plumbing and heating services in Sidmouth, Devon.</p>
+      </div>
+      <div class="services">
+        <div class="svc"><span class="ico"><svg><use href="#i-flame"/></svg></span><h3>Central heating</h3><p>Central heating systems, installed and maintained.</p></div>
+        <div class="svc"><span class="ico"><svg><use href="#i-therm"/></svg></span><h3>Boiler services</h3><p>Boilers serviced and looked after by a Gas Safe registered engineer.</p></div>
+        <div class="svc"><span class="ico"><svg><use href="#i-leaf"/></svg></span><h3>Heat pumps</h3><p>Heat pump heating for your home.</p></div>
+        <div class="svc"><span class="ico"><svg><use href="#i-home"/></svg></span><h3>Bathroom &amp; kitchen plumbing</h3><p>Pipework, fittings and fixtures in bathrooms and kitchens.</p></div>
+        <div class="svc"><span class="ico"><svg><use href="#i-warn"/></svg></span><h3>Emergency call outs</h3><p>For urgent plumbing and heating problems.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="label">About</span>
+        <h2>Plumbing and heating in Sidmouth, Devon</h2>
+        <p><b>Chris MacDermott Plumbing and Heating</b> is based in <b>Sidmouth, Devon</b> and is <b>Gas Safe registered</b>.</p>
+        <p>We cover <b>central heating, boiler services and heat pumps</b>, as well as <b>bathroom and kitchen plumbing</b> &mdash; with <b>emergency call outs</b> when something can&rsquo;t wait.</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><svg><use href="#i-shield"/></svg><b>Gas Safe registered</b><span>Registered for gas work</span></div>
+        <div class="fact"><svg><use href="#i-pin"/></svg><b>Sidmouth, Devon</b><span>Local to Sidmouth</span></div>
+        <div class="fact"><svg><use href="#i-leaf"/></svg><b>Heat pumps</b><span>Among our services</span></div>
+        <div class="fact"><svg><use href="#i-warn"/></svg><b>Emergency call outs</b><span>For urgent problems</span></div>
+      </div>
+    </div>
+  </section>
+  <section id="hours">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Opening hours</span>
+        <h2>When we&rsquo;re around</h2>
+      </div>
+      <div class="hours-card">
+        <span class="hours-ico"><svg><use href="#i-clock"/></svg></span>
+        <div>
+          <h3>Opening hours</h3>
+          <table>
+            <tbody>
+              <tr><td class="day">Monday &ndash; Friday</td><td>8:00am &ndash; 6:00pm</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="label">Contact</span>
+        <h2>Get in touch</h2>
+        <p>Call or email to talk about your plumbing and heating.</p>
+      </div>
+      <div class="c-grid">
+        <a class="c-card" href="tel:+447866485926">
+          <span class="ico"><svg><use href="#i-phone"/></svg></span>
+          <h3>Call us</h3><p>07866 485926</p>
+        </a>
+        <a class="c-card" href="mailto:chrismacdermott@gmail.com">
+          <span class="ico"><svg><use href="#i-mail"/></svg></span>
+          <h3>Email us</h3><p>chrismacdermott@gmail.com</p>
+        </a>
+        <div class="c-card">
+          <span class="ico"><svg><use href="#i-pin"/></svg></span>
+          <h3>Find us</h3><p>Sidmouth, Devon</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><svg><use href="#i-drop"/></svg></span>
+      <span><b>Chris MacDermott</b><small>Plumbing and Heating &middot; Sidmouth</small></span>
+    </a>
+    <div class="foot-links">
+      <a href="tel:+447866485926">Call</a>
+      <a href="mailto:chrismacdermott@gmail.com">Email</a>
+      <a href="#services">Services</a>
+    </div>
+  </div>
+  <div class="wrap"><p class="copy">&copy; 2026 Chris MacDermott Plumbing and Heating &middot; Sidmouth, Devon</p></div>
+</footer>
+</body>
+</html>

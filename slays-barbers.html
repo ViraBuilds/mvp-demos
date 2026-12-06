@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slays Barbers | Seaton, Devon</title>
+<meta name="description" content="Slays Barbers is a unisex barber shop in Seaton, Devon. Est. 2023, led by Chris Slay. Walk-ins welcome or book online.">
+<style>
+:root{--ink:#0c0c0e;--panel:#151517;--paper:#f4f4ee;--acid:#dbf227;--pink:#ff4d8d;--line:#2b2b30;--muted:#a6a6ad}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--ink);color:var(--paper);line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.stripe{height:10px;background:repeating-linear-gradient(45deg,var(--acid) 0 16px,var(--ink) 16px 32px)}
+.stripe--pink{background:repeating-linear-gradient(45deg,var(--pink) 0 16px,var(--ink) 16px 32px)}
+header{position:sticky;top:0;z-index:40;background:rgba(12,12,14,.94);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.16em;text-transform:uppercase;font-size:.95rem;color:var(--paper);text-decoration:none}
+.logo b{color:var(--acid)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;padding:14px 24px;border:2px solid var(--acid);text-decoration:none;transition:all .18s ease}
+.btn svg{width:17px;height:17px}
+.btn--fill{background:var(--acid);color:var(--ink)}
+.btn--fill:hover{background:var(--paper);border-color:var(--paper)}
+.btn--ghost{color:var(--acid)}
+.btn--ghost:hover{background:var(--acid);color:var(--ink)}
+.btn--small{padding:9px 14px;font-size:.72rem}
+.hero{position:relative;padding:88px 0 76px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent 0 36px,rgba(219,242,39,.045) 36px 72px)}
+.hero .wrap{position:relative}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.75rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--acid)}
+.kicker::before{content:"";width:26px;height:3px;background:var(--acid);flex:none}
+.hero h1{font-family:"Arial Black","Helvetica Neue",Helvetica,sans-serif;font-weight:900;text-transform:uppercase;line-height:.92;font-size:clamp(3.4rem,11vw,7.2rem);letter-spacing:-.02em;margin:20px 0 22px}
+.hero h1 span{display:block;color:transparent;-webkit-text-stroke:2px var(--paper)}
+.hero h1 em{font-style:normal;color:var(--acid)}
+.hero-sub{max-width:560px;font-size:1.12rem;color:var(--muted)}
+.hero-sub strong{color:var(--paper)}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:44px}
+.badge{border:1px solid var(--line);padding:8px 14px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.badge b{color:var(--acid)}
+section{padding:76px 0}
+.sec-head{margin-bottom:42px}
+.sec-head h2{font-family:"Arial Black","Helvetica Neue",Helvetica,sans-serif;text-transform:uppercase;font-size:clamp(1.9rem,5vw,3rem);line-height:1.02;margin-top:14px}
+.sec-head p{color:var(--muted);max-width:560px;margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);padding:28px 26px;transition:border-color .18s ease,transform .18s ease}
+.card:hover{border-color:var(--acid);transform:translateY(-3px)}
+.card .num{font-size:.75rem;font-weight:900;letter-spacing:.2em;color:var(--pink)}
+.card h3{font-size:1.15rem;text-transform:uppercase;letter-spacing:.03em;margin:12px 0 8px}
+.card p{color:var(--muted);font-size:.95rem}
+.about{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:start}
+.about p{color:var(--muted);margin-bottom:16px}
+.about p strong{color:var(--paper)}
+.facts{list-style:none;border:1px solid var(--line)}
+.facts li{display:flex;justify-content:space-between;gap:16px;padding:16px 20px;border-bottom:1px solid var(--line);font-size:.95rem}
+.facts li:last-child{border-bottom:none}
+.facts li span{color:var(--muted);text-transform:uppercase;font-size:.72rem;font-weight:800;letter-spacing:.14em;padding-top:3px}
+.facts li b{text-align:right}
+.hours{list-style:none;max-width:560px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:14px 2px;border-bottom:1px dashed var(--line)}
+.hours li b{font-weight:700}
+.hours li span{color:var(--acid);font-weight:700;white-space:nowrap}
+.note{margin-top:20px;color:var(--muted);font-size:.95rem;max-width:560px}
+.note a{color:var(--acid)}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.contact-card{border:1px solid var(--line);padding:28px 26px}
+.contact-card svg{width:24px;height:24px;color:var(--acid)}
+.contact-card h3{font-size:.75rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:14px 0 8px}
+.contact-card a,.contact-card p{color:var(--paper);font-size:1.05rem;font-weight:700;text-decoration:none;word-break:break-word}
+.contact-card a:hover{color:var(--acid)}
+footer{border-top:1px solid var(--line);padding:34px 0 40px}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+.foot b{color:var(--paper);text-transform:uppercase;letter-spacing:.14em}
+@media(max-width:760px){.about-grid{grid-template-columns:1fr;gap:32px}section{padding:56px 0}.hero{padding:60px 0 56px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  </defs>
+</svg>
+<div class="stripe"></div>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">Slays <b>Barbers</b></a>
+    <a class="btn btn--fill btn--small" href="tel:+447598120162"><svg><use href="#i-phone"/></svg>07598 120162</a>
+  </div>
+</header>
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <p class="kicker">Unisex barber shop &mdash; Seaton, Devon</p>
+      <h1>Slays<span>Barbers</span></h1>
+      <p class="hero-sub">Est. <strong>2023</strong> and led by <strong>Chris Slay</strong>, with over <strong>15 years' experience</strong>. Specialising in alt styles &mdash; and ladies' hair is cut here too.</p>
+      <div class="cta-row">
+        <a class="btn btn--fill" href="tel:+447598120162"><svg><use href="#i-phone"/></svg>Call 07598 120162</a>
+        <a class="btn btn--ghost" href="https://slaysbarbershop.nearcut.com/?utm_source=google&amp;amp;utm_medium=organic&amp;amp;utm_campaign=google_business_profile" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg>Book online</a>
+      </div>
+      <div class="badges">
+        <span class="badge"><b>Est.</b> 2023</span>
+        <span class="badge"><b>15+</b> years' experience</span>
+        <span class="badge">Walk-ins welcome</span>
+        <span class="badge">Wheelchair accessible</span>
+      </div>
+    </div>
+  </div>
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">What we do</p>
+        <h2>Cuts, shaves &amp; colour</h2>
+        <p>From sharp skin fades to alt styles, traditional shaves and colour work.</p>
+      </div>
+      <div class="grid">
+        <article class="card"><span class="num">01</span><h3>Skin fade</h3><p>A clean, sharp fade blended right down to the skin.</p></article>
+        <article class="card"><span class="num">02</span><h3>Mullet</h3><p>The alt classic, cut and shaped to suit you.</p></article>
+        <article class="card"><span class="num">03</span><h3>Taper fade</h3><p>A gradual taper around the edges for a tidy finish.</p></article>
+        <article class="card"><span class="num">04</span><h3>Low drop fade</h3><p>A low fade that drops behind the ear for a curved blend.</p></article>
+        <article class="card"><span class="num">05</span><h3>Mid-fade</h3><p>A balanced mid-height fade, clean on the sides.</p></article>
+        <article class="card"><span class="num">06</span><h3>Traditional hot towel shave</h3><p>The classic hot towel shave, done the traditional way.</p></article>
+        <article class="card"><span class="num">07</span><h3>Colour services</h3><p>Colour work to finish the look.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="kicker">About the shop</p>
+        <h2 style="font-family:'Arial Black','Helvetica Neue',Helvetica,sans-serif;text-transform:uppercase;font-size:clamp(1.9rem,5vw,3rem);line-height:1.02;margin:14px 0 20px">Alt styles,<br>everyone welcome</h2>
+        <p>Slays Barbers is a <strong>unisex barber shop</strong> in Seaton, Devon, established in <strong>2023</strong> and led by <strong>Chris Slay</strong>, who brings over <strong>15 years' experience</strong> to the chair.</p>
+        <p>The shop specialises in <strong>alt styles</strong> and also cuts <strong>ladies' hair</strong>. It's a <strong>kid-, autism- and disability-friendly</strong> space, and the shop is <strong>wheelchair accessible</strong>.</p>
+        <p><strong>Walk-ins are welcome</strong>, or you can book ahead online.</p>
+        <div class="cta-row">
+          <a class="btn btn--fill" href="https://slaysbarbershop.nearcut.com/?utm_source=google&amp;amp;utm_medium=organic&amp;amp;utm_campaign=google_business_profile" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg>Book online</a>
+        </div>
+      </div>
+      <ul class="facts">
+        <li><span>Established</span><b>2023</b></li>
+        <li><span>Led by</span><b>Chris Slay</b></li>
+        <li><span>Experience</span><b>Over 15 years</b></li>
+        <li><span>Speciality</span><b>Alt styles</b></li>
+        <li><span>Also cuts</span><b>Ladies' hair</b></li>
+        <li><span>Friendly for</span><b>Kids, autism &amp; disability</b></li>
+        <li><span>Access</span><b>Wheelchair accessible</b></li>
+        <li><span>Walk-ins</span><b>Welcome</b></li>
+      </ul>
+    </div>
+  </section>
+  <section id="hours">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Opening hours</p>
+        <h2>When we're open</h2>
+      </div>
+      <ul class="hours">
+        <li><b>Monday</b><span>9:30am &ndash; 4:30pm</span></li>
+        <li><b>Tuesday</b><span>9:30am &ndash; 6:00pm</span></li>
+        <li><b>Wednesday</b><span>9:30am &ndash; 6:00pm</span></li>
+        <li><b>Friday</b><span>9:30am &ndash; 7:00pm</span></li>
+        <li><b>Saturday</b><span>8:00am &ndash; 1:00pm</span></li>
+      </ul>
+      <p class="note">Walk-ins welcome, or <a href="https://slaysbarbershop.nearcut.com/?utm_source=google&amp;amp;utm_medium=organic&amp;amp;utm_campaign=google_business_profile" target="_blank" rel="noopener">book online</a> to secure your slot.</p>
+    </div>
+  </section>
+  <div class="stripe stripe--pink"></div>
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Get in touch</p>
+        <h2>Find us in Seaton</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <svg><use href="#i-phone"/></svg>
+          <h3>Call us</h3>
+          <a href="tel:+447598120162">07598 120162</a>
+        </div>
+        <div class="contact-card">
+          <svg><use href="#i-mail"/></svg>
+          <h3>Email</h3>
+          <a href="mailto:slaysbarbers@gmail.com">slaysbarbers@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <svg><use href="#i-pin"/></svg>
+          <h3>Visit</h3>
+          <p>39 Harbour Road<br>Seaton EX12 2LX</p>
+        </div>
+        <div class="contact-card">
+          <svg><use href="#i-cal"/></svg>
+          <h3>Book online</h3>
+          <a href="https://slaysbarbershop.nearcut.com/?utm_source=google&amp;amp;utm_medium=organic&amp;amp;utm_campaign=google_business_profile" target="_blank" rel="noopener">slaysbarbershop.nearcut.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <b>Slays Barbers</b>
+    <span>39 Harbour Road, Seaton EX12 2LX &middot; <a href="tel:+447598120162" style="color:inherit">07598 120162</a></span>
+    <span>&copy; 2026 Slays Barbers</span>
+  </div>
+</footer>
+</body>
+</html>

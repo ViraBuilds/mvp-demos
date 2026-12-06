@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michael Scadding Plumbing &amp; Heating | Bridport, Dorset</title>
+<meta name="description" content="Michael Scadding Plumbing & Heating — family-run plumbers in Bridport, Dorset, established 1981. Gas Safe registered.">
+<style>
+:root{--navy:#0f2a4a;--navy-deep:#0a1d33;--copper:#b26e3f;--copper-l:#d99a62;--cream:#f8f4ec;--white:#fffdf8;--ink:#22303f;--muted:#5f6d7c;--border:#e6dcc9}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--navy)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.topbar{background:var(--navy-deep);color:#c8d4e2;font-size:.84rem;padding:8px 0;border-bottom:1px solid rgba(217,154,98,.35)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.topbar a{color:var(--copper-l);font-weight:600;text-decoration:none}
+header{background:var(--navy);position:sticky;top:0;z-index:40;border-bottom:3px solid var(--copper)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;flex-wrap:wrap}
+.brand{color:#fff;text-decoration:none;font-family:Georgia,serif;font-size:1.22rem;font-weight:700;line-height:1.25}
+.brand small{display:block;font-family:"Segoe UI",Arial,sans-serif;font-size:.64rem;letter-spacing:.26em;text-transform:uppercase;color:var(--copper-l);font-weight:700;margin-top:3px}
+.nav-links{display:flex;gap:24px;flex-wrap:wrap}
+.nav-links a{color:#cbd6e4;text-decoration:none;font-size:.88rem;font-weight:600}
+.nav-links a:hover{color:var(--copper-l)}
+.hero{background:linear-gradient(155deg,var(--navy) 0%,var(--navy-deep) 78%);color:#fff;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(217,154,98,.3)}
+.hero::before{width:460px;height:460px;right:-160px;top:-160px}
+.hero::after{width:300px;height:300px;right:-40px;top:-40px;border-color:rgba(217,154,98,.5)}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center;padding:88px 0 92px}
+@media(max-width:860px){.hero-inner{grid-template-columns:1fr;padding:62px 0 66px}}
+.label{font-size:.72rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--copper-l)}
+.hero h1{color:#fff;font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.16;margin:16px 0 18px}
+.hero .sub{color:#c3cfdd;max-width:540px;font-size:1.05rem}
+.hero .sub b{color:#fff;font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.92rem;padding:14px 26px;text-decoration:none;border:2px solid transparent;transition:all .18s ease}
+.btn svg{width:17px;height:17px}
+.btn--copper{background:var(--copper);border-color:var(--copper);color:#fff}
+.btn--copper:hover{background:var(--copper-l);border-color:var(--copper-l)}
+.btn--outline{border-color:rgba(255,255,255,.45);color:#fff}
+.btn--outline:hover{border-color:var(--copper-l);color:var(--copper-l)}
+.btn--small{padding:10px 18px;font-size:.82rem}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.seal{justify-self:center;width:158px;height:158px;border-radius:50%;border:2px solid var(--copper-l);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;gap:2px}
+.seal::before{content:"";position:absolute;inset:10px;border-radius:50%;border:1px solid rgba(217,154,98,.55)}
+.seal .est{font-size:.62rem;letter-spacing:.32em;text-transform:uppercase;color:var(--copper-l);font-weight:700}
+.seal .yr{font-family:Georgia,serif;font-size:2.3rem;font-weight:700;color:#fff;line-height:1.1}
+.seal .loc{font-size:.56rem;letter-spacing:.2em;text-transform:uppercase;color:#9db0c6}
+.trust-strip{background:var(--white);border-bottom:1px solid var(--border)}
+.trust-strip .wrap{display:flex;justify-content:center;gap:clamp(22px,5vw,64px);flex-wrap:wrap;padding:24px 0}
+.t-item{display:flex;align-items:center;gap:12px;font-weight:600;color:var(--navy);font-size:.94rem}
+.t-item svg{width:22px;height:22px;color:var(--copper);flex:none}
+section{padding:78px 0}
+.sec-head{text-align:center;max-width:660px;margin:0 auto 46px}
+.sec-head h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:12px 0 0}
+.sec-head p{color:var(--muted);margin-top:12px}
+.rule{width:54px;height:3px;background:var(--copper);margin:18px auto 0}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));gap:18px}
+.svc{background:var(--white);border:1px solid var(--border);border-top:3px solid var(--copper);padding:26px 22px;box-shadow:0 2px 12px rgba(15,42,74,.06)}
+.svc svg{width:26px;height:26px;color:var(--copper)}
+.svc h3{font-size:1.05rem;margin:14px 0 8px;line-height:1.35}
+.svc p{font-size:.88rem;color:var(--muted)}
+.about{background:var(--navy);color:#d5deea}
+.about h2{color:#fff}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+@media(max-width:840px){.about-grid{grid-template-columns:1fr}}
+.about p{margin-bottom:14px}
+.about p b{color:#fff;font-weight:600}
+.facts{list-style:none;display:grid;gap:14px}
+.facts li{background:rgba(255,255,255,.05);border:1px solid rgba(217,154,98,.4);padding:16px 18px;display:flex;gap:14px;align-items:flex-start;font-size:.95rem}
+.facts svg{width:20px;height:20px;color:var(--copper-l);flex:none;margin-top:3px}
+.facts b{color:#fff;font-weight:600}
+.hours-card{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--copper);box-shadow:0 2px 12px rgba(15,42,74,.06);padding:34px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;max-width:680px;margin:0 auto}
+@media(max-width:560px){.hours-card{grid-template-columns:1fr}}
+.hours-card .ico{width:56px;height:56px;border-radius:50%;background:var(--cream);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--copper)}
+.hours-card .ico svg{width:26px;height:26px}
+.hours-card h3{font-size:1.3rem}
+.hours-card table{width:100%;border-collapse:collapse;margin-top:10px}
+.hours-card td{padding:10px 0;border-bottom:1px solid var(--border);font-size:.95rem}
+.hours-card tr:last-child td{border-bottom:0}
+.hours-card td:last-child{text-align:right;color:var(--copper);font-weight:700}
+.hours-card .day{font-weight:700;color:var(--navy)}
+.hours-note{margin-top:12px;font-size:.86rem;color:var(--muted)}
+.c-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.c-card{background:var(--white);border:1px solid var(--border);padding:28px 24px;text-decoration:none;color:var(--ink);display:block;transition:all .18s ease;box-shadow:0 2px 12px rgba(15,42,74,.05)}
+a.c-card:hover{border-color:var(--copper)}
+.c-card .ico{width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--copper-l);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.c-card .ico svg{width:21px;height:21px}
+.c-card h3{font-size:1.05rem}
+.c-card p{margin-top:6px;font-weight:600;color:var(--navy);font-size:.98rem;line-height:1.5;word-break:break-word}
+footer{background:var(--navy-deep);color:#9db0c6;border-top:3px solid var(--copper);padding:40px 0;font-size:.9rem}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.foot .brand{font-size:1.05rem}
+.foot a{color:var(--copper-l);text-decoration:none}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap;font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+.copy{margin-top:22px;font-size:.78rem;color:#6f8299}
+</style>
+</head>
+<body id="top">
+<svg style="display:none" aria-hidden="true">
+<symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-warn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+<symbol id="i-waves" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7c2-2.2 4-2.2 6 0s4 2.2 6 0 4-2.2 6 0M2 12c2-2.2 4-2.2 6 0s4 2.2 6 0 4-2.2 6 0M2 17c2-2.2 4-2.2 6 0s4 2.2 6 0 4-2.2 6 0"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+</svg>
+<div class="topbar">
+  <div class="wrap">
+    <span>Family-run plumbers in Bridport, Dorset</span>
+    <a href="tel:+441308425356">Call 01308 425356</a>
+  </div>
+</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Michael Scadding Plumbing &amp; Heating<small>Bridport, Dorset</small></a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="label">Plumbing &amp; Heating &mdash; Bridport, Dorset</span>
+        <h1>Michael Scadding Plumbing &amp; Heating</h1>
+        <p class="sub">A <b>family-run</b> plumbing and heating business in Bridport, Dorset &mdash; established in <b>1981</b> and <b>Gas Safe registered</b>.</p>
+        <div class="hero-btns">
+          <a class="btn btn--copper" href="tel:+441308425356"><svg><use href="#i-phone"/></svg>Call 01308 425356</a>
+          <a class="btn btn--outline" href="mailto:mark.scadding@btinternet.com"><svg><use href="#i-mail"/></svg>Email us</a>
+        </div>
+      </div>
+      <div class="seal">
+        <span class="est">Est.</span>
+        <span class="yr">1981</span>
+        <span class="loc">Bridport &middot; Dorset</span>
+      </div>
+    </div>
+  </section>
+  <div class="trust-strip">
+    <div class="wrap">
+      <span class="t-item"><svg><use href="#i-users"/></svg>Family-run business</span>
+      <span class="t-item"><svg><use href="#i-cal"/></svg>Established 1981</span>
+      <span class="t-item"><svg><use href="#i-shield"/></svg>Gas Safe registered</span>
+    </div>
+  </div>
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What we do</h2>
+        <p>Plumbing and heating services from a family firm that has been part of Bridport since 1981.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="services">
+        <div class="svc"><svg><use href="#i-warn"/></svg><h3>Emergency plumber service</h3><p>For urgent plumbing problems in and around Bridport.</p></div>
+        <div class="svc"><svg><use href="#i-home"/></svg><h3>Bathroom &amp; kitchen plumbing</h3><p>Pipework, fittings and fixtures in bathrooms and kitchens.</p></div>
+        <div class="svc"><svg><use href="#i-wrench"/></svg><h3>Blockage clearing</h3><p>Blocked pipes and drains, cleared.</p></div>
+        <div class="svc"><svg><use href="#i-drop"/></svg><h3>Shower &amp; tap services</h3><p>Showers and taps, installed and repaired.</p></div>
+        <div class="svc"><svg><use href="#i-waves"/></svg><h3>Underfloor heating</h3><p>Underfloor heating installed and maintained.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="label">About the business</span>
+        <h2>Family-run in Bridport since 1981</h2>
+        <p>Michael Scadding Plumbing &amp; Heating is a <b>family-run</b> plumbing and heating business in <b>Bridport, Dorset</b>, established in <b>1981</b> &mdash; and still family-run today.</p>
+        <p>We are <b>Gas Safe registered</b> and take on everything from <b>emergency plumbing</b> to <b>bathrooms, kitchens, blockages, showers, taps and underfloor heating</b>.</p>
+      </div>
+      <ul class="facts">
+        <li><svg><use href="#i-users"/></svg><span><b>Family-run</b> plumbing &amp; heating business</span></li>
+        <li><svg><use href="#i-cal"/></svg><span>Established in <b>1981</b></span></li>
+        <li><svg><use href="#i-shield"/></svg><span><b>Gas Safe registered</b></span></li>
+        <li><svg><use href="#i-pin"/></svg><span>Based in <b>Bridport, Dorset</b></span></li>
+      </ul>
+    </div>
+  </section>
+  <section id="hours">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Opening hours</h2>
+        <div class="rule"></div>
+      </div>
+      <div class="hours-card">
+        <span class="ico"><svg><use href="#i-clock"/></svg></span>
+        <div>
+          <h3>When we&rsquo;re around</h3>
+          <table>
+            <tbody>
+              <tr><td class="day">Monday &ndash; Friday</td><td>9:00am &ndash; 6:00pm</td></tr>
+            </tbody>
+          </table>
+          <p class="hours-note">Call during opening hours on <b>01308 425356</b>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Get in touch</h2>
+        <p>Call, email or find us &mdash; we&rsquo;re ready to help with your plumbing and heating.</p>
+        <div class="rule"></div>
+      </div>
+      <div class="c-grid">
+        <a class="c-card" href="tel:+441308425356">
+          <span class="ico"><svg><use href="#i-phone"/></svg></span>
+          <h3>Call us</h3><p>01308 425356</p>
+        </a>
+        <a class="c-card" href="mailto:mark.scadding@btinternet.com">
+          <span class="ico"><svg><use href="#i-mail"/></svg></span>
+          <h3>Email us</h3><p>mark.scadding@btinternet.com</p>
+        </a>
+        <div class="c-card">
+          <span class="ico"><svg><use href="#i-pin"/></svg></span>
+          <h3>Find us</h3><p>Bridport, Dorset</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top">Michael Scadding Plumbing &amp; Heating<small>Bridport, Dorset</small></a>
+    <div class="foot-links">
+      <a href="tel:+441308425356">Call</a>
+      <a href="mailto:mark.scadding@btinternet.com">Email</a>
+      <a href="#services">Services</a>
+    </div>
+  </div>
+  <div class="wrap"><p class="copy">&copy; 2026 Michael Scadding Plumbing &amp; Heating &middot; Bridport, Dorset</p></div>
+</footer>
+</body>
+</html>

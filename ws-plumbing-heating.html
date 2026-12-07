@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>W S Plumbing and Heating Services | Norton Fitzwarren, Taunton</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0e2148;--navy-d:#0a1834;--teal:#00b8c4;--teal-d:#03919e;--bg:#f3f6f9;--paper:#ffffff;--ink:#1c2733;--muted:#5d6b7a;--line:#e1e9f0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;color:var(--navy);line-height:1.15}
+svg{display:block}
+a{color:inherit}
+[id]{scroll-margin-top:76px}
+::selection{background:var(--teal);color:#fff}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:8px;font-weight:700;font-size:.95rem;text-decoration:none;border:2px solid transparent;transition:background .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-teal{background:var(--teal);color:var(--navy-d)}
+.btn-teal:hover{background:#1ecdd8}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.site-header{position:sticky;top:0;z-index:60;background:var(--navy-d);border-bottom:3px solid var(--teal)}
+.site-header .wrap{display:flex;align-items:center;gap:20px;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo-badge{width:42px;height:42px;border-radius:9px;background:var(--teal);color:var(--navy-d);display:flex;align-items:center;justify-content:center;flex:none}
+.logo-name{font-size:1.05rem;font-weight:800;letter-spacing:-.01em;color:#fff;line-height:1.1}
+.logo-name small{display:block;font-size:.58rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--teal);margin-top:3px}
+.nav-links{display:flex;gap:22px;margin-left:auto}
+.nav-links a{color:rgba(255,255,255,.85);text-decoration:none;font-size:.9rem;font-weight:600}
+.nav-links a:hover{color:var(--teal)}
+.header-cta{margin-left:auto;padding:9px 16px;font-size:.84rem}
+.hero{position:relative;background:linear-gradient(155deg,var(--navy) 15%,var(--navy-d) 85%);color:#fff;padding:76px 0 106px;clip-path:polygon(0 0,100% 0,100% calc(100% - 38px),0 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;top:0;right:0;bottom:0;width:44%;background:linear-gradient(115deg,transparent 58%,rgba(0,184,196,.22) 58%)}
+.hero::after{content:"";position:absolute;top:-5%;bottom:-5%;right:27%;width:3px;background:var(--teal);opacity:.55;transform:rotate(16deg);transform-origin:top}
+.hero-grid{position:relative;display:flex;align-items:center;gap:46px}
+.hero-copy{flex:1;min-width:0}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:.7rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--teal);margin-bottom:20px}
+.eyebrow::before{content:"";width:36px;height:2px;background:var(--teal);flex:none}
+.hero h1{font-size:clamp(2.1rem,5vw,3.5rem);color:#fff;margin-bottom:18px}
+.hero-copy p{max-width:32rem;font-size:1.05rem;color:rgba(255,255,255,.82);margin-bottom:30px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.gs-card{position:relative;flex:none;width:280px;background:var(--paper);color:var(--ink);border-radius:14px;border-top:6px solid var(--teal);padding:30px 26px;box-shadow:0 24px 48px rgba(0,0,0,.35)}
+.gs-shield{width:52px;height:52px;margin:0 auto 14px;border-radius:50%;background:rgba(0,184,196,.12);color:var(--teal-d);display:flex;align-items:center;justify-content:center}
+.gs-shield svg{width:28px;height:28px}
+.gs-card h3{font-size:1.2rem;text-align:center;margin-bottom:8px}
+.gs-card p{font-size:.85rem;color:var(--muted);text-align:center}
+.trust{background:var(--navy-d);clip-path:polygon(0 16px,100% 0,100% 100%,0 100%);padding:38px 0 26px}
+.trust .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 36px}
+.t-item{display:inline-flex;align-items:center;gap:10px;color:#fff;font-size:.92rem;font-weight:600}
+.t-item svg{width:20px;height:20px;flex:none;color:var(--teal)}
+.sec{padding:78px 0}
+.sec-head{max-width:38rem;margin:0 auto 46px;text-align:center}
+.kicker{font-size:.7rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--teal-d);margin-bottom:12px}
+.sec-head h2{font-size:clamp(1.8rem,3.6vw,2.4rem)}
+.sec-head p{color:var(--muted);margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:12px;padding:28px 20px;text-align:center;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(14,33,72,.14)}
+.card-icon{width:56px;height:56px;margin:0 auto 16px;border-radius:12px;background:rgba(0,184,196,.12);color:var(--teal-d);display:flex;align-items:center;justify-content:center}
+.card h3{font-size:1.08rem;margin-bottom:8px}
+.card p{font-size:.88rem;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:stretch}
+.hours-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:28px}
+.hours-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.hours-top h3{font-size:1.3rem}
+.hours-badge{font-size:.6rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--teal-d);border:1px solid var(--line);border-radius:999px;padding:5px 10px}
+.hr-row{display:flex;justify-content:space-between;align-items:baseline;gap:6px 16px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid var(--line)}
+.hr-day{font-weight:700;color:var(--navy);font-size:1rem}
+.hr-time{margin-left:auto;font-weight:600;font-size:.95rem;color:var(--ink)}
+.hr-time.closed{color:var(--muted);font-weight:500}
+.contact-card{background:linear-gradient(160deg,var(--navy),var(--navy-d));color:#fff;border-radius:14px;padding:28px}
+.contact-card h3{color:#fff;font-size:1.3rem;margin-bottom:6px}
+.contact-card>p{font-size:.9rem;color:rgba(255,255,255,.8);margin-bottom:8px}
+.v-item{display:flex;gap:13px;align-items:flex-start;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+.v-item svg{width:19px;height:19px;flex:none;margin-top:3px;color:var(--teal)}
+.v-item a{color:#fff;text-decoration:none;border-bottom:2px solid rgba(0,184,196,.7);word-break:break-all}
+.v-item p{color:rgba(255,255,255,.88)}
+.cta{position:relative;background:linear-gradient(160deg,var(--navy-d),var(--navy));clip-path:polygon(0 38px,100% 0,100% 100%,0 100%);color:#fff;padding:118px 0 80px;text-align:center}
+.cta h2{color:#fff;font-size:clamp(1.9rem,4vw,2.6rem);max-width:28rem;margin:0 auto 14px}
+.cta p{color:rgba(255,255,255,.8);margin-bottom:30px}
+.cta .row{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.footer{background:var(--navy-d);border-top:3px solid var(--teal);color:rgba(255,255,255,.7);text-align:center;padding:38px 22px;font-size:.9rem}
+.footer .f-name{font-size:1.08rem;font-weight:800;color:#fff;margin-bottom:8px}
+.footer p{margin:3px 0}
+.footer a{color:var(--teal);text-decoration:none}
+.footer .f-small{margin-top:16px;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+a:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:4px}
+@media(max-width:920px){
+.hero-grid{flex-direction:column;text-align:center;padding-bottom:6px}
+.eyebrow{justify-content:center}
+.hero-copy p{margin-left:auto;margin-right:auto}
+.hero-cta{justify-content:center}
+.gs-card{margin-top:8px}
+.trust .wrap{flex-direction:column;gap:12px}
+.contact-grid{grid-template-columns:1fr}
+}
+@media(max-width:720px){.nav-links{display:none}}
+@media(max-width:600px){
+.site-header .wrap{gap:12px}
+.header-cta{padding:9px 13px}
+.cta-t{display:none}
+.logo-name{font-size:.95rem}
+.hero{clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),0 100%)}
+}
+@media(max-width:480px){
+.sec{padding:58px 0}
+.hero{padding:62px 0 92px}
+.cta{padding:88px 0 60px}
+.hero-cta .btn{flex:1;justify-content:center}
+.hr-time{margin-left:0}
+}
+</style>
+</head>
+<body id="top">
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="#top" aria-label="W S Plumbing and Heating Services — home"><span class="logo-badge"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5s6 6.3 6 10.5a6 6 0 0 1-12 0C6 9.8 12 3.5 12 3.5z"/></svg></span>
+<span class="logo-name">W S Plumbing and Heating Services<small>Norton Fitzwarren · Taunton</small></span>
+</a>
+<nav class="nav-links" aria-label="Primary"><a href="#services">Services</a><a href="#hours">Hours &amp; Contact</a><a href="#contact">Get a Quote</a></nav>
+<a class="btn btn-teal header-cta" href="tel:+447813090594" aria-label="Call W S Plumbing and Heating Services on 07813 090594"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg><span class="cta-t">07813 090594</span></a>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">Norton Fitzwarren · Taunton · Somerset</p>
+<h1>W S Plumbing and Heating Services</h1>
+<p>From boiler servicing and landlord gas safety checks to bathrooms and drain &amp; plumbing problems — Gas Safe registered work, done properly, in Norton Fitzwarren, Taunton and across Somerset.</p>
+<div class="hero-cta">
+<a class="btn btn-teal" href="tel:+447813090594"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg>Call 07813 090594</a>
+<a class="btn btn-ghost" href="mailto:wsplumbing5@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3.8 7.2l8.2 5.6 8.2-5.6"/></svg>Email Us</a>
+</div>
+</div>
+<div class="gs-card">
+<div class="gs-shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.8V12c0 4.4-2.9 7.3-7 9-4.1-1.7-7-4.6-7-9V5.8z"/><path d="M9 12l2.2 2.2L15.5 9.8"/></svg></div>
+<h3>Gas Safe Registered</h3>
+<p>All gas work is carried out by a Gas Safe registered engineer — safety first, every job.</p>
+</div>
+</div>
+</section>
+<div class="trust"><div class="wrap">
+<span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.8V12c0 4.4-2.9 7.3-7 9-4.1-1.7-7-4.6-7-9V5.8z"/><path d="M9 12l2.2 2.2L15.5 9.8"/></svg>Gas Safe Registered</span>
+<span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.4-7-10.6a7 7 0 0 1 14 0C19 15.6 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.6"/></svg>Norton Fitzwarren · Taunton · Somerset</span>
+<span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg>07813 090594</span>
+</div></div>
+<section class="sec" id="services">
+<div class="wrap">
+<div class="sec-head">
+<p class="kicker">What We Do</p>
+<h2>Plumbing &amp; heating services</h2>
+<p>Boiler servicing, gas safety checks, boiler replacement, bathrooms and drainage — all handled by a Gas Safe registered engineer.</p>
+</div>
+<div class="cards">
+<article class="card"><span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c-4.2 0-7-2.8-7-6.8 0-2.9 1.9-5.2 3.4-6.8.4 1.3 1.1 2.2 2.1 2.9.2-3 1.7-6.1 4.8-8.3-.4 2.9.8 4.6 2.1 6.1 1.3 1.5 2.6 3.4 2.6 6.1 0 4-2.8 6.8-8 6.8z"/></svg></span>
+<h3>Boiler Servicing</h3>
+<p>Keep your boiler running safely and smoothly with a regular service.</p></article>
+<article class="card"><span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.8V12c0 4.4-2.9 7.3-7 9-4.1-1.7-7-4.6-7-9V5.8z"/><path d="M9 12l2.2 2.2L15.5 9.8"/></svg></span>
+<h3>Landlord Gas Safety Checks</h3>
+<p>Gas safety checks for landlords, with the paperwork handled properly.</p></article>
+<article class="card"><span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7"/><path d="M20 3v4h-4"/></svg></span>
+<h3>Boiler Replacement</h3>
+<p>Straightforward advice and a tidy installation when your boiler needs replacing.</p></article>
+<article class="card"><span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12.5h17"/><path d="M5 12.5v1.6a4.5 4.5 0 0 0 4.5 4.5h5A4.5 4.5 0 0 0 19 14.1v-1.6"/><path d="M6.8 12.5V7a2.8 2.8 0 0 1 5.5-.7"/><path d="M7.5 21l.8-2.4M16.5 21l-.8-2.4"/></svg></span>
+<h3>Bathrooms</h3>
+<p>Bathroom plumbing and installations, done with care from start to finish.</p></article>
+<article class="card"><span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5a4.3 4.3 0 0 0-4 6L4 17a2.2 2.2 0 1 0 3.1 3.1L13.6 13.5a4.3 4.3 0 0 0 6-4l-3 3-2.7-.7-.7-2.7z"/></svg></span>
+<h3>Drain &amp; Plumbing Problems</h3>
+<p>Leaks, blockages and plumbing faults tracked down and put right.</p></article>
+</div>
+</div>
+</section>
+<section class="sec" id="hours">
+<div class="wrap">
+<div class="sec-head">
+<p class="kicker">Hours &amp; Contact</p>
+<h2>Get in touch</h2>
+<p>Call or email about any of our services — we're open Monday to Friday.</p>
+</div>
+<div class="contact-grid">
+<div class="hours-card">
+<div class="hours-top"><h3>Opening Hours</h3><span class="hours-badge">Mon – Fri</span></div>
+<div class="hr-row"><span class="hr-day">Monday – Thursday</span><span class="hr-time">8:00 – 18:00</span></div>
+<div class="hr-row"><span class="hr-day">Friday</span><span class="hr-time">8:00 – 15:00</span></div>
+</div>
+<div class="contact-card">
+<h3>Contact Details</h3>
+<p>For quotes, bookings and gas safety questions, get in touch.</p>
+<div class="v-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.7-7.5-10.6a7 7 0 0 1 14 0C19 15.6 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.6"/></svg><p>W S Plumbing and Heating Services<br>Norton Fitzwarren, Taunton, Somerset</p></div>
+<div class="v-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg><a href="tel:+447813090594">07813 090594</a></div>
+<div class="v-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3.8 7.2l8.2 5.6 8.2-5.6"/></svg><a href="mailto:wsplumbing5@gmail.com">wsplumbing5@gmail.com</a></div>
+</div>
+</div>
+</div>
+</section>
+<section class="cta" id="contact">
+<div class="wrap">
+<h2>Need a plumber or heating engineer?</h2>
+<p>Call or email W S Plumbing and Heating Services today — we're happy to help.</p>
+<div class="row">
+<a class="btn btn-teal" href="tel:+447813090594"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg>Call 07813 090594</a>
+<a class="btn btn-ghost" href="mailto:wsplumbing5@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3.8 7.2l8.2 5.6 8.2-5.6"/></svg>Email wsplumbing5@gmail.com</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<p class="f-name">W S Plumbing and Heating Services</p>
+<p>Norton Fitzwarren, Taunton, Somerset</p>
+<p><a href="tel:+447813090594">07813 090594</a> · <a href="mailto:wsplumbing5@gmail.com">wsplumbing5@gmail.com</a></p>
+<p class="f-small">© 2026 W S Plumbing and Heating Services · Gas Safe Registered</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plumbazing | Gas &amp; Plumbing in Camborne, Cornwall</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--violet:#3b1a7a;--indigo:#241056;--deep:#170a3c;--lime:#d6f542;--yellow:#ffd23f;--paper:#f4f1ff;--ink:#241638;--muted:#6b6285;--line:#e3ddf7}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+h1,h2,h3{font-weight:900;letter-spacing:-.03em;line-height:1.12;color:var(--indigo)}
+svg{display:block}
+a{color:inherit}
+[id]{scroll-margin-top:78px}
+::selection{background:var(--lime);color:var(--deep)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 28px;border-radius:999px;font-weight:800;font-size:.98rem;text-decoration:none;border:2px solid transparent;transition:transform .2s,box-shadow .2s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-lime{background:var(--lime);color:var(--deep);box-shadow:0 8px 22px rgba(214,245,66,.35)}
+.btn-lime:hover{transform:translateY(-3px)}
+.btn-yellow{background:var(--yellow);color:var(--deep)}
+.btn-yellow:hover{transform:translateY(-3px)}
+.btn-ghost{border-color:var(--lime);color:var(--lime)}
+.btn-ghost:hover{background:rgba(214,245,66,.14)}
+.btn-violet{background:var(--violet);color:#fff}
+.btn-violet:hover{background:var(--deep)}
+.site-header{position:sticky;top:0;z-index:60;background:var(--deep);border-bottom:3px solid var(--lime)}
+.site-header .wrap{display:flex;align-items:center;gap:20px;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo-badge{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--lime),var(--yellow));color:var(--deep);display:flex;align-items:center;justify-content:center;flex:none;transform:rotate(-4deg)}
+.logo-name{font-size:1.25rem;font-weight:900;letter-spacing:-.02em;color:#fff;line-height:1}
+.logo-name small{display:block;font-size:.58rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--lime);margin-top:4px}
+.nav-links{display:flex;gap:22px;margin-left:auto}
+.nav-links a{color:rgba(255,255,255,.85);text-decoration:none;font-size:.9rem;font-weight:700}
+.nav-links a:hover{color:var(--lime)}
+.header-cta{margin-left:auto;padding:10px 20px;font-size:.85rem}
+.hero{position:relative;background:linear-gradient(168deg,var(--violet) 0%,var(--indigo) 52%,var(--deep) 100%);color:#fff;padding:92px 0 100px;text-align:center;overflow:hidden}
+.hero::before{content:"";position:absolute;top:10%;left:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(214,245,66,.35),transparent 70%)}
+.hero::after{content:"";position:absolute;bottom:-40px;right:-40px;width:230px;height:230px;border-radius:50%;background:radial-gradient(circle,rgba(255,210,63,.3),transparent 70%)}
+.hero-bolt{position:absolute;top:16%;right:7%;width:120px;color:var(--yellow);opacity:.9;transform:rotate(12deg)}
+.hero-bolt svg{width:100%;height:auto}
+.hero-inner{position:relative;max-width:760px;margin:0 auto}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.2rem);color:#fff;margin-bottom:18px}
+.hero h1 .zap{color:var(--lime)}
+.zap svg{display:inline-block;width:.8em;height:.8em;vertical-align:-.06em}
+.hero-inner>p{max-width:36rem;margin:0 auto 30px;font-size:1.08rem;color:rgba(255,255,255,.9)}
+.hero-cta{display:flex;justify-content:center;flex-wrap:wrap;gap:14px;margin-bottom:38px}
+.sticker{display:inline-block;background:var(--lime);color:var(--deep);border-radius:14px;padding:10px 18px;font-weight:900;font-size:.9rem;transform:rotate(-2deg);box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.sticker.alt{background:var(--yellow);transform:rotate(2.5deg);margin-left:14px}
+.sticker svg{width:17px;height:17px;display:inline-block;vertical-align:-3px;margin-right:7px}
+.sec{padding:80px 0}
+.sec-head{max-width:38rem;margin:0 auto 46px;text-align:center}
+.kicker{font-size:.72rem;font-weight:900;letter-spacing:.3em;text-transform:uppercase;color:var(--violet);margin-bottom:12px}
+.sec-head h2{font-size:clamp(1.8rem,3.8vw,2.5rem)}
+.sec-head p{color:var(--muted);margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:#fff;border:2px solid var(--line);border-radius:22px;padding:30px 24px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px) rotate(-1deg);border-color:var(--lime);box-shadow:0 16px 34px rgba(36,16,86,.14)}
+.card-icon{width:58px;height:58px;margin-bottom:16px;border-radius:16px;background:linear-gradient(135deg,var(--violet),var(--indigo));color:var(--lime);display:flex;align-items:center;justify-content:center;transform:rotate(-3deg)}
+.card-icon svg{width:28px;height:28px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{font-size:.92rem;color:var(--muted)}
+.engineer{background:linear-gradient(150deg,var(--violet),var(--indigo));color:#fff;border-radius:28px;padding:36px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+.avatar{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,var(--lime),var(--yellow));color:var(--deep);font-size:2rem;font-weight:900;display:flex;align-items:center;justify-content:center;transform:rotate(-4deg)}
+.engineer h3{color:#fff;font-size:1.4rem;margin-bottom:8px}
+.engineer p{font-size:.98rem;color:rgba(255,255,255,.88)}
+.engineer .tag{display:inline-block;margin-top:14px;background:rgba(214,245,66,.16);border:1.5px solid var(--lime);color:var(--lime);border-radius:999px;padding:6px 14px;font-size:.8rem;font-weight:800}
+.cta{position:relative;background:var(--deep);text-align:center;padding:80px 0;overflow:hidden;border-top:3px solid var(--lime)}
+.cta-bolt{position:absolute;top:-24px;left:6%;width:150px;color:var(--yellow);opacity:.35;transform:rotate(-14deg)}
+.cta-bolt svg{width:100%;height:auto}
+.cta h2{color:#fff;font-size:clamp(1.9rem,4.2vw,2.7rem);max-width:28rem;margin:0 auto 14px}
+.cta p{color:rgba(255,255,255,.85);margin-bottom:30px}
+.cta .row{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.footer{background:var(--indigo);border-top:3px solid var(--lime);color:rgba(255,255,255,.75);text-align:center;padding:38px 22px;font-size:.9rem}
+.footer .f-name{font-size:1.15rem;font-weight:900;color:#fff;margin-bottom:8px}
+.footer p{margin:3px 0}
+.footer a{color:var(--lime);text-decoration:none;font-weight:700}
+.footer .f-small{margin-top:16px;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+a:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
+@media(max-width:920px){
+.engineer{grid-template-columns:1fr;text-align:center;justify-items:center}
+}
+@media(max-width:720px){.nav-links{display:none}}
+@media(max-width:600px){
+.site-header .wrap{gap:12px}
+.header-cta{padding:10px 15px}
+.cta-t{display:none}
+.logo-name{font-size:1.02rem}
+.hero{padding:64px 0 76px}
+.hero-bolt{width:74px;top:6%;right:4%}
+.sticker{transform:rotate(-1.5deg);display:block;max-width:max-content;margin:10px auto 0}
+.sticker.alt{margin-left:auto}
+}
+@media(max-width:480px){
+.sec{padding:58px 0}
+.hero-cta .btn{flex:1;justify-content:center}
+.cta .row .btn{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body id="top">
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="#top" aria-label="Plumbazing — home"><span class="logo-badge"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L5 13.5h5L9.5 22 19 9.5h-5.5L13 2z"/></svg></span>
+<span class="logo-name">Plumbazing<small>Gas · Heating · Plumbing</small></span>
+</a>
+<nav class="nav-links" aria-label="Primary"><a href="#services">Services</a><a href="#engineer">Your Engineer</a><a href="#contact">Contact</a></nav>
+<a class="btn btn-lime header-cta" href="tel:+447792527237" aria-label="Call Plumbazing on 07792 527237"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5l-.9 1a12.8 12.8 0 0 0 6.7 6.7l1-.9c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.2 1.2c-.4.4-1 .6-1.6.5C10.6 18.4 5.6 13.4 4.7 6.2c-.1-.6.1-1.2.5-1.6l1.3-1.1z"/></svg><span class="cta-t">07792 527237</span></a>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="hero-bolt" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L5 13.5h5L9.5 22 19 9.5h-5.5L13 2z"/></svg></div>
+<div class="wrap hero-inner">
+<h1>Plumbazing <span class="zap" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L5 13.5h5L9.5 22 19 9.5h-5.5L13 2z"/></svg></span> Gas &amp; Plumbing With a Spark</h1>
+<p>Gas boilers, heating, fires, cookers and plumbing in Camborne, Cornwall — carried out by Gas Safe registered engineer Dorian Harvey. Out-of-hours available.</p>
+<div class="hero-cta">
+<a class="btn btn-lime" href="tel:+447792527237"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5l-.9 1a12.8 12.8 0 0 0 6.7 6.7l1-.9c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.2 1.2c-.4.4-1 .6-1.6.5C10.6 18.4 5.6 13.4 4.7 6.2c-.1-.6.1-1.2.5-1.6l1.3-1.1z"/></svg>Call 07792 527237</a>
+<a class="btn btn-ghost" href="mailto:Plumbazing@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3.8 7.2l8.2 5.6 8.2-5.6"/></svg>Email Us</a>
+</div>
+<div>
+<span class="sticker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.8V12c0 4.4-2.9 7.3-7 9-4.1-1.7-7-4.6-7-9V5.8z"/><path d="M9 12l2.2 2.2L15.5 9.8"/></svg>Gas Safe reg. 924992</span>
+<span class="sticker alt">Out-of-hours available</span>
+</div>
+</div>
+</section>
+<section class="sec" id="services">
+<div class="wrap">
+<div class="sec-head">
+<p class="kicker">What We Do</p>
+<h2>Gas work &amp; plumbing, sorted</h2>
+<p>All gas work carried out by a Gas Safe registered engineer — reg. 924992.</p>
+</div>
+<div class="cards">
+<article class="card">
+<span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c-4.2 0-7-2.8-7-6.8 0-2.9 1.9-5.2 3.4-6.8.4 1.3 1.1 2.2 2.1 2.9.2-3 1.7-6.1 4.8-8.3-.4 2.9.8 4.6 2.1 6.1 1.3 1.5 2.6 3.4 2.6 6.1 0 4-2.8 6.8-8 6.8z"/></svg></span>
+<h3>Gas Boiler &amp; Central Heating</h3>
+<p>Boiler work and central heating, handled safely by a Gas Safe registered engineer.</p>
+</article>
+<article class="card">
+<span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5s6 6.3 6 10.5a6 6 0 0 1-12 0C6 9.8 12 3.5 12 3.5z"/></svg></span>
+<h3>Gas Fires</h3>
+<p>Gas fire installation and work, done safely and to the regulations.</p>
+</article>
+<article class="card">
+<span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="6" width="16" height="13" rx="2"/><path d="M4 10.5h16"/><circle cx="8" cy="8.3" r=".6"/><circle cx="12" cy="8.3" r=".6"/><circle cx="16" cy="8.3" r=".6"/><circle cx="9.5" cy="14.8" r="2"/><circle cx="15" cy="14.8" r="1.4"/></svg></span>
+<h3>Cookers &amp; Hobs</h3>
+<p>Gas cooker and hob work, fitted and checked by a registered engineer.</p>
+</article>
+<article class="card">
+<span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="3"/><path d="M9 4V2.8M15 4V2.8M9 20v1.2M15 20v1.2"/><path d="M12 10.5s2.4 2.5 2.4 4.2a2.4 2.4 0 0 1-4.8 0c0-1.7 2.4-4.2 2.4-4.2z"/></svg></span>
+<h3>Water Heaters</h3>
+<p>Water heater plumbing and gas work, so hot water stays reliable.</p>
+</article>
+<article class="card">
+<span class="card-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5s6 6.3 6 10.5a6 6 0 0 1-12 0C6 9.8 12 3.5 12 3.5z"/></svg></span>
+<h3>Plumbing &amp; Heating</h3>
+<p>Everyday plumbing and heating jobs, sorted with care and left tidy.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="sec" id="engineer">
+<div class="wrap">
+<div class="engineer">
+<span class="avatar" aria-hidden="true">DH</span>
+<div>
+<h3>Meet Your Engineer — Dorian Harvey</h3>
+<p>Plumbazing is run by Dorian Harvey, a Gas Safe registered engineer (reg. 924992) based in Camborne, Cornwall. Whether it's a boiler, a gas fire, a cooker or a leaky pipe, you get the same engineer turning up, getting on with the job and treating your home like his own.</p>
+<span class="tag">Gas Safe Registered · Reg. 924992</span>
+</div>
+</div>
+</div>
+</section>
+<section class="cta" id="contact">
+<div class="cta-bolt" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L5 13.5h5L9.5 22 19 9.5h-5.5L13 2z"/></svg></div>
+<div class="wrap">
+<h2>Need a gas or plumbing spark?</h2>
+<p>Call or email Plumbazing for gas and plumbing work in Camborne, Cornwall — out-of-hours available.</p>
+<div class="row">
+<a class="btn btn-lime" href="tel:+447792527237"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5l-.9 1a12.8 12.8 0 0 0 6.7 6.7l1-.9c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.2 1.2c-.4.4-1 .6-1.6.5C10.6 18.4 5.6 13.4 4.7 6.2c-.1-.6.1-1.2.5-1.6l1.3-1.1z"/></svg>Call 07792 527237</a>
+<a class="btn btn-yellow" href="mailto:Plumbazing@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3.8 7.2l8.2 5.6 8.2-5.6"/></svg>Email Plumbazing@gmail.com</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<p class="f-name">Plumbazing</p>
+<p>Camborne, Cornwall</p>
+<p><a href="tel:+447792527237">07792 527237</a> · <a href="mailto:Plumbazing@gmail.com">Plumbazing@gmail.com</a></p>
+<p class="f-small">© 2026 Plumbazing · Gas Safe Registered · Reg. 924992 · Engineer Dorian Harvey</p>
+</footer>
+</body>
+</html>

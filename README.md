@@ -48,3 +48,8 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Chris MacDermott Plumbing and Heating](./chris-macdermott-plumbing.html) — Sidmouth, Devon
 - [Nigel Brock Plumbing and Heating](./nigel-brock-plumbing.html) — Dartmouth, Devon
 - [RBC Plumbing Heating & Renewables](./rbc-plumbing-heating.html) — Axminster & Chard area
+- [The Bulleid Buffet](./bulleid-buffet.html) — Okehampton, Devon
+- [W S Plumbing and Heating Services](./ws-plumbing-heating.html) — Norton Fitzwarren, Taunton, Somerset
+- [Patrick Wakeley Plumbing & Heating Ltd](./patrick-wakeley-plumbing.html) — Ivybridge, Devon
+- [Heatwave Plumbing and Heating](./heatwave-plumbing-heating.html) — Launceston, Cornwall
+- [Plumbazing](./plumbazing.html) — Camborne, Cornwall

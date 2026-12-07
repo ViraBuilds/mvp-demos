@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patrick Wakeley Plumbing &amp; Heating Ltd | Ivybridge, Devon</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--charcoal:#262421;--charcoal-d:#1a1917;--copper:#b4733f;--copper-d:#8f5a2f;--bg:#faf6ee;--paper:#ffffff;--ink:#2a2825;--muted:#6d675c;--line:#e6decb}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+h1,h2,h3{font-family:"Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;font-weight:700;color:var(--charcoal);line-height:1.15}
+svg{display:block}
+a{color:inherit}
+[id]{scroll-margin-top:76px}
+::selection{background:var(--copper);color:#fff}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:6px;font-weight:700;font-size:.95rem;text-decoration:none;border:2px solid transparent;transition:background .2s,transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-copper{background:var(--copper);color:var(--charcoal-d)}
+.btn-copper:hover{background:#c98a52}
+.btn-ghost{border-color:rgba(250,246,238,.5);color:var(--bg)}
+.btn-ghost:hover{background:rgba(250,246,238,.1)}
+.btn-dark{background:var(--charcoal-d);color:var(--bg)}
+.btn-dark:hover{background:#000}
+.btn-outline{border-color:rgba(26,25,23,.55);color:var(--charcoal-d)}
+.btn-outline:hover{background:rgba(26,25,23,.08)}
+.site-header{position:sticky;top:0;z-index:60;background:var(--charcoal-d);border-bottom:2px solid var(--copper)}
+.site-header .wrap{display:flex;align-items:center;gap:20px;padding-top:10px;padding-bottom:10px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-badge{width:44px;height:44px;border-radius:50%;background:var(--copper);color:var(--charcoal-d);font-family:"Palatino Linotype",Palatino,Georgia,serif;font-weight:700;font-size:1.02rem;display:flex;align-items:center;justify-content:center;flex:none}
+.logo-name{font-family:"Palatino Linotype",Palatino,Georgia,serif;font-size:1.15rem;color:var(--bg);line-height:1.05}
+.logo-name small{display:block;font-family:system-ui,sans-serif;font-size:.56rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--copper);margin-top:3px}
+.nav-links{display:flex;gap:24px;margin-left:auto}
+.nav-links a{color:rgba(250,246,238,.8);text-decoration:none;font-size:.9rem}
+.nav-links a:hover{color:var(--copper)}
+.header-cta{margin-left:auto;padding:9px 16px;font-size:.84rem}
+.hero{position:relative;background:radial-gradient(640px 420px at 86% 18%,rgba(180,115,63,.18),transparent 60%),linear-gradient(160deg,var(--charcoal),var(--charcoal-d));color:var(--bg);padding:84px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:14px;border:1px solid rgba(180,115,63,.32);pointer-events:none}
+.hero-grid{position:relative;display:flex;align-items:center;gap:52px}
+.hero-copy{flex:1;min-width:0}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:.7rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--copper);margin-bottom:20px}
+.eyebrow::before{content:"";width:36px;height:1px;background:var(--copper);flex:none}
+.hero h1{font-size:clamp(2.3rem,5.2vw,3.7rem);color:var(--bg);margin-bottom:18px}
+.hero-copy p{max-width:32rem;font-size:1.05rem;color:rgba(250,246,238,.8);margin-bottom:30px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.hero-side{flex:none;width:230px;display:flex;flex-direction:column;align-items:center;gap:20px}
+.seal{position:relative;width:158px;height:158px;border-radius:50%;border:2px solid var(--copper);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;background:rgba(180,115,63,.05)}
+.seal::before{content:"";position:absolute;inset:8px;border:1px solid rgba(180,115,63,.45);border-radius:50%}
+.seal-top,.seal-bot{font-size:.56rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--copper)}
+.seal-year{font-family:"Palatino Linotype",Palatino,Georgia,serif;font-size:2.7rem;line-height:1;color:var(--bg)}
+.seal-rule{width:34px;height:1px;background:rgba(180,115,63,.6)}
+.hero-gs{display:flex;align-items:center;gap:9px;font-size:.8rem;font-weight:600;letter-spacing:.06em;color:rgba(250,246,238,.85)}
+.hero-gs svg{width:18px;height:18px;flex:none;color:var(--copper)}
+.trust{background:var(--charcoal-d);border-top:1px solid rgba(180,115,63,.4);border-bottom:1px solid rgba(180,115,63,.4);padding:22px 0}
+.trust .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 40px}
+.t-item{display:inline-flex;align-items:center;gap:10px;color:rgba(250,246,238,.85);font-size:.9rem;font-weight:600}
+.t-item svg{width:19px;height:19px;flex:none;color:var(--copper)}
+.sec{padding:78px 0}
+.sec-head{max-width:38rem;margin:0 auto 46px;text-align:center}
+.kicker{font-size:.7rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--copper-d);margin-bottom:12px}
+.sec-head h2{font-size:clamp(1.8rem,3.6vw,2.4rem)}
+.rule{width:62px;height:2px;background:var(--copper);margin:18px auto 0}
+.sec-head p{color:var(--muted);margin-top:14px}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.svc{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:26px 26px 24px;transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(38,36,33,.12)}
+.svc-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+.svc-num{font-family:"Palatino Linotype",Palatino,Georgia,serif;font-size:1.9rem;line-height:1;color:var(--copper)}
+.svc-icon{width:46px;height:46px;border-radius:50%;background:rgba(180,115,63,.12);color:var(--copper-d);display:flex;align-items:center;justify-content:center}
+.svc-icon svg{width:24px;height:24px}
+.svc h3{font-size:1.18rem;margin-bottom:8px}
+.svc p{font-size:.9rem;color:var(--muted)}
+.contact-grid{display:grid;grid-template-columns:1fr .9fr;gap:24px;align-items:stretch}
+.about-card{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--copper);border-radius:10px;padding:30px;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.about-card .lede{font-family:"Palatino Linotype",Palatino,Georgia,serif;font-size:1.35rem;color:var(--charcoal)}
+.about-card p{font-size:.95rem;color:var(--muted)}
+.contact-card{background:linear-gradient(160deg,var(--charcoal),var(--charcoal-d));color:var(--bg);border-radius:10px;padding:28px}
+.contact-card h3{color:var(--bg);font-size:1.3rem;margin-bottom:6px}
+.contact-card>p{font-size:.9rem;color:rgba(250,246,238,.75);margin-bottom:8px}
+.v-item{display:flex;gap:13px;align-items:flex-start;padding:13px 0;border-bottom:1px solid rgba(180,115,63,.3)}
+.v-item svg{width:19px;height:19px;flex:none;margin-top:3px;color:var(--copper)}
+.v-item a{color:var(--bg);text-decoration:none;border-bottom:1px solid var(--copper);word-break:break-all}
+.v-item p{color:rgba(250,246,238,.88)}
+.cta{background:linear-gradient(150deg,#c8854b,#a4662f);border-top:2px solid var(--charcoal-d);text-align:center;padding:76px 0}
+.cta h2{font-size:clamp(1.9rem,4vw,2.5rem);max-width:28rem;margin:0 auto 14px;color:var(--charcoal-d)}
+.cta p{color:rgba(26,25,23,.85);margin-bottom:30px}
+.cta .row{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+.footer{background:var(--charcoal-d);border-top:2px solid var(--copper);color:rgba(250,246,238,.7);text-align:center;padding:38px 22px;font-size:.9rem}
+.footer .f-name{font-family:"Palatino Linotype",Palatino,Georgia,serif;font-size:1.15rem;color:var(--bg);margin-bottom:8px}
+.footer p{margin:3px 0}
+.footer a{color:var(--copper);text-decoration:none}
+.footer .f-small{margin-top:16px;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(250,246,238,.45)}
+a:focus-visible{outline:2px solid var(--copper);outline-offset:3px;border-radius:4px}
+@media(max-width:920px){
+.hero-grid{flex-direction:column;text-align:center;padding-bottom:4px}
+.eyebrow{justify-content:center}
+.hero-copy p{margin-left:auto;margin-right:auto}
+.hero-cta{justify-content:center}
+.hero-side{margin-top:10px}
+.svc-grid{grid-template-columns:1fr}
+.contact-grid{grid-template-columns:1fr}
+}
+@media(max-width:720px){.nav-links{display:none}}
+@media(max-width:600px){
+.site-header .wrap{gap:12px}
+.header-cta{padding:9px 13px}
+.cta-t{display:none}
+.logo-name{font-size:1.02rem}
+}
+@media(max-width:480px){
+.sec{padding:58px 0}
+.hero{padding:62px 0 72px}
+.seal{width:140px;height:140px}
+.hero-cta .btn{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body id="top">
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="#top" aria-label="Patrick Wakeley Plumbing and Heating Ltd — home"><span class="logo-badge" aria-hidden="true">PW</span>
+<span class="logo-name">Patrick Wakeley<small>Plumbing &amp; Heating Ltd</small></span>
+</a>
+<nav class="nav-links" aria-label="Primary"><a href="#services">Services</a><a href="#about">The Company</a><a href="#contact">Contact</a></nav>
+<a class="btn btn-copper header-cta" href="tel:+441752894894" aria-label="Call Patrick Wakeley Plumbing and Heating Ltd on 01752 894894"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg><span class="cta-t">01752 894894</span></a>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="eyebrow">Ivybridge · Devon</p>
+<h1>Patrick Wakeley Plumbing &amp; Heating Ltd</h1>
+<p>Gas Safe registered plumbing and heating in Ivybridge, Devon — an established company, active since 2002. Installations, emergency plumbing, water heaters and commercial work, done properly.</p>
+<div class="hero-cta">
+<a class="btn btn-copper" href="tel:+441752894894"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg>Call 01752 894894</a>
+<a class="btn btn-ghost" href="mailto:wakeley769@btinternet.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3.8 7.2l8.2 5.6 8.2-5.6"/></svg>Email the Company</a>
+</div>
+</div>
+<div class="hero-side" aria-hidden="true">
+<div class="seal"><span class="seal-top">Established</span><span class="seal-year">2002</span><span class="seal-rule"></span><span class="seal-bot">Ivybridge · Devon</span></div>
+<span class="hero-gs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 2.8V12c0 4.4-2.9 7.3-7 9-4.1-1.7-7-4.6-7-9V5.8z"/><path d="M9 12l2.2 2.2L15.5 9.8"/></svg>Gas Safe Registered</span>
+</div>
+</div>
+</section>
+<div class="trust"><div class="wrap">
+<span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.8V12c0 4.4-2.9 7.3-7 9-4.1-1.7-7-4.6-7-9V5.8z"/><path d="M9 12l2.2 2.2L15.5 9.8"/></svg>Gas Safe Registered</span>
+<span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.4-7-10.6a7 7 0 0 1 14 0C19 15.6 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.6"/></svg>Ivybridge, Devon</span>
+<span class="t-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg>01752 894894</span>
+</div></div>
+<section class="sec" id="services">
+<div class="wrap">
+<div class="sec-head">
+<p class="kicker">Our Services</p>
+<h2>Plumbing &amp; heating, done properly</h2>
+<div class="rule"></div>
+<p>Four areas of work, one careful standard — every job carried out by a Gas Safe registered company.</p>
+</div>
+<div class="svc-grid">
+<article class="svc"><div class="svc-head"><span class="svc-num">01</span><span class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c-4.2 0-7-2.8-7-6.8 0-2.9 1.9-5.2 3.4-6.8.4 1.3 1.1 2.2 2.1 2.9.2-3 1.7-6.1 4.8-8.3-.4 2.9.8 4.6 2.1 6.1 1.3 1.5 2.6 3.4 2.6 6.1 0 4-2.8 6.8-8 6.8z"/></svg></span></div>
+<h3>Plumbing &amp; Heating Installation</h3>
+<p>Complete plumbing and heating installations, planned and carried out to a high standard.</p></article>
+<article class="svc"><div class="svc-head"><span class="svc-num">02</span><span class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5a4.3 4.3 0 0 0-4 6L4 17a2.2 2.2 0 1 0 3.1 3.1L13.6 13.5a4.3 4.3 0 0 0 6-4l-3 3-2.7-.7-.7-2.7z"/></svg></span></div>
+<h3>Emergency Plumbing</h3>
+<p>When leaks and plumbing emergencies can't wait, help is one phone call away.</p></article>
+<article class="svc"><div class="svc-head"><span class="svc-num">03</span><span class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5s6 6.3 6 10.5a6 6 0 0 1-12 0C6 9.8 12 3.5 12 3.5z"/></svg></span></div>
+<h3>Water-Heater Plumbing</h3>
+<p>Water-heater plumbing fitted and finished safely, neatly and correctly.</p></article>
+<article class="svc"><div class="svc-head"><span class="svc-num">04</span><span class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="21" width="15" height="0" rx="0"/><path d="M3.5 21h17M5.5 21V7.5A2.5 2.5 0 0 1 8 5h8a2.5 2.5 0 0 1 2.5 2.5V21"/><path d="M8.8 9.5h2M13.2 9.5h2M8.8 13.2h2M13.2 13.2h2M10.2 21v-3.6h3.6V21"/></svg></span></div>
+<h3>Commercial Plumbing</h3>
+<p>Commercial plumbing work for businesses in Ivybridge and the surrounding area.</p></article>
+</div>
+</div>
+</section>
+<section class="sec" id="about">
+<div class="wrap">
+<div class="contact-grid">
+<div class="about-card">
+<p class="lede">An established name in Ivybridge since 2002.</p>
+<p>Patrick Wakeley Plumbing &amp; Heating Ltd is a Gas Safe registered plumbing and heating company based in Ivybridge, Devon. From installations and emergencies to water heaters and commercial work, every job gets the same careful, professional attention.</p>
+</div>
+<div class="contact-card" id="contact">
+<h3>Get in Touch</h3>
+<p>For quotes, advice and emergency call-outs, contact Patrick directly.</p>
+<div class="v-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.7-7.5-10.6a7 7 0 0 1 14 0C19 15.6 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.6"/></svg><p>Patrick Wakeley Plumbing &amp; Heating Ltd<br>Ivybridge, Devon</p></div>
+<div class="v-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg><a href="tel:+441752894894">01752 894894</a></div>
+<div class="v-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3.8 7.2l8.2 5.6 8.2-5.6"/></svg><a href="mailto:wakeley769@btinternet.com">wakeley769@btinternet.com</a></div>
+</div>
+</div>
+</div>
+</section>
+<section class="cta">
+<div class="wrap">
+<h2>Need a plumber you can rely on?</h2>
+<p>Call Patrick on 01752 894894 or send an email — whichever suits you best.</p>
+<div class="row">
+<a class="btn btn-dark" href="tel:+441752894894"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5c.5-.5 1.3-.4 1.7.2l1.6 2.4c.3.5.3 1.1-.1 1.5L8.6 8.7a12.8 12.8 0 0 0 6.7 6.7l1.1-1.1c.4-.4 1-.4 1.5-.1l2.4 1.6c.6.4.7 1.2.2 1.7l-1.4 1.4c-.6.6-1.5.9-2.3.7-5.9-1.6-10.4-6.1-12-12-.2-.8.1-1.7.7-2.3z"/></svg>Call 01752 894894</a>
+<a class="btn btn-outline" href="mailto:wakeley769@btinternet.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="M3.8 7.2l8.2 5.6 8.2-5.6"/></svg>Email wakeley769@btinternet.com</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<p class="f-name">Patrick Wakeley Plumbing &amp; Heating Ltd</p>
+<p>Ivybridge, Devon</p>
+<p><a href="tel:+441752894894">01752 894894</a> · <a href="mailto:wakeley769@btinternet.com">wakeley769@btinternet.com</a></p>
+<p class="f-small">© 2026 Patrick Wakeley Plumbing &amp; Heating Ltd · Gas Safe Registered · Est. 2002</p>
+</footer>
+</body>
+</html>

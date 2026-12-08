@@ -53,3 +53,9 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Patrick Wakeley Plumbing & Heating Ltd](./patrick-wakeley-plumbing.html) — Ivybridge, Devon
 - [Heatwave Plumbing and Heating](./heatwave-plumbing-heating.html) — Launceston, Cornwall
 - [Plumbazing](./plumbazing.html) — Camborne, Cornwall
+
+- [L Drew Plumbing and Heating Services](./l-drew-plumbing.html) — Totnes, Devon
+- [Jack Squires Plumbing and Heating](./jack-squires-plumbing.html) — Cullompton, Devon
+- [Powell Heating & Plumbing](./powell-heating-plumbing.html) — Liskeard, Cornwall
+- [Mark Watts](./mark-watts-plumbing.html) — Wellington, Somerset
+- [Caleb James Plumbing and Heating](./caleb-james-plumbing.html) — St Austell, Cornwall

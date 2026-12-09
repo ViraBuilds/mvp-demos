@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brockingtons Gas Services | Gas Safe Registered Engineer — Tavistock, Devon</title>
+<meta name="description" content="Brockingtons Gas Services — domestic gas services, plumbing & heating in Tavistock, Devon. Gas Safe registered engineer Daniel Brockington, Reg. 145642. Call 01822 616496.">
+<style>
+:root{--navy:#0d1b30;--navy2:#14294a;--ink:#1b2740;--paper:#faf6ee;--cream:#efe7d6;--copper:#c47a45;--brass:#dca660;--muted:#5f7186;--line:rgba(196,122,69,.35)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font:16px/1.65 'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);overflow-x:hidden}
+h1,h2,h3,h4{font-family:Georgia,'Palatino Linotype','Book Antiqua','Times New Roman',serif;font-weight:600;letter-spacing:.01em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.flame{width:20px;height:20px;flex:none;background:linear-gradient(150deg,#f3cf95,var(--copper) 75%);border-radius:0 50% 50% 50%;transform:rotate(45deg);position:relative;display:inline-block}
+.flame::after{content:"";position:absolute;inset:40% 28% 16% 28%;background:#fbe9c6;border-radius:50%}
+header{position:sticky;top:0;z-index:50;background:rgba(13,27,48,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(220,166,96,.28)}
+.bar{display:flex;align-items:center;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:11px;color:#f4ead8;text-decoration:none}
+.brand b{font-family:Georgia,serif;font-size:1.05rem;line-height:1.1;display:block;color:#f6efdf}
+.brand small{font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;color:var(--brass)}
+nav{margin-left:auto;display:flex;gap:22px}
+nav a{color:#dfe7f2;text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--brass)}
+.call{background:linear-gradient(135deg,var(--brass),var(--copper));color:#22140a;text-decoration:none;padding:9px 16px;border-radius:999px;font-size:.9rem;font-weight:700;white-space:nowrap}
+.call:hover{filter:brightness(1.07)}
+.burger{display:none;margin-left:auto;background:none;border:1px solid rgba(220,166,96,.45);color:var(--brass);border-radius:8px;padding:5px 11px;font-size:1.15rem;cursor:pointer}
+.hero{position:relative;background:radial-gradient(1100px 480px at 78% -12%,#1d3c66,transparent 62%),linear-gradient(180deg,#0c1a30 0%,#112644 58%,#0e2039 100%);color:#eef3fa;overflow:hidden}
+.hero::before{content:"";position:absolute;width:430px;height:430px;left:56%;bottom:-170px;border-radius:50%;background:radial-gradient(circle,rgba(196,122,69,.32),transparent 65%);z-index:1;pointer-events:none}
+.hero::after,.contact::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--brass),transparent);z-index:3}
+.hero .wrap{position:relative;z-index:2;padding-top:104px;padding-bottom:170px}
+.eyebrow{display:inline-flex;align-items:center;gap:11px;font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brass)}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--brass)}
+.hero h1{font-size:clamp(2rem,5vw,3.15rem);line-height:1.16;margin:16px 0 14px;max-width:640px;color:#f7f2e7}
+.hero .sub{max-width:600px;color:#c7d4e6;font-size:1.04rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.97rem}
+.btn.copper{background:linear-gradient(135deg,var(--brass),var(--copper));color:#22140a}
+.btn.copper:hover{filter:brightness(1.07)}
+.btn.ghost{border:1px solid rgba(220,166,96,.6);color:#f1e7d4}
+.btn.ghost:hover{background:rgba(220,166,96,.12)}
+.regpill{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding:9px 17px;border:1px solid rgba(220,166,96,.5);border-radius:999px;background:rgba(220,166,96,.08);color:#f0e4cd;font-size:.88rem}
+.badge{position:absolute;right:5%;top:100px;width:172px;height:172px;border-radius:50%;border:2px solid rgba(220,166,96,.75);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center;background:radial-gradient(circle at 35% 28%,rgba(220,166,96,.18),rgba(13,27,48,.55));z-index:2}
+.badge::before{content:"";position:absolute;inset:9px;border-radius:50%;border:1px dashed rgba(220,166,96,.5)}
+.badge .flame{width:30px;height:30px}
+.badge b{font-family:Georgia,serif;font-size:.92rem;letter-spacing:.14em;color:#f2e7cf}
+.badge span{font-size:.82rem;color:var(--brass)}
+.hills{position:absolute;left:0;right:0;bottom:0;height:min(38vh,310px);z-index:1;pointer-events:none}
+.hills i{position:absolute;left:0;right:0;bottom:0;top:0;display:block}
+.hills .h1{background:rgba(125,155,190,.15);clip-path:polygon(0 66%,9% 55%,19% 63%,30% 47%,42% 60%,53% 42%,65% 56%,77% 45%,88% 58%,100% 50%,100% 100%,0 100%)}
+.hills .h2{background:rgba(74,104,145,.27);clip-path:polygon(0 74%,10% 64%,22% 72%,34% 58%,47% 70%,60% 55%,72% 66%,84% 58%,100% 68%,100% 100%,0 100%)}
+.hills .h3{background:rgba(28,50,84,.86);clip-path:polygon(0 82%,12% 74%,26% 80%,40% 70%,55% 79%,70% 71%,85% 78%,100% 72%,100% 100%,0 100%)}
+.hills .h4{background:linear-gradient(180deg,#0b1a30,#0a1727);clip-path:polygon(0 90%,15% 85%,30% 89%,50% 84%,68% 88%,85% 85%,100% 87%,100% 100%,0 100%)}
+.dim{opacity:.55}
+section{padding:84px 0}
+.shead{text-align:center;max-width:660px;margin:0 auto 44px}
+.shead h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin-top:12px}
+.shead p{color:var(--muted);margin-top:10px}
+.shead .eyebrow{justify-content:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--cream);border-top:3px solid var(--line);border-radius:14px;padding:24px 22px;box-shadow:0 6px 18px rgba(27,39,64,.05);transition:.25s}
+.card:hover{transform:translateY(-4px);border-top-color:var(--copper);box-shadow:0 12px 26px rgba(27,39,64,.1)}
+.ico{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,#f7ead2,#efd9b6);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px}
+.card h3{font-size:1.12rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.93rem}
+.strip{background:linear-gradient(90deg,var(--navy),var(--navy2),var(--navy));color:#e9e2d2;text-align:center;padding:26px 20px;font-family:Georgia,serif;font-size:clamp(1rem,2.4vw,1.2rem)}
+.strip b{color:var(--brass)}
+.strip .flame{width:14px;height:14px;margin-right:10px;vertical-align:-2px}
+.acols{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:start}
+.acols h2{font-size:clamp(1.6rem,3.2vw,2.2rem);margin:12px 0 16px}
+.acols p{color:#42536a;margin-bottom:14px}
+.why{background:#fff;border:1px solid var(--cream);border-top:3px solid var(--brass);border-radius:14px;padding:26px;box-shadow:0 6px 18px rgba(27,39,64,.05)}
+.why h3{font-size:1.16rem;margin-bottom:12px}
+.why li{list-style:none;display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--cream);color:#42536a;font-size:.95rem}
+.why li:last-child{border:none}
+.tick{color:var(--copper);font-weight:800}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.fact{background:linear-gradient(160deg,var(--navy),var(--navy2));border:1px solid rgba(220,166,96,.32);border-radius:14px;padding:22px;color:#e8eef6;text-align:center}
+.fact b{display:block;font-family:Georgia,serif;font-size:1.3rem;color:var(--brass)}
+.fact span{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#aebbcd}
+.contact{background:radial-gradient(900px 380px at 50% 0,#17314f,transparent 70%),linear-gradient(180deg,#0d1b30,#0b1830);color:#e9eef7;text-align:center;position:relative;overflow:hidden;padding-bottom:180px}
+.contact h2{font-size:clamp(1.8rem,4vw,2.6rem);color:#f7f2e7;margin:14px 0 10px}
+.contact .lead{color:#bdcbe0;max-width:520px;margin:0 auto}
+.bigtel{display:inline-block;font-family:Georgia,serif;font-size:clamp(1.9rem,5vw,2.7rem);color:var(--brass);text-decoration:none;margin:26px 0 4px;letter-spacing:.02em}
+.bigtel:hover{color:#f1d5a8}
+.mail{display:inline-block;color:#cdd9ea;text-decoration:none;font-size:1rem;margin-bottom:26px}
+.mail:hover{color:var(--brass)}
+.cbtns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.loc{margin-top:22px;color:#a9b8cd;font-size:.95rem}
+footer{background:#0a1424;color:#9fb0c5;font-size:.9rem}
+.fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px;padding:52px 0 40px}
+.fcols h4{color:#e9e2d2;font-size:1rem;margin-bottom:12px;letter-spacing:.04em}
+.fcols a{color:#c9d5e6;text-decoration:none;display:block;margin-bottom:8px}
+.fcols a:hover{color:var(--brass)}
+.fbrand{display:flex;align-items:center;gap:10px;color:#f4ead8;margin-bottom:12px}
+.fbase{border-top:1px solid rgba(220,166,96,.18);padding:18px 0;text-align:center;font-size:.8rem;color:#7d8fa6}
+@media(max-width:1099px){.badge{display:none}}
+@media(max-width:860px){.acols{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
+@media(max-width:760px){.burger{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:10px 20px 14px;border-bottom:1px solid rgba(220,166,96,.28)}nav.open{display:flex}nav a{padding:11px 0;border-bottom:1px solid rgba(220,166,96,.14)}nav a:last-child{border:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="#top" aria-label="Brockingtons Gas Services home"><span class="flame" aria-hidden="true"></span><span><b>Brockingtons</b><small>Gas Services</small></span></a><nav id="nv" aria-label="Main navigation"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="call" href="tel:+441822616496">&#128222; 01822 616496</a><button class="burger" id="bg" aria-label="Toggle menu">&#9776;</button></div></header>
+<a id="top"></a>
+<div class="hero"><div class="wrap"><span class="eyebrow">Tavistock &middot; Devon</span><h1>Domestic gas, plumbing &amp; heating on the edge of Dartmoor</h1><p class="sub">Brockingtons Gas Services is the Tavistock, Devon business of Daniel Brockington, a Gas Safe registered engineer covering domestic gas services, plumbing and heating.</p><div class="cta"><a class="btn copper" href="tel:+441822616496">&#128222; Call 01822 616496</a><a class="btn ghost" href="mailto:mikeabrockington@googlemail.com">&#9993; Email us</a></div><span class="regpill"><span class="flame" aria-hidden="true"></span> Gas Safe Registered &middot; Reg. <b>&nbsp;145642</b></span></div><div class="badge" role="img" aria-label="Gas Safe Registered, registration number 145642"><span class="flame" aria-hidden="true"></span><b>GAS SAFE</b><span>Reg. 145642</span></div><div class="hills" aria-hidden="true"><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i></div></div>
+<section id="services"><div class="wrap"><div class="shead"><span class="eyebrow">Services</span><h2>Gas services, plumbing &amp; heating for your home</h2><p>Domestic work carried out by a Gas Safe registered engineer, based in Tavistock, Devon.</p></div><div class="grid">
+<div class="card"><div class="ico">&#128293;</div><h3>Boiler Servicing &amp; Repair</h3><p>Servicing, fault-finding and repairs on domestic gas boilers.</p></div>
+<div class="card"><div class="ico">&#9209;&#65039;</div><h3>Central Heating</h3><p>Installation, maintenance, upgrades and repairs for home central heating systems.</p></div>
+<div class="card"><div class="ico">&#128737;&#65039;</div><h3>Gas Safety Checks</h3><p>Safety checks and gas safety records for domestic gas appliances.</p></div>
+<div class="card"><div class="ico">&#128703;</div><h3>General Plumbing</h3><p>Leaks, pipework, taps and everyday domestic plumbing work.</p></div>
+<div class="card"><div class="ico">&#128295;</div><h3>Radiators &amp; Controls</h3><p>Radiators, thermostats and heating controls fitted, replaced and repaired.</p></div>
+<div class="card"><div class="ico">&#127968;</div><h3>Domestic Gas Appliances</h3><p>Installation, servicing and repair of domestic gas appliances.</p></div>
+</div></div></section>
+<div class="strip"><span class="flame" aria-hidden="true"></span>Gas work in your home should always be done by a registered engineer &mdash; <b>Gas Safe Reg. 145642</b></div>
+<section id="about"><div class="wrap"><div class="acols"><div><span class="eyebrow">About</span><h2>Your local engineer in Tavistock</h2><p>Brockingtons Gas Services is run by Daniel Brockington, a Gas Safe registered engineer carrying out domestic work. Based in Tavistock, on the western edge of Dartmoor, the business covers domestic gas services, plumbing and heating &mdash; from boiler servicing and repairs through to radiators, controls and everyday plumbing.</p><p>You deal directly with Daniel: call or email to discuss the job and arrange a visit. For any gas work at home, always use an engineer on the Gas Safe Register &mdash; registration <b>145642</b> can be checked on the official Gas Safe Register website.</p></div><div class="why"><h3>Why Brockingtons Gas Services</h3><ul><li><span class="tick">&#10004;</span> Gas Safe registered &mdash; Reg. 145642</li><li><span class="tick">&#10004;</span> Domestic gas services, plumbing &amp; heating</li><li><span class="tick">&#10004;</span> Based in Tavistock, Devon</li><li><span class="tick">&#10004;</span> Speak to the engineer directly &mdash; call or email</li></ul></div></div><div class="facts"><div class="fact"><b>145642</b><span>Gas Safe registration</span></div><div class="fact"><b>01822 616496</b><span>Direct phone line</span></div><div class="fact"><b>Tavistock, Devon</b><span>Where we&rsquo;re based</span></div></div></div></section>
+<section id="contact" class="contact"><div class="wrap"><span class="eyebrow">Contact</span><h2>Get in touch</h2><p class="lead">To discuss gas, plumbing or heating work in your home, contact Daniel directly.</p><a class="bigtel" href="tel:+441822616496">01822 616496</a><br><a class="mail" href="mailto:mikeabrockington@googlemail.com">&#9993; mikeabrockington@googlemail.com</a><div class="cbtns"><a class="btn copper" href="tel:+441822616496">&#128222; Call now</a><a class="btn ghost" href="mailto:mikeabrockington@googlemail.com">&#9993; Send an email</a></div><p class="loc">&#128205; Tavistock, Devon &nbsp;&middot;&nbsp; <span class="flame" aria-hidden="true"></span> Gas Safe Reg. 145642</p></div><div class="hills dim" aria-hidden="true"><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i></div></section>
+<footer><div class="wrap fcols"><div><div class="fbrand"><span class="flame" aria-hidden="true"></span><b style="font-family:Georgia,serif;color:#f6efdf">Brockingtons Gas Services</b></div><p>Domestic gas services, plumbing and heating in Tavistock, Devon. Engineer: Daniel Brockington.</p></div><div><h4>Contact</h4><a href="tel:+441822616496">&#128222; 01822 616496</a><a href="mailto:mikeabrockington@googlemail.com">&#9993; mikeabrockington@googlemail.com</a><p style="margin-top:6px">&#128205; Tavistock, Devon</p></div><div><h4>Registration</h4><p style="margin-bottom:8px">Gas Safe Registered<br>Reg. <b style="color:var(--brass)">145642</b></p><p>Verify an engineer at <a href="https://www.gassaferegister.co.uk" target="_blank" rel="noopener" style="display:inline;color:#c9d5e6">gassaferegister.co.uk</a>.</p></div></div><div class="fbase">&copy; <span id="yr"></span> Brockingtons Gas Services &middot; Tavistock, Devon &middot; Gas Safe Reg. 145642</div></footer>
+<script>
+const b=document.getElementById('bg'),n=document.getElementById('nv');
+b.addEventListener('click',()=>n.classList.toggle('open'));
+n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>n.classList.remove('open')));
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

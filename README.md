@@ -59,3 +59,9 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Powell Heating & Plumbing](./powell-heating-plumbing.html) — Liskeard, Cornwall
 - [Mark Watts](./mark-watts-plumbing.html) — Wellington, Somerset
 - [Caleb James Plumbing and Heating](./caleb-james-plumbing.html) — St Austell, Cornwall
+
+- [Brockingtons Gas Services](./brockingtons-gas-services.html) — Tavistock, Devon
+- [RC Plumbing and Heating](./rc-plumbing-heating.html) — Okehampton, Devon
+- [Chamings Plumbing & Heating](./chamings-plumbing-heating.html) — Tavistock, Devon
+- [AJ Plumbing & Heating](./aj-plumbing-heating.html) — Taunton, Somerset
+- [D. Jennings Plumbing and Heating](./d-jennings-plumbing-heating.html) — Bridgwater, Somerset

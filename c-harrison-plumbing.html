@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C Harrison Plumbing | Bodmin, Cornwall</title>
+<style>
+:root{--cream:#faf5ec;--cream2:#f1e8d8;--white:#ffffff;--green:#1c4433;--green2:#2e6a50;--copper:#c97b3f;--copper2:#a85f2c;--copperL:#f2c48d;--ink:#243329;--mut:#5f7266;--line:rgba(28,68,51,.14)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+h1,h2,h3{line-height:1.2;letter-spacing:-.01em;color:var(--green)}
+h2{font-size:clamp(1.5rem,3.2vw,2.05rem);font-weight:800}
+a{color:var(--green2)}
+.kicker{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--copper2);margin-bottom:10px}
+.sec{padding:70px 0}
+.sec-head{max-width:640px;margin-bottom:34px}
+.sec-head p{color:var(--mut);margin-top:10px}
+header{position:sticky;top:0;z-index:40;background:rgba(250,245,236,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.02rem;text-decoration:none;color:var(--green);white-space:nowrap}
+.mark{width:34px;height:34px;flex:none;border-radius:12px;background:linear-gradient(135deg,var(--copper),var(--copper2));display:flex;align-items:center;justify-content:center;font-size:1rem;color:#fff}
+.nav ul{display:flex;gap:24px;list-style:none}
+.nav ul a{text-decoration:none;font-size:.9rem;font-weight:700;color:var(--green2)}
+.nav ul a:hover{color:var(--copper2)}
+.nav .call{background:var(--green);color:#f7f1e3;padding:9px 16px;border-radius:999px;font-weight:800;font-size:.86rem;text-decoration:none;white-space:nowrap}
+.nav .call:hover{background:var(--copper);color:#fff}
+@media(max-width:740px){.nav ul{display:none}}
+.hero{position:relative;overflow:hidden;padding:90px 0 80px;background:radial-gradient(760px 420px at 90% 0%,rgba(46,106,80,.12),transparent 60%),radial-gradient(560px 360px at -4% 100%,rgba(201,123,63,.14),transparent 55%)}
+.hero .wrap{position:relative;z-index:2}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:.79rem;font-weight:800;padding:8px 15px;border-radius:999px}
+.b-green{background:rgba(46,106,80,.1);border:1.5px solid rgba(46,106,80,.4);color:var(--green2)}
+.b-cop{background:rgba(201,123,63,.12);border:1.5px solid rgba(201,123,63,.45);color:var(--copper2)}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.3rem);font-weight:900;max-width:720px}
+.hero h1 em{font-style:normal;color:var(--copper2)}
+.hero .lede{color:var(--mut);max-width:580px;margin:18px 0 28px;font-size:1.06rem}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 24px;border-radius:999px;font-weight:800;text-decoration:none;font-size:.98rem;transition:.2s}
+.btn-p{background:var(--copper);color:#fff;box-shadow:0 10px 24px rgba(201,123,63,.3)}
+.btn-p:hover{background:var(--copper2);color:#fff}
+.btn-o{border:2px solid var(--green2);color:var(--green)}
+.btn-o:hover{background:rgba(46,106,80,.08)}
+.hero .where{margin-top:26px;color:var(--mut);font-size:.9rem;font-weight:600}
+.blob{position:absolute;border-radius:46% 54% 58% 42%/50% 44% 56% 50%}
+.x1{width:260px;height:230px;top:4%;right:-4%;background:linear-gradient(140deg,rgba(46,106,80,.16),rgba(46,106,80,.05));border:1.5px solid rgba(46,106,80,.2)}
+.x2{width:120px;height:110px;top:52%;right:16%;background:linear-gradient(140deg,rgba(201,123,63,.2),rgba(201,123,63,.06));border:1.5px solid rgba(201,123,63,.25)}
+.x3{width:54px;height:50px;top:24%;right:26%;background:rgba(201,123,63,.14)}
+@media(max-width:740px){.blob{opacity:.5}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 8px 26px rgba(28,68,51,.07);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(28,68,51,.12)}
+.ico{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#f8e6d2,#efd1ac);display:flex;align-items:center;justify-content:center;font-size:1.4rem;margin-bottom:16px}
+.card h3{font-size:1.12rem;margin-bottom:8px}
+.card p{color:var(--mut);font-size:.94rem}
+.strip{margin-top:22px;background:rgba(46,106,80,.07);border:1.5px dashed rgba(46,106,80,.35);border-radius:16px;padding:16px 20px;font-size:.92rem;color:var(--mut)}
+.strip b{color:var(--green2)}
+.why{background:var(--cream2)}
+.why-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+@media(max-width:860px){.why-grid{grid-template-columns:1fr}}
+.gas{background:linear-gradient(150deg,#1c4433,#12301f);border-radius:26px;padding:36px;text-align:center;box-shadow:0 16px 36px rgba(28,68,51,.25)}
+.seal{width:108px;height:108px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#e09a58,var(--copper2) 74%);display:flex;align-items:center;justify-content:center;font-size:2.5rem;color:#fff;box-shadow:0 14px 30px rgba(168,95,44,.4)}
+.gas .reg{font-size:1.6rem;font-weight:900;color:var(--copperL);letter-spacing:.04em}
+.gas .gt{color:#f7f1e3;font-weight:800;margin-top:2px}
+.gas small{display:block;color:rgba(247,241,227,.75);margin-top:8px;font-size:.84rem}
+.why ul{list-style:none;display:grid;gap:14px;margin-top:22px}
+.why li{display:flex;gap:12px;align-items:flex-start;color:var(--mut);font-size:.96rem}
+.why li b{color:var(--green)}
+.tick{flex:none;width:24px;height:24px;border-radius:50%;background:rgba(201,123,63,.15);border:1.5px solid rgba(201,123,63,.5);color:var(--copper2);display:flex;align-items:center;justify-content:center;font-size:.78rem;margin-top:2px}
+.contact{background:linear-gradient(150deg,#1c4433,#12301f);border-radius:28px;padding:42px 36px;box-shadow:0 18px 40px rgba(28,68,51,.22)}
+.contact .kicker{color:var(--copperL)}
+.contact h2{color:#f7f1e3}
+.c-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:24px}
+.c-card{background:var(--cream);border-radius:18px;padding:22px}
+.c-card .lab{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--copper2);margin-bottom:8px}
+.c-card a{display:inline-block;font-size:1.1rem;font-weight:800;text-decoration:none;color:var(--copper2);overflow-wrap:anywhere}
+.c-card a:hover{color:var(--green2)}
+.c-card p{color:var(--mut);font-size:.92rem;margin-top:4px}
+.c-note{margin-top:22px;padding:16px 20px;border-radius:16px;background:rgba(247,241,227,.1);border:1.5px solid rgba(247,241,227,.25);font-size:.93rem;color:#f7f1e3}
+.c-note a{color:var(--copperL);font-weight:800;text-decoration:none}
+footer{background:#12301f;padding:36px 0 26px}
+.f-top{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.f-top .logo{color:#f7f1e3}
+.f-note{font-size:.82rem;color:rgba(247,241,227,.8);text-align:right}
+.f-note b{color:var(--copperL)}
+.f-note a{color:rgba(247,241,227,.85);text-decoration:none}
+.f-note a:hover{color:var(--copperL)}
+.f-prev{margin-top:14px;font-size:.74rem;color:rgba(247,241,227,.5);text-align:center}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a class="logo" href="#top"><span class="mark">&#128295;</span>C Harrison Plumbing</a>
+<ul>
+<li><a href="#services">Services</a></li>
+<li><a href="#why">About Carl</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<a class="call" href="tel:+447795955292">&#128222; 07795 955292</a>
+</div>
+</header>
+<section class="hero" id="top">
+<span class="blob x1"></span><span class="blob x2"></span><span class="blob x3"></span>
+<div class="wrap">
+<div class="badges">
+<span class="badge b-green">&#10004; Gas Safe Registered &middot; Reg. 300394</span>
+<span class="badge b-cop">&#127769; Out of hours available</span>
+</div>
+<h1>Friendly, local plumbing &amp; heating in <em>Bodmin</em>, Cornwall.</h1>
+<p class="lede">C Harrison Plumbing is run by Carl Harrison, a Gas Safe registered engineer covering plumbing, gas boiler work and central heating for homes in Bodmin and the surrounding area.</p>
+<div class="btns">
+<a class="btn btn-p" href="tel:+447795955292">&#128222; Call Carl &mdash; 07795 955292</a>
+<a class="btn btn-o" href="mailto:carl.harrison@live.com">&#9993; Email Carl</a>
+</div>
+<p class="where">&#128205; 25 Gartland Drive, Bodmin, Cornwall PL31 2TN</p>
+</div>
+</section>
+<section class="sec" id="services">
+<div class="wrap">
+<div class="sec-head">
+<span class="kicker">What we do</span>
+<h2>Services</h2>
+<p>One friendly, local point of contact for plumbing, gas boiler work and central heating.</p>
+</div>
+<div class="grid">
+<div class="card"><div class="ico">&#128295;</div><h3>Plumbing</h3><p>General plumbing work around the home &mdash; leaks, pipework, taps, showers and more, handled with care.</p></div>
+<div class="card"><div class="ico">&#128293;</div><h3>Gas Boiler Work</h3><p>Gas boiler installation, repair and maintenance carried out by a Gas Safe registered engineer &mdash; Reg. 300394.</p></div>
+<div class="card"><div class="ico">&#9832;&#65039;</div><h3>Central Heating</h3><p>Central heating systems installed, repaired and maintained &mdash; radiators, controls and pipework kept working as they should.</p></div>
+</div>
+<div class="strip"><b>Also happy to help with:</b> dripping taps, burst pipes, radiator swaps, thermostats, bathroom plumbing and other household jobs &mdash; just ask.</div>
+</div>
+</section>
+<section class="sec why" id="why">
+<div class="wrap">
+<div class="sec-head"><span class="kicker">About</span><h2>Meet Carl Harrison</h2></div>
+<div class="why-grid">
+<ul>
+<li><span class="tick">&#10004;</span><span><b>Gas Safe registered.</b> Registration number 300394 &mdash; gas boiler work done in line with current gas safety rules.</span></li>
+<li><span class="tick">&#10004;</span><span><b>Local to Bodmin.</b> Based at 25 Gartland Drive, Bodmin, Cornwall, serving the local area.</span></li>
+<li><span class="tick">&#10004;</span><span><b>Out of hours available.</b> Help outside normal hours when you need it &mdash; just call Carl.</span></li>
+<li><span class="tick">&#10004;</span><span><b>One contact for it all.</b> Plumbing, heating and boilers &mdash; no need to juggle different trades.</span></li>
+</ul>
+<div class="gas">
+<div class="seal">&#128737;&#65039;</div>
+<div class="reg">300394</div>
+<div class="gt">Gas Safe Registered</div>
+<small>Always ask any gas engineer to see their ID card.</small>
+</div>
+</div>
+</div>
+</section>
+<section class="sec" id="contact">
+<div class="wrap">
+<div class="contact">
+<span class="kicker">Get in touch</span>
+<h2>Contact C Harrison Plumbing</h2>
+<div class="c-grid">
+<div class="c-card"><div class="lab">Phone</div><a href="tel:+447795955292">07795 955292</a><p>Tap to call Carl Harrison &mdash; out of hours available.</p></div>
+<div class="c-card"><div class="lab">Email</div><a href="mailto:carl.harrison@live.com">carl.harrison@live.com</a><p>Send details of the job and Carl will get back to you.</p></div>
+<div class="c-card"><div class="lab">Address</div><p>25 Gartland Drive,<br>Bodmin, Cornwall<br>PL31 2TN</p></div>
+</div>
+<div class="c-note">&#127769; Need help outside normal hours? Call <a href="tel:+447795955292">07795 955292</a> &mdash; out of hours available.</div>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<div class="f-top">
+<a class="logo" href="#top"><span class="mark">&#128295;</span>C Harrison Plumbing</a>
+<div class="f-note"><b>Gas Safe Reg. 300394</b> &middot; Bodmin, Cornwall PL31 2TN<br><a href="tel:+447795955292">07795 955292</a> &middot; <a href="mailto:carl.harrison@live.com">carl.harrison@live.com</a></div>
+</div>
+<div class="f-prev">Preview website &mdash; demo template shown for illustration purposes.</div>
+</div>
+</footer>
+</body>
+</html>

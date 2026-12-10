@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MPS Plumbing & Heating | Bridgwater, Somerset</title>
+<meta name="description" content="MPS Plumbing & Heating in Bridgwater, Somerset. Gas Safe registered (930023) for plumbing, heating, gas boiler work and central heating.">
+<style>
+:root{--navy:#0a1f33;--navy2:#0e2d4a;--teal:#0fa3a3;--teal2:#14c8c0;--amber:#f5a623;--amber2:#ffb93e;--ink:#16283a;--muted:#5a6b7a;--bg:#f4f8fa;--card:#ffffff;--line:#e1ebf0;--radius:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.topbar{background:var(--navy);color:#cfe3ee;font-size:.86rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between;align-items:center;padding-top:8px;padding-bottom:8px}
+.topbar a{color:#fff;font-weight:600}
+.topbar .dot{color:var(--teal2)}
+header.site{background:linear-gradient(180deg,var(--navy2),var(--navy));color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 6px 24px rgba(10,31,51,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.logo{display:flex;align-items:center;gap:12px;color:#fff}
+.logo-mark{width:46px;height:46px;flex:0 0 46px;border-radius:13px;background:linear-gradient(135deg,var(--teal),var(--teal2));display:grid;place-items:center;font-size:1.35rem;box-shadow:0 8px 20px rgba(15,163,163,.45)}
+.logo b{font-size:1.18rem;letter-spacing:.2px;display:block;line-height:1.15}
+.logo span{font-size:.78rem;color:#9fc3d6;letter-spacing:1.6px;text-transform:uppercase}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{color:#d7e8f1;font-weight:600;font-size:.95rem}
+.nav-links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--amber),var(--amber2));color:#231600;font-weight:800;padding:13px 24px;border-radius:999px;box-shadow:0 10px 24px rgba(245,166,35,.35);transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(245,166,35,.45)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.45);box-shadow:none}
+.btn.ghost:hover{border-color:#fff}
+.btn.small{padding:10px 20px;font-size:.95rem}
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 480px at 85% -10%,rgba(20,200,192,.35),transparent 60%),radial-gradient(700px 420px at -10% 110%,rgba(245,166,35,.22),transparent 55%),linear-gradient(160deg,var(--navy2) 0%,var(--navy) 70%);color:#fff}
+.hero .wrap{padding:74px 22px 84px;position:relative;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(20,200,192,.16);border:1px solid rgba(20,200,192,.45);color:#a9ece8;font-weight:700;font-size:.82rem;letter-spacing:1.4px;text-transform:uppercase;padding:7px 15px;border-radius:999px}
+.hero h1{font-size:clamp(2.2rem,5.4vw,3.7rem);line-height:1.08;margin:22px 0 16px;max-width:15ch}
+.hero h1 em{font-style:normal;color:var(--teal2)}
+.hero p.lead{font-size:clamp(1.02rem,2vw,1.22rem);color:#c9dfea;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.hero-points{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:38px;color:#d7e8f1;font-weight:600;font-size:.96rem}
+.hero-points li{list-style:none;display:flex;gap:9px;align-items:center}
+.tick{color:var(--amber2);font-weight:900}
+.wave{display:block;width:100%;height:56px;margin-bottom:-1px}
+section{padding:72px 0}
+.sec-head{max-width:640px;margin-bottom:40px}
+.sec-head .kicker{color:var(--teal);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15;margin:10px 0 12px;color:var(--navy)}
+.sec-head p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;box-shadow:0 8px 28px rgba(10,31,51,.06);transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(10,31,51,.12)}
+.icon{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;margin-bottom:18px;background:linear-gradient(135deg,rgba(15,163,163,.16),rgba(20,200,192,.28))}
+.card:nth-child(2) .icon{background:linear-gradient(135deg,rgba(245,166,35,.2),rgba(255,185,62,.34))}
+.card h3{font-size:1.22rem;color:var(--navy);margin-bottom:9px}
+.card p{color:var(--muted);font-size:.97rem}
+.card ul{margin-top:14px;list-style:none}
+.card li{color:var(--ink);font-size:.93rem;padding:5px 0 5px 24px;position:relative}
+.card li::before{content:"\2713";position:absolute;left:0;color:var(--teal);font-weight:900}
+.about{background:linear-gradient(160deg,var(--navy2),var(--navy));color:#e6f1f7;border-radius:0}
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.about h2{color:#fff;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15;margin:10px 0 16px}
+.about .kicker{color:var(--teal2);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
+.about p{color:#c2d8e5;margin-bottom:14px}
+.about p strong{color:#fff}
+.badge-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:32px 28px;text-align:center;backdrop-filter:blur(4px)}
+.badge-shield{width:84px;height:84px;margin:0 auto 16px;border-radius:24px;background:linear-gradient(135deg,var(--amber),var(--amber2));display:grid;place-items:center;font-size:2.3rem;box-shadow:0 14px 32px rgba(245,166,35,.35)}
+.badge-card h3{color:#fff;font-size:1.3rem;margin-bottom:6px}
+.badge-card .reg{font-size:1.5rem;font-weight:900;letter-spacing:2px;color:var(--amber2);margin:8px 0}
+.badge-card p{color:#b9d2e0;font-size:.94rem;margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;position:relative}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-16px;left:22px;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--teal2));color:#fff;font-weight:900;display:grid;place-items:center;box-shadow:0 8px 18px rgba(15,163,163,.4)}
+.step h3{color:var(--navy);margin:12px 0 8px;font-size:1.12rem}
+.step p{color:var(--muted);font-size:.95rem}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;box-shadow:0 8px 28px rgba(10,31,51,.06)}
+.contact-card h3{color:var(--navy);font-size:1.35rem;margin-bottom:18px}
+.detail{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+.detail:last-child{border-bottom:none}
+.detail .d-icon{width:42px;height:42px;flex:0 0 42px;border-radius:12px;background:rgba(15,163,163,.13);display:grid;place-items:center;font-size:1.15rem}
+.detail small{display:block;color:var(--muted);font-size:.78rem;letter-spacing:1.2px;text-transform:uppercase;font-weight:700}
+.detail a,.detail span.val{color:var(--ink);font-weight:700;word-break:break-word}
+.detail a:hover{color:var(--teal)}
+.cta-panel{background:linear-gradient(150deg,var(--teal),#0b7d86);color:#fff;border-radius:var(--radius);padding:38px 32px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 16px 38px rgba(11,125,134,.3)}
+.cta-panel h3{font-size:1.7rem;line-height:1.2;margin-bottom:12px}
+.cta-panel p{color:#d9f4f2;margin-bottom:26px}
+.cta-panel .btn{align-self:flex-start}
+.cta-panel .alt{margin-top:18px;color:#d9f4f2;font-size:.95rem}
+.cta-panel .alt a{color:#fff;font-weight:800;text-decoration:underline}
+footer{background:var(--navy);color:#a9c4d4;padding:44px 0 30px;font-size:.93rem}
+.foot{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-start}
+.foot b{color:#fff;font-size:1.05rem}
+.foot a{color:#d7e8f1;font-weight:600}
+.foot a:hover{color:#fff}
+.foot-links{display:flex;flex-wrap:wrap;gap:10px 24px}
+.foot-base{border-top:1px solid rgba(255,255,255,.14);margin-top:30px;padding-top:20px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:#7e9db0;font-size:.85rem}
+.call-bar{display:none}
+@media(max-width:900px){.grid,.steps{grid-template-columns:1fr 1fr}.about-grid,.contact-grid{grid-template-columns:1fr}.nav-links a:not(.btn){display:none}}
+@media(max-width:600px){section{padding:52px 0}.grid,.steps{grid-template-columns:1fr}.hero .wrap{padding:52px 22px 64px}.topbar .addr{display:none}.logo b{font-size:1.02rem}.nav .btn{display:none}body{padding-bottom:66px}.call-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--navy);padding:10px 14px;gap:10px;box-shadow:0 -6px 22px rgba(10,31,51,.35)}.call-bar a{flex:1;text-align:center;padding:13px 8px;border-radius:12px;font-weight:800}.call-bar .call{background:linear-gradient(135deg,var(--amber),var(--amber2));color:#231600}.call-bar .mail{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.3)}}
+</style>
+</head>
+<body>
+<div class="topbar">
+<div class="wrap">
+<span>&#128205; Bridgwater, Somerset <span class="dot">&bull;</span> <span class="addr">11 Furze Close, Bridgwater TA6 7AN</span></span>
+<span>Gas Safe Registered <span class="dot">&bull;</span> Reg. 930023 &nbsp;|&nbsp; <a href="tel:+447944281789">&#128222; 07944 281789</a></span>
+</div>
+</div>
+<header class="site">
+<div class="wrap nav">
+<a class="logo" href="#top" aria-label="MPS Plumbing and Heating home">
+<span class="logo-mark">&#128295;</span>
+<span><b>MPS Plumbing &amp; Heating</b><span>Bridgwater &bull; Somerset</span></span>
+</a>
+<nav class="nav-links">
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a class="btn small" href="tel:+447944281789">&#128222; 07944 281789</a>
+</nav>
+</div>
+</header>
+<main id="top">
+<section class="hero" style="padding:0">
+<div class="wrap">
+<span class="eyebrow">&#128737;&#65039; Gas Safe Registered &bull; Reg. 930023</span>
+<h1>Plumbing &amp; heating, sorted in <em>Bridgwater</em>.</h1>
+<p class="lead">MPS Plumbing &amp; Heating provides plumbing and heating services in Bridgwater, Somerset &mdash; including gas boiler work and central heating. Get in touch to discuss the work you need.</p>
+<div class="hero-cta">
+<a class="btn" href="tel:+447944281789">&#128222; Call 07944 281789</a>
+<a class="btn ghost" href="mailto:MPSPlumbingandheating@outlook.com">&#9993;&#65039; Email us</a>
+</div>
+<ul class="hero-points">
+<li><span class="tick">&#10003;</span> Gas Safe registered</li>
+<li><span class="tick">&#10003;</span> Plumbing &amp; heating</li>
+<li><span class="tick">&#10003;</span> Based in Bridgwater, Somerset</li>
+</ul>
+</div>
+<svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 C240,56 480,4 720,20 C960,36 1200,52 1440,24 L1440,56 L0,56 Z" fill="#f4f8fa"></path></svg>
+</section>
+<section id="services">
+<div class="wrap">
+<div class="sec-head">
+<span class="kicker">What we do</span>
+<h2>Our services</h2>
+<p>From everyday plumbing to gas boiler work and central heating, MPS Plumbing &amp; Heating covers the essentials for homes in Bridgwater and the surrounding Somerset area.</p>
+</div>
+<div class="grid">
+<article class="card">
+<div class="icon">&#128295;</div>
+<h3>Plumbing &amp; Heating</h3>
+<p>General plumbing and heating work for your home, carried out by a Gas Safe registered engineer.</p>
+<ul>
+<li>General plumbing work</li>
+<li>Heating system work</li>
+<li>Repairs and maintenance</li>
+</ul>
+</article>
+<article class="card">
+<div class="icon">&#128293;</div>
+<h3>Gas Boiler Work</h3>
+<p>Gas boiler work undertaken as a Gas Safe registered business, registration number 930023.</p>
+<ul>
+<li>Gas boiler work</li>
+<li>Boiler servicing enquiries</li>
+<li>Boiler repair enquiries</li>
+</ul>
+</article>
+<article class="card">
+<div class="icon">&#9832;&#65039;</div>
+<h3>Central Heating</h3>
+<p>Central heating work to help keep your home warm and your heating system running as it should.</p>
+<ul>
+<li>Central heating work</li>
+<li>Radiators and pipework</li>
+<li>Heating system upkeep</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<section class="about" id="about">
+<div class="wrap about-grid">
+<div>
+<span class="kicker">About MPS</span>
+<h2>A local, Gas Safe registered plumbing &amp; heating business</h2>
+<p><strong>MPS Plumbing &amp; Heating</strong> is based in <strong>Bridgwater, Somerset</strong>, providing plumbing and heating services including gas boiler work and central heating.</p>
+<p>As a Gas Safe registered business, gas work is carried out in line with Gas Safe registration requirements. To talk through a job or ask a question, call <strong>07944 281789</strong> or email <strong>MPSPlumbingandheating@outlook.com</strong>.</p>
+<a class="btn" href="#contact">Get in touch &rarr;</a>
+</div>
+<div class="badge-card">
+<div class="badge-shield">&#128737;&#65039;</div>
+<h3>Gas Safe Registered</h3>
+<div class="reg">930023</div>
+<p>MPS Plumbing &amp; Heating<br>Bridgwater, Somerset</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap">
+<div class="sec-head">
+<span class="kicker">How it works</span>
+<h2>Getting started is simple</h2>
+</div>
+<div class="steps">
+<div class="step"><h3>Get in touch</h3><p>Call 07944 281789 or send an email describing the plumbing, heating or gas boiler work you need.</p></div>
+<div class="step"><h3>Discuss the job</h3><p>Talk through what&rsquo;s required so the right approach for your home and heating system can be agreed.</p></div>
+<div class="step"><h3>Work carried out</h3><p>Your plumbing, heating or gas boiler work is completed by a Gas Safe registered engineer.</p></div>
+</div>
+</div>
+</section>
+<section id="contact" style="padding-top:0">
+<div class="wrap">
+<div class="sec-head">
+<span class="kicker">Contact</span>
+<h2>Talk to MPS Plumbing &amp; Heating</h2>
+<p>For plumbing, heating, gas boiler work or central heating in Bridgwater, Somerset, contact us using the details below.</p>
+</div>
+<div class="contact-grid">
+<div class="contact-card">
+<h3>Contact details</h3>
+<div class="detail"><span class="d-icon">&#128222;</span><div><small>Phone</small><a href="tel:+447944281789">07944 281789</a></div></div>
+<div class="detail"><span class="d-icon">&#9993;&#65039;</span><div><small>Email</small><a href="mailto:MPSPlumbingandheating@outlook.com">MPSPlumbingandheating@outlook.com</a></div></div>
+<div class="detail"><span class="d-icon">&#128205;</span><div><small>Address</small><span class="val">11 Furze Close, Bridgwater, Somerset TA6 7AN</span></div></div>
+<div class="detail"><span class="d-icon">&#128737;&#65039;</span><div><small>Gas Safe Registration</small><span class="val">930023</span></div></div>
+</div>
+<div class="cta-panel">
+<h3>Need a plumber or heating engineer in Bridgwater?</h3>
+<p>Call MPS Plumbing &amp; Heating today to discuss plumbing, gas boiler work or central heating for your home.</p>
+<a class="btn" href="tel:+447944281789">&#128222; Call 07944 281789</a>
+<p class="alt">Prefer email? <a href="mailto:MPSPlumbingandheating@outlook.com">MPSPlumbingandheating@outlook.com</a></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<div class="foot">
+<div><b>MPS Plumbing &amp; Heating</b><br>Bridgwater, Somerset<br>Gas Safe Registered &bull; Reg. 930023</div>
+<div class="foot-links">
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a href="tel:+447944281789">07944 281789</a>
+<a href="mailto:MPSPlumbingandheating@outlook.com">Email</a>
+</div>
+</div>
+<div class="foot-base">
+<span>&copy; MPS Plumbing &amp; Heating, 11 Furze Close, Bridgwater, Somerset TA6 7AN</span>
+<span>Preview website</span>
+</div>
+</div>
+</footer>
+<div class="call-bar">
+<a class="call" href="tel:+447944281789">&#128222; Call now</a>
+<a class="mail" href="mailto:MPSPlumbingandheating@outlook.com">&#9993;&#65039; Email</a>
+</div>
+</body>
+</html>

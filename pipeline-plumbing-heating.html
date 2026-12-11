@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pipeline Plumbing & Heating | Newquay, Cornwall</title>
+<meta name="description" content="Pipeline Plumbing and Heating, Newquay, Cornwall. Gas Safe registered no. 929083. Domestic and commercial, out of hours available.">
+<style>
+:root{--black:#111417;--char:#1a1e22;--char2:#23282e;--lime:#c8f31d;--lime2:#a8d40f;--paper:#f4f5f0;--ink:#1c2126;--muted:#5c666f;--line:#dde1d5}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+h1,h2,h3,.cond{font-family:'Arial Narrow',system-ui,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.05}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+::selection{background:var(--lime);color:#111}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(17,20,23,.94);border-bottom:2px solid var(--lime)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{color:#fff;font-weight:700;font-size:1.08rem;line-height:1.2}
+.logo span{color:var(--lime)}
+.logo small{display:block;font-size:.64rem;letter-spacing:.28em;text-transform:uppercase;color:#aeb6bd;font-weight:600}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a{color:#e8ebee;font-weight:700;font-size:.88rem;letter-spacing:.12em;text-transform:uppercase}
+.menu a:hover{color:var(--lime)}
+.call-btn{background:var(--lime);color:#111!important;padding:10px 20px;transform:skewX(-12deg)}
+.call-btn:hover{background:#dcff4d}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;padding:7px 12px;cursor:pointer}
+.hero{color:#fff;padding:155px 0 110px;background:linear-gradient(115deg,transparent 55%,rgba(200,243,29,.09) 55.2%,rgba(200,243,29,.09) 72%,transparent 72.2%),radial-gradient(700px 440px at 90% 5%,rgba(200,243,29,.16),transparent 60%),linear-gradient(160deg,var(--char2),var(--black) 65%)}
+.kicker{display:inline-block;background:var(--lime);color:#111;padding:7px 18px;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800;transform:skewX(-12deg)}
+.hero h1{font-size:clamp(2.8rem,7vw,5rem);font-weight:800;margin:28px 0 22px}
+.hero h1 em{color:var(--lime);font-style:normal}
+.lead{font-size:1.15rem;color:#c9d1d8;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px;margin:36px 0 42px}
+.btn{display:inline-block;padding:14px 30px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.92rem;transform:skewX(-12deg);transition:.2s}
+.btn span{display:inline-block;transform:skewX(12deg)}
+.btn-primary{background:var(--lime);color:#111}
+.btn-primary:hover{background:#dcff4d;transform:skewX(-12deg) translateY(-2px)}
+.btn-ghost{border:2px solid var(--lime);color:var(--lime)}
+.btn-ghost:hover{background:rgba(200,243,29,.12)}
+.hero-meta{color:#aeb6bd;font-size:.88rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.hero-meta i{color:var(--lime);font-style:normal;margin-right:10px}
+section{padding:84px 0}
+.sec-head{max-width:680px;margin-bottom:44px}
+.eyebrow{color:#7a9a06;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;font-weight:800;margin-bottom:12px}
+.sec-head h2{font-size:clamp(2.2rem,4.5vw,3.2rem);font-weight:800;color:var(--black)}
+.sec-head p{color:var(--muted);margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
+.card{background:#fff;border:1px solid var(--line);border-top:6px solid var(--lime);padding:36px 32px;box-shadow:0 12px 32px rgba(17,20,23,.07);transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(17,20,23,.13)}
+.num{font-family:'Arial Narrow',sans-serif;font-size:2.2rem;font-weight:800;color:var(--lime2);line-height:1;margin-bottom:18px}
+.card h3{font-size:1.5rem;font-weight:800;color:var(--black);margin-bottom:12px}
+.card p{color:var(--muted)}
+.tag{display:inline-block;margin-top:20px;font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#3d4a05;background:#eef7c8;padding:6px 12px}
+.gas{background:linear-gradient(160deg,var(--char2),var(--black));color:#fff}
+.gas-grid{display:grid;grid-template-columns:230px 1fr;gap:56px;align-items:center}
+.badge{width:210px;height:210px;border:3px solid var(--lime);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:0 auto;transform:rotate(-3deg);background:rgba(200,243,29,.06)}
+.badge .gs{font-size:1.3rem;font-weight:800;letter-spacing:.14em}
+.badge .no{font-size:2rem;font-weight:800;color:var(--lime)}
+.badge .reg{letter-spacing:.28em;font-size:.7rem;text-transform:uppercase;color:#c9d1d8}
+.gas h2{font-size:clamp(2.2rem,4.5vw,3.2rem);font-weight:800;margin-bottom:16px}
+.gas p{color:#c9d1d8;max-width:62ch}
+.facts{margin-top:28px}
+.fact{padding:14px 0;border-top:1px solid rgba(255,255,255,.16)}
+.fact b{display:block;color:var(--lime);font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:2px}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.c-card{background:#fff;border:1px solid var(--line);border-left:6px solid var(--lime);padding:32px}
+.c-card h3{color:var(--black);font-size:1.4rem;font-weight:800;margin-bottom:10px}
+.c-card a.big{font-size:1.18rem;font-weight:800;color:#5c7a04;word-break:break-all}
+.c-card p{color:var(--muted)}
+footer{background:var(--black);color:#aeb6bd;padding:44px 0;font-size:.92rem}
+.foot{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
+footer b{color:#fff;text-transform:uppercase;letter-spacing:.06em}
+.demo-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:840px){.menu{position:absolute;top:68px;left:0;right:0;background:var(--black);flex-direction:column;align-items:flex-start;padding:18px 24px 24px;gap:16px;display:none}.menu.open{display:flex}.burger{display:block}.gas-grid{grid-template-columns:1fr;gap:44px}section{padding:64px 0}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top">Pipeline <span>Plumbing &amp; Heating</span><small>Newquay &middot; Cornwall</small></a>
+<button class="burger" id="burger" aria-label="Toggle menu">&#9776;</button>
+<nav class="menu" id="menu">
+<a href="#services">Services</a><a href="#gas-safe">Gas Safe</a><a href="#contact">Contact</a>
+<a class="call-btn" href="tel:+447508330585">07508 330585</a>
+</nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="kicker">Gas Safe Registered &middot; No. 929083</span>
+<h1>Piped right.<br><em>Fitted safe.</em></h1>
+<p class="lead">Pipeline Plumbing and Heating &mdash; plumbing, heating and gas installation pipework for domestic and commercial customers in Newquay and across Cornwall, with out of hours availability.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="tel:+447508330585"><span>Call 07508 330585</span></a>
+<a class="btn btn-ghost" href="mailto:pipelineplumbing2@gmail.com"><span>Email Us</span></a>
+</div>
+<p class="hero-meta"><i>&#9670;</i>Domestic &amp; Commercial &middot; Out of Hours Available</p>
+</div></section>
+<section id="services"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">What we do</p><h2>Services</h2>
+<p>Straight-talking, properly fitted work &mdash; from household plumbing to gas pipework and caravan gas jobs.</p></div>
+<div class="cards">
+<article class="card reveal"><div class="num">01</div>
+<h3>Plumbing &amp; Heating</h3>
+<p>Domestic and commercial plumbing and heating work, done properly and built to last.</p>
+<span class="tag">Domestic &amp; Commercial</span></article>
+<article class="card reveal"><div class="num">02</div>
+<h3>Gas Installation Pipework</h3>
+<p>Gas installation pipework fitted by a Gas Safe registered engineer, to the required standards.</p>
+<span class="tag">Gas Safe No. 929083</span></article>
+<article class="card reveal"><div class="num">03</div>
+<h3>Caravan Gas Work (LPG)</h3>
+<p>LPG cookers and closed-flue gas fires installed for touring, static and park homes.</p>
+<span class="tag">LPG &middot; Touring, Static &amp; Park Homes</span></article>
+</div></div></section>
+<section class="gas" id="gas-safe"><div class="wrap gas-grid">
+<div class="badge reveal"><span class="gs">GAS SAFE</span><span class="no">929083</span><span class="reg">Registered</span></div>
+<div class="reveal"><p class="eyebrow">Registered &amp; qualified</p>
+<h2>Gas Safe Registered</h2>
+<p>Gas work should only ever be done by someone on the Gas Safe Register &mdash; with us, it always is.</p>
+<div class="facts">
+<div class="fact"><b>Registration No.</b><span>Gas Safe registered &mdash; 929083</span></div>
+<div class="fact"><b>Customer Base</b><span>Domestic &amp; commercial</span></div>
+<div class="fact"><b>Availability</b><span>Out of hours available</span></div>
+<div class="fact"><b>Location</b><span>Newquay, Cornwall</span></div>
+</div></div></div></section>
+<section id="contact"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Contact</p><h2>Contact</h2>
+<p>Call or email and we&rsquo;ll get back to you as soon as we can.</p></div>
+<div class="contact-grid">
+<div class="c-card reveal"><h3>Phone</h3><a class="big" href="tel:+447508330585">07508 330585</a><p>Out of hours available.</p></div>
+<div class="c-card reveal"><h3>Email</h3><a class="big" href="mailto:pipelineplumbing2@gmail.com">pipelineplumbing2@gmail.com</a><p>Send us a message.</p></div>
+<div class="c-card reveal"><h3>Find Us</h3><p><b>31 Curlew Close,<br>Newquay TR7 1SU</b></p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot"><b>Pipeline Plumbing &amp; Heating</b>
+<span>31 Curlew Close, Newquay TR7 1SU &middot; Gas Safe Registered No. 929083</span></div>
+<p>&copy; 2026 Pipeline Plumbing and Heating. All rights reserved.</p>
+<p class="demo-note">Demo website concept</p>
+</div></footer>
+<script>
+const m=document.getElementById('menu'),b=document.getElementById('burger');
+b.addEventListener('click',()=>m.classList.toggle('open'));
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>m.classList.remove('open')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

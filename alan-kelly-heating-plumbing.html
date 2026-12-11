@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alan Kelly Heating and Plumbing | Newquay, Cornwall</title>
+<meta name="description" content="Alan Kelly Heating and Plumbing, Newquay, Cornwall. Gas Safe registered no. 197331. Out of hours available.">
+<style>
+:root{--wine:#3d0a18;--wine2:#551226;--wine3:#6d1a32;--gold:#c2a15c;--gold2:#a9863f;--cream:#f7f0e1;--paper:#fdfaf2;--ink:#35202a;--muted:#7a626e;--line:#e8dbc3}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3,.serif{font-family:Georgia,'Playfair Display','Times New Roman',serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+::selection{background:var(--gold);color:#2a1c05}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(61,10,24,.94);border-bottom:1px solid rgba(194,161,92,.45)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{color:var(--cream);font-family:Georgia,serif;font-size:1.08rem;line-height:1.2}
+.logo b{color:var(--gold);font-weight:600}
+.logo small{display:block;font-family:system-ui,sans-serif;font-size:.64rem;letter-spacing:.3em;text-transform:uppercase;color:#d8c4a8;font-weight:600}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a{color:#f0e4d2;font-weight:600;font-size:.95rem}
+.menu a:hover{color:var(--gold)}
+.call-btn{background:var(--gold);color:#2a1c05!important;padding:10px 20px;border-radius:4px;font-weight:700}
+.call-btn:hover{background:#d3b576}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:4px;padding:7px 12px;cursor:pointer}
+.hero{color:var(--cream);text-align:center;padding:120px 24px 76px;background:radial-gradient(720px 460px at 50% 0%,rgba(194,161,92,.22),transparent 62%),linear-gradient(165deg,var(--wine3),var(--wine) 65%)}
+.frame{border:1px solid rgba(194,161,92,.5);max-width:1120px;margin:0 auto;padding:70px 30px 60px}
+.kicker{display:inline-block;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);color:#e6cf9f;padding:9px 26px;font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;font-weight:700}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:600;margin:34px auto 22px;max-width:16ch}
+.hero h1 em{color:var(--gold);font-style:italic}
+.lead{font-size:1.12rem;color:#e8d9d2;max-width:54ch;margin:0 auto}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:38px 0 40px}
+.btn{display:inline-block;padding:14px 30px;border-radius:4px;font-weight:700;transition:.2s}
+.btn-primary{background:var(--gold);color:#2a1c05}
+.btn-primary:hover{background:#d3b576;transform:translateY(-2px)}
+.btn-ghost{border:1px solid var(--gold);color:#e6cf9f}
+.btn-ghost:hover{background:rgba(194,161,92,.14)}
+.hero-meta{color:#d8c4a8;font-size:.82rem;letter-spacing:.24em;text-transform:uppercase;font-weight:600}
+section{padding:84px 0}
+.sec-head{max-width:680px;margin:0 auto 46px;text-align:center}
+.eyebrow{color:var(--gold2);letter-spacing:.26em;text-transform:uppercase;font-size:.78rem;font-weight:800;margin-bottom:12px}
+.sec-head h2{font-size:clamp(2rem,4vw,2.9rem);color:var(--wine);font-weight:600}
+.sec-head p{color:var(--muted);margin-top:14px}
+.rule{width:72px;height:2px;background:var(--gold);margin:20px auto 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.card{background:var(--paper);border:1px solid var(--line);padding:36px 32px;text-align:center;box-shadow:0 10px 30px rgba(61,10,24,.06);transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(61,10,24,.12)}
+.num{font-family:Georgia,serif;font-style:italic;font-size:1.5rem;color:var(--gold2);margin-bottom:14px}
+.card h3{font-size:1.35rem;color:var(--wine);margin-bottom:12px}
+.card p{color:var(--muted)}
+.gas{background:linear-gradient(165deg,var(--wine2),var(--wine));color:var(--cream)}
+.gas-grid{display:grid;grid-template-columns:230px 1fr;gap:56px;align-items:center}
+.badge{width:210px;height:210px;border-radius:50%;border:2px solid var(--gold);outline:1px solid rgba(194,161,92,.4);outline-offset:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:0 auto;background:radial-gradient(circle at 50% 35%,rgba(194,161,92,.26),transparent 65%)}
+.badge .gs{font-family:Georgia,serif;font-size:1.4rem}
+.badge .no{font-size:1.9rem;font-weight:800;color:var(--gold)}
+.badge .reg{letter-spacing:.3em;font-size:.68rem;text-transform:uppercase;color:#e6cf9f}
+.gas h2{font-size:clamp(2rem,4vw,2.9rem);font-weight:600;margin-bottom:16px}
+.gas p{color:#e8d9d2;max-width:62ch}
+.facts{margin-top:28px}
+.fact{padding:14px 0;border-top:1px solid rgba(247,240,225,.18)}
+.fact b{display:block;color:#e6cf9f;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:2px}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.c-card{background:var(--paper);border:1px solid var(--line);padding:34px;text-align:center}
+.c-card .ic{font-size:1.6rem;color:var(--gold2);margin-bottom:12px}
+.c-card h3{color:var(--wine);font-size:1.3rem;margin-bottom:10px}
+.c-card a.big{font-size:1.15rem;font-weight:700;color:var(--wine3);word-break:break-all}
+.c-card p{color:var(--muted)}
+footer{background:var(--wine);color:#d8c4a8;padding:44px 0;font-size:.92rem;text-align:center}
+footer .serif{color:var(--cream);font-size:1.2rem;margin-bottom:8px}
+footer .serif b{color:var(--gold);font-weight:600}
+.demo-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(247,240,225,.16);font-size:.8rem;letter-spacing:.24em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:840px){.menu{position:absolute;top:68px;left:0;right:0;background:var(--wine);flex-direction:column;align-items:flex-start;padding:18px 24px 24px;gap:16px;display:none}.menu.open{display:flex}.burger{display:block}.gas-grid{grid-template-columns:1fr;gap:44px}section{padding:64px 0}.frame{padding:48px 20px 42px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><b>Alan Kelly</b> Heating and Plumbing<small>Newquay &middot; Cornwall</small></a>
+<button class="burger" id="burger" aria-label="Toggle menu">&#9776;</button>
+<nav class="menu" id="menu">
+<a href="#services">Services</a><a href="#gas-safe">Gas Safe</a><a href="#contact">Contact</a>
+<a class="call-btn" href="tel:+441637850337">01637 850337</a>
+</nav></div></header>
+<main id="top">
+<section class="hero"><div class="frame">
+<span class="kicker">Gas Safe Registered &middot; No. 197331</span>
+<h1>Heating &amp; plumbing, <em>done with care.</em></h1>
+<p class="lead">Alan Kelly Heating and Plumbing &mdash; gas and plumbing work for homes in Newquay and across Cornwall, with out of hours availability when it matters most.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="tel:+441637850337">Call 01637 850337</a>
+<a class="btn btn-ghost" href="mailto:alankelly466@gmail.com">Email Alan</a>
+</div>
+<p class="hero-meta">Out of hours available &middot; 6 Polvella Close, Newquay TR7 1QG</p>
+</div></section>
+<section id="services"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">What Alan does</p><h2>Gas Safe Competencies</h2><div class="rule"></div>
+<p>The areas of gas work Alan is registered to carry out, delivered to the standard your home deserves.</p></div>
+<div class="cards">
+<article class="card reveal"><div class="num">I</div><h3>Domestic Cookers &amp; Hobs</h3><p>Domestic gas cookers and hobs, fitted and checked with care.</p></article>
+<article class="card reveal"><div class="num">II</div><h3>Gas Boilers &amp; Central Heating</h3><p>Gas boilers and central heating systems for the home.</p></article>
+<article class="card reveal"><div class="num">III</div><h3>Gas Fires</h3><p>Gas fires installed and looked after, safely and tidily.</p></article>
+<article class="card reveal"><div class="num">IV</div><h3>Gas Water Heaters</h3><p>Gas water heaters fitted for reliable hot water at home.</p></article>
+<article class="card reveal"><div class="num">V</div><h3>Vented Hot Water Cylinders</h3><p>Vented hot water cylinders worked on and installed.</p></article>
+<article class="card reveal"><div class="num">VI</div><h3>Gas Installation Pipework</h3><p>Gas installation pipework fitted to the required standards.</p></article>
+</div></div></section>
+<section class="gas" id="gas-safe"><div class="wrap gas-grid">
+<div class="badge reveal"><span class="gs">Gas Safe</span><span class="no">197331</span><span class="reg">Registered</span></div>
+<div class="reveal"><p class="eyebrow">Registered &amp; qualified</p>
+<h2>Gas Safe Registered</h2>
+<p>Gas work should only ever be done by someone on the Gas Safe Register &mdash; with Alan, it always is.</p>
+<div class="facts">
+<div class="fact"><b>Registration No.</b><span>Gas Safe registered &mdash; 197331</span></div>
+<div class="fact"><b>Availability</b><span>Out of hours available</span></div>
+<div class="fact"><b>Location</b><span>Newquay, Cornwall</span></div>
+</div></div></div></section>
+<section id="contact"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Contact</p><h2>Contact</h2><div class="rule"></div>
+<p>Call or email and Alan will get back to you as soon as he can.</p></div>
+<div class="contact-grid">
+<div class="c-card reveal"><div class="ic">&#9742;</div><h3>Telephone</h3><a class="big" href="tel:+441637850337">01637 850337</a></div>
+<div class="c-card reveal"><div class="ic">&#9993;</div><h3>Email</h3><a class="big" href="mailto:alankelly466@gmail.com">alankelly466@gmail.com</a></div>
+<div class="c-card reveal"><div class="ic">&#8962;</div><h3>Address</h3><p><b>6 Polvella Close,<br>Newquay TR7 1QG</b></p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<p class="serif"><b>Alan Kelly</b> Heating and Plumbing</p>
+<p>6 Polvella Close, Newquay TR7 1QG &middot; Gas Safe Registered No. 197331</p>
+<p>&copy; 2026 Alan Kelly Heating and Plumbing. All rights reserved.</p>
+<p class="demo-note">Demo website concept</p>
+</div></footer>
+<script>
+const m=document.getElementById('menu'),b=document.getElementById('burger');
+b.addEventListener('click',()=>m.classList.toggle('open'));
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>m.classList.remove('open')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

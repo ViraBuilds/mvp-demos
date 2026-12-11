@@ -14,143 +14,126 @@ h1,h2,h3,.serif{font-family:Georgia,'Playfair Display','Times New Roman',serif;l
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 ::selection{background:var(--copper);color:#fff}
-header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(10,28,54,.9);backdrop-filter:blur(10px);border-bottom:1px solid rgba(208,138,78,.35)}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(10,28,54,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(208,138,78,.35)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-.logo{display:flex;align-items:center;gap:12px;color:var(--cream);font-weight:700;font-size:1.05rem}
-.logo .mark{width:40px;height:40px;border:1.5px solid var(--copper);border-radius:50%;display:grid;place-items:center;color:var(--copper);font-family:Georgia,serif;font-size:1.15rem;flex:none}
-.logo small{display:block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:#c9d4e6;font-weight:600}
+.logo{color:var(--cream);font-family:Georgia,serif;font-size:1.08rem;line-height:1.2}
+.logo b{color:var(--copper);font-weight:600}
+.logo small{display:block;font-family:system-ui,sans-serif;font-size:.64rem;letter-spacing:.3em;text-transform:uppercase;color:#c9d4e6;font-weight:600}
 .menu{display:flex;align-items:center;gap:28px}
 .menu a{color:#dbe4f2;font-size:.95rem;font-weight:600}
 .menu a:hover{color:var(--copper)}
-.call-btn{background:var(--copper);color:#20140a!important;padding:10px 18px;border-radius:999px}
+.call-btn{background:var(--copper);color:#20140a!important;padding:10px 20px;border-radius:999px;font-weight:700}
 .call-btn:hover{background:#e09a5c}
-.burger{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:7px 12px;font-size:1rem;cursor:pointer}
-.hero{min-height:88vh;min-height:100svh;display:flex;align-items:center;color:var(--cream);padding:130px 0 80px;background:radial-gradient(720px 460px at 85% 12%,rgba(208,138,78,.34),transparent 62%),radial-gradient(560px 380px at 8% 90%,rgba(38,84,150,.5),transparent 60%),linear-gradient(150deg,var(--navy) 0%,var(--navy2) 55%,var(--navy3) 100%)}
-.kicker{display:inline-flex;gap:10px;align-items:center;border:1px solid rgba(208,138,78,.55);color:#f0c9a3;padding:7px 16px;border-radius:999px;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
-.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);font-weight:600;max-width:14ch;margin:26px 0 20px}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:8px;padding:7px 12px;cursor:pointer}
+.hero{min-height:92vh;min-height:100svh;display:flex;align-items:center;color:var(--cream);padding:130px 0 80px;background:repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 2px,transparent 2px 26px),radial-gradient(720px 460px at 85% 12%,rgba(208,138,78,.3),transparent 62%),linear-gradient(150deg,var(--navy),var(--navy2) 55%,var(--navy3))}
+.kicker{display:inline-flex;gap:10px;align-items:center;border:1px solid rgba(208,138,78,.55);color:#f0c9a3;padding:7px 18px;border-radius:999px;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--copper);display:inline-block}
+.hero h1{font-size:clamp(2.8rem,6.5vw,4.8rem);font-weight:600;margin:28px 0 22px}
 .hero h1 em{color:var(--copper);font-style:italic}
-.lead{font-size:1.15rem;color:#d5deee;max-width:56ch}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 42px}
-.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;font-size:1rem;transition:.2s}
+.lead{font-size:1.15rem;color:#d5deee;max-width:54ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin:36px 0 44px}
+.btn{display:inline-block;padding:14px 30px;border-radius:999px;font-weight:700;transition:.2s}
 .btn-primary{background:var(--copper);color:#20140a}
 .btn-primary:hover{background:#e09a5c;transform:translateY(-2px)}
-.btn-ghost{border:1px solid rgba(247,241,230,.5);color:var(--cream)}
-.btn-ghost:hover{border-color:var(--copper);color:#f0c9a3}
-.hero-meta{display:flex;flex-wrap:wrap;gap:12px 34px;color:#b9c7dc;font-size:.95rem;border-top:1px solid rgba(255,255,255,.14);padding-top:24px}
-.hero-meta b{color:var(--cream)}
+.btn-ghost{border:1px solid rgba(208,138,78,.7);color:#f0c9a3}
+.btn-ghost:hover{background:rgba(208,138,78,.12)}
+.hero-meta{color:#b9c7dc;font-size:.95rem}
+.hero-meta i{width:8px;height:8px;border-radius:50%;background:var(--copper);display:inline-block;margin-right:10px}
 section{padding:88px 0}
-.sec-head{max-width:640px;margin-bottom:44px}
-.eyebrow{color:var(--copper2);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;font-weight:800;margin-bottom:12px}
-.sec-head h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--navy);font-weight:600}
+.sec-head{max-width:660px;margin-bottom:46px}
+.eyebrow{color:var(--copper2);letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;font-weight:800;margin-bottom:12px}
+.sec-head h2{font-size:clamp(2rem,4vw,2.9rem);color:var(--navy);font-weight:600}
 .sec-head p{color:var(--muted);margin-top:14px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:36px 32px;box-shadow:0 10px 30px rgba(16,38,74,.06);transition:.25s}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:38px 34px;box-shadow:0 10px 30px rgba(16,38,74,.06);transition:.25s}
 .card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(16,38,74,.12)}
-.icon{width:58px;height:58px;border-radius:16px;background:linear-gradient(140deg,var(--navy2),var(--navy));display:grid;place-items:center;margin-bottom:22px}
-.icon svg{width:28px;height:28px;fill:var(--copper)}
+.icon{width:58px;height:58px;border-radius:16px;background:linear-gradient(140deg,var(--navy2),var(--navy));display:grid;place-items:center;font-size:1.55rem;margin-bottom:22px}
 .card h3{font-size:1.45rem;color:var(--navy);margin-bottom:12px}
 .card p{color:var(--muted)}
-.tag{display:inline-block;margin-top:20px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--copper2);background:#f8ecdd;padding:6px 12px;border-radius:999px}
+.tag{display:inline-block;margin-top:22px;font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--copper2);background:#f8ecdd;padding:7px 14px;border-radius:999px}
 .gas{background:linear-gradient(160deg,var(--navy),var(--navy2));color:var(--cream)}
 .gas-grid{display:grid;grid-template-columns:230px 1fr;gap:56px;align-items:center}
-.badge{width:210px;height:210px;border-radius:50%;border:2px solid var(--copper);outline:1px solid rgba(208,138,78,.4);outline-offset:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:0 auto;background:radial-gradient(circle at 50% 35%,rgba(208,138,78,.22),transparent 65%)}
-.badge .gs{font-family:Georgia,serif;font-size:1.5rem}
-.badge .reg{letter-spacing:.2em;font-size:.72rem;text-transform:uppercase;color:#f0c9a3;margin:8px 0 4px}
-.badge .no{font-size:1.7rem;font-weight:800;color:var(--copper)}
-.gas h2{font-size:clamp(2rem,4vw,2.8rem);font-weight:600;margin-bottom:16px}
+.badge{width:210px;height:210px;border-radius:50%;border:2px solid var(--copper);outline:1px solid rgba(208,138,78,.4);outline-offset:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:0 auto;background:radial-gradient(circle at 50% 35%,rgba(208,138,78,.24),transparent 65%)}
+.badge .gs{font-family:Georgia,serif;font-size:1.45rem}
+.badge .no{font-size:1.85rem;font-weight:800;color:var(--copper)}
+.badge .reg{letter-spacing:.28em;font-size:.68rem;text-transform:uppercase;color:#f0c9a3}
+.gas h2{font-size:clamp(2rem,4vw,2.9rem);font-weight:600;margin-bottom:16px}
 .gas p{color:#cfdaec;max-width:62ch}
-.facts{margin-top:30px;display:grid;gap:0}
-.fact{display:flex;gap:18px;padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
-.fact b{min-width:150px;color:#f0c9a3;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;padding-top:3px}
+.facts{margin-top:30px}
+.fact{padding:15px 0;border-top:1px solid rgba(255,255,255,.15)}
+.fact b{display:block;color:#f0c9a3;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:3px}
 .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
-.c-card{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:32px}
-.c-card h3{color:var(--navy);font-size:1.25rem;margin-bottom:10px}
-.c-card a.big{font-size:1.2rem;font-weight:800;color:var(--copper2);word-break:break-all}
+.c-card{background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:34px}
+.c-card h3{color:var(--navy);font-size:1.3rem;margin-bottom:10px}
+.c-card a.big{font-size:1.18rem;font-weight:800;color:var(--copper2);word-break:break-all}
 .c-card p{color:var(--muted)}
-footer{background:var(--navy);color:#aebdd2;padding:44px 0;font-size:.92rem}
-.foot{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
-footer .serif{color:var(--cream);font-size:1.15rem}
-.demo-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:.82rem;color:#8496b0}
+footer{background:var(--navy);color:#aebdd2;padding:46px 0;font-size:.92rem;text-align:center}
+footer .serif{color:var(--cream);font-size:1.25rem;margin-bottom:8px}
+footer .serif b{color:var(--copper);font-weight:600}
+.demo-note{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.13);font-size:.8rem;letter-spacing:.26em;text-transform:uppercase}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:840px){.menu{position:absolute;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:flex-start;padding:18px 24px 24px;gap:16px;display:none}.menu.open{display:flex}.burger{display:block}.gas-grid{grid-template-columns:1fr;gap:40px}.fact{flex-direction:column;gap:2px}.fact b{min-width:0}section{padding:64px 0}}
+@media(max-width:840px){.menu{position:absolute;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;align-items:flex-start;padding:18px 24px 24px;gap:16px;display:none}.menu.open{display:flex}.burger{display:block}.gas-grid{grid-template-columns:1fr;gap:44px}section{padding:64px 0}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="logo" href="#top"><span class="mark">F</span><span>Foreman<small>Plumbing &amp; Heating</small></span></a>
+<a class="logo" href="#top"><b>Foreman</b> Plumbing &amp; Heating<small>Newquay &middot; Cornwall</small></a>
 <button class="burger" id="burger" aria-label="Toggle menu">&#9776;</button>
 <nav class="menu" id="menu">
 <a href="#services">Services</a><a href="#gas-safe">Gas Safe</a><a href="#contact">Contact</a>
-<a class="call-btn" href="tel:+447882483640">07882 483640</a>
+<a class="call-btn" href="tel:+447882483640">&#9742; 07882 483640</a>
 </nav></div></header>
 <main id="top">
 <section class="hero"><div class="wrap">
-<span class="kicker">Gas Safe Registered &middot; No. 570657</span>
-<h1>Heating &amp; plumbing, <em>done properly.</em></h1>
-<p class="lead">Foreman Plumbing and Heating looks after domestic plumbing, heating and gas boiler installations in Newquay, Cornwall &mdash; with Gas Safe registered engineer Ross Alexander Foreman.</p>
+<span class="kicker"><i></i>Gas Safe Registered &middot; No. 570657</span>
+<h1>Warm homes,<br><em>well served.</em></h1>
+<p class="lead">Foreman Plumbing and Heating &mdash; domestic plumbing, heating and gas boiler installations for homes in Newquay and across Cornwall, carried out personally by registered engineer Ross Alexander Foreman.</p>
 <div class="hero-actions">
 <a class="btn btn-primary" href="tel:+447882483640">Call 07882 483640</a>
-<a class="btn btn-ghost" href="#services">Our services</a>
+<a class="btn btn-ghost" href="mailto:RossForeman83@Gmail.com">Email Ross</a>
 </div>
-<div class="hero-meta">
-<span><b>Based in</b> Newquay, Cornwall</span>
-<span><b>Engineer</b> Ross Alexander Foreman</span>
-<span><b>Scope</b> Domestic work</span>
-</div>
+<p class="hero-meta"><i></i>Domestic work &middot; 2 Lyons Court, Newquay TR7 3FF</p>
 </div></section>
 <section id="services"><div class="wrap">
-<div class="sec-head reveal">
-<p class="eyebrow">What we do</p>
-<h2>Services</h2>
-<p>Straightforward plumbing and heating for homes in Newquay and across Cornwall.</p>
-</div>
+<div class="sec-head reveal"><p class="eyebrow">What we do</p><h2>Services</h2>
+<p>Honest, careful work for homes across Newquay and Cornwall.</p></div>
 <div class="cards">
-<article class="card reveal">
-<div class="icon"><svg viewBox="0 0 24 24"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg></div>
+<article class="card reveal"><div class="icon">&#128295;</div>
 <h3>Plumbing &amp; Heating</h3>
-<p>Domestic plumbing and heating work, carried out by a Gas Safe registered engineer based in Newquay.</p>
-<span class="tag">Domestic work</span>
-</article>
-<article class="card reveal">
-<div class="icon"><svg viewBox="0 0 24 24"><path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"/></svg></div>
+<p>Domestic plumbing and heating, done properly from first visit to finish.</p>
+<span class="tag">Domestic work</span></article>
+<article class="card reveal"><div class="icon">&#128293;</div>
 <h3>Gas Boiler Installations</h3>
-<p>New gas boiler installations for domestic properties, fitted by a registered Gas Safe engineer.</p>
-<span class="tag">Gas Safe No. 570657</span>
-</article>
+<p>New gas boilers installed safely by a Gas Safe registered engineer.</p>
+<span class="tag">Gas Safe No. 570657</span></article>
 </div></div></section>
 <section class="gas" id="gas-safe"><div class="wrap gas-grid">
-<div class="badge reveal"><span class="gs">Gas Safe</span><span class="reg">Registered</span><span class="no">570657</span></div>
-<div class="reveal">
-<p class="eyebrow">Registered &amp; qualified</p>
+<div class="badge reveal"><span class="gs">Gas Safe</span><span class="no">570657</span><span class="reg">Registered</span></div>
+<div class="reveal"><p class="eyebrow">Registered &amp; qualified</p>
 <h2>Gas Safe Registered</h2>
-<p>Gas work should only ever be carried out by an engineer on the Gas Safe Register. Foreman Plumbing and Heating is registered for domestic gas work, so you can check the registration before any work begins.</p>
+<p>Gas work should only ever be done by someone on the Gas Safe Register &mdash; with Ross, it always is.</p>
 <div class="facts">
-<div class="fact"><b>Registration</b><span>Gas Safe no. 570657</span></div>
+<div class="fact"><b>Registration No.</b><span>Gas Safe registered &mdash; 570657</span></div>
 <div class="fact"><b>Engineer</b><span>Ross Alexander Foreman</span></div>
-<div class="fact"><b>Scope</b><span>Domestic gas work</span></div>
-<div class="fact"><b>Business</b><span>Foreman Plumbing and Heating, Newquay, Cornwall</span></div>
+<div class="fact"><b>Scope</b><span>Domestic work</span></div>
+<div class="fact"><b>Location</b><span>Newquay, Cornwall</span></div>
 </div></div></div></section>
 <section id="contact"><div class="wrap">
-<div class="sec-head reveal">
-<p class="eyebrow">Contact</p>
-<h2>Get in touch</h2>
-<p>For plumbing, heating and gas boiler installations in Newquay, Cornwall, call or email Ross directly.</p>
-</div>
+<div class="sec-head reveal"><p class="eyebrow">Contact</p><h2>Contact</h2>
+<p>Call or email Ross directly &mdash; no call centres, no fuss.</p></div>
 <div class="contact-grid">
-<div class="c-card reveal"><h3>Call</h3><a class="big" href="tel:+447882483640">07882 483640</a><p>Speak to Ross Alexander Foreman.</p></div>
-<div class="c-card reveal"><h3>Email</h3><a class="big" href="mailto:RossForeman83@Gmail.com">RossForeman83@Gmail.com</a><p>Send a message any time.</p></div>
-<div class="c-card reveal"><h3>Visit</h3><p><b>2 Lyons Court<br>Newquay TR7 3FF<br>Cornwall</b></p></div>
+<div class="c-card reveal"><h3>Phone</h3><a class="big" href="tel:+447882483640">07882 483640</a></div>
+<div class="c-card reveal"><h3>Email</h3><a class="big" href="mailto:RossForeman83@Gmail.com">RossForeman83@Gmail.com</a></div>
+<div class="c-card reveal"><h3>Based at</h3><p><b>2 Lyons Court,<br>Newquay TR7 3FF</b></p></div>
 </div></div></section>
 </main>
 <footer><div class="wrap">
-<div class="foot">
-<span class="serif">Foreman Plumbing and Heating</span>
-<span>2 Lyons Court, Newquay TR7 3FF, Cornwall</span>
-<span>Gas Safe Registered No. 570657</span>
-</div>
-<p class="demo-note">Demo website concept prepared for Foreman Plumbing and Heating. &copy; 2026</p>
+<p class="serif"><b>Foreman</b> Plumbing and Heating</p>
+<p>2 Lyons Court, Newquay TR7 3FF &middot; Gas Safe Registered No. 570657</p>
+<p>&copy; 2026 Foreman Plumbing and Heating. All rights reserved.</p>
+<p class="demo-note">Demo website concept</p>
 </div></footer>
 <script>
 const m=document.getElementById('menu'),b=document.getElementById('burger');

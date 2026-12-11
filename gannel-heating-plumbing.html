@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gannel Heating & Plumbing | Newquay, Cornwall</title>
+<meta name="description" content="Gannel Heating and Plumbing, Newquay, Cornwall. Gas Safe registered no. 924451. Out of hours available.">
+<style>
+:root{--deep:#073b3a;--deep2:#0a4f4d;--teal:#0d9488;--teal2:#14b8a6;--mint:#99e5d8;--sand:#f6ecd7;--sand2:#efe0c3;--ink:#173b3a;--muted:#55706d;--line:#e3d5b8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+::selection{background:var(--teal2);color:#fff}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(7,59,58,.92);backdrop-filter:blur(10px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{color:#fff;font-weight:800;font-size:1.08rem;line-height:1.2}
+.logo span{color:var(--mint)}
+.logo small{display:block;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:#bfe6dd;font-weight:600}
+.menu{display:flex;align-items:center;gap:28px}
+.menu a{color:#e6f4f0;font-weight:600;font-size:.95rem}
+.menu a:hover{color:var(--mint)}
+.call-btn{background:var(--teal);color:#fff!important;padding:10px 20px;border-radius:999px}
+.call-btn:hover{background:var(--teal2)}
+.burger{display:none;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;border-radius:10px;padding:7px 12px;cursor:pointer}
+.hero{color:#fff;padding:150px 0 150px;position:relative;background:radial-gradient(720px 460px at 88% 8%,rgba(20,184,166,.4),transparent 62%),radial-gradient(560px 380px at 5% 95%,rgba(13,148,136,.45),transparent 60%),linear-gradient(155deg,var(--deep),var(--deep2) 60%,#0d625e)}
+.hero::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:90px;background:var(--sand);border-radius:50% 50% 0 0/100% 100% 0 0}
+.kicker{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(153,229,216,.5);color:var(--mint);padding:7px 16px;border-radius:999px;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--teal2);display:inline-block}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.08;letter-spacing:-.02em;margin:26px 0 20px}
+.hero h1 em{color:var(--mint);font-style:normal}
+.lead{font-size:1.15rem;color:#d7efea;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin:34px 0 40px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:700;transition:.2s}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:var(--teal2);transform:translateY(-2px)}
+.btn-sand{background:var(--sand);color:var(--deep)}
+.btn-sand:hover{background:#fff;transform:translateY(-2px)}
+.hero-meta{color:#bfe6dd;font-size:.95rem}
+.hero-meta i{width:8px;height:8px;border-radius:50%;background:var(--teal2);display:inline-block;margin-right:10px}
+section{padding:84px 0}
+.sec-head{max-width:660px;margin-bottom:44px}
+.eyebrow{color:var(--teal);letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;font-weight:800;margin-bottom:12px}
+.sec-head h2{font-size:clamp(2rem,4vw,2.8rem);color:var(--deep);letter-spacing:-.02em}
+.sec-head p{color:var(--muted);margin-top:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}
+.card{background:#fffdf7;border:1px solid var(--line);border-radius:26px;padding:36px 32px;box-shadow:0 12px 32px rgba(7,59,58,.07);transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(7,59,58,.13)}
+.icon{width:58px;height:58px;border-radius:20px;background:linear-gradient(140deg,var(--teal2),var(--deep2));display:grid;place-items:center;font-size:1.6rem;margin-bottom:22px}
+.card h3{font-size:1.35rem;color:var(--deep);margin-bottom:12px;line-height:1.3}
+.card p{color:var(--muted)}
+.tag{display:inline-block;margin-top:20px;font-size:.76rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--deep2);background:#d9f2ec;padding:6px 12px;border-radius:999px}
+.gas{background:linear-gradient(160deg,var(--deep),var(--deep2));color:#fff;border-radius:44px;margin:0 18px}
+.gas-grid{display:grid;grid-template-columns:230px 1fr;gap:56px;align-items:center}
+.badge{width:210px;height:210px;border-radius:50%;border:2px solid var(--teal2);outline:1px solid rgba(20,184,166,.4);outline-offset:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;margin:0 auto;background:radial-gradient(circle at 50% 35%,rgba(20,184,166,.3),transparent 65%)}
+.badge .gs{font-size:1.35rem;font-weight:800;letter-spacing:.06em}
+.badge .no{font-size:1.9rem;font-weight:800;color:var(--mint)}
+.badge .reg{letter-spacing:.24em;font-size:.7rem;text-transform:uppercase;color:#bfe6dd}
+.gas h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:16px}
+.gas p{color:#d7efea;max-width:62ch}
+.facts{margin-top:28px}
+.fact{padding:14px 0;border-top:1px solid rgba(255,255,255,.16)}
+.fact b{display:block;color:var(--mint);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2px}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px}
+.c-card{background:#fffdf7;border:1px solid var(--line);border-radius:26px;padding:32px}
+.c-card h3{color:var(--deep);font-size:1.25rem;margin-bottom:10px}
+.c-card a.big{font-size:1.2rem;font-weight:800;color:var(--teal);word-break:break-all}
+.c-card p{color:var(--muted)}
+footer{background:var(--deep);color:#bfe6dd;padding:44px 0;font-size:.92rem;margin-top:20px}
+.foot{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between}
+footer b{color:#fff}
+.demo-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:840px){.menu{position:absolute;top:68px;left:0;right:0;background:var(--deep);flex-direction:column;align-items:flex-start;padding:18px 24px 24px;gap:16px;display:none}.menu.open{display:flex}.burger{display:block}.gas-grid{grid-template-columns:1fr;gap:40px}section{padding:64px 0}.gas{margin:0 10px}}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top">Gannel <span>Heating &amp; Plumbing</span><small>Newquay &middot; Cornwall</small></a>
+<button class="burger" id="burger" aria-label="Toggle menu">&#9776;</button>
+<nav class="menu" id="menu">
+<a href="#services">Services</a><a href="#gas-safe">Gas Safe</a><a href="#contact">Contact</a>
+<a class="call-btn" href="tel:+447539478669">07539 478669</a>
+</nav></div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<span class="kicker"><i></i>Gas Safe Registered &middot; No. 924451</span>
+<h1>Warm in winter.<br><em>Cool in summer.</em></h1>
+<p class="lead">Gannel Heating and Plumbing &mdash; plumbing, heating and air-conditioning installation, plus gas and oil-fired boiler installations for homes across Newquay and Cornwall.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="tel:+447539478669">Call 07539 478669</a>
+<a class="btn btn-sand" href="mailto:gannelhp@gmail.com">Email Us</a>
+</div>
+<p class="hero-meta"><i></i>Out of hours available &middot; 1 Chyverton Close, Newquay TR7 2AR</p>
+</div></section>
+<section id="services"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">What we do</p><h2>Services</h2>
+<p>Everything your home needs to stay comfortable, whatever the Cornish weather is doing.</p></div>
+<div class="cards">
+<article class="card reveal"><div class="icon">&#127968;</div>
+<h3>Plumbing, Heating and Air-Conditioning Installation</h3>
+<p>From everyday plumbing to full heating and air-conditioning installs &mdash; comfort in every season.</p>
+<span class="tag">Home comfort</span></article>
+<article class="card reveal"><div class="icon">&#128293;</div>
+<h3>Gas-Fired Boiler Installations</h3>
+<p>Gas-fired boiler installations carried out by a Gas Safe registered engineer &mdash; safety first, warmth always.</p>
+<span class="tag">Gas Safe No. 924451</span></article>
+<article class="card reveal"><div class="icon">&#128738;</div>
+<h3>Oil-Fired Boiler Installations</h3>
+<p>Oil-fired boiler installations fitted carefully and correctly, for dependable warmth at home.</p>
+<span class="tag">Oil systems</span></article>
+</div></div></section>
+<section class="gas" id="gas-safe"><div class="wrap gas-grid">
+<div class="badge reveal"><span class="gs">GAS SAFE</span><span class="no">924451</span><span class="reg">Registered</span></div>
+<div class="reveal"><p class="eyebrow">Registered &amp; qualified</p>
+<h2>Gas Safe Registered</h2>
+<p>Gas work should only ever be done by someone on the Gas Safe Register &mdash; with us, it always is.</p>
+<div class="facts">
+<div class="fact"><b>Registration No.</b><span>Gas Safe registered &mdash; 924451</span></div>
+<div class="fact"><b>Availability</b><span>Out of hours available</span></div>
+<div class="fact"><b>Location</b><span>Newquay, Cornwall</span></div>
+</div></div></div></section>
+<section id="contact"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Contact</p><h2>Contact</h2>
+<p>Call or email and we&rsquo;ll get back to you as soon as we can.</p></div>
+<div class="contact-grid">
+<div class="c-card reveal"><h3>Phone</h3><a class="big" href="tel:+447539478669">07539 478669</a><p>Out of hours available.</p></div>
+<div class="c-card reveal"><h3>Email</h3><a class="big" href="mailto:gannelhp@gmail.com">gannelhp@gmail.com</a><p>Send us a message.</p></div>
+<div class="c-card reveal"><h3>Find Us</h3><p><b>1 Chyverton Close,<br>Newquay TR7 2AR</b></p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot"><b>Gannel Heating and Plumbing</b>
+<span>1 Chyverton Close, Newquay TR7 2AR &middot; Gas Safe Registered No. 924451</span></div>
+<p>&copy; 2026 Gannel Heating and Plumbing. All rights reserved.</p>
+<p class="demo-note">Demo website concept</p>
+</div></footer>
+<script>
+const m=document.getElementById('menu'),b=document.getElementById('burger');
+b.addEventListener('click',()=>m.classList.toggle('open'));
+m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>m.classList.remove('open')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

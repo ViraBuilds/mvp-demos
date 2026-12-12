@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 70 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 75 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -59,6 +59,11 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Powell Heating & Plumbing](./powell-heating-plumbing.html) — Liskeard, Cornwall
 - [Mark Watts](./mark-watts-plumbing.html) — Wellington, Somerset
 - [Caleb James Plumbing and Heating](./caleb-james-plumbing.html) — St Austell, Cornwall
+- [Paul Wright Plumbing](./paul-wright-plumbing.html) — Penzance, Cornwall
+- [Kirton Plumbing & Heating Ltd](./kirton-plumbing-heating.html) — St Ives, Cornwall
+- [Steve Peters Plumbing and Heating Engineers](./steve-peters-plumbing-heating.html) — Hayle, Cornwall
+- [Stephen Hosking Plumbing & Heating](./stephen-hosking-plumbing-heating.html) — St Ives, Cornwall
+- [Hayle Heating](./hayle-heating.html) — Hayle, Cornwall
 - [MPS Plumbing & Heating](./mps-plumbing-heating-bridgwater.html) — Bridgwater, Somerset
 - [C Harrison Plumbing](./c-harrison-plumbing.html) — Bodmin, Cornwall
 - [Dowland Plumbing and Heating](./dowland-plumbing-heating.html) — Redruth, Cornwall

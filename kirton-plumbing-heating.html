@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kirton Plumbing &amp; Heating Ltd | Gas Safe Registered Plumbing &amp; Heating in St Ives, Cornwall</title>
+<meta name="description" content="Kirton Plumbing &amp; Heating Ltd — run by Steve Kirton, a Gas Safe registered plumbing and heating engineer covering St Ives, Carbis Bay, Hayle and Penzance. Call 07792 229 112.">
+<style>
+:root{--bg:#101113;--bg2:#14161a;--card:#1c1e23;--ink:#f5f2ec;--mut:#a6a9b0;--line:rgba(255,255,255,.09);--or:#ff7a1a;--am:#ffb020;--hd:"Avenir Next",Avenir,Futura,"Century Gothic","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+ul{padding:0;list-style:none}a{color:inherit}svg{display:block}
+.wrap{width:min(1160px,92%);margin-inline:auto}
+.icon{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;font-family:var(--hd);font-weight:800;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));transition:.25s}
+.btn .icon{width:18px;height:18px}
+.bp{background:linear-gradient(120deg,var(--or),var(--am));color:#141519}.bp:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.bg{background:rgba(255,255,255,.05);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18)}.bg:hover{transform:translateY(-2px);background:rgba(255,122,26,.12)}
+header{position:sticky;top:0;z-index:60;background:rgba(14,15,18,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header::after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--or),var(--am))}
+.hin{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px;position:relative}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.logo{width:37px;height:37px;flex:none}
+.brand b{display:block;font-family:var(--hd);font-weight:900;font-size:1.04rem;letter-spacing:.14em;text-transform:uppercase}
+.brand small{display:block;margin-top:3px;font-size:.62rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--mut)}
+.nav{display:flex;align-items:center;gap:30px}.nav a{padding:6px 0;color:#ced1d6;font-weight:700;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}.nav a:hover{color:var(--am)}
+.hact{display:flex;align-items:center;gap:12px}.call{padding:12px 18px;font-size:.85rem;white-space:nowrap}.call .icon{width:16px;height:16px}
+.menu{display:none;width:44px;height:44px;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:none;border:1px solid var(--line);cursor:pointer}
+.menu span{display:block;width:20px;height:2px;background:var(--ink);transition:.25s}
+body.open .menu span:nth-child(1){transform:translateY(7px) rotate(45deg)}body.open .menu span:nth-child(2){opacity:0}body.open .menu span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.hero{position:relative;overflow:hidden;padding:clamp(56px,8vw,92px) 0 clamp(76px,9vw,124px);background:radial-gradient(900px 500px at 85% -10%,rgba(255,122,26,.16),transparent 60%),linear-gradient(160deg,#17191e,#101113)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px}
+.wm{position:absolute;right:-2%;bottom:-6%;font-family:var(--hd);font-weight:900;font-size:clamp(7rem,18vw,15rem);text-transform:uppercase;color:rgba(255,255,255,.03);line-height:1}
+.hgrid{position:relative;display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(36px,5vw,68px);align-items:center}
+.eyebrow{display:inline-flex;padding:9px 16px;background:rgba(255,122,26,.12);color:var(--am);font-weight:800;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+h1{font-family:var(--hd);font-weight:900;text-transform:uppercase;line-height:1.02;font-size:clamp(2.4rem,5.6vw,4.2rem);margin:22px 0 18px}
+.hl{display:inline-block;background:linear-gradient(120deg,var(--or),var(--am));color:#141519;padding:0 14px;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}
+.lead{color:var(--mut);font-size:1.1rem;line-height:1.68;max-width:56ch;margin-bottom:30px}
+.hcta{display:flex;flex-wrap:wrap;gap:14px}.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chips li{display:inline-flex;align-items:center;gap:9px;padding:10px 14px;background:rgba(255,255,255,.05);border:1px solid var(--line);font-weight:700;font-size:.86rem}
+.chips .icon{width:15px;height:15px;color:var(--or)}
+.hvis{position:relative;width:100%;max-width:470px;justify-self:end}
+.deco{position:absolute}.par{width:150px;height:150px;background:linear-gradient(135deg,var(--or),var(--am));clip-path:polygon(18% 0,100% 0,82% 100%,0 100%);top:-26px;right:-24px}
+.ring{width:110px;height:110px;border:2px dashed rgba(255,176,32,.45);border-radius:50%;bottom:-24px;left:-22px}
+.hcard{position:relative;background:linear-gradient(160deg,#1c1e23,#141519);border:1px solid var(--line);clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%);padding:34px;box-shadow:0 30px 46px rgba(0,0,0,.55)}
+.stripe{display:block;width:76px;height:8px;background:repeating-linear-gradient(-55deg,var(--or) 0 10px,transparent 10px 18px);margin-bottom:22px}
+.hic{width:62px;height:62px;display:grid;place-items:center;color:#141519;background:linear-gradient(140deg,var(--or),var(--am));clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%);margin-bottom:18px}.hic .icon{width:30px;height:30px;stroke-width:2}
+.hct{font-family:var(--hd);font-weight:900;font-size:1.08rem;letter-spacing:.06em;text-transform:uppercase}.hcs{color:var(--mut);font-size:.85rem;margin-top:4px}
+.towns2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.towns2 li{display:flex;align-items:center;gap:8px;font-weight:700;font-size:.9rem;color:#d9dbdf}.towns2 .icon{width:14px;height:14px;color:var(--or)}
+.hcf{display:flex;align-items:center;gap:9px;margin-top:16px;color:var(--am);font-weight:800;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase}.hcf .icon{width:15px;height:15px}
+.stripes{height:10px;background:repeating-linear-gradient(-55deg,var(--or) 0 16px,#0d0e11 16px 34px)}
+.sec{padding:clamp(64px,9vw,104px) 0}.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.shead{max-width:740px;margin-bottom:clamp(32px,5vw,54px)}.shead.c{text-align:center;margin-inline:auto}
+.kick{display:inline-flex;align-items:center;gap:12px;color:var(--or);font-weight:800;font-size:.76rem;letter-spacing:.26em;text-transform:uppercase}
+.kick::before{content:"";width:30px;height:2px;background:linear-gradient(90deg,var(--or),var(--am))}
+h2{font-family:var(--hd);font-weight:900;text-transform:uppercase;line-height:1.05;font-size:clamp(1.9rem,4vw,2.8rem);margin:12px 0 14px}.hl2{color:var(--am)}
+.ssub{color:var(--mut);font-size:1.02rem;line-height:1.65;max-width:62ch}.shead.c .ssub{margin-inline:auto}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{position:relative;background:linear-gradient(168deg,var(--card),#15171b);border:1px solid var(--line);clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,0 100%);padding:26px 24px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,122,26,.55)}
+.card h3{font-family:var(--hd);font-weight:800;font-size:1rem;letter-spacing:.05em;text-transform:uppercase;margin:16px 0 9px}
+.card p{color:var(--mut);font-size:.92rem;line-height:1.62}
+.num{position:absolute;top:14px;right:18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem;font-weight:700;color:rgba(255,176,32,.6)}
+.chip{width:52px;height:52px;display:grid;place-items:center;color:var(--or);background:linear-gradient(150deg,rgba(255,122,26,.16),rgba(255,176,32,.08));clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}.chip .icon{width:24px;height:24px}
+.band{background:linear-gradient(115deg,#ff8a1f,#ff7a1a 45%,#ffb020);transform:skewY(-1.4deg);margin:10px 0;color:#171005}
+.bandin{transform:skewY(1.4deg);padding:clamp(24px,3.6vw,38px) 0}
+.band ul{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 34px}
+.band li{display:flex;align-items:center;gap:14px;font-family:var(--hd);font-weight:900;text-transform:uppercase;letter-spacing:.05em}
+.bic{width:46px;height:46px;flex:none;display:grid;place-items:center;background:rgba(23,15,4,.16);clip-path:polygon(0 0,calc(100% - 10px) 0,100% 10px,100% 100%,0 100%)}.bic .icon{width:22px;height:22px;stroke-width:2}
+.agrid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,64px);align-items:center}
+.acopy p{color:var(--mut);line-height:1.7;margin-bottom:16px}.acopy p:first-of-type{margin-top:6px}
+.check{margin-top:26px}.check li{display:flex;align-items:center;gap:14px;padding:13px 2px;border-bottom:1px dashed rgba(255,255,255,.14);font-weight:700}.check .icon{width:19px;height:19px;color:var(--or)}
+.avis{position:relative;max-width:470px;width:100%;margin-inline:auto}.avis .par{top:auto;bottom:-26px}.avis .ring{bottom:auto;top:-20px}
+.acard{position:relative;background:linear-gradient(165deg,#1d1f24,#141519);border:1px solid var(--line);clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%);padding:36px}
+.mono{font-family:var(--hd);font-weight:900;font-size:clamp(3.6rem,7vw,5rem);line-height:.95;color:transparent;-webkit-text-stroke:2px var(--am)}
+.aname{font-family:var(--hd);font-weight:900;font-size:1.3rem;letter-spacing:.04em;text-transform:uppercase;margin-top:14px}.arole{color:var(--mut);font-size:.9rem;margin-top:5px}
+.adiv{height:1px;background:var(--line);margin:20px 0}
+.achip{display:inline-flex;align-items:center;gap:9px;padding:9px 14px;background:rgba(255,122,26,.12);color:var(--am);font-weight:800;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}.achip .icon{width:15px;height:15px}
+.afoot{margin-top:18px;color:rgba(255,255,255,.4);font-size:.78rem;letter-spacing:.06em}
+.towns{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.town{display:flex;align-items:center;gap:14px;background:linear-gradient(168deg,#1b1d22,#15171b);border:1px solid var(--line);clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%);padding:20px;transition:.25s}.town:hover{transform:translateY(-4px);border-color:rgba(255,122,26,.5)}
+.tic{width:44px;height:44px;flex:none;display:grid;place-items:center;color:var(--or);background:rgba(255,122,26,.12)}.tic .icon{width:20px;height:20px}
+.tname{font-family:var(--hd);font-weight:800;font-size:.98rem;letter-spacing:.06em;text-transform:uppercase}.tsub{display:block;color:var(--mut);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-top:2px}
+.cnote{margin-top:28px;color:var(--mut)}.cnote a{color:var(--am);font-weight:700}
+.contact{background:radial-gradient(900px 420px at 50% -6%,rgba(255,122,26,.13),transparent 62%)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:900px;margin:0 auto}
+.ccard{background:linear-gradient(168deg,var(--card),#15171b);border:1px solid var(--line);clip-path:polygon(0 0,calc(100% - 26px) 0,100% 26px,100% 100%,0 100%);padding:32px;transition:.25s}.ccard:hover{transform:translateY(-4px);border-color:rgba(255,122,26,.55)}
+.ccard .chip{margin-bottom:18px}.clab{font-size:.74rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--or)}
+.big{display:inline-block;margin-top:10px;font-family:var(--hd);font-weight:900;font-size:clamp(1.5rem,3vw,2rem);text-decoration:none;word-break:break-word}.big:hover{color:var(--am)}.big.mail{font-size:clamp(1.15rem,2vw,1.5rem)}
+.cmeta{margin-top:36px;text-align:center;color:var(--mut);font-size:.88rem;letter-spacing:.06em}
+footer{background:#0b0c0e;border-top:1px solid var(--line)}
+.fgrid{display:grid;grid-template-columns:1.8fr 1.2fr 1fr 1.3fr;gap:36px;padding:52px 0 44px}
+.fbrand p{color:var(--mut);font-size:.92rem;line-height:1.65;margin-top:16px;max-width:36ch}
+.fhead{display:flex;align-items:center;gap:10px;font-family:var(--hd);font-weight:800;font-size:.86rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+.fhead::before{content:"";width:14px;height:2px;background:linear-gradient(90deg,var(--or),var(--am))}
+.fcol li{margin-bottom:10px;color:var(--mut);font-size:.92rem}.fcol a{color:var(--mut);text-decoration:none}.fcol a:hover{color:var(--am)}
+.flink{display:inline-flex;align-items:center;gap:9px;word-break:break-word}.flink .icon{width:15px;height:15px;color:var(--or)}
+.fbot{border-top:1px solid rgba(255,255,255,.07)}.fbin{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:20px 0;color:var(--mut);font-size:.88rem}
+@media(max-width:1080px){.hgrid{grid-template-columns:1fr;gap:48px}.hvis{justify-self:center}.cards,.towns{grid-template-columns:repeat(2,1fr)}.agrid{grid-template-columns:1fr;gap:56px}.fgrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:960px){.menu{display:inline-flex}.nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;background:#121317;border:1px solid var(--line);padding:10px 18px}.nav a{padding:14px 2px;border-bottom:1px solid rgba(255,255,255,.06)}body.open .nav{display:flex}.call{padding:12px 13px}.call span{display:none}}
+@media(max-width:640px){.cards,.towns,.cgrid{grid-template-columns:1fr}.hcta .btn{flex:1 1 100%}.band ul{justify-content:center}.acard{padding:28px 22px}.par{width:104px;height:104px}.ring{width:84px;height:84px}.fgrid{grid-template-columns:1fr}}
+@media(max-width:420px){.brand small{display:none}}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="og" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ffb020"/></linearGradient></defs>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.68 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></symbol>
+<symbol id="i-gem" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 13L2 9z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+<symbol id="i-clip" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+<symbol id="i-hob" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="2.5"/><circle cx="15.5" cy="15.5" r="2.5"/><circle cx="15.5" cy="8.5" r="1.5"/><circle cx="8.5" cy="15.5" r="1.5"/></symbol>
+<symbol id="i-rad" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M7 7v6M12 7v6M17 7v6M6 20v-4M18 20v-4"/></symbol>
+<symbol id="i-floor" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M4 14c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2"/><path d="M12 10V4M8.5 7 12 3.5 15.5 7"/></symbol>
+<symbol id="i-bath" viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M4 12v5a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-5"/><path d="M6 12V5a2 2 0 0 1 4 0"/></symbol>
+<symbol id="i-cyl" viewBox="0 0 24 24"><rect x="7" y="8" width="10" height="13" rx="3"/><path d="M10 8V5h4v3M12 5V3"/></symbol>
+</svg>
+<header><div class="wrap hin">
+<a class="brand" href="#top" aria-label="Kirton Plumbing and Heating Ltd — home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1.5 29.5 9v14L16 30.5 2.5 23V9Z" fill="url(#og)"/><path d="M16 8c2.1 3.4 5.2 5.1 5.2 8.4A5.2 5.2 0 1 1 10.8 16.4C10.8 13.1 13.9 11.4 16 8Z" fill="#141519"/></svg><span><b>Kirton</b><small>Plumbing &amp; Heating Ltd</small></span></a>
+<nav class="nav" id="nav"><a href="#services">Services</a><a href="#about">About</a><a href="#coverage">Coverage</a><a href="#contact">Contact</a></nav>
+<div class="hact"><a class="btn bp call" href="tel:07792229112"><svg class="icon"><use href="#i-phone"/></svg><span>07792 229 112</span></a><button class="menu" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+</div></header>
+<main>
+<section class="hero"><span class="wm" aria-hidden="true">Kirton</span><div class="wrap hgrid">
+<div><p class="eyebrow">Kirton Plumbing &amp; Heating Ltd — St Ives, Cornwall</p><h1>Gas Safe registered plumbing &amp; heating in <span class="hl">St&nbsp;Ives</span>, Cornwall</h1><p class="lead">Run by Steve Kirton, covering St Ives, Carbis Bay, Hayle and Penzance — from dripping taps to complete heating systems and full bathroom installations.</p><div class="hcta"><a class="btn bp" href="tel:07792229112"><svg class="icon"><use href="#i-phone"/></svg>Call Steve — 07792 229 112</a><a class="btn bg" href="mailto:stevenkirton11@gmail.com?subject=Plumbing%20%26%20heating%20enquiry"><svg class="icon"><use href="#i-mail"/></svg>Email Steve</a></div><ul class="chips"><li><svg class="icon"><use href="#i-shield"/></svg>Gas Safe registered</li><li><svg class="icon"><use href="#i-check"/></svg>Work fully guaranteed</li><li><svg class="icon"><use href="#i-pin"/></svg>Based in St Ives</li></ul></div>
+<div class="hvis"><span class="deco par"></span><span class="deco ring"></span><div class="hcard"><span class="stripe"></span><div class="hic"><svg class="icon"><use href="#i-flame"/></svg></div><p class="hct">Gas Safe registered</p><p class="hcs">Plumbing &amp; heating engineer</p><ul class="towns2"><li><svg class="icon"><use href="#i-pin"/></svg>St Ives</li><li><svg class="icon"><use href="#i-pin"/></svg>Carbis Bay</li><li><svg class="icon"><use href="#i-pin"/></svg>Hayle</li><li><svg class="icon"><use href="#i-pin"/></svg>Penzance</li></ul><p class="hcf"><svg class="icon"><use href="#i-check"/></svg>Work fully guaranteed</p></div></div>
+</div></section>
+<div class="stripes" aria-hidden="true"></div>
+<section class="sec" id="services"><div class="wrap"><div class="shead"><p class="kick">What we do</p><h2>Our <span class="hl2">services</span></h2><p class="ssub">From a dripping tap to a complete heating system, all work is fully guaranteed and carried out with quality materials.</p></div><div class="cards">
+<article class="card"><span class="num">01</span><div class="chip"><svg class="icon"><use href="#i-wrench"/></svg></div><h3>Domestic plumbing</h3><p>Taps, toilets, showers, leaks, blockages and radiators — everyday plumbing jobs, done promptly and courteously.</p></article>
+<article class="card"><span class="num">02</span><div class="chip"><svg class="icon"><use href="#i-flame"/></svg></div><h3>Boiler servicing, installation &amp; repair</h3><p>Servicing, repairs and new boiler installations to keep your heating running as it should.</p></article>
+<article class="card"><span class="num">03</span><div class="chip"><svg class="icon"><use href="#i-clip"/></svg></div><h3>Landlord certificates</h3><p>Gas safety certificates for landlords across St Ives, Carbis Bay, Hayle and Penzance.</p></article>
+<article class="card"><span class="num">04</span><div class="chip"><svg class="icon"><use href="#i-hob"/></svg></div><h3>Gas cookers &amp; hobs</h3><p>Installation of gas cookers and hobs, carried out by a Gas Safe registered engineer.</p></article>
+<article class="card"><span class="num">05</span><div class="chip"><svg class="icon"><use href="#i-rad"/></svg></div><h3>Complete heating systems</h3><p>Complete heating systems installed and upgraded for homes across our area.</p></article>
+<article class="card"><span class="num">06</span><div class="chip"><svg class="icon"><use href="#i-floor"/></svg></div><h3>Underfloor heating</h3><p>Underfloor heating installed for warm, even heat throughout your home.</p></article>
+<article class="card"><span class="num">07</span><div class="chip"><svg class="icon"><use href="#i-bath"/></svg></div><h3>Bathrooms &amp; wetrooms</h3><p>Complete bathroom and wetroom installations, handled from start to finish.</p></article>
+<article class="card"><span class="num">08</span><div class="chip"><svg class="icon"><use href="#i-cyl"/></svg></div><h3>LPG</h3><p>LPG heating and appliances for homes off the mains gas network.</p></article>
+</div></div></section>
+<section class="band" aria-label="Our promise to you"><div class="wrap bandin"><ul><li><span class="bic"><svg class="icon"><use href="#i-shield"/></svg></span>Work fully guaranteed</li><li><span class="bic"><svg class="icon"><use href="#i-gem"/></svg></span>Quality materials</li><li><span class="bic"><svg class="icon"><use href="#i-zap"/></svg></span>Prompt &amp; courteous service</li></ul></div></section>
+<section class="sec alt" id="about"><div class="wrap agrid">
+<div class="acopy"><p class="kick">About</p><h2>Run by <span class="hl2">Steve Kirton</span></h2><p>Kirton Plumbing &amp; Heating Ltd is run by Steve Kirton, a Gas Safe registered plumbing and heating engineer based in St Ives, Cornwall.</p><p>From a leaking shower to a planned bathroom installation, every job gets the same treatment: quality materials, fully guaranteed work and a prompt, courteous service.</p><p>Whether it's servicing the boiler, fitting a gas hob or installing underfloor heating, you deal with a Gas Safe registered engineer from start to finish.</p><ul class="check"><li><svg class="icon"><use href="#i-shield"/></svg>Gas Safe registered engineer</li><li><svg class="icon"><use href="#i-check"/></svg>All work fully guaranteed</li><li><svg class="icon"><use href="#i-gem"/></svg>Quality materials used throughout</li><li><svg class="icon"><use href="#i-zap"/></svg>Prompt &amp; courteous service</li></ul></div>
+<div class="avis"><span class="deco par"></span><span class="deco ring"></span><div class="acard"><span class="stripe"></span><p class="mono">SK</p><p class="aname">Steve Kirton</p><p class="arole">Plumbing &amp; heating engineer</p><div class="adiv"></div><p class="achip"><svg class="icon"><use href="#i-shield"/></svg>Gas Safe registered</p><p class="afoot">Kirton Plumbing &amp; Heating Ltd · St Ives, Cornwall</p></div></div>
+</div></section>
+<section class="sec" id="coverage"><div class="wrap"><div class="shead"><p class="kick">Coverage</p><h2>Areas we <span class="hl2">cover</span></h2><p class="ssub">Based in St Ives, Cornwall, we provide domestic plumbing and heating services across the following towns:</p></div><div class="towns">
+<div class="town"><span class="tic"><svg class="icon"><use href="#i-pin"/></svg></span><div><span class="tname">St Ives</span><span class="tsub">Home base</span></div></div>
+<div class="town"><span class="tic"><svg class="icon"><use href="#i-pin"/></svg></span><div><span class="tname">Carbis Bay</span><span class="tsub">Covered</span></div></div>
+<div class="town"><span class="tic"><svg class="icon"><use href="#i-pin"/></svg></span><div><span class="tname">Hayle</span><span class="tsub">Covered</span></div></div>
+<div class="town"><span class="tic"><svg class="icon"><use href="#i-pin"/></svg></span><div><span class="tname">Penzance</span><span class="tsub">Covered</span></div></div>
+</div><p class="cnote">Not sure if you're in our patch? <a href="tel:07792229112">Call 07792 229 112</a> and ask.</p></div></section>
+<section class="sec contact" id="contact"><div class="wrap"><div class="shead c"><p class="kick">Contact</p><h2>Get in <span class="hl2">touch</span></h2><p class="ssub">Call or email to discuss your job and arrange a visit.</p></div><div class="cgrid">
+<article class="ccard"><div class="chip"><svg class="icon"><use href="#i-phone"/></svg></div><p class="clab">Phone</p><a class="big" href="tel:07792229112">07792&nbsp;229&nbsp;112</a><p class="ssub">Speak to Steve about your plumbing or heating job.</p></article>
+<article class="ccard"><div class="chip"><svg class="icon"><use href="#i-mail"/></svg></div><p class="clab">Email</p><a class="big mail" href="mailto:stevenkirton11@gmail.com?subject=Plumbing%20%26%20heating%20enquiry">stevenkirton11@gmail.com</a><p class="ssub">For bookings, questions and general enquiries.</p></article>
+</div><p class="cmeta">Kirton Plumbing &amp; Heating Ltd · Based in St Ives, Cornwall · Gas Safe registered</p></div></section>
+</main>
+<footer><div class="stripes" aria-hidden="true"></div><div class="wrap fgrid">
+<div class="fbrand"><a class="brand" href="#top"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1.5 29.5 9v14L16 30.5 2.5 23V9Z" fill="url(#og)"/><path d="M16 8c2.1 3.4 5.2 5.1 5.2 8.4A5.2 5.2 0 1 1 10.8 16.4C10.8 13.1 13.9 11.4 16 8Z" fill="#141519"/></svg><span><b>Kirton</b><small>Plumbing &amp; Heating Ltd</small></span></a><p>Gas Safe registered plumbing and heating engineer covering St Ives, Carbis Bay, Hayle and Penzance.</p></div>
+<div class="fcol"><p class="fhead">Services</p><ul><li>Domestic plumbing</li><li>Boiler servicing &amp; repair</li><li>Landlord certificates</li><li>Gas cookers &amp; hobs</li><li>Heating systems</li><li>Underfloor heating</li><li>Bathrooms &amp; wetrooms</li><li>LPG</li></ul></div>
+<div class="fcol"><p class="fhead">Coverage</p><ul><li>St Ives</li><li>Carbis Bay</li><li>Hayle</li><li>Penzance</li></ul></div>
+<div class="fcol"><p class="fhead">Contact</p><ul><li><a class="flink" href="tel:07792229112"><svg class="icon"><use href="#i-phone"/></svg>07792 229 112</a></li><li><a class="flink" href="mailto:stevenkirton11@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>stevenkirton11@gmail.com</a></li><li><span class="flink"><svg class="icon"><use href="#i-pin"/></svg>St Ives, Cornwall</span></li></ul></div>
+</div><div class="fbot"><div class="wrap fbin"><p>&copy; <span id="y">2026</span> Kirton Plumbing &amp; Heating Ltd</p><p>Gas Safe registered &middot; St Ives, Cornwall</p></div></div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();var m=document.querySelector('.menu');m.addEventListener('click',function(){var o=document.body.classList.toggle('open');m.setAttribute('aria-expanded',o)});document.querySelectorAll('.nav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('open')})});</script>
+</body>
+</html>

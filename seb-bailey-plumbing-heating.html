@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seb Bailey Plumbing and Heating | Bude, Cornwall</title>
+<style>
+:root{--sand:#f6efe2;--cream:#fffdf7;--terra:#c96f4a;--terra-d:#a8573a;--green:#1f3d2e;--mut:#5e7161}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--sand);color:#274032;line-height:1.65}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.kick{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;padding:7px 16px;border-radius:999px;background:rgba(201,111,74,.13);color:var(--terra-d)}
+.top{position:sticky;top:0;z-index:60;background:rgba(22,48,31,.95);box-shadow:0 2px 16px rgba(18,38,26,.3)}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:11px 22px}
+.brand{display:flex;align-items:center;gap:11px;flex:1;min-width:0;color:#f6efe2;text-decoration:none;font-weight:600;font-size:1.03rem}
+.brand .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nav{display:flex;gap:24px}
+.nav a{color:#e6dcc4;text-decoration:none;font-size:.95rem}
+.nav a:hover{color:#eeab84}
+.call{display:inline-flex;align-items:center;gap:8px;background:var(--terra);color:#fff8ee;text-decoration:none;font-weight:600;font-size:.95rem;padding:9px 18px;border-radius:999px;white-space:nowrap}
+.call:hover{background:var(--terra-d)}
+.ic{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hero{position:relative;overflow:hidden;text-align:center;color:#f2ecdc;padding:84px 22px 158px;background:radial-gradient(900px 520px at 88% -12%,rgba(46,94,66,.85),transparent 65%),linear-gradient(160deg,#254a33,#142a1b)}
+.hero .in{position:relative;z-index:2;max-width:760px;margin:0 auto}
+.hero .kick{background:rgba(233,163,128,.16);color:#efc29e;border:1px solid rgba(239,194,158,.35)}
+.hero h1{font-size:clamp(2.05rem,5.4vw,3.35rem);color:#fffdf6;margin:20px auto 14px;max-width:640px;line-height:1.16;font-weight:600}
+.hero h1 em{font-style:normal;color:#e9a380}
+.hero p{max-width:610px;margin:0 auto;font-size:1.07rem;color:#dde3d0}
+.cta{display:flex;gap:13px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 25px;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none}
+.pri{background:var(--terra);color:#fff8ee;box-shadow:0 12px 26px rgba(0,0,0,.3)}
+.pri:hover{background:var(--terra-d)}
+.gho{border:1.5px solid rgba(246,239,226,.45);color:#f6efe2}
+.gho:hover{background:rgba(246,239,226,.12)}
+.meta{margin-top:26px;font-size:.92rem;color:#b9c7a8}
+.blob{position:absolute;top:-70px;left:-120px;width:330px;color:rgba(233,163,128,.14);transform:rotate(14deg);pointer-events:none}
+.curve{position:absolute;left:0;right:0;bottom:-1px;z-index:3;width:100%;height:70px;pointer-events:none}
+.sec{padding:74px 0 86px}
+.head{text-align:center;max-width:620px;margin:0 auto 46px}
+.head h2{font-size:clamp(1.7rem,3.6vw,2.3rem);color:var(--green);margin:14px 0 10px;font-weight:600}
+.head p{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(236px,1fr));gap:22px}
+.card{background:var(--cream);border-radius:26px 26px 44px 26px;padding:30px 26px;box-shadow:0 8px 26px rgba(39,64,50,.09)}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(39,64,50,.14)}
+.ico{width:58px;height:58px;display:grid;place-items:center;margin-bottom:18px;border-radius:52% 48% 55% 45%/48% 55% 45% 52%;color:#fff8ee}
+.ico svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ico.g{background:linear-gradient(145deg,#2e5c41,var(--green))}
+.ico.t{background:linear-gradient(145deg,#d98d60,var(--terra-d))}
+.card h3{font-size:1.15rem;color:var(--green);margin-bottom:8px;font-weight:600}
+.card p{font-size:.94rem;color:var(--mut)}
+.cont{background:linear-gradient(180deg,#ecdfc8,var(--sand))}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.panel{border-radius:30px 30px 48px 30px;padding:34px 30px}
+.pg{background:radial-gradient(420px 260px at 110% -20%,rgba(46,94,66,.9),transparent 70%),linear-gradient(155deg,#254a33,#142a1b);color:#f2ecdc}
+.pl{background:var(--cream);box-shadow:0 8px 26px rgba(39,64,50,.09)}
+.panel h2{font-size:1.4rem;margin-bottom:12px;font-weight:600}
+.pg h2{color:#fffdf6}
+.pl h2{color:var(--green)}
+.crow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 2px;border-bottom:1px solid rgba(246,239,226,.15)}
+.crow:last-child{border:0}
+.crow>div{min-width:0}
+.lb{display:block;font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#b7c4a5}
+.crow a{color:#fffdf6;text-decoration:none;font-weight:600;font-size:1.03rem;overflow-wrap:anywhere}
+.crow a:hover{color:#e9a380}
+.crow .v{color:#fffdf6;font-weight:600;font-size:1.02rem}
+.hrow{display:flex;justify-content:space-between;gap:12px;padding:11px 2px;border-bottom:1px dashed #e6d9c0;font-size:.95rem}
+.hrow:last-of-type{border:0}
+.hrow b{color:var(--green);font-weight:600}
+.hrow span{color:var(--mut)}
+.foot{background:#122418;color:#b9c7ab;text-align:center;padding:44px 22px 30px}
+.fbrand{display:inline-flex;align-items:center;gap:11px;color:#f6efe2;font-weight:600;font-size:1.05rem;margin-bottom:14px}
+.flinks{display:flex;gap:10px 26px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.flinks a{color:#dccfb4;text-decoration:none;font-size:.95rem}
+.flinks a:hover{color:#e9a380}
+.tiny{font-size:.83rem;color:#87a086}
+@media(max-width:700px){.nav{display:none}.hero{padding:62px 20px 140px}.sec{padding:56px 0 66px}}
+@media(max-width:600px){.brand{font-size:.78rem}.call b{display:none}.call{padding:10px 12px}.panel{padding:28px 22px}}
+@media(max-width:420px){.brand svg{display:none}}
+</style>
+</head>
+<body>
+<svg style="display:none"><symbol id="mk" viewBox="0 0 34 34"><circle cx="17" cy="17" r="17" fill="#c96f4a"/><path d="M17 7.5c2.7 3.6 5.1 6 5.1 8.9a5.1 5.1 0 1 1-10.2 0c0-2.9 2.4-5.3 5.1-8.9z" fill="#fff6e8"/></symbol><symbol id="ph" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="ml" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m21 7.5-9 6-9-6"/></symbol></svg>
+<header class="top"><div class="wrap"><a class="brand" href="#top"><svg width="34" height="34"><use href="#mk"/></svg><span class="nm">Seb Bailey Plumbing and Heating</span></a><nav class="nav"><a href="#services">Services</a><a href="#contact">Contact</a></nav><a class="call" href="tel:07539379183"><svg class="ic"><use href="#ph"/></svg><b>07539 379183</b></a></div></header>
+<main id="top">
+<section class="hero">
+<svg class="blob" viewBox="-100 -100 200 200"><path fill="currentColor" d="M40,-62C58,-52,72,-32,74,-10C76,12,64,36,44,50C24,64,-4,66,-28,56C-52,46,-72,24,-74,0C-76,-24,-60,-48,-40,-62Z"/></svg>
+<div class="in">
+<span class="kick">Bude, Cornwall</span>
+<h1>Cosy homes, <em>beautiful bathrooms</em>.</h1>
+<p>Bathroom refurbishments, cylinder installation, underfloor heating and radiator installation &mdash; say hello for a friendly chat about your project.</p>
+<div class="cta"><a class="btn pri" href="tel:07539379183"><svg class="ic"><use href="#ph"/></svg>Call 07539 379183</a><a class="btn gho" href="mailto:seb.bailey@hotmail.co.uk"><svg class="ic"><use href="#ml"/></svg>Email Seb</a></div>
+<p class="meta">Monday&ndash;Friday &middot; 8:00 AM &ndash; 8:00 PM</p>
+</div>
+<svg class="curve" viewBox="0 0 1440 70" preserveAspectRatio="none"><path fill="#f6efe2" d="M0,44C240,72 480,8 760,24C1040,40 1240,64 1440,30V70H0Z"/></svg>
+</section>
+<section class="sec" id="services"><div class="wrap"><div class="head"><h2>Services</h2><p>Every enquiry is welcome &mdash; get in touch to chat things through.</p></div>
+<div class="grid">
+<article class="card"><div class="ico g"><svg viewBox="0 0 24 24"><path d="M3 13h18v1.5A4.5 4.5 0 0 1 16.5 19h-9A4.5 4.5 0 0 1 3 14.5V13z"/><path d="M5.5 13V6.5A2.5 2.5 0 0 1 10.3 5.6"/><path d="M17 19l1.4 1.9M7 19l-1.4 1.9"/></svg></div><h3>Bathroom refurbishments</h3><p>Ready for a new bathroom? Tell Seb your ideas and he will be glad to chat them through.</p></article>
+<article class="card"><div class="ico t"><svg viewBox="0 0 24 24"><rect x="7.2" y="3.5" width="9.6" height="17" rx="4.8"/><path d="M7.2 9h9.6M7.2 15h9.6"/></svg></div><h3>Cylinder installation</h3><p>Considering a new cylinder? Get in touch for a relaxed chat.</p></article>
+<article class="card"><div class="ico g"><svg viewBox="0 0 24 24"><path d="M3.5 7.5c2-2.2 4.2-2.2 6.2 0s4.2 2.2 6.2 0 4.2-2.2 6.1 0"/><path d="M3.5 12c2-2.2 4.2-2.2 6.2 0s4.2 2.2 6.2 0 4.2-2.2 6.1 0"/><path d="M3.5 16.5c2-2.2 4.2-2.2 6.2 0s4.2 2.2 6.2 0 4.2-2.2 6.1 0"/></svg></div><h3>Underfloor heating (UFH)</h3><p>Dreaming of warm floors? Ask about underfloor heating for your home.</p></article>
+<article class="card"><div class="ico t"><svg viewBox="0 0 24 24"><path d="M4.5 5v14M9.2 5v14M13.9 5v14M18.6 5v14"/><path d="M4.5 8.2h14.1M4.5 15.8h14.1"/></svg></div><h3>Radiator installation</h3><p>Thinking about new radiators? Say hello and tell him more.</p></article>
+</div></div></section>
+<section class="sec cont" id="contact"><div class="wrap"><div class="head"><h2>Get in touch</h2><p>Calls and emails are always welcome.</p></div>
+<div class="cgrid">
+<div class="panel pg"><h2>Contact details</h2>
+<div class="crow"><div><span class="lb">Phone</span><a href="tel:07539379183">07539 379183</a></div></div>
+<div class="crow"><div><span class="lb">Email</span><a href="mailto:seb.bailey@hotmail.co.uk">seb.bailey@hotmail.co.uk</a></div></div>
+<div class="crow"><div><span class="lb">Location</span><span class="v">Bude, Cornwall</span></div></div>
+</div>
+<div class="panel pl"><h2>Opening hours</h2>
+<div class="hrow"><b>Monday</b><span>8:00 AM &ndash; 8:00 PM</span></div>
+<div class="hrow"><b>Tuesday</b><span>8:00 AM &ndash; 8:00 PM</span></div>
+<div class="hrow"><b>Wednesday</b><span>8:00 AM &ndash; 8:00 PM</span></div>
+<div class="hrow"><b>Thursday</b><span>8:00 AM &ndash; 8:00 PM</span></div>
+<div class="hrow"><b>Friday</b><span>8:00 AM &ndash; 8:00 PM</span></div>
+</div>
+</div></div></section>
+</main>
+<footer class="foot"><div class="fbrand"><svg width="30" height="30"><use href="#mk"/></svg>Seb Bailey Plumbing and Heating</div><div class="flinks"><a href="tel:07539379183">07539 379183</a><a href="mailto:seb.bailey@hotmail.co.uk">seb.bailey@hotmail.co.uk</a></div><p class="tiny">Bude, Cornwall &middot; &copy; Seb Bailey Plumbing and Heating</p></footer>
+</body>
+</html>

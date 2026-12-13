@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blackdog Haircutters — Haircutting Salon, Falmouth, Cornwall</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}:root{color-scheme:dark;--bg:#0b0b0b;--ink:#f2efe9;--red:#ff2b2b;--mut:#9c978b;--card:#141414;--line:#2a2a2a}
+html{scroll-behavior:smooth}body{background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+h1,h2,h3{font-family:'Arial Black','Helvetica Neue',Arial,sans-serif;text-transform:uppercase;line-height:1.04}a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(11,11,11,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1080px;margin:0 auto;padding:10px 20px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;font:15px 'Arial Black',Arial,sans-serif;text-transform:uppercase;letter-spacing:.05em}.brand b{color:var(--red)}
+nav{display:flex;align-items:center;gap:18px}nav a{font-size:11px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--mut)}nav a:hover{color:var(--red)}
+.call{border:2px solid var(--red);padding:7px 13px;border-radius:999px;font-weight:800;font-size:11px;letter-spacing:.12em}.call:hover{background:var(--red);color:#0b0b0b}
+.hero{position:relative;overflow:hidden;padding:86px 0 54px;background:radial-gradient(1100px 460px at 80% 12%,rgba(255,43,43,.26),transparent 62%),radial-gradient(720px 360px at 4% 96%,rgba(255,43,43,.13),transparent 60%)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 22px,rgba(255,255,255,.03) 22px 24px);pointer-events:none}
+.kick{display:inline-block;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--red);border:1px solid rgba(255,43,43,.55);border-radius:999px;padding:6px 13px}
+h1{font-size:clamp(38px,9vw,102px);margin:18px 0 10px}h1 em{font-style:normal;color:var(--red)}.tag{max-width:580px;color:var(--mut);font-size:clamp(15px,2.1vw,18px)}.tag b{color:var(--ink)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{padding:13px 22px;border-radius:999px;border:2px solid var(--red);text-decoration:none;text-transform:uppercase;letter-spacing:.15em;font:800 12px 'Arial Black',Arial,sans-serif}
+.btn.solid{background:var(--red);color:#0b0b0b}.btn.solid:hover{background:#ff4a3d;border-color:#ff4a3d}.btn.ghost:hover{background:var(--red);color:#0b0b0b}
+.vinyl{position:absolute;right:-90px;top:-46px;width:340px;height:340px;opacity:.55;animation:spin 16s linear infinite;pointer-events:none}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.vinyl{animation:none}}
+.eq{display:block;margin-top:36px;max-width:100%;height:auto;opacity:.9}
+.strip{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#101010}.strip p{white-space:nowrap;padding:10px 0;font:700 12px 'Arial Black',Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--mut)}.strip b{color:var(--red)}
+section{padding:62px 0;scroll-margin-top:70px}.sh{display:flex;align-items:center;gap:14px;margin-bottom:26px}.sh i{font:700 13px 'Arial Black',Arial,sans-serif;font-style:normal;color:var(--red);letter-spacing:.3em}.sh h2{font-size:clamp(23px,4.4vw,38px)}.rule{flex:1;height:2px;background:linear-gradient(90deg,var(--red),transparent)}
+.about p{max-width:780px;color:var(--mut)}.about p+p{margin-top:14px}.about b{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:13px;margin-top:30px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;transition:.25s}.card:hover{border-color:rgba(255,43,43,.6);transform:translateY(-3px)}
+.card i{font:800 12px 'Arial Black',Arial,sans-serif;font-style:normal;color:var(--red);letter-spacing:.2em}.card h3{font-size:15px;letter-spacing:.1em;margin:8px 0}.card p{color:var(--mut);font-size:13.5px}
+.v2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:13px}.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}.panel h3{font-size:13px;letter-spacing:.26em;color:var(--red);margin-bottom:14px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px dashed var(--line);font-size:15px}.row:last-of-type{border-bottom:0}.row b{text-transform:uppercase;letter-spacing:.07em;font-size:13.5px}.row span{color:var(--mut);font-variant-numeric:tabular-nums}
+.addr{font-size:15px;color:var(--mut);line-height:1.75;margin-bottom:16px}.addr b{color:var(--ink);letter-spacing:.05em}.link{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px;transition:.2s}.link:hover{border-color:var(--red);color:var(--red)}.link svg{flex:none}
+footer{border-top:1px solid var(--line);padding:26px 0 36px;margin-top:8px}.ft{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;max-width:1080px;margin:0 auto;padding:0 20px}.ft p{font-size:12px;color:#8a8a8a;letter-spacing:.08em}
+@media(max-width:640px){nav a:not(.call){display:none}.hero{padding:60px 0 44px}.vinyl{width:215px;height:215px;right:-72px;top:-26px}}
+</style>
+</head>
+<body id="top">
+<header><div class="hd">
+<a class="brand" href="#top" aria-label="Blackdog Haircutters — home"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#111" stroke="#ff2b2b" stroke-width="1.6"/><circle cx="13" cy="13" r="6.5" fill="none" stroke="#3a3a3a"/><circle cx="13" cy="13" r="3.4" fill="#ff2b2b"/></svg>BLACK<b>DOG</b></a>
+<nav><a href="#about">About</a><a href="#visit">Find us</a><a class="call" href="tel:+441326318131">01326 318131</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap" style="position:relative;z-index:1">
+<svg class="vinyl" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" fill="#131313" stroke="#242424"/><circle cx="100" cy="100" r="86" fill="none" stroke="#1c1c1c"/><circle cx="100" cy="100" r="72" fill="none" stroke="#1c1c1c"/><circle cx="100" cy="100" r="50" fill="none" stroke="#1f1f1f"/><circle cx="100" cy="100" r="38" fill="#ff2b2b"/><circle cx="100" cy="100" r="11" fill="#0b0b0b" stroke="#3c3c3c"/><circle cx="100" cy="100" r="2.5" fill="#f2efe9"/></svg>
+<span class="kick">Falmouth · Cornwall</span>
+<h1>Blackdog<br><em>Haircutters</em></h1>
+<p class="tag"><b>Haircutters blending sound, culture, vision and hair with lifestyle.</b> A haircutting salon on Church Street, right in the heart of Falmouth.</p>
+<div class="cta"><a class="btn solid" href="tel:+441326318131">Call the shop</a><a class="btn ghost" href="mailto:info@blackdoghaircutters.co.uk">Email us</a></div>
+<svg class="eq" width="240" height="44" viewBox="0 0 130 48" fill="none" stroke="#ff2b2b" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 20v8M15 16v16M24 10v28M33 18v12M42 6v36M51 14v20M60 20v8M69 4v40M78 12v24M87 17v14M96 9v30M105 15v18M114 21v6"/></svg>
+</div></section>
+<div class="strip" aria-hidden="true"><p>Sound <b>·</b> Culture <b>·</b> Vision <b>·</b> Hair <b>·</b> Lifestyle <b>·</b> Falmouth <b>·</b> Sound <b>·</b> Culture <b>·</b> Vision <b>·</b> Hair <b>·</b> Lifestyle <b>·</b> Falmouth <b>·</b> Sound <b>·</b> Culture <b>·</b> Vision <b>·</b> Hair</p></div>
+<section id="about"><div class="wrap">
+<div class="sh"><i>01</i><h2>The salon</h2><span class="rule"></span></div>
+<p><b>Blackdog Haircutters is a haircutting salon in Falmouth, Cornwall.</b> We see hair as part of a wider lifestyle — shaped by the records we love, the culture we live in and the ideas we share across the chair.</p>
+<p>No fuss, no jargon: <b>proper haircutting in a space that feels more like your favourite record shop than a typical salon.</b> Come as you are, leave sharp.</p>
+<div class="grid">
+<div class="card"><i>TRK 01</i><h3>Sound</h3><p>The soundtrack sets the pace of the shop and the mood of every cut.</p></div>
+<div class="card"><i>TRK 02</i><h3>Culture</h3><p>Hair moves with culture — one eye on the street, both hands on the chair.</p></div>
+<div class="card"><i>TRK 03</i><h3>Vision</h3><p>Every cut starts as a picture, agreed before the scissors come out.</p></div>
+<div class="card"><i>TRK 04</i><h3>Hair</h3><p>Sharp, considered haircutting with the detail that turns heads.</p></div>
+</div>
+</div></section>
+<section id="visit"><div class="wrap">
+<div class="sh"><i>02</i><h2>Hours &amp; find us</h2><span class="rule"></span></div>
+<div class="v2">
+<div class="panel"><h3>Opening hours</h3>
+<div class="row"><b>Tuesday – Thursday</b><span>10:00 – 18:00</span></div>
+<div class="row"><b>Friday</b><span>10:00 – 19:00</span></div>
+<div class="row"><b>Saturday</b><span>10:00 – 17:00</span></div>
+</div>
+<div class="panel"><h3>Find us &amp; contact</h3>
+<p class="addr"><b>Blackdog Haircutters</b><br>42 Church St<br>Falmouth TR11 3EF<br>Cornwall, UK</p>
+<a class="link" href="tel:+441326318131"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.9 19.9 0 0 1-8.3-3.1 19.5 19.5 0 0 1-6-6A19.9 19.9 0 0 1 2.5 4.2 2 2 0 0 1 4.5 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.4 2.1L8.2 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.5 2.8.6a2 2 0 0 1 1.7 2z"/></svg>01326 318131</a>
+<a class="link" href="mailto:info@blackdoghaircutters.co.uk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>info@blackdoghaircutters.co.uk</a>
+</div>
+</div>
+</div></section>
+</main>
+<footer><div class="ft">
+<a class="brand" href="#top"><svg width="22" height="22" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="#111" stroke="#ff2b2b" stroke-width="1.6"/><circle cx="13" cy="13" r="6.5" fill="none" stroke="#3a3a3a"/><circle cx="13" cy="13" r="3.4" fill="#ff2b2b"/></svg>BLACK<b>DOG</b></a>
+<p>© Blackdog Haircutters · 42 Church St, Falmouth TR11 3EF</p>
+</div></footer>
+</body>
+</html>

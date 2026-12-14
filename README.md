@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 80 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 85 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -87,3 +87,12 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Pipeline Plumbing and Heating](./pipeline-plumbing-heating.html) — Newquay, Cornwall
 - [Alan Kelly Heating and Plumbing](./alan-kelly-heating-plumbing.html) — Newquay, Cornwall
 - [P Akister Plumbing & Heating](./p-akister-plumbing-heating.html) — Newquay, Cornwall
+
+- [Fawcett Heating & Plumbing Ltd](./fawcett-heating-plumbing.html) — Braunton, Devon
+- [Watkins Plumbing and Heating](./watkins-plumbing-heating.html) — Ilfracombe, Devon
+- [Glowarm Plumbing & Heating (Cornwall) Ltd](./glowarm-plumbing-heating.html) — Camelford, Cornwall
+- [SWPR](./swpr-bodmin.html) — Bodmin, Cornwall
+- [Simon May Plumbing & Heating](./simon-may-plumbing-heating.html) — Lostwithiel, Cornwall
+
+
+

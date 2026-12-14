@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Simon May Plumbing &amp; Heating — Gas Safe registered plumbing and heating in Lostwithiel, Cornwall. Call 01208 871394 or email Simondaisymay@hotmail.co.uk.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#586F49">
+<meta name="color-scheme" content="light">
+<title>Simon May Plumbing &amp; Heating | Lostwithiel, Cornwall</title>
+<!-- Preview demo website — design preview only -->
+<style>
+  :root{
+    --bg:#FAF7F1;
+    --bg-soft:#F3EEE4;
+    --card:#FFFFFF;
+    --line:#E6DECF;
+    --line-soft:#EFE9DC;
+    --ink:#2E3628;
+    --ink-2:#57614B;
+    --muted:#79816C;
+    --sage-100:#EAF0E2;
+    --sage-200:#DCE4CF;
+    --sage-300:#C3D0AF;
+    --sage-400:#A3B68D;
+    --sage-500:#87A16F;
+    --sage-600:#6E875C;
+    --sage-700:#586F49;
+    --sage-800:#425638;
+    --sage-900:#2C3A26;
+    --stone-300:#D8CDBA;
+    --stone-400:#B9A98F;
+    --cream:#F5F2E8;
+    --serif:Georgia,'Iowan Old Style','Times New Roman',serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+    --shadow-card:0 22px 44px -30px rgba(46,54,40,.38);
+    --radius:24px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  svg{display:block}
+  ::selection{background:var(--sage-200)}
+  :focus-visible{outline:3px solid rgba(135,161,111,.55);outline-offset:3px;border-radius:8px}
+  .container{width:min(1120px,100% - 44px);margin-inline:auto}
+  section{scroll-margin-top:92px}
+
+  .skip{position:absolute;left:-9999px;top:0;z-index:100;background:#fff;color:var(--ink);padding:12px 18px;border-radius:12px;border:1px solid var(--line);font-weight:600;text-decoration:none;box-shadow:var(--shadow-card)}
+  .skip:focus{left:16px;top:12px}
+
+  /* ---------- icons ---------- */
+  .ic{width:20px;height:20px;flex:none}
+
+  /* ---------- header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,247,241,.85);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s,box-shadow .3s;
+  }
+  .site-header.is-scrolled{border-bottom-color:var(--line);box-shadow:0 12px 30px -24px rgba(46,54,40,.4)}
+  .header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+  .brand-mark{
+    width:42px;height:42px;border-radius:13px;flex:none;
+    background:linear-gradient(140deg,var(--sage-600),var(--sage-800));
+    display:grid;place-items:center;color:var(--cream);
+    box-shadow:0 10px 20px -12px rgba(66,86,56,.65);
+  }
+  .brand-text{display:flex;flex-direction:column}
+  .brand-name{font-family:var(--serif);font-size:1.12rem;line-height:1.1}
+  .brand-tag{font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+  .nav{display:flex;align-items:center;gap:26px}
+  .nav-link{font-size:.93rem;font-weight:500;color:var(--ink-2);text-decoration:none;transition:color .2s}
+  .nav-link:hover{color:var(--ink)}
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:.85rem 1.5rem;border-radius:999px;border:1px solid transparent;
+    font-weight:600;font-size:.97rem;text-decoration:none;cursor:pointer;white-space:nowrap;
+    transition:transform .22s,box-shadow .22s,border-color .22s,background-color .22s,color .22s;
+  }
+  .btn .ic{width:18px;height:18px}
+  .btn-primary{
+    background:linear-gradient(140deg,#647A56,#4C5F41);color:#FDFCF8;
+    box-shadow:0 14px 26px -14px rgba(60,77,50,.65);
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 32px -14px rgba(60,77,50,.7)}
+  .btn-outline{background:rgba(255,255,255,.72);border-color:var(--line);color:var(--ink)}
+  .btn-outline:hover{border-color:var(--sage-400);transform:translateY(-2px)}
+  .btn-sm{padding:.58rem 1.05rem;font-size:.88rem}
+  .btn-sm .ic{width:16px;height:16px}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    padding:64px 0 76px;
+    background:
+      radial-gradient(1100px 520px at 88% -12%,rgba(163,182,141,.22),transparent 60%),
+      radial-gradient(900px 480px at -8% 112%,rgba(185,169,143,.2),transparent 62%),
+      linear-gradient(180deg,#F4F0E6 0%,var(--bg) 82%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero-chip{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:9px 16px;background:rgba(255,255,255,.8);
+    border:1px solid var(--line);border-radius:999px;
+    font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--sage-700);box-shadow:0 10px 24px -18px rgba(46,54,40,.5);
+  }
+  .hero-chip .ic{width:15px;height:15px}
+  h1{
+    font-family:var(--serif);font-weight:400;
+    font-size:clamp(2.3rem,4.7vw,3.45rem);line-height:1.12;letter-spacing:-.015em;
+    margin:20px 0 0;max-width:16ch;
+  }
+  h1 em{font-style:italic;color:var(--sage-700)}
+  .lede{margin:20px 0 0;font-size:1.08rem;line-height:1.75;color:var(--ink-2);max-width:32rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+  .hero-panel{
+    position:relative;border-radius:30px;min-height:460px;
+    display:grid;place-items:center;overflow:hidden;
+    background:
+      radial-gradient(430px 260px at 82% 10%,rgba(245,242,232,.16),transparent 60%),
+      radial-gradient(380px 300px at 10% 90%,rgba(245,242,232,.12),transparent 60%),
+      linear-gradient(160deg,#7C9469 0%,#57704B 55%,#3E4F35 100%);
+    box-shadow:0 32px 60px -30px rgba(62,79,53,.55);
+  }
+  .panel-art{width:min(92%,430px);height:auto}
+  .float-chip{
+    position:absolute;display:inline-flex;align-items:center;gap:10px;
+    padding:12px 16px;border-radius:16px;
+    background:rgba(250,247,241,.94);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+    font-size:.86rem;font-weight:600;color:var(--ink);
+    box-shadow:0 18px 36px -18px rgba(24,34,18,.55);
+    animation:bob 6.5s ease-in-out infinite;
+  }
+  .float-chip .ic{width:19px;height:19px;color:var(--sage-700)}
+  .fc-1{left:22px;bottom:26px}
+  .fc-2{right:20px;top:24px;animation-delay:1.8s}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+  .trust{
+    margin-top:56px;background:var(--card);
+    border:1px solid var(--line);border-radius:22px;
+    box-shadow:0 26px 52px -36px rgba(46,54,40,.45);
+    display:grid;grid-template-columns:repeat(3,1fr);padding:6px 0;
+  }
+  .trust-item{display:flex;align-items:center;justify-content:center;gap:12px;padding:18px 20px;color:var(--ink);text-decoration:none}
+  .trust-item + .trust-item{border-left:1px solid var(--line)}
+  .trust-item .ic{width:22px;height:22px;color:var(--sage-700)}
+  .trust-label{font-weight:600;font-size:.94rem}
+  a.trust-item:hover .trust-label{color:var(--sage-700)}
+
+  /* ---------- sections ---------- */
+  .section{padding:96px 0}
+  .section-alt{background:var(--card);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--sage-700);
+  }
+  .eyebrow::before{content:"";width:24px;height:2px;border-radius:2px;background:var(--sage-300)}
+  h2{
+    font-family:var(--serif);font-weight:400;
+    font-size:clamp(1.85rem,3.3vw,2.5rem);line-height:1.18;letter-spacing:-.01em;
+    margin:14px 0 0;
+  }
+  .section-head{max-width:640px}
+  .section-head.center{text-align:center;margin:0 auto 52px}
+  .section-head.center .eyebrow{justify-content:center}
+  .section-head.center .eyebrow::after{content:"";width:24px;height:2px;border-radius:2px;background:var(--sage-300)}
+  .section-head p{margin:16px auto 0;max-width:46ch;color:var(--muted);font-size:1.02rem;line-height:1.75}
+
+  /* ---------- services ---------- */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:900px;margin:0 auto}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:38px 34px;box-shadow:var(--shadow-card);
+    transition:transform .25s,box-shadow .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 30px 56px -30px rgba(46,54,40,.46)}
+  .icon-tile{
+    width:56px;height:56px;border-radius:16px;flex:none;
+    background:var(--sage-100);border:1px solid var(--sage-200);
+    display:grid;place-items:center;color:var(--sage-700);
+    margin-bottom:22px;
+  }
+  .icon-tile .ic{width:26px;height:26px}
+  .icon-tile.sm{width:46px;height:46px;border-radius:13px;margin-bottom:0}
+  .icon-tile.sm .ic{width:22px;height:22px}
+  .card h3{font-family:var(--serif);font-size:1.4rem;margin:0 0 10px;font-weight:600}
+  .card p{margin:0;color:var(--ink-2);font-size:.98rem;line-height:1.72}
+  .card-link{
+    display:inline-flex;align-items:center;gap:8px;margin-top:20px;
+    font-weight:600;font-size:.92rem;color:var(--sage-700);text-decoration:none;
+  }
+  .card-link .ic{width:15px;height:15px;transition:transform .2s}
+  .card-link:hover .ic{transform:translateX(4px)}
+  .note{
+    margin:36px auto 0;max-width:720px;text-align:center;
+    font-family:var(--serif);font-style:italic;font-size:1.08rem;color:var(--ink-2);
+  }
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}
+  .about-copy h2{margin-bottom:24px}
+  .about-copy p{margin:0 0 18px;color:var(--ink-2);font-size:1.01rem;line-height:1.78}
+  .about-copy p:last-of-type{margin-bottom:0}
+  .feature{
+    display:flex;align-items:flex-start;gap:16px;
+    background:var(--bg);border:1px solid var(--line);border-radius:18px;
+    padding:18px 20px;box-shadow:0 14px 30px -26px rgba(46,54,40,.45);
+  }
+  .feature + .feature{margin-top:14px}
+  .feature-text b{display:block;font-size:.97rem;margin-bottom:3px}
+  .feature-text span{font-size:.88rem;color:var(--muted);line-height:1.6}
+
+  /* ---------- contact ---------- */
+  .contact-wrap{
+    background:linear-gradient(165deg,#EDF2E3 0%,#F7F3EA 100%);
+    border:1px solid var(--sage-200);border-radius:32px;
+    padding:60px 52px 52px;
+    box-shadow:0 30px 60px -42px rgba(66,86,56,.5);
+  }
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:840px;margin:0 auto}
+  .action-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:32px;box-shadow:var(--shadow-card);
+    display:flex;flex-direction:column;align-items:flex-start;
+  }
+  .action-label{font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .action-value{
+    display:block;margin:8px 0 20px;font-family:var(--serif);font-size:1.34rem;
+    color:var(--ink);text-decoration:none;line-height:1.35;overflow-wrap:anywhere;
+    transition:color .2s;
+  }
+  .action-value:hover{color:var(--sage-700)}
+  .action-value.small{font-size:1.08rem}
+  .contact-loc{
+    margin:34px auto 0;display:flex;justify-content:center;align-items:center;gap:10px;
+    flex-wrap:wrap;color:var(--muted);font-size:.94rem;text-align:center;
+  }
+  .contact-loc .ic{width:17px;height:17px;color:var(--sage-600)}
+
+  /* ---------- footer ---------- */
+  .site-footer{
+    background:linear-gradient(180deg,var(--sage-900),#232E1E);
+    color:#DDD9C6;padding:58px 0 30px;
+  }
+  .footer-top{display:flex;justify-content:space-between;gap:44px;flex-wrap:wrap}
+  .footer-brand .brand{color:#EDEBDC}
+  .footer-brand .brand-tag{color:rgba(237,235,220,.55)}
+  .footer-line{margin:16px 0 0;font-size:.92rem;color:rgba(237,235,220,.72);max-width:26rem}
+  .gsafe-pill{
+    display:inline-flex;align-items:center;gap:10px;margin-top:20px;
+    padding:10px 16px;border-radius:999px;
+    background:rgba(237,235,220,.07);border:1px solid rgba(237,235,220,.24);
+    font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#EDEBDC;
+  }
+  .gsafe-pill .ic{width:17px;height:17px;color:var(--sage-300)}
+  .footer-contact{min-width:240px}
+  .footer-contact h4{
+    margin:4px 0 16px;font-size:.74rem;font-weight:700;letter-spacing:.2em;
+    text-transform:uppercase;color:rgba(237,235,220,.55);
+  }
+  .footer-contact a,.footer-loc{
+    display:flex;align-items:center;gap:11px;
+    color:#EDEBDC;text-decoration:none;font-size:.94rem;
+  }
+  .footer-contact a{margin-bottom:12px}
+  .footer-contact a:hover{text-decoration:underline;text-underline-offset:4px}
+  .footer-contact .ic,.footer-loc .ic{width:17px;height:17px;color:var(--sage-300)}
+  .footer-loc{color:rgba(237,235,220,.75);margin-top:2px}
+  .footer-bottom{
+    margin-top:44px;padding-top:22px;
+    border-top:1px solid rgba(237,235,220,.16);
+    display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;
+    font-size:.84rem;color:rgba(237,235,220,.62);
+  }
+  .demo-note{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:8px 15px;border-radius:999px;
+    border:1px solid rgba(237,235,220,.24);color:rgba(237,235,220,.8);font-size:.78rem;
+  }
+  .demo-note .ic{width:15px;height:15px;color:var(--sage-300)}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1020px){
+    .hero-grid{gap:40px}
+  }
+  @media (max-width:940px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-panel{min-height:400px;order:2}
+    .h1,.hero-copy h1{max-width:22ch}
+    .about-grid{grid-template-columns:1fr;gap:40px}
+    .trust{grid-template-columns:1fr;padding:4px 0}
+    .trust-item{justify-content:flex-start;padding:15px 24px}
+    .trust-item + .trust-item{border-left:0;border-top:1px solid var(--line)}
+  }
+  @media (max-width:760px){
+    .nav-link{display:none}
+    .section{padding:72px 0}
+    .hero{padding:52px 0 64px}
+    .cards{grid-template-columns:1fr;max-width:none}
+    .contact-wrap{padding:44px 24px 40px;border-radius:26px}
+    .contact-grid{grid-template-columns:1fr}
+    .section-head.center{margin-bottom:40px}
+    .footer-bottom{flex-direction:column;align-items:flex-start}
+  }
+  @media (max-width:430px){
+    .call-label{display:none}
+    .header-call{padding:.58rem .72rem}
+    .container{width:calc(100% - 34px)}
+    .hero-cta .btn{width:100%}
+    .fc-1{left:14px;bottom:14px}
+    .fc-2{right:14px;top:14px}
+  }
+  @media print{.reveal{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- icon symbols -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" x="2" y="4" width="20" height="16" rx="3"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-droplet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" cx="12" cy="12" r="10"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 16v-4M12 8h.01"/></symbol>
+</svg>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Simon May Plumbing and Heating — back to top">
+      <span class="brand-mark"><svg class="ic"><use href="#i-droplet"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">Simon May</span>
+        <span class="brand-tag">Plumbing &amp; Heating</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#contact">Contact</a>
+      <a class="btn btn-primary btn-sm header-call" href="tel:+441208871394" aria-label="Call 01208 871394">
+        <svg class="ic"><use href="#i-phone"/></svg><span class="call-label">01208 871394</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="hero-chip reveal">
+            <svg class="ic"><use href="#i-pin"/></svg>
+            Plumbing &amp; Heating · Lostwithiel, Cornwall
+          </span>
+          <h1 class="reveal" style="--d:.06s">Plumbing &amp; heating for homes in <em>Lostwithiel</em>.</h1>
+          <p class="lede reveal" style="--d:.12s">
+            Simon May Plumbing &amp; Heating is a local, Gas Safe registered plumbing and
+            heating business. Whatever the job around your home, it starts with a call
+            or a quick email.
+          </p>
+          <div class="hero-cta reveal" style="--d:.18s">
+            <a class="btn btn-primary" href="tel:+441208871394">
+              <svg class="ic"><use href="#i-phone"/></svg>Call 01208 871394
+            </a>
+            <a class="btn btn-outline" href="mailto:Simondaisymay@hotmail.co.uk">
+              <svg class="ic"><use href="#i-mail"/></svg>Email Simon
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-panel reveal" style="--d:.15s" role="img" aria-label="Illustration of a house with plumbing and heating icons">
+          <svg class="panel-art" viewBox="0 0 420 340" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="#F5F2E8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <!-- light rings -->
+              <circle cx="140" cy="84" r="34" stroke-opacity=".4"/>
+              <circle cx="140" cy="84" r="21" stroke-opacity=".7"/>
+              <!-- sparkles -->
+              <path d="M60 148v14M53 155h14" stroke-opacity=".45" stroke-width="2.4"/>
+              <path d="M386 118v12M380 124h12" stroke-opacity=".45" stroke-width="2.4"/>
+              <!-- ground -->
+              <path d="M28 288 Q 120 270 212 282 T 398 276" stroke-opacity=".55"/>
+              <!-- house -->
+              <path d="M150 282 V198 L232 136 L314 198 V282" fill="rgba(245,242,232,.10)"/>
+              <path d="M136 206 L232 124 L328 206"/>
+              <path d="M282 178 V118 H306 V190"/>
+              <path d="M274 118 H314"/>
+              <path d="M204 282 V228 Q204 218 214 218 H222 Q232 218 232 228 V282"/>
+              <circle cx="266" cy="224" r="15"/>
+              <path d="M266 209 V239 M251 224 H281" stroke-opacity=".7" stroke-width="2.4"/>
+              <!-- chimney puffs -->
+              <circle cx="294" cy="102" r="6" stroke-opacity=".55" stroke-width="2.4"/>
+              <circle cx="303" cy="88" r="4" stroke-opacity=".35" stroke-width="2.4"/>
+              <!-- droplet (plumbing) -->
+              <path d="M84 196 C 76 210 69 221 69 231 A 15 15 0 0 0 99 231 C 99 221 92 210 84 196 Z" fill="rgba(245,242,232,.12)"/>
+              <!-- flame (heating) -->
+              <path transform="translate(330 212) scale(2.6)" stroke-width="1.15" d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" fill="rgba(245,242,232,.12)"/>
+            </g>
+          </svg>
+          <span class="float-chip fc-1"><svg class="ic"><use href="#i-shield"/></svg>Gas Safe Registered</span>
+          <span class="float-chip fc-2"><svg class="ic"><use href="#i-pin"/></svg>Lostwithiel, Cornwall</span>
+        </div>
+      </div>
+
+      <div class="trust reveal" style="--d:.1s">
+        <div class="trust-item">
+          <svg class="ic"><use href="#i-shield"/></svg>
+          <span class="trust-label">Gas Safe Registered</span>
+        </div>
+        <div class="trust-item">
+          <svg class="ic"><use href="#i-droplet"/></svg>
+          <span class="trust-label">Plumbing &amp; heating</span>
+        </div>
+        <a class="trust-item" href="tel:+441208871394">
+          <svg class="ic"><use href="#i-phone"/></svg>
+          <span class="trust-label">01208 871394</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head center reveal">
+        <span class="eyebrow">Services</span>
+        <h2>Plumbing &amp; heating, kept simple</h2>
+        <p>Two straightforward areas of work. If something at home needs attention, get in touch and take it from there.</p>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <span class="icon-tile"><svg class="ic"><use href="#i-wrench"/></svg></span>
+          <h3>Plumbing</h3>
+          <p>Plumbing work in and around your home. Call or email with what you need, and take it from there.</p>
+          <a class="card-link" href="#contact">Start with a call <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </article>
+        <article class="card reveal" style="--d:.1s">
+          <span class="icon-tile"><svg class="ic"><use href="#i-flame"/></svg></span>
+          <h3>Heating</h3>
+          <p>Heating work carried out by a Gas Safe registered engineer. Get in touch to talk through the job and arrange a visit.</p>
+          <a class="card-link" href="#contact">Get in touch <svg class="ic"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+      <p class="note reveal" style="--d:.15s">If it&rsquo;s plumbing or heating, it&rsquo;s worth a quick call.</p>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-copy">
+        <span class="eyebrow reveal">About</span>
+        <h2 class="reveal" style="--d:.06s">A local plumber in Lostwithiel</h2>
+        <p class="reveal" style="--d:.12s">
+          Simon May Plumbing &amp; Heating is based in Lostwithiel, Cornwall, offering
+          plumbing and heating for local homes. The approach is simple: clear
+          communication, careful work and an easy way to get in touch.
+        </p>
+        <p class="reveal" style="--d:.18s">
+          Gas work is carried out by a Gas Safe registered engineer, so heating jobs
+          are handled properly and safely. Whatever you need, it begins with a
+          conversation &mdash; call or email and take it from there.
+        </p>
+      </div>
+      <div class="about-features">
+        <div class="feature reveal">
+          <span class="icon-tile sm"><svg class="ic"><use href="#i-pin"/></svg></span>
+          <span class="feature-text">
+            <b>Local to Lostwithiel</b>
+            <span>Based in the town, in Cornwall.</span>
+          </span>
+        </div>
+        <div class="feature reveal" style="--d:.08s">
+          <span class="icon-tile sm"><svg class="ic"><use href="#i-shield"/></svg></span>
+          <span class="feature-text">
+            <b>Gas Safe registered</b>
+            <span>Registered for gas work.</span>
+          </span>
+        </div>
+        <div class="feature reveal" style="--d:.16s">
+          <span class="icon-tile sm"><svg class="ic"><use href="#i-phone"/></svg></span>
+          <span class="feature-text">
+            <b>Easy to reach</b>
+            <span>Call or email, and take it from there.</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="contact-wrap reveal">
+        <div class="section-head center">
+          <span class="eyebrow">Contact</span>
+          <h2>Get in touch</h2>
+          <p>The quickest way to sort anything plumbing or heating is a short conversation. Call or email to talk through what you need.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="action-card">
+            <span class="action-label">Phone</span>
+            <a class="action-value" href="tel:+441208871394">01208 871394</a>
+            <a class="btn btn-primary" href="tel:+441208871394">
+              <svg class="ic"><use href="#i-phone"/></svg>Call now
+            </a>
+          </div>
+          <div class="action-card">
+            <span class="action-label">Email</span>
+            <a class="action-value small" href="mailto:Simondaisymay@hotmail.co.uk">Simondaisymay@hotmail.co.uk</a>
+            <a class="btn btn-outline" href="mailto:Simondaisymay@hotmail.co.uk">
+              <svg class="ic"><use href="#i-mail"/></svg>Send an email
+            </a>
+          </div>
+        </div>
+        <p class="contact-loc">
+          <svg class="ic"><use href="#i-pin"/></svg>
+          Lostwithiel, Cornwall &middot; visits arranged by phone or email
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Simon May Plumbing and Heating — back to top">
+          <span class="brand-mark"><svg class="ic"><use href="#i-droplet"/></svg></span>
+          <span class="brand-text">
+            <span class="brand-name">Simon May</span>
+            <span class="brand-tag">Plumbing &amp; Heating</span>
+          </span>
+        </a>
+        <p class="footer-line">Plumbing &amp; heating in Lostwithiel, Cornwall.</p>
+        <span class="gsafe-pill"><svg class="ic"><use href="#i-shield"/></svg>Gas Safe Registered</span>
+      </div>
+      <div class="footer-contact">
+        <h4>Get in touch</h4>
+        <a href="tel:+441208871394"><svg class="ic"><use href="#i-phone"/></svg>01208 871394</a>
+        <a href="mailto:Simondaisymay@hotmail.co.uk"><svg class="ic"><use href="#i-mail"/></svg>Simondaisymay@hotmail.co.uk</a>
+        <span class="footer-loc"><svg class="ic"><use href="#i-pin"/></svg>Lostwithiel, Cornwall</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> Simon May Plumbing &amp; Heating</span>
+      <span class="demo-note"><svg class="ic"><use href="#i-info"/></svg>Preview demo website &mdash; not the live business site</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var header = document.getElementById('siteHeader');
+  function onScroll(){ header.classList.toggle('is-scrolled', window.scrollY > 10); }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    for (var i = 0; i < els.length; i++) els[i].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, {threshold:.15, rootMargin:'0px 0px -36px 0px'});
+    for (var j = 0; j < els.length; j++) io.observe(els[j]);
+  }
+
+  // failsafe: never leave content hidden
+  setTimeout(function(){
+    for (var k = 0; k < els.length; k++) els[k].classList.add('in');
+  }, 3500);
+
+  var year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

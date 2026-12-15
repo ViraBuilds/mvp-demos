@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R J Willis Heating and Plumbing — Combe Martin, Devon</title>
+<meta name="description" content="R J Willis Heating and Plumbing — heating and plumbing in Combe Martin, Devon. Gas Safe registered. Out-of-hours available. Call 01271 889243.">
+<style>
+  :root{
+    --cream:#FAF3E6; --cream2:#F2E7D2; --rust:#BF5A2B; --rust-d:#A34A1F; --rust-dd:#8C3D18;
+    --char:#26231F; --char2:#1C1915; --ink:#2B2723; --muted:#6F675A; --line:#DCCFB6;
+    --head:"Arial Narrow","PT Sans Narrow","Liberation Sans Narrow","Helvetica Neue",Arial,sans-serif;
+    --body:"Avenir Next","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,Arial,sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--body);background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:clip}
+  section{scroll-margin-top:84px}
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+  h1,h2,h3{font-family:var(--head);text-transform:uppercase;font-weight:800;letter-spacing:.01em;line-height:.95}
+  ::selection{background:var(--rust);color:var(--cream)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:2px}
+
+  /* ---------- header ---------- */
+  header{position:sticky;top:0;z-index:50;background:rgba(250,243,230,.92);backdrop-filter:blur(8px);border-bottom:2px solid var(--char)}
+  .bar{display:flex;align-items:center;gap:26px;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;margin-right:auto}
+  .mark{width:42px;height:42px;background:var(--rust);display:grid;place-items:center;flex:none}
+  .brand b{font-family:var(--head);text-transform:uppercase;font-size:1.15rem;letter-spacing:.04em;display:block;line-height:1.1}
+  .brand small{display:block;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  nav{display:flex;gap:26px}
+  nav a{font-family:var(--head);text-transform:uppercase;font-weight:700;font-size:.92rem;letter-spacing:.08em;border-bottom:3px solid transparent;padding:6px 0}
+  nav a:hover{border-color:var(--rust);color:var(--rust-d)}
+  .pill{font-family:var(--head);text-transform:uppercase;font-weight:700;letter-spacing:.05em;background:var(--char);color:var(--cream);padding:11px 18px;font-size:.95rem;white-space:nowrap}
+  .pill:hover{background:var(--rust)}
+
+  /* ---------- hero ---------- */
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:min(88vh,760px)}
+  .hero-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(48px,7vw,84px) clamp(24px,5vw,64px)}
+  .eyebrow{font-family:var(--head);text-transform:uppercase;font-weight:700;letter-spacing:.3em;font-size:.8rem;color:var(--rust-d);display:flex;align-items:center;gap:14px}
+  .eyebrow::after{content:"";height:2px;width:56px;background:var(--rust)}
+  .hero h1{font-size:clamp(3.4rem,8.5vw,7rem);margin:20px 0 22px}
+  .hero h1 .amp{color:var(--rust)}
+  .lede{max-width:46ch;color:#52493D;font-size:1.06rem}
+  .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+  .btn{font-family:var(--head);text-transform:uppercase;font-weight:700;letter-spacing:.07em;font-size:1rem;padding:16px 26px;border:2px solid var(--char);transition:.2s}
+  .btn-solid{background:var(--rust);border-color:var(--rust);color:var(--cream)}
+  .btn-solid:hover{background:var(--rust-dd);border-color:var(--rust-dd)}
+  .btn-ghost:hover{background:var(--char);color:var(--cream)}
+  .trust{list-style:none;display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+  .trust li{display:flex;align-items:center;gap:9px;font-size:.9rem;font-weight:600;letter-spacing:.02em}
+  .trust svg{flex:none}
+  .hero-art{position:relative;background:var(--rust);min-height:440px}
+  .hero-art > svg.art{position:absolute;inset:0;width:100%;height:100%}
+  .badge{position:absolute;left:-58px;bottom:56px;width:158px;filter:drop-shadow(0 10px 24px rgba(38,35,31,.35))}
+
+  /* ---------- gas safe band ---------- */
+  .gas{background:var(--cream2);border-bottom:2px solid var(--char)}
+  .gas .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:24px 36px;padding-top:34px;padding-bottom:34px}
+  .gas-badge{flex:none;width:74px;height:74px}
+  .gas h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+  .gas p{max-width:62ch;color:#5B5142;font-size:.98rem}
+
+  /* ---------- services ---------- */
+  .svc{padding:clamp(56px,8vw,96px) 0 0}
+  .sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:8px}
+  .sec-head span{font-family:var(--head);font-weight:700;color:var(--rust);letter-spacing:.15em;font-size:.95rem}
+  .sec-head h2{font-size:clamp(2rem,4.5vw,3.2rem)}
+  .rows{margin-top:26px;border-top:2px solid var(--char)}
+  .row{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(20px,4vw,54px);padding:clamp(28px,4.5vw,44px) clamp(20px,5vw,48px);border-bottom:2px solid var(--char);transition:background .25s,color .25s}
+  .row .num{font-family:var(--head);font-weight:800;font-size:clamp(2.6rem,6vw,4.6rem);line-height:1;color:transparent;-webkit-text-stroke:2px var(--rust);transition:.25s}
+  @supports not (-webkit-text-stroke:1px red){.row .num{color:var(--rust)}}
+  .row h3{font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:8px}
+  .row p{max-width:60ch;color:#5B5142;font-size:1rem}
+  .row .arrow{width:34px;height:34px;flex:none;transition:transform .25s}
+  .row:hover{background:var(--rust);color:var(--cream)}
+  .row:hover p{color:#F6E8D6}
+  .row:hover .num{-webkit-text-stroke-color:var(--cream)}
+  .row:hover .arrow{transform:translateX(8px)}
+
+  /* ---------- out of hours ---------- */
+  .ooh{background:var(--rust);color:var(--cream);margin-top:clamp(56px,8vw,96px)}
+  .ooh .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:20px 48px;padding-top:44px;padding-bottom:44px}
+  .ooh h2{font-size:clamp(1.9rem,4vw,3rem);max-width:14ch}
+  .ooh h2 em{font-style:normal;color:#2B2117;background:var(--cream);padding:0 12px}
+  .ooh p{max-width:44ch;color:#F8E9D8}
+  .ooh .btn{border-color:var(--cream);color:var(--cream);margin-left:auto}
+  .ooh .btn:hover{background:var(--cream);color:var(--rust-dd)}
+
+  /* ---------- contact ---------- */
+  .contact{background:var(--char);color:var(--cream);text-align:center;padding:clamp(64px,9vw,110px) 0}
+  .contact .eyebrow{justify-content:center;color:#E8A87C}
+  .contact .eyebrow::before{content:"";height:2px;width:56px;background:var(--rust)}
+  .contact .eyebrow::after{height:2px;width:56px;background:var(--rust)}
+  .mega{display:inline-block;font-family:var(--head);text-transform:uppercase;font-weight:800;font-size:clamp(2.6rem,10vw,7.2rem);line-height:1.05;margin:18px 0 8px;letter-spacing:.01em;white-space:nowrap}
+  .mega:hover{color:#E8A87C}
+  .contact-sub{color:#B8AC99;font-size:1rem}
+  .contact-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 28px;margin-top:34px}
+  .contact-links a{font-family:var(--head);text-transform:uppercase;font-weight:700;letter-spacing:.06em;font-size:1.05rem;border-bottom:2px solid var(--rust);padding-bottom:4px}
+  .contact-links a:hover{color:#E8A87C}
+  .contact-links .dot{width:6px;height:6px;border-radius:50%;background:var(--rust)}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--char2);color:#9C917F;font-size:.85rem}
+  .foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 30px;padding:26px clamp(20px,5vw,48px);max-width:1180px;margin:0 auto}
+  .foot b{font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;color:var(--cream);font-size:.95rem}
+  .foot a:hover{color:var(--cream)}
+  .foot .spacer{margin-left:auto}
+
+  @media (max-width:880px){
+    .hero{grid-template-columns:1fr}
+    .hero-art{min-height:400px;order:-1}
+    .badge{left:auto;right:18px;bottom:-40px;width:128px}
+    .hero-copy{padding-top:26px}
+    .ooh .btn{margin-left:0}
+  }
+  @media (max-width:640px){
+    nav{display:none}
+    .bar{height:64px}
+    .pill{font-size:.85rem;padding:9px 14px}
+    .row{grid-template-columns:auto 1fr}
+    .row .arrow{display:none}
+    .badge{width:106px;bottom:-30px;right:14px}
+    .gas .wrap{gap:16px 22px}
+  }
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="R J Willis Heating and Plumbing — home">
+      <span class="mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24"><path d="M12 2c3 4.2 6 7.2 6 11a6 6 0 1 1-12 0c0-3.8 3-6.8 6-11Zm0 16.5a3.4 3.4 0 0 0 3.4-3.4c0-1.9-1.5-3.5-3.4-5.6-1.9 2.1-3.4 3.7-3.4 5.6A3.4 3.4 0 0 0 12 18.5Z" fill="#FAF3E6"/></svg>
+      </span>
+      <span><b>R J Willis</b><small>Heating &amp; Plumbing</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#gassafe">Gas Safe</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="pill" href="tel:+441271889243">01271 889243</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Combe Martin · Devon</p>
+      <h1>Heating <span class="amp">&amp;</span><br>Plumbing</h1>
+      <p class="lede">R J Willis Heating and Plumbing looks after homes in Combe Martin and across the surrounding area — from heating work to everyday plumbing, done properly and with care.</p>
+      <div class="cta">
+        <a class="btn btn-solid" href="tel:+441271889243">Call 01271 889243</a>
+        <a class="btn btn-ghost" href="mailto:willisheating@outlook.com">Email us</a>
+      </div>
+      <ul class="trust">
+        <li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#BF5A2B"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#FAF3E6" stroke-width="2" fill="none"/></svg>Gas Safe registered</li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18"><circle cx="9" cy="9" r="9" fill="#BF5A2B"/><path d="M5 9.2l2.6 2.6L13 6.4" stroke="#FAF3E6" stroke-width="2" fill="none"/></svg>Out-of-hours available</li>
+      </ul>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="art" viewBox="0 0 560 640" preserveAspectRatio="xMidYMid slice">
+        <rect width="560" height="640" fill="#BF5A2B"/>
+        <circle cx="490" cy="80" r="190" fill="none" stroke="#A34A1F" stroke-width="42"/>
+        <circle cx="40" cy="600" r="230" fill="none" stroke="#FAF3E6" stroke-opacity=".28" stroke-width="2"/>
+        <circle cx="500" cy="520" r="70" fill="#A34A1F"/>
+        <path d="M0 640 L560 470 L560 640 Z" fill="#A34A1F"/>
+        <path d="M280 170c46 66 92 118 92 188 0 72-41 118-92 118s-92-46-92-118c0-70 46-122 92-188Z" fill="#FAF3E6"/>
+        <path d="M280 300c22 34 44 62 44 98 0 40-20 64-44 64s-44-24-44-64c0-36 22-64 44-98Z" fill="#A34A1F"/>
+        <circle cx="470" cy="600" r="12" fill="#FAF3E6" opacity=".8"/>
+        <circle cx="505" cy="562" r="8" fill="#FAF3E6" opacity=".55"/>
+        <circle cx="530" cy="516" r="5" fill="#FAF3E6" opacity=".35"/>
+      </svg>
+      <div class="badge">
+        <svg viewBox="0 0 140 140" width="100%" height="100%">
+          <circle cx="70" cy="70" r="68" fill="#26231F"/>
+          <circle cx="70" cy="70" r="45" fill="none" stroke="#FAF3E6" stroke-opacity=".25" stroke-width="1.5"/>
+          <defs><path id="ringA" d="M70 70m-57 0a57 57 0 1 1 114 0a57 57 0 1 1-114 0"/></defs>
+          <text font-family="Arial Narrow,Arial,sans-serif" font-size="12.5" letter-spacing="1.4" font-weight="bold" fill="#FAF3E6">
+            <textPath href="#ringA">GAS SAFE · REGISTERED · GAS SAFE · REGISTERED ·</textPath>
+          </text>
+          <path d="M70 46c10 14 20 25 20 38a20 20 0 1 1-40 0c0-13 10-24 20-38Z" fill="#BF5A2B"/>
+          <path d="M70 74c5 8 9 13 9 20a9 9 0 1 1-18 0c0-7 4-12 9-20Z" fill="#FAF3E6"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAS SAFE -->
+  <section class="gas" id="gassafe">
+    <div class="wrap">
+      <svg class="gas-badge" viewBox="0 0 74 74" aria-hidden="true">
+        <circle cx="37" cy="37" r="36" fill="#26231F"/>
+        <circle cx="37" cy="37" r="27" fill="none" stroke="#FAF3E6" stroke-opacity=".25" stroke-width="1.4"/>
+        <path d="M37 22c7 10 14 18 14 27a14 14 0 1 1-28 0c0-9 7-17 14-27Z" fill="#BF5A2B"/>
+        <path d="M37 43c3.5 5.5 6 8.5 6 13a6 6 0 1 1-12 0c0-4.5 2.5-7.5 6-13Z" fill="#FAF3E6"/>
+      </svg>
+      <div>
+        <h2>Gas Safe registered</h2>
+        <p>R J Willis Heating and Plumbing is Gas Safe registered. Gas work should only ever be carried out by a registered engineer — you can check any registration on the Gas Safe Register.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="svc" id="services">
+    <div class="wrap">
+      <div class="sec-head"><span>01 — 02</span><h2>What we do</h2></div>
+    </div>
+    <div class="rows">
+      <a class="row" href="#contact">
+        <span class="num" aria-hidden="true">01</span>
+        <div>
+          <h3>Heating</h3>
+          <p>Heating for your home — installation, servicing and repairs, carried out neatly and safely so your system keeps you warm when you need it.</p>
+        </div>
+        <svg class="arrow" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 17h20M18 9l8 8-8 8" stroke="currentColor" stroke-width="2.5" fill="none"/></svg>
+      </a>
+      <a class="row" href="#contact">
+        <span class="num" aria-hidden="true">02</span>
+        <div>
+          <h3>Plumbing</h3>
+          <p>Everyday plumbing around the home — from leaks and pipework to bathrooms and kitchen fittings — handled with tidy workmanship and care.</p>
+        </div>
+        <svg class="arrow" viewBox="0 0 34 34" aria-hidden="true"><path d="M6 17h20M18 9l8 8-8 8" stroke="currentColor" stroke-width="2.5" fill="none"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- OUT OF HOURS -->
+  <section class="ooh">
+    <div class="wrap">
+      <h2>Out-of-hours <em>available</em></h2>
+      <p>Heating and plumbing problems don't watch the clock. Out-of-hours is available — call and we'll arrange to come out.</p>
+      <a class="btn" href="tel:+441271889243">01271 889243</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="eyebrow">Get in touch</p>
+      <a class="mega" href="tel:+441271889243">01271 889243</a>
+      <p class="contact-sub">Combe Martin, Devon · Gas Safe registered · Out-of-hours available</p>
+      <div class="contact-links">
+        <a href="mailto:willisheating@outlook.com">willisheating@outlook.com</a>
+        <span class="dot" aria-hidden="true"></span>
+        <a href="tel:+441271889243">Call now</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot">
+    <b>R J Willis Heating and Plumbing</b>
+    <span>Combe Martin, Devon</span>
+    <a href="tel:+441271889243">01271 889243</a>
+    <a href="mailto:willisheating@outlook.com">willisheating@outlook.com</a>
+    <span class="spacer">Gas Safe registered</span>
+  </div>
+</footer>
+
+</body>
+</html>

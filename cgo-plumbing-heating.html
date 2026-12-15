@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e6b4e">
+<title>CGO Plumbing and Heating — Plumbing &amp; Heating in Ilfracombe, Devon</title>
+<meta name="description" content="CGO Plumbing and Heating — Gas Safe registered plumbing and heating in Ilfracombe, Devon. Out-of-hours available. Call 01271 593992 or email cgoldfield@hotmail.co.uk.">
+<style>
+:root{
+  --ink:#0c3a2d;
+  --ink-soft:rgba(12,58,45,.75);
+  --emerald:#0e6b4e;
+  --emerald-2:#12805d;
+  --deep:#0a4f3a;
+  --deeper:#07301f;
+  --mint:#eaf7f0;
+  --mint-2:#d7eee2;
+  --line:rgba(14,107,78,.16);
+  --shadow:0 14px 34px rgba(10,79,58,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:ui-rounded,"SF Pro Rounded","Nunito","Quicksand","Trebuchet MS","Segoe UI",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:#fff;line-height:1.65;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+svg{display:block}
+a{color:inherit}
+::selection{background:var(--mint-2)}
+:focus-visible{outline:3px solid rgba(18,128,93,.5);outline-offset:2px;border-radius:8px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 22px}
+.icon{width:1.1em;height:1.1em;flex:none}
+h1,h2,h3{text-wrap:balance}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:999px;font-weight:800;font-size:.95rem;line-height:1;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease,border-color .18s ease}
+.btn:active{transform:translateY(1px)}
+.btn-solid{background:var(--emerald);color:#fff;box-shadow:0 10px 24px rgba(14,107,78,.28)}
+.btn-solid:hover{background:var(--deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--deep);border-color:rgba(14,107,78,.35)}
+.btn-ghost:hover{border-color:var(--emerald);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-white{background:#fff;color:var(--deep);box-shadow:0 12px 30px rgba(4,32,22,.30)}
+.btn-white:hover{transform:translateY(-2px)}
+.btn-sm{padding:10px 16px;font-size:.9rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;min-width:0;text-decoration:none}
+.logo-mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(140deg,var(--emerald-2),var(--deep));display:grid;place-items:center;color:#fff;box-shadow:0 8px 18px rgba(10,79,58,.28);flex:none}
+.logo-mark svg{width:24px;height:24px}
+.brand-text{min-width:0}
+.brand-name{display:block;font-weight:800;font-size:1.02rem;line-height:1.12;letter-spacing:-.01em;white-space:nowrap}
+.brand-sub{display:block;font-size:.64rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--emerald)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--mint) 0%,#f4faf7 62%,#fff 100%);padding:56px 0 118px}
+.deco{position:absolute;color:var(--emerald);opacity:.1;pointer-events:none}
+.deco svg{width:100%;height:100%}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 15px;font-size:.8rem;font-weight:800;color:var(--emerald);box-shadow:0 6px 16px rgba(10,79,58,.10)}
+h1{font-size:clamp(2.05rem,4.4vw,3.25rem);line-height:1.13;letter-spacing:-.02em;font-weight:800;margin:18px 0 14px;max-width:16ch}
+.hl{background-image:linear-gradient(120deg,var(--mint-2),#b9e4cf);background-repeat:no-repeat;background-size:100% .42em;background-position:0 88%;padding:0 .08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.lead{font-size:1.05rem;color:var(--ink-soft);max-width:52ch}
+.hero .lead{margin-bottom:26px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero-note{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:.92rem;font-weight:800;color:var(--emerald)}
+
+/* arch panel */
+.arch-wrap{position:relative;display:flex;justify-content:center}
+.arch{position:relative;width:min(400px,100%);height:clamp(360px,46vw,470px)}
+.arch-clip{position:absolute;inset:0;border-radius:999px 999px 36px 36px;background:linear-gradient(168deg,var(--emerald-2) 0%,var(--emerald) 45%,var(--deep) 100%);overflow:hidden;box-shadow:0 26px 54px rgba(7,48,31,.30)}
+.arch-clip::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.15) 1.2px,transparent 1.3px);background-size:24px 24px}
+.ring{position:absolute;border:1.5px solid rgba(255,255,255,.22)}
+.r1{inset:12px;border-radius:999px 999px 30px 30px}
+.r2{inset:30px;border-radius:999px 999px 26px 26px;opacity:.55}
+.arch-flame{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:175px;height:175px;color:rgba(255,255,255,.2)}
+.arch-leaf{position:absolute;color:rgba(255,255,255,.22)}
+.l1{left:7%;bottom:11%;width:56px;height:56px;transform:rotate(-32deg)}
+.l2{right:9%;top:36%;width:38px;height:38px;transform:rotate(48deg)}
+.arch-pill{position:absolute;top:26px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:999px;padding:8px 16px;font-size:.78rem;font-weight:800;white-space:nowrap;backdrop-filter:blur(4px)}
+.arch-card{position:absolute;left:50%;bottom:-32px;transform:translateX(-50%);width:min(310px,92%);background:#fff;border-radius:24px;box-shadow:0 20px 44px rgba(7,48,31,.26);padding:15px 18px;display:flex;align-items:center;gap:14px}
+.disc{width:50px;height:50px;border-radius:16px;background:var(--mint);display:grid;place-items:center;color:var(--emerald);flex:none}
+.disc svg{width:22px;height:22px}
+.arch-num{display:block;font-weight:800;font-size:1.12rem;color:var(--deep);text-decoration:none;line-height:1.25}
+.arch-num:hover{color:var(--emerald)}
+.arch-sub{display:flex;align-items:center;gap:6px;font-size:.76rem;font-weight:800;color:var(--emerald)}
+
+/* services */
+.services{padding:24px 0 128px;position:relative}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--emerald)}
+.kicker::before{content:"";width:26px;height:2.5px;border-radius:2px;background:var(--emerald)}
+h2{font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.18;letter-spacing:-.015em;font-weight:800;margin:12px 0 10px}
+.service-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+.panel{position:relative;overflow:hidden;border-radius:30px;padding:34px 32px 30px}
+.panel-mint{background:linear-gradient(160deg,var(--mint),var(--mint-2));border:1px solid var(--line)}
+.panel-emerald{background:linear-gradient(160deg,var(--emerald-2),var(--deep));color:#fff;box-shadow:0 22px 48px rgba(10,79,58,.24)}
+.wm{position:absolute;right:-26px;bottom:-30px;width:150px;height:150px;opacity:.13;pointer-events:none}
+.panel-mint .wm{color:var(--emerald)}
+.panel-emerald .wm{color:#fff}
+.panel .disc{width:56px;height:56px;border-radius:18px;margin-bottom:18px}
+.panel .disc svg{width:26px;height:26px}
+.panel-mint .disc{background:#fff;box-shadow:0 8px 18px rgba(10,79,58,.16)}
+.panel-emerald .disc{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);color:#fff}
+.panel h3{font-size:1.45rem;font-weight:800;margin-bottom:8px;position:relative}
+.panel p{position:relative;max-width:40ch}
+.panel-mint p{color:var(--ink-soft)}
+.panel-emerald p{color:rgba(255,255,255,.88)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative}
+.chip{padding:7px 14px;border-radius:999px;font-size:.8rem;font-weight:800}
+.panel-mint .chip{background:#fff;color:var(--emerald);border:1px solid var(--line)}
+.panel-emerald .chip{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);color:#fff}
+.panel-note{margin-top:18px;display:flex;align-items:center;gap:8px;font-size:.86rem;font-weight:800;position:relative;color:var(--emerald)}
+.panel-emerald .panel-note{color:#fff}
+
+/* overlapping info strip */
+.strip{position:relative;z-index:5;margin-top:-86px}
+.strip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:26px 24px;box-shadow:0 18px 40px rgba(10,79,58,.13);transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 48px rgba(10,79,58,.18)}
+.card .disc{margin-bottom:14px}
+.badge-svg{width:52px;height:52px;margin-bottom:14px}
+.card h3{font-size:1.04rem;font-weight:800;margin-bottom:6px}
+.card p{font-size:.9rem;color:var(--ink-soft)}
+
+/* contact */
+.contact{margin-top:92px;position:relative;overflow:hidden;background:linear-gradient(168deg,var(--emerald-2) 0%,var(--emerald) 42%,var(--deep) 78%,var(--deeper) 100%);border-radius:48px 48px 0 0;color:#fff;padding:78px 0 0}
+.contact::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.09) 1.2px,transparent 1.3px);background-size:26px 26px;pointer-events:none}
+.c-leaf{position:absolute;color:#fff;opacity:.08;pointer-events:none}
+.c1{left:3%;top:16%;width:130px;height:130px;transform:rotate(-24deg)}
+.c2{right:4%;bottom:26%;width:96px;height:96px;transform:rotate(28deg)}
+.contact-inner{position:relative;text-align:center;max-width:640px;margin:0 auto;padding:0 22px}
+.contact .pill{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff;box-shadow:none}
+.contact h2{color:#fff;margin-bottom:12px}
+.contact .lead{color:rgba(255,255,255,.88);margin:0 auto 30px}
+.contact-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.contact-note{margin-top:22px;display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:800;color:rgba(255,255,255,.85)}
+.footer-bar{position:relative;border-top:1px solid rgba(255,255,255,.18);margin-top:58px;padding:26px 22px 30px;text-align:center;font-size:.88rem;color:rgba(255,255,255,.8)}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:12px}
+.footer-links a{color:#fff;text-decoration:none;font-weight:800;display:inline-flex;align-items:center;gap:7px;border-bottom:2px solid rgba(255,255,255,.3);padding-bottom:2px}
+.footer-links a:hover{border-color:#fff}
+.footer-line{margin-top:14px;font-size:.78rem;color:rgba(255,255,255,.55)}
+
+/* responsive */
+@media (max-width:920px){
+  .hero{padding:44px 0 106px}
+  .hero-inner{grid-template-columns:1fr;gap:56px}
+  h1{max-width:22ch}
+  .arch{height:clamp(340px,92vw,470px)}
+  .strip{margin-top:-72px}
+  .contact{margin-top:80px}
+}
+@media (max-width:640px){
+  .service-grid,.strip-grid{grid-template-columns:1fr}
+  .services{padding-bottom:118px}
+  .strip{margin-top:-62px}
+  .panel{padding:28px 24px 26px}
+  .contact{margin-top:70px;border-radius:36px 36px 0 0;padding-top:60px}
+  .contact-btns .btn{width:100%}
+}
+@media (max-width:460px){
+  .brand-name{font-size:.85rem}
+  .logo-mark{width:40px;height:40px;border-radius:12px}
+  .header-phone .btn-label{display:none}
+  .header-phone{padding:11px 14px}
+}
+</style>
+</head>
+<body id="top">
+
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 64 64"><path d="M32 6 57 49.4c2.2 3.9-.6 8.6-5.1 8.6H12.1c-4.5 0-7.3-4.7-5.1-8.6L32 6z" fill="#0e6b4e" stroke="#0e6b4e" stroke-width="4" stroke-linejoin="round"/><path d="M32 20c.6 4.8-1.5 7.7-3.7 10.1-1.9 2.1-3.8 4.1-3.8 7.1 0 5.4 3.3 9.8 7.5 9.8s7.5-4.4 7.5-9.8c0-5-2.7-9-5.4-12.1-1.3-1.5-1.9-3.3-2.1-5.1z" fill="#fff"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="logo-mark"><svg viewBox="0 0 24 24"><use href="#i-flame"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">CGO Plumbing and Heating</span>
+        <span class="brand-sub">Ilfracombe, Devon</span>
+      </span>
+    </a>
+    <a class="btn btn-solid btn-sm header-phone" href="tel:01271593992">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>
+      <span class="btn-label">01271 593992</span>
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <span class="deco" style="left:-34px;top:70px;width:120px;height:120px;transform:rotate(-28deg)"><svg viewBox="0 0 24 24"><use href="#i-leaf"/></svg></span>
+    <span class="deco" style="right:4%;top:30px;width:64px;height:64px;transform:rotate(38deg)"><svg viewBox="0 0 24 24"><use href="#i-leaf"/></svg></span>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="pill"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg>Gas Safe registered</span>
+        <h1>Plumbing &amp; heating in <span class="hl">Ilfracombe, Devon</span></h1>
+        <p class="lead">CGO Plumbing and Heating is a Gas Safe registered business in Ilfracombe, Devon — taking care of the plumbing and heating that keep your home running smoothly.</p>
+        <div class="btn-row">
+          <a class="btn btn-solid" href="tel:01271593992"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>Call 01271 593992</a>
+          <a class="btn btn-ghost" href="mailto:cgoldfield@hotmail.co.uk"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>Email us</a>
+        </div>
+        <p class="hero-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg>Out-of-hours available</p>
+      </div>
+      <div class="arch-wrap">
+        <div class="arch">
+          <div class="arch-clip">
+            <span class="ring r1"></span>
+            <span class="ring r2"></span>
+            <svg class="arch-flame" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flame"/></svg>
+            <svg class="arch-leaf l1" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-leaf"/></svg>
+            <svg class="arch-leaf l2" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-leaf"/></svg>
+            <span class="arch-pill"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flame"/></svg>Gas Safe registered</span>
+          </div>
+          <div class="arch-card">
+            <span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <div>
+              <a class="arch-num" href="tel:01271593992">01271 593992</a>
+              <span class="arch-sub"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg>Out-of-hours available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="wrap">
+      <span class="kicker">What we do</span>
+      <h2>Plumbing &amp; heating, looked after</h2>
+      <p class="lead">From a dripping tap to the system that warms your home — CGO Plumbing and Heating takes care of both, in and around Ilfracombe.</p>
+      <div class="service-grid">
+        <article class="panel panel-mint">
+          <svg class="wm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-droplet"/></svg>
+          <span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wrench"/></svg></span>
+          <h3>Plumbing</h3>
+          <p>From leaks and dripping taps to pipework and fittings — everyday plumbing taken care of with care around your home.</p>
+          <div class="chips"><span class="chip">Repairs</span><span class="chip">Installations</span><span class="chip">Maintenance</span></div>
+          <span class="panel-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg>Out-of-hours available</span>
+        </article>
+        <article class="panel panel-emerald">
+          <svg class="wm" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flame"/></svg>
+          <span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-flame"/></svg></span>
+          <h3>Heating</h3>
+          <p>Boilers, radiators and the warmth of your home — heating work carried out by a Gas Safe registered engineer.</p>
+          <div class="chips"><span class="chip">Repairs</span><span class="chip">Servicing</span><span class="chip">Maintenance</span></div>
+          <span class="panel-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg>Gas Safe registered</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap strip-grid">
+      <article class="card">
+        <svg class="badge-svg" viewBox="0 0 64 64" role="img" aria-label="Gas Safe registered badge"><use href="#i-badge"/></svg>
+        <h3>Gas Safe registered</h3>
+        <p>Gas work carried out by a registered engineer.</p>
+      </article>
+      <article class="card">
+        <span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg></span>
+        <h3>Out-of-hours available</h3>
+        <p>Plumbing and heating problems don't keep office hours — just get in touch.</p>
+      </article>
+      <article class="card">
+        <span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg></span>
+        <h3>Based in Ilfracombe</h3>
+        <p>CGO Plumbing and Heating, Ilfracombe, Devon.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact">
+    <svg class="c-leaf c1" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-leaf"/></svg>
+    <svg class="c-leaf c2" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-leaf"/></svg>
+    <div class="contact-inner">
+      <span class="pill">Get in touch</span>
+      <h2>Call or email today</h2>
+      <p class="lead">For plumbing and heating in Ilfracombe, Devon — we're happy to help. Out-of-hours available.</p>
+      <div class="contact-btns">
+        <a class="btn btn-white" href="tel:01271593992"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg>01271 593992</a>
+        <a class="btn btn-white" href="mailto:cgoldfield@hotmail.co.uk"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg>cgoldfield@hotmail.co.uk</a>
+      </div>
+      <p class="contact-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-moon"/></svg>Out-of-hours available</p>
+    </div>
+    <footer class="footer-bar">
+      <div><strong>CGO Plumbing and Heating</strong> · Ilfracombe, Devon</div>
+      <div class="footer-links">
+        <a href="tel:01271593992"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px"><use href="#i-phone"/></svg>01271 593992</a>
+        <a href="mailto:cgoldfield@hotmail.co.uk"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:15px;height:15px"><use href="#i-mail"/></svg>cgoldfield@hotmail.co.uk</a>
+      </div>
+      <p class="footer-line">Gas Safe registered · Out-of-hours available</p>
+    </footer>
+  </section>
+</main>
+
+</body>
+</html>

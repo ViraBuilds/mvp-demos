@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 85 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 90 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -57,6 +57,12 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [L Drew Plumbing and Heating Services](./l-drew-plumbing.html) — Totnes, Devon
 - [Jack Squires Plumbing and Heating](./jack-squires-plumbing.html) — Cullompton, Devon
 - [Powell Heating & Plumbing](./powell-heating-plumbing.html) — Liskeard, Cornwall
+
+- [JKN Plumbing and Heating Services](./jkn-plumbing-heating.html) — Combe Martin, Devon
+- [R J Willis Heating and Plumbing](./rj-willis-heating-plumbing.html) — Combe Martin, Devon
+- [Orbital Plumbing](./orbital-plumbing.html) — Braunton, Devon
+- [CGO Plumbing and Heating](./cgo-plumbing-heating.html) — Ilfracombe, Devon
+- [T J Burden Plumbing & Heating](./tj-burden-plumbing-heating.html) — St Tudy, near Bodmin, Cornwall
 - [Mark Watts](./mark-watts-plumbing.html) — Wellington, Somerset
 - [Caleb James Plumbing and Heating](./caleb-james-plumbing.html) — St Austell, Cornwall
 - [Paul Wright Plumbing](./paul-wright-plumbing.html) — Penzance, Cornwall

@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 90 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 99 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -57,6 +57,16 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [L Drew Plumbing and Heating Services](./l-drew-plumbing.html) — Totnes, Devon
 - [Jack Squires Plumbing and Heating](./jack-squires-plumbing.html) — Cullompton, Devon
 - [Powell Heating & Plumbing](./powell-heating-plumbing.html) — Liskeard, Cornwall
+
+- [Mystic Beauty & Brow Bar](./mystic-beauty-lounge.html) — Bedminster, Bristol
+- [Marchants Café](./marchants-cafe.html) — Hereford
+- [The Village Bakery & Café](./village-bakery-cafe-caerleon.html) — Caerleon, Newport
+- [Boo's Kitchen](./boos-kitchen.html) — Mumbles, Swansea
+- [Meena Beauty Salon](./meena-beauty-salon.html) — Shrewsbury
+- [Forresters Traditional Barber Shop](./forresters-barbers.html) — Barnstaple
+- [PARROTTS](./parrotts-barbers.html) — Barnstaple
+- [JT Barbers](./jt-barbers.html) — Frome
+- [Bath Street Salon](./bath-street-salon.html) — Frome
 
 - [JKN Plumbing and Heating Services](./jkn-plumbing-heating.html) — Combe Martin, Devon
 - [R J Willis Heating and Plumbing](./rj-willis-heating-plumbing.html) — Combe Martin, Devon

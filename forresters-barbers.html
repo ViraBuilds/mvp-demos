@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forresters Traditional Barber Shop — Barnstaple</title>
+<meta name="description" content="Forresters Traditional Barber Shop on Butcher's Row, Barnstaple. Traditional haircuts, hot towel wet shaves and beard shape ups for all ages. Haircut £11, over 65s £9, under 12s £9. Open Thursday to Saturday.">
+<meta name="theme-color" content="#13233f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,500;0,600;0,700;1,500&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#13233f;--navy2:#0c182c;--navy3:#1d3357;--cream:#f5ecda;--cream2:#fff8ea;
+  --paper:#fdf6e3;--red:#8a2a33;--red2:#6d1f28;--brass:#c9a45c;--brass2:#a9863d;
+  --ink:#25304a;--muted:#5b6579;
+  --stripe:repeating-linear-gradient(45deg,var(--red) 0 14px,var(--cream) 14px 28px,var(--navy) 28px 42px,var(--cream) 42px 56px);
+  --serif:'Zilla Slab',Georgia,serif;--sans:'Archivo',Helvetica,Arial,sans-serif;
+  --shadow:0 20px 44px -22px rgba(12,24,44,.5);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
+svg{display:block}
+a{color:inherit}
+.wrap{width:min(1100px,92%);margin-inline:auto}
+.center{text-align:center}
+section[id]{scroll-margin-top:88px}
+::selection{background:var(--brass);color:var(--navy2)}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--serif);line-height:1.12}
+h2{font-size:clamp(2rem,4.4vw,3rem);font-weight:700;color:var(--navy)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:700;color:var(--red)}
+.eyebrow::before,.eyebrow::after{content:"";width:34px;height:1px;background:var(--brass)}
+.lede{max-width:620px;margin:16px auto 0;color:var(--muted);font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:.98rem;text-decoration:none;transition:transform .2s,background .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-brass{background:var(--brass);color:var(--navy2)}
+.btn-brass:hover{background:#d9b877}
+.btn-ghost{background:transparent;color:var(--cream);border:2px solid rgba(245,236,218,.5)}
+.btn-ghost:hover{border-color:var(--cream);background:rgba(245,236,218,.08)}
+.btn-red{background:var(--red);color:var(--cream)}
+.btn-red:hover{background:var(--red2)}
+/* nav */
+.nav{position:sticky;top:0;z-index:60;background:rgba(12,24,44,.96);backdrop-filter:blur(8px);border-bottom:3px solid var(--brass)}
+.nav-in{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--cream);text-decoration:none;font-family:var(--serif);font-size:1.45rem;font-weight:700;letter-spacing:.01em}
+.brand svg{width:24px;height:24px;color:var(--brass)}
+.brand small{display:block;font-family:var(--sans);font-size:.58rem;letter-spacing:.32em;text-transform:uppercase;color:var(--brass);font-weight:700;margin-top:2px}
+.nav-links{display:flex;align-items:center;gap:30px;margin-left:auto}
+.nav-links a{color:rgba(245,236,218,.85);text-decoration:none;font-weight:600;font-size:.92rem;padding:6px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover{color:var(--cream);border-color:var(--brass)}
+.nav-cta{background:var(--brass);color:var(--navy2)!important;padding:10px 20px;border-radius:999px;border-bottom:none!important}
+.nav-cta:hover{background:#d9b877;color:var(--navy2)!important}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;background:none;border:1px solid rgba(245,236,218,.4);border-radius:10px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--cream);border-radius:2px;transition:.3s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:820px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;background:var(--navy2);padding:10px 4% 20px;border-bottom:3px solid var(--brass)}
+  .nav-links.open{display:flex}
+  .nav-links li{text-align:center}
+  .nav-links a{display:inline-block;padding:11px 0}
+  .nav-cta{margin-top:12px}
+  .nav-toggle{display:flex}
+}
+/* hero */
+.hero{background:radial-gradient(900px 520px at 85% -10%,rgba(201,164,92,.22),transparent 60%),radial-gradient(700px 500px at -10% 110%,rgba(138,42,51,.35),transparent 60%),linear-gradient(160deg,var(--navy3),var(--navy) 55%,var(--navy2));color:var(--cream);overflow:hidden}
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:84px 0 92px}
+.hero .eyebrow{color:var(--brass)}
+.hero h1{font-size:clamp(2.7rem,6vw,4.4rem);font-weight:700;line-height:1.05;margin:20px 0 0;color:var(--cream)}
+.hero h1 em{font-style:italic;color:var(--brass)}
+.hero .sub{margin:22px 0 34px;max-width:34em;color:rgba(245,236,218,.82);font-size:1.08rem}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:12px}
+.hchip{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border:1px solid rgba(245,236,218,.3);border-radius:999px;font-size:.88rem;font-weight:600;color:rgba(245,236,218,.92);background:rgba(255,255,255,.04)}
+.hchip svg{width:16px;height:16px;color:var(--brass)}
+.hero-art{display:flex;justify-content:center}
+.pole-wrap{display:flex;flex-direction:column;align-items:center;gap:22px}
+.pole{position:relative;width:118px;height:380px;border-radius:999px;border:4px solid var(--brass);background:var(--stripe);box-shadow:0 30px 60px -20px rgba(0,0,0,.7),inset -18px 0 28px rgba(0,0,0,.35),inset 14px 0 22px rgba(255,255,255,.35);background-size:120% 120%;animation:polespin 9s linear infinite}
+@keyframes polespin{to{background-position:0 224px}}
+.pole-cap{width:150px;height:26px;border-radius:10px;background:linear-gradient(180deg,#d9b877,var(--brass) 55%,var(--brass2));border:1px solid rgba(0,0,0,.15)}
+.pole-note{font-family:var(--serif);font-style:italic;color:rgba(245,236,218,.75);font-size:1rem;text-align:center}
+@media(prefers-reduced-motion:reduce){.pole{animation:none}html{scroll-behavior:auto}}
+@media(max-width:880px){.hero-in{grid-template-columns:1fr;gap:52px;padding:64px 0 76px}.pole{height:300px}}
+/* sections */
+.section{padding:92px 0}
+.section-light{background:var(--cream)}
+.section-dark{background:linear-gradient(180deg,var(--navy),var(--navy2));color:var(--cream)}
+.section-dark h2{color:var(--cream)}
+.section-dark .eyebrow{color:var(--brass)}
+.section-dark .lede{color:rgba(245,236,218,.75)}
+.welcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.welcome-grid h2{margin:14px 0 18px}
+.welcome-grid p{color:var(--muted);margin-bottom:16px;font-size:1.02rem}
+.welcome-grid p strong{color:var(--navy)}
+.ticks{list-style:none;margin-top:24px;display:grid;gap:13px}
+.ticks li{display:flex;align-items:center;gap:13px;font-weight:600;color:var(--navy)}
+.tick{width:26px;height:26px;flex:none;border-radius:50%;background:var(--red);color:var(--cream);display:grid;place-items:center}
+.tick svg{width:14px;height:14px}
+.shield{max-width:400px;margin:0 auto;text-align:center;background:var(--paper);border:2px solid var(--brass);border-radius:18px;padding:10px;box-shadow:var(--shadow)}
+.shield-in{border:1.5px dashed rgba(169,134,61,.6);border-radius:12px;padding:46px 30px}
+.shield svg{width:52px;height:52px;margin:0 auto 16px;color:var(--red)}
+.shield h3{font-size:1.9rem;font-weight:700;color:var(--navy)}
+.shield .for-all{margin-top:8px;font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;font-weight:700;color:var(--brass2)}
+.shield p{margin-top:14px;color:var(--muted);font-size:.95rem}
+.shield .rule{width:64px;height:3px;background:var(--stripe);border-radius:3px;margin:20px auto 0}
+@media(max-width:840px){.welcome-grid{grid-template-columns:1fr;gap:44px}}
+/* price list */
+.prices{position:relative;padding:92px 0;background:radial-gradient(800px 500px at 50% -10%,rgba(201,164,92,.16),transparent 60%),linear-gradient(180deg,var(--navy2),var(--navy) 40%,var(--navy2));color:var(--cream)}
+.prices .eyebrow{color:var(--brass)}
+.prices h2{color:var(--cream);margin-top:14px}
+.prices .lede{color:rgba(245,236,218,.75)}
+.price-card{max-width:640px;margin:52px auto 0;background:var(--paper);color:var(--ink);border-radius:8px;box-shadow:0 40px 80px -30px rgba(0,0,0,.65);padding:14px;text-align:center}
+.price-card{outline:2px solid var(--brass);outline-offset:-14px}
+.pc-orn{display:flex;justify-content:center;margin:26px 0 6px;color:var(--red)}
+.pc-orn svg{width:34px;height:34px}
+.pc-title{font-family:var(--serif);font-size:1.7rem;font-weight:700;color:var(--navy);letter-spacing:.02em}
+.pc-sub{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:700;color:var(--brass2);margin-top:6px}
+.pc-rule{height:4px;background:var(--stripe);border-radius:3px;margin:26px 22px 6px}
+.prow{display:flex;align-items:baseline;gap:14px;padding:17px 22px;text-align:left}
+.prow .svc{font-family:var(--serif);font-size:1.25rem;font-weight:600;color:var(--navy)}
+.prow .dots{flex:1;border-bottom:2px dotted rgba(169,134,61,.55);transform:translateY(-4px)}
+.prow .amt{font-family:var(--serif);font-size:1.45rem;font-weight:700;color:var(--red)}
+.pc-note{padding:16px 22px 26px;font-family:var(--serif);font-style:italic;color:var(--muted)}
+/* hours */
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-top:8px}
+.hours-grid h2{margin:14px 0 16px}
+.hours-left p{color:var(--muted);font-size:1.02rem}
+.hours-left p strong{color:var(--navy)}
+.pill{display:none;margin-top:22px;width:max-content;max-width:100%;align-items:center;gap:10px;padding:11px 18px;border-radius:999px;font-weight:700;font-size:.92rem;background:var(--navy);color:var(--cream)}
+.pill.show{display:inline-flex}
+.pill::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--brass);flex:none}
+.small-note{margin-top:16px;font-size:.92rem;font-style:italic}
+.hours-list{background:var(--paper);border:2px solid var(--brass);border-radius:18px;padding:12px 26px;box-shadow:var(--shadow)}
+.hrow{display:flex;justify-content:space-between;align-items:center;padding:15px 12px;border-bottom:1px dashed rgba(169,134,61,.4)}
+.hrow:last-child{border-bottom:none}
+.hrow .day{font-family:var(--serif);font-size:1.2rem;font-weight:600;color:var(--navy)}
+.hrow .time{font-weight:700;font-size:1.02rem}
+.hrow.open .time{color:var(--red)}
+.hrow.closed .day,.hrow.closed .time{color:#9aa3b5;font-weight:500}
+.hrow.today{background:rgba(201,164,92,.18);border-radius:10px}
+@media(max-width:840px){.hours-grid{grid-template-columns:1fr;gap:40px}}
+/* visit */
+.visit{background:linear-gradient(180deg,var(--cream),#efe2c8);padding:92px 0}
+.visit h2{margin-top:14px}
+.visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:52px}
+.vcard{background:var(--paper);border:1px solid rgba(169,134,61,.4);border-radius:20px;padding:38px 26px;text-align:center;box-shadow:0 16px 36px -22px rgba(12,24,44,.4);transition:transform .3s,box-shadow .3s}
+.vcard:hover{transform:translateY(-5px);box-shadow:0 26px 44px -22px rgba(12,24,44,.45)}
+.vcard .ic{width:60px;height:60px;margin:0 auto 18px;border-radius:50%;background:var(--navy);color:var(--brass);display:grid;place-items:center}
+.vcard .ic svg{width:26px;height:26px}
+.vcard h3{font-size:1.45rem;font-weight:700;color:var(--navy)}
+.vcard p{color:var(--muted);margin:10px 0 14px;font-size:.96rem}
+.vlink{display:inline-block;font-weight:700;color:var(--red);text-decoration:none;border-bottom:2px dashed rgba(138,42,51,.45);padding-bottom:2px;overflow-wrap:anywhere;transition:color .25s,border-color .25s}
+.vlink:hover{color:var(--red2);border-color:var(--red2)}
+.maplink{display:inline-block;margin-top:4px;font-weight:700;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--brass);padding-bottom:2px}
+.maplink:hover{color:var(--red)}
+/* footer */
+footer{background:var(--navy2);color:rgba(245,236,218,.8)}
+.foot-stripe{height:10px;background:var(--stripe)}
+.foot{padding:56px 0 40px;text-align:center}
+.foot .brand{justify-content:center}
+.foot-line{margin-top:18px;font-size:.95rem}
+.foot-line a{color:rgba(245,236,218,.9);text-decoration:none;border-bottom:1px dashed rgba(201,164,92,.5)}
+.foot-line a:hover{color:var(--brass)}
+.foot-tag{margin-top:10px;font-family:var(--serif);font-style:italic;color:rgba(245,236,218,.6)}
+.legal{margin-top:26px;padding-top:20px;border-top:1px solid rgba(245,236,218,.14);font-size:.8rem;letter-spacing:.06em;color:rgba(245,236,218,.5)}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Forresters Traditional Barber Shop — back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 8.12"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/><path d="M12 12 8.12 15.88"/></svg>
+      <span>Forresters<small>Traditional Barber Shop</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#welcome">Welcome</a></li>
+      <li><a href="#prices">Prices</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#visit">Visit</a></li>
+      <li><a class="nav-cta" href="tel:+447578855977">+44 7578 855977</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <p class="eyebrow">Butcher's Row · Barnstaple</p>
+      <h1>A proper traditional barbershop, <em>for all ages</em></h1>
+      <p class="sub">Step in for a classic haircut, a hot towel wet shave or a beard shape up — no fuss, no frills, just proper barbering done the traditional way.</p>
+      <div class="hero-btns">
+        <a class="btn btn-brass" href="tel:+447578855977">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call the shop
+        </a>
+        <a class="btn btn-ghost" href="mailto:forresters.barbers@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Email us
+        </a>
+      </div>
+      <div class="hero-chips">
+        <p class="hchip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
+          Open Thu – Sat
+        </p>
+        <p class="hchip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Butcher's Row, Barnstaple
+        </p>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="pole-wrap">
+        <div class="pole-cap"></div>
+        <div class="pole"></div>
+        <div class="pole-cap"></div>
+        <p class="pole-note">Look for the pole on Butcher's Row</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- WELCOME -->
+  <section id="welcome" class="section section-light">
+    <div class="wrap welcome-grid">
+      <div>
+        <p class="eyebrow">Welcome</p>
+        <h2>Barbering the way it should be</h2>
+        <p>Forresters is a <strong>traditional barber shop</strong> in the heart of Barnstaple — a place where the chairs are comfortable, the conversation is easy and the cuts are done properly, by hand, the way they always have been.</p>
+        <p>From a youngster's first trim to a gentleman's regular tidy-up, <strong>all ages are welcome</strong> here. Take a seat, tell us how you like it, and leave looking sharp.</p>
+        <ul class="ticks">
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Traditional haircuts for all ages</li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Hot towel wet shaves</li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Beard shape ups</li>
+          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Honest, traditional prices</li>
+        </ul>
+      </div>
+      <div class="shield">
+        <div class="shield-in">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 8.12"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/><path d="M12 12 8.12 15.88"/></svg>
+          <h3>Forresters</h3>
+          <p class="for-all">Traditional Barber Shop</p>
+          <p>Butcher's Row, Barnstaple.<br>Walk in Thursday to Saturday.</p>
+          <div class="rule" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICES -->
+  <section id="prices" class="prices">
+    <div class="wrap center">
+      <p class="eyebrow">Services &amp; Prices</p>
+      <h2>The price list</h2>
+      <p class="lede">Traditional services, traditional prices — posted plain for everyone to see.</p>
+      <div class="price-card">
+        <div class="pc-orn" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.6 20.4 9.9 14.1"/><path d="M9.9 14.1 17.4 6.6c.8-.8 2.1-.8 2.9 0l.9.9c.8.8.8 2.1 0 2.9l-7.5 7.5a1.8 1.8 0 0 1-2.5 0l-1.3-1.3a1.8 1.8 0 0 1 0-2.5Z"/><circle cx="10.6" cy="13.4" r=".4" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <p class="pc-title">Price List</p>
+        <p class="pc-sub">Forresters · Butcher's Row, Barnstaple</p>
+        <div class="pc-rule" aria-hidden="true"></div>
+        <div class="prow"><span class="svc">Haircut</span><span class="dots"></span><span class="amt">£11</span></div>
+        <div class="prow"><span class="svc">Over 65</span><span class="dots"></span><span class="amt">£9</span></div>
+        <div class="prow"><span class="svc">Under 12's</span><span class="dots"></span><span class="amt">£9</span></div>
+        <div class="prow"><span class="svc">Hot towel wet shave</span><span class="dots"></span><span class="amt">£11</span></div>
+        <div class="prow"><span class="svc">Hot towel beard shape up</span><span class="dots"></span><span class="amt">£6</span></div>
+        <div class="pc-rule" aria-hidden="true"></div>
+        <p class="pc-note">All ages welcome</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS -->
+  <section id="hours" class="section-light">
+    <div class="wrap">
+      <p class="eyebrow">Opening Hours</p>
+      <h2>Open Thursday to Saturday</h2>
+      <div class="hours-grid">
+        <div class="hours-left">
+          <p>We keep proper barber's hours — open <strong>Thursday, Friday and Saturday</strong>, and closed <strong>Sunday to Wednesday</strong>.</p>
+          <p class="pill" id="todayChip"></p>
+          <p class="small-note">Planning a special trip? Give us a ring to check times before you set off.</p>
+        </div>
+        <div class="hours-list">
+          <div class="hrow closed" data-day="1"><span class="day">Monday</span><span class="time">Closed</span></div>
+          <div class="hrow closed" data-day="2"><span class="day">Tuesday</span><span class="time">Closed</span></div>
+          <div class="hrow closed" data-day="3"><span class="day">Wednesday</span><span class="time">Closed</span></div>
+          <div class="hrow open" data-day="4" data-hours="9 – 1"><span class="day">Thursday</span><span class="time">9 – 1</span></div>
+          <div class="hrow open" data-day="5" data-hours="9 – 3"><span class="day">Friday</span><span class="time">9 – 3</span></div>
+          <div class="hrow open" data-day="6" data-hours="9 – 1"><span class="day">Saturday</span><span class="time">9 – 1</span></div>
+          <div class="hrow closed" data-day="0"><span class="day">Sunday</span><span class="time">Closed</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section id="visit" class="visit">
+    <div class="wrap center">
+      <p class="eyebrow">Visit Us</p>
+      <h2>Butcher's Row, Barnstaple</h2>
+      <p class="lede">Pop in, give us a ring or drop us a line — the kettle's always on.</p>
+      <div class="visit-grid">
+        <div class="vcard">
+          <div class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Address</h3>
+          <p>Butcher's Row<br>Barnstaple EX31 1BW</p>
+          <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Forresters%20Traditional%20Barber%20Shop%2C%20Butcher%27s%20Row%2C%20Barnstaple%20EX31%201BW" target="_blank" rel="noopener">Find on the map</a>
+        </div>
+        <div class="vcard">
+          <div class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Call</h3>
+          <p>Prefer to talk? So do we.</p>
+          <a class="vlink" href="tel:+447578855977">+44 7578 855977</a>
+        </div>
+        <div class="vcard">
+          <div class="ic" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <h3>Email</h3>
+          <p>Write to us any time.</p>
+          <a class="vlink" href="mailto:forresters.barbers@gmail.com">forresters.barbers@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-stripe" aria-hidden="true"></div>
+  <div class="wrap foot">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 8.12"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/><path d="M12 12 8.12 15.88"/></svg>
+      Forresters
+    </a>
+    <p class="foot-line">Butcher's Row, Barnstaple EX31 1BW · <a href="tel:+447578855977">+44 7578 855977</a> · <a href="mailto:forresters.barbers@gmail.com">forresters.barbers@gmail.com</a></p>
+    <p class="foot-tag">Traditional barbering for all ages</p>
+    <p class="legal">© <span id="yr">2026</span> Forresters Traditional Barber Shop</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var t=document.querySelector('.nav-toggle'),m=document.querySelector('.nav-links');
+  if(t&&m){
+    t.addEventListener('click',function(){var o=m.classList.toggle('open');t.setAttribute('aria-expanded',o);});
+    m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');t.setAttribute('aria-expanded','false');});});
+  }
+  var d=new Date().getDay();
+  var row=document.querySelector('.hrow[data-day="'+d+'"]');
+  if(row){row.classList.add('today');}
+  var chip=document.getElementById('todayChip');
+  if(chip){
+    chip.textContent=(row&&row.classList.contains('open'))?'Open today · '+row.getAttribute('data-hours'):'Closed today';
+    chip.classList.add('show');
+  }
+  var y=document.getElementById('yr');
+  if(y){y.textContent=new Date().getFullYear();}
+})();
+</script>
+</body>
+</html>

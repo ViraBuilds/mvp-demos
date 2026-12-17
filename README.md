@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 99 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 104 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -112,3 +112,8 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 
 
 
+- [Felicia Nail Salon](./felicia-nail-salon.html) — Wolverhampton
+- [JJ's Barbershop](./jjs-barbershop-coventry.html) — Coventry
+- [BraiaHairCo](./braiahairco.html) — Wombourne, Wolverhampton
+- [Imperial Barbers](./imperial-barbers-stoke.html) — Stoke-on-Trent
+- [The Walk Cafe](./the-walk-cafe-hereford.html) — Hereford

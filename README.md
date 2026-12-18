@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 104 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 109 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -117,3 +117,14 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [BraiaHairCo](./braiahairco.html) — Wombourne, Wolverhampton
 - [Imperial Barbers](./imperial-barbers-stoke.html) — Stoke-on-Trent
 - [The Walk Cafe](./the-walk-cafe-hereford.html) — Hereford
+
+- [Bowes Beauty Studio](./bowes-beauty-studio.html) — Mickleover, Derby
+- [THE LASH BOX](./the-lash-box-nottingham.html) — Arnold, Nottingham
+- [skINsideout – Skin Clinic](./skinsideout-skin-clinic.html) — Leicester
+- [Goodalls Bakery](./goodalls-bakery-leeds.html) — Kippax, Leeds
+- [Caffè Brigante](./caffe-brigante-leeds.html) — Leeds
+
+
+
+
+

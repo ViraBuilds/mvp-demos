@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Days · Independent Café · York</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-padding-top:74px}
+body{font:16px/1.6 system-ui,"Segoe UI",sans-serif;color:#2c4a48;background:#fffaf0}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;color:#123c3a}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.kicker{font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#0e9594}
+h2{font-size:clamp(1.6rem,3.5vw,2.1rem);margin:10px 0 12px}
+.sub{color:#57706d;max-width:58ch}
+nav{position:sticky;top:0;z-index:40;background:rgba(255,250,240,.92);border-bottom:1px solid #eee0c8}
+.nbar{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:Georgia,serif;font-size:1.5rem;font-weight:700;color:#0e9594;text-decoration:none}
+.links{display:flex;gap:26px}
+.links a{text-decoration:none;color:#2c4a48;font-weight:600;font-size:.92rem}
+.links a:hover{color:#ff6f5e}
+#nt{display:none}
+.burger{display:none;cursor:pointer;padding:12px 4px}
+.burger i{display:block;width:22px;height:2px;background:#0e9594;box-shadow:0 7px 0 #0e9594,0 -7px 0 #0e9594}
+.hero{position:relative;overflow:hidden;background:linear-gradient(140deg,#0b6e6d,#0e9594 45%,#18b0a0);text-align:center;padding:84px 0 118px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(520px 300px at 84% 8%,rgba(255,111,94,.35),transparent 60%),radial-gradient(460px 260px at 8% 26%,rgba(255,209,102,.28),transparent 60%)}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font-size:clamp(3.2rem,9vw,4.8rem);color:#fffaf0;margin:10px 0 8px}
+.hero p{max-width:48ch;margin:0 auto 28px;color:#e7f7f4}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 28px;border-radius:999px;background:#ff6f5e;color:#fff;font-weight:700;text-decoration:none}
+.btn.ghost{background:rgba(255,250,240,.16);border:1px solid rgba(255,250,240,.55)}
+.btn:hover{transform:translateY(-2px)}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:66px}
+.tile{background:#fff;border:1px solid #f0e3cb;border-radius:18px;padding:26px;box-shadow:0 8px 22px rgba(18,60,58,.07);text-align:center}
+.cards,.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:34px}
+.card:before{content:"";display:block;width:42px;height:42px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(140deg,#0e9594,#18b0a0)}
+.card:nth-child(even):before{background:linear-gradient(140deg,#ff6f5e,#ffa08a)}
+.card h3{font-size:1.1rem;margin-bottom:5px}
+.card p,.tile p{font-size:.9rem;color:#57706d}
+.note{margin-top:20px;font-size:.92rem;color:#57706d}
+.note b{color:#ff6f5e}
+.about{background:#fdf3e0}
+.agrid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.about p{margin:12px 0;color:#4c6360}
+.art{position:relative;height:300px;border-radius:22px;background:linear-gradient(150deg,#0e9594,#12665f);overflow:hidden}
+.art:before{content:"";position:absolute;inset:0;background:radial-gradient(220px 220px at 75% 18%,rgba(255,209,102,.5),transparent 62%)}
+.art i{position:absolute;border-radius:50%;width:180px;height:180px;background:radial-gradient(circle,rgba(255,255,255,.28),transparent 68%);top:30px;left:34px}
+.art s{position:absolute;width:42px;height:42px;border-radius:50%;background:#ff6f5e;bottom:24px;right:34px;box-shadow:0 0 0 10px rgba(255,111,94,.22)}
+.art:after{content:"";position:absolute;left:-10%;right:-10%;bottom:44px;height:120px;background:radial-gradient(70% 100% at 30% 100%,rgba(255,250,240,.35),transparent 70%),radial-gradient(70% 100% at 72% 100%,rgba(255,250,240,.25),transparent 70%)}
+.tile svg{width:32px;height:32px;stroke:#0e9594;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.tile .big{font-family:Georgia,serif;font-size:1.9rem;color:#0b6e6d;margin:8px 0 4px}
+.badge{display:inline-block;margin-top:14px;padding:8px 18px;border-radius:999px;font-weight:700;font-size:.86rem}
+.badge.on{background:#e3f6ee;color:#0b7d55;border:1px solid #bfe6d4}
+.badge.off{background:#fdeae7;color:#c14a3d;border:1px solid #f3cdc6}
+.tile a{color:#0b6e6d;font-weight:600;text-decoration:none}
+.tile a:hover{color:#ff6f5e}
+footer{background:#0b5e5c;color:#cfeae6;padding:32px 0;font-size:.9rem;text-align:center}
+footer b{font-family:Georgia,serif;font-size:1.15rem;color:#fffaf0}
+footer p{margin-top:6px}
+.contact{background:#eef7f2}
+@media(max-width:860px){.agrid{grid-template-columns:1fr}.art{height:240px}}
+@media(max-width:640px){section{padding:52px 0}.burger{display:block}.links{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;gap:0;background:#fffaf0;border-bottom:1px solid #eee0c8;padding:8px 20px}.links a{padding:12px 0;border-top:1px solid #f3e8d2}#nt:checked~.links{display:flex}.hero{padding:64px 0 104px}}
+</style>
+</head>
+<body id="top">
+<nav>
+<div class="wrap nbar">
+<a class="logo" href="#top">Days</a>
+<input type="checkbox" id="nt">
+<label class="burger" for="nt" aria-label="Menu"><i></i></label>
+<div class="links"><a href="#menu">Menu</a><a href="#about">About</a><a href="#hours">Hours</a><a href="#contact">Contact</a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<span class="kicker" style="color:#ffd9c7">Independent Café · York City Centre</span>
+<h1>Days</h1>
+<p>Breakfast, brunch and lunch with proper coffee and locally baked cakes — every day in the heart of York.</p>
+<div class="btns"><a class="btn" href="#menu">See the menu</a><a class="btn ghost" href="#contact">Find us</a></div>
+</div>
+<svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none"><path fill="#fffaf0" d="M0,50 C220,85 460,15 720,40 C980,65 1200,15 1440,50 L1440,80 L0,80 Z"/></svg>
+</header>
+<main>
+<section id="menu">
+<div class="wrap">
+<span class="kicker">Menu &amp; Highlights</span>
+<h2>From the kitchen</h2>
+<p class="sub">Breakfast, brunch and lunch — with coffee, locally baked cakes, and wine and craft beers alongside.</p>
+<div class="cards">
+<div class="card tile"><h3>Proper Yorkshire Breakfast</h3><p>The full works, done the Yorkshire way.</p></div>
+<div class="card tile"><h3>Crème Brûlée French Toast</h3><p>Golden French toast under a crackling caramel top.</p></div>
+<div class="card tile"><h3>Onion Bhaji Sandwich</h3><p>Crisp, spiced onion bhaji, layered up sandwich-style.</p></div>
+<div class="card tile"><h3>Molten Hot Chocolate</h3><p>Thick, melty and served with chocolate strawberries.</p></div>
+<div class="card tile"><h3>Sandwiches &amp; Flatbreads</h3><p>Freshly made fillings, light or hearty.</p></div>
+<div class="card tile"><h3>Homemade Scones</h3><p>Baked in-house, best with a coffee.</p></div>
+</div>
+<p class="note"><b>Good to know:</b> vegetarian, vegan and gluten-free options run through the menu — and we're dog friendly, with table service and takeout.</p>
+</div>
+</section>
+<section class="about" id="about">
+<div class="wrap agrid">
+<div>
+<span class="kicker">About Days</span>
+<h2>An independent local café, right in the middle of it all</h2>
+<p>Days sits on Parliament Street in the heart of York city centre — a local independent café where breakfast rolls into brunch, brunch into lunch, and there's always coffee, a locally baked cake and something worth lingering over.</p>
+<p>Everyone is welcome, four-legged friends included, with vegetarian, vegan and gluten-free options woven through the menu. Settle in for table service, or grab something to take away.</p>
+</div>
+<div class="art" aria-hidden="true"><s></s><i></i></div>
+</div>
+</section>
+<section id="hours">
+<div class="wrap">
+<span class="kicker">Opening Hours</span>
+<h2>Open every day</h2>
+<p class="sub">From the first morning coffee to a late-afternoon slice.</p>
+<div class="tile" style="max-width:520px;margin:36px auto 0">
+<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+<div class="big">9am – 5pm</div>
+<p>Monday to Sunday, every week</p>
+<span class="badge on" id="badge">Open daily · 9am – 5pm</span>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="wrap">
+<span class="kicker">Find Us</span>
+<h2>Say hello</h2>
+<p class="sub">Drop in for a table, call ahead or send an email — right on Parliament Street.</p>
+<div class="cgrid">
+<div class="tile">
+<svg viewBox="0 0 24 24"><path d="M12 21c-4.4-3.7-6.8-7.4-6.8-10.5a6.8 6.8 0 1 1 13.6 0C18.8 13.6 16.4 17.3 12 21z"/><circle cx="12" cy="10.2" r="2.6"/></svg>
+<h3>Visit</h3>
+<p>38 Parliament Street<br>York YO1 8RU</p>
+</div>
+<div class="tile">
+<svg viewBox="0 0 24 24"><path d="M4 3h3.5l2 5-2.4 1.6a12.5 12.5 0 0 0 7.3 7.3L16 14.5l5 2V20a1.5 1.5 0 0 1-1.6 1.5A16.5 16.5 0 0 1 2.5 4.6 1.5 1.5 0 0 1 4 3z"/></svg>
+<h3>Call</h3>
+<p><a href="tel:+441904620795">01904 620795</a></p>
+</div>
+<div class="tile">
+<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+<h3>Email</h3>
+<p><a href="mailto:ld2manager@gmail.com">ld2manager@gmail.com</a></p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">
+<b>Days</b>
+<p>38 Parliament Street, York YO1 8RU · 01904 620795 · Open daily 9am–5pm · © 2026</p>
+</div>
+</footer>
+<script>
+const b=document.getElementById('badge'),d=new Date(),h=d.getHours()+d.getMinutes()/60,o=h>=9&&h<17;
+b.textContent=o?'Open now — come on in':'Closed now — back at 9am';
+b.className='badge '+(o?'on':'off');
+</script>
+</body>
+</html>

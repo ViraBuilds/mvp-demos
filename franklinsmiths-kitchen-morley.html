@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FranklinSmiths – The Kitchen | Café &amp; Catering, Morley, Leeds</title>
+<style>
+:root{--sage:#8ba17f;--sage2:#6f8763;--sage3:#586e4d;--cream:#faf6ec;--cream2:#f1e9d7;--brown:#6a4c35;--brown2:#523a2a;--ink:#3e372b}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font:16px/1.65 system-ui,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink)}
+h1,h2,h3{font-family:Georgia,serif;color:var(--brown2);line-height:1.22}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+section{padding:70px 0}
+[id]{scroll-margin-top:72px}
+.tc{text-align:center}
+.eyebrow{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--sage3);margin-bottom:10px}
+h2{font-size:clamp(1.6rem,3.4vw,2.15rem);margin-bottom:12px}
+.sub{max-width:620px;color:#6d6353}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;font-weight:700;text-decoration:none;transition:.25s;margin:4px 6px}
+.btn-l{background:#fff;color:var(--sage3)}
+.btn-o{background:var(--brown);color:#fff}
+.btn-c{background:var(--cream);color:var(--brown2)}
+.btn:hover{transform:translateY(-2px)}
+nav{position:sticky;top:0;z-index:60;background:rgba(250,246,236,.95);border-bottom:1px solid #e5dcc7}
+.nv{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:Georgia,serif;font-weight:700;color:var(--brown2);text-decoration:none}
+.brand b{color:var(--sage3)}
+.ln{display:flex;gap:20px}
+.ln a{font-weight:600;color:var(--ink);text-decoration:none}
+.ln a:hover{color:var(--sage3)}
+.bg{display:none;background:none;border:0;cursor:pointer}
+.bg i{display:block;width:22px;height:2.5px;border-radius:2px;background:var(--brown2);margin:5px 0}
+.hero{position:relative;overflow:hidden;text-align:center;color:#fff;background:linear-gradient(135deg,#9db08e,var(--sage2) 55%,var(--sage3));padding:95px 0 120px}
+.hero::before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:rgba(255,255,255,.1);top:-140px;right:-100px}
+.hero .wrap{position:relative;z-index:1}
+.kick{font-size:.78rem;font-weight:700;text-transform:uppercase;color:#eaf1df}
+.hero h1{color:#fff;font-size:clamp(2.2rem,6vw,3.5rem);margin:.4em 0}
+.hero .sub{color:#f2f6ea;margin:0 auto 26px}
+.sc{position:absolute;left:0;right:0;bottom:-1px;height:22px;background:radial-gradient(circle at 13px 22px,var(--cream) 13px,transparent 14px) 0 0/26px 22px repeat-x}
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:18px;margin-top:34px}
+.mc{background:#fff;border:1px solid #eae1cc;border-radius:16px;padding:22px;box-shadow:0 3px 12px rgba(90,70,40,.06);transition:.25s}
+.mc:hover{transform:translateY(-4px)}
+.mc h3::before{content:"";display:block;width:46px;height:46px;border-radius:14px;margin-bottom:14px;background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.5),transparent 50%),linear-gradient(135deg,var(--sage),var(--sage3))}
+.mc:nth-child(even) h3::before{background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.4),transparent 50%),linear-gradient(135deg,var(--brown),var(--brown2))}
+.mc p{font-size:.9rem;color:#6d6353;margin-top:6px}
+.mc a{color:var(--sage3);font-weight:600}
+.mc:last-child{grid-column:1/-1;text-align:center}
+.mc:last-child h3::before{margin:0 auto 14px}
+.cat{background:linear-gradient(120deg,var(--brown),var(--brown2));color:#fff;text-align:center}
+.cat .eyebrow{color:#e6d0b0}
+.cat h2{color:#fff}
+.cat p{margin:0 auto 22px;color:#efe6d6}
+.ab{max-width:760px}
+.ab p{margin-bottom:13px}
+.hrb{background:var(--cream2)}
+.hg{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));max-width:620px;margin:30px auto 0}
+.hc{background:#fff;border:1px solid #eae1cc;border-radius:16px;padding:20px 26px;display:flex;justify-content:space-between;align-items:center}
+.hc span{font-weight:700;color:var(--sage3);white-space:nowrap}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:34px;text-align:left}
+.cc{background:#fff;border:1px solid #eae1cc;border-radius:16px;padding:24px}
+.cc h3{font-size:.76rem;text-transform:uppercase;color:var(--sage3);margin-bottom:8px}
+.cc a{color:var(--brown2);font-weight:600;text-decoration:none}
+.cc a:hover{color:var(--sage3)}
+footer{background:#2e261b;color:#cfc4b0;padding:32px 0;text-align:center}
+footer p+p{margin-top:6px;font-size:.78rem;color:#9c8f7a}
+footer a{color:#e0cf9f;text-decoration:none}
+@media(max-width:760px){.bg{display:block}.ln{position:absolute;top:60px;left:0;right:0;background:var(--cream);flex-direction:column;padding:6px 22px 14px;border-bottom:1px solid #e5dcc7;display:none}.ln.open{display:flex}.ln a{padding:11px 0;border-bottom:1px solid #efe6d2}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nv"><a class="brand" href="#top">Franklin<b>Smiths</b> – The Kitchen</a><button class="bg" aria-label="Menu"><i></i><i></i><i></i></button><div class="ln"><a href="#menu">Menu</a><a href="#catering">Catering</a><a href="#about">About</a><a href="#hours">Hours</a><a href="#contact">Contact</a></div></div></nav>
+<header class="hero" id="top"><div class="wrap"><p class="kick">Café · Sandwich Shop · Catering — Morley, Leeds</p><h1>FranklinSmiths – The Kitchen</h1><p class="sub">Freshly ground coffee, freshly prepared food and a warm welcome on Fountain Street.</p><div><a class="btn btn-l" href="#menu">See the menu</a><a class="btn btn-o" href="#contact">Find us</a></div></div><div class="sc"></div></header>
+<section id="menu"><div class="wrap"><span class="eyebrow">Menu &amp; Counter</span><h2>Fresh from our kitchen</h2><p class="sub">From the first coffee to the last slice of cake — here's the counter.</p><div class="mg">
+<div class="mc"><h3>Freshly Ground Coffee</h3><p>Ground fresh for every cup.</p></div>
+<div class="mc"><h3>Sandwiches &amp; Deli Counter</h3><p>Freshly prepared.</p></div>
+<div class="mc"><h3>Breakfasts &amp; Wraps</h3><p>Including our signature breakfast wraps.</p></div>
+<div class="mc"><h3>Jacket Potatoes</h3><p>A comforting lunchtime classic.</p></div>
+<div class="mc"><h3>Quiches</h3><p>Golden and savoury.</p></div>
+<div class="mc"><h3>Salad Boxes</h3><p>Crisp, colourful, fresh.</p></div>
+<div class="mc"><h3>Soups &amp; Daily Specials</h3><p>Alongside our daily specials.</p></div>
+<div class="mc"><h3>Homemade Savouries &amp; Pies</h3><p>Baked with care.</p></div>
+<div class="mc"><h3>Cakes &amp; Bakes</h3><p>Brownies and vanilla slices.</p></div>
+<div class="mc"><h3>Outside Catering &amp; Bespoke Cakes</h3><p><a href="#catering">Feeding a crowd? See catering</a></p></div>
+</div></div></section>
+<section id="catering" class="cat"><div class="wrap"><span class="eyebrow">Catering</span><h2>Outside catering &amp; bespoke cakes</h2><p>Whatever the occasion — outside catering and bespoke cakes. Get in touch to plan yours.</p><div><a class="btn btn-c" href="tel:01132533748">Call 0113 253 3748</a><a class="btn btn-c" href="mailto:Franklinsmiths@outlook.com">Email us</a></div></div></section>
+<section id="about"><div class="wrap"><div class="ab"><span class="eyebrow">About us</span><h2>A proper neighbourhood kitchen</h2><p>FranklinSmiths – The Kitchen is a café, sandwich shop and caterer on Fountain Street in Morley, Leeds — here for breakfasts, signature breakfast wraps, a fresh deli counter and coffee ground fresh.</p><p>You'll find homemade savouries and pies, soups and daily specials, jacket potatoes, quiches and salad boxes, finished with brownies and vanilla slices from the bakes — plus outside catering and bespoke cakes for a crowd.</p></div></div></section>
+<section id="hours" class="hrb tc"><div class="wrap"><span class="eyebrow">Opening hours</span><h2>When to find us</h2><div class="hg"><div class="hc"><b>Mon&#8211;Fri</b><span>8:00am &#8211; 1:30pm</span></div><div class="hc"><b>Sat</b><span>8:30am &#8211; 1:00pm</span></div></div></div></section>
+<section id="contact" class="tc"><div class="wrap"><span class="eyebrow">Find us</span><h2>Visit or get in touch</h2><div class="cg"><div class="cc"><h3>Address</h3><p>121 Fountain Street,<br>Morley, Leeds LS27 0AL</p></div><div class="cc"><h3>Phone</h3><p><a href="tel:01132533748">0113 253 3748</a></p></div><div class="cc"><h3>Email</h3><p><a href="mailto:Franklinsmiths@outlook.com">Franklinsmiths@outlook.com</a></p></div></div></div></section>
+<footer><div class="wrap"><p><b style="color:#fff">FranklinSmiths – The Kitchen</b> · 121 Fountain Street, Morley, Leeds LS27 0AL · <a href="tel:01132533748">0113 253 3748</a></p><p>© <span id=yr></span> FranklinSmiths</p></div></footer>
+<script>
+const ln=document.querySelector('.ln');
+document.querySelector('.bg').onclick=()=>ln.classList.toggle('open');
+document.querySelectorAll('.ln a').forEach(a=>a.onclick=()=>ln.classList.remove('open'));
+yr.textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

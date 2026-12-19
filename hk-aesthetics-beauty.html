@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HK Aesthetics &amp; Beauty | Nottingham &amp; Birmingham</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--g:#d4af37;--gl:#f3dc8f;--cr:#f6f0e1;--mu:#9d9788;--ln:#d4af3748}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:#0a0a0c;color:var(--cr);line-height:1.65}
+h1,h2,h3{font-family:Georgia,serif}
+p{color:var(--mu)}
+.w{max-width:1060px;margin:auto;padding:0 22px}
+section{padding:72px 0;scroll-margin-top:72px}
+.eb{display:block;color:var(--g);text-transform:uppercase;letter-spacing:3px;font-size:.72rem}
+h2{font-size:clamp(1.55rem,3.4vw,2.1rem);margin:.4rem 0 .9rem}
+.g{color:var(--g)}
+nav{position:sticky;top:0;z-index:9;background:#0a0a0ce8;border-bottom:1px solid var(--ln)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--cr);text-decoration:none;font-family:Georgia,serif;font-size:1.02rem}
+.logo i{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--gl),var(--g) 55%,#8a6d1f);display:grid;place-items:center;color:#0a0a0c;font-style:normal;font-weight:800;font-size:.78rem}
+.menu{display:flex;gap:22px;list-style:none}
+.menu a{color:var(--cr);text-decoration:none;font-size:.78rem;text-transform:uppercase}
+.menu a:hover{color:var(--g)}
+#bars{display:none;background:none;border:0;color:var(--g);font-size:1.5rem;cursor:pointer}
+.hero{position:relative;text-align:center;padding:100px 0 84px;overflow:hidden;background:radial-gradient(820px 460px at 82% -12%,#d4af372b,transparent 62%),radial-gradient(640px 420px at 8% 112%,#d4af371d,transparent 60%),linear-gradient(180deg,#0e0e12,#0a0a0c)}
+.hero:after{content:"";position:absolute;width:240px;height:240px;border:1px solid var(--ln);border-radius:50%;bottom:-90px;right:-70px}
+.hero h1{font-size:clamp(2.1rem,6vw,3.3rem);margin:20px 0 10px}
+.tag{max-width:620px;margin:0 auto;font-size:1.05rem}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn{padding:12px 26px;border-radius:999px;text-decoration:none;font-size:.83rem;letter-spacing:1.4px;text-transform:uppercase}
+.solid{background:linear-gradient(135deg,var(--gl),var(--g));color:#141414;font-weight:700}
+.ghost{border:1px solid var(--ln);color:var(--cr)}
+.ghost:hover{color:var(--g)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:32px}
+.card{background:#121217;border:1px solid var(--ln);border-radius:16px;padding:26px 22px}
+.card:hover{border-color:var(--g)}
+.ico{width:44px;height:44px;border:1px solid var(--ln);border-radius:12px;display:grid;place-items:center;font-family:Georgia,serif;color:var(--gl);font-size:1.2rem;margin-bottom:12px}
+.card h3{font-size:1.12rem;margin-bottom:8px}
+.train{border-radius:20px;padding:44px 36px;background:linear-gradient(135deg,#181307,#121216 55%,#181307);border:1px solid var(--ln)}
+.train h2{color:var(--gl)}
+.train .cta{justify-content:flex-start}
+.ab{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;margin-top:16px}
+.panel{border:1px solid var(--ln);border-radius:18px;padding:28px;background:#131318}
+.panel h3{color:var(--gl);margin-bottom:8px}
+.fact{display:flex;gap:12px;margin:14px 0}
+.fact b{color:var(--g)}
+table{width:100%;border-collapse:collapse;margin-top:24px}
+td{padding:14px 18px;border-bottom:1px solid #ffffff12}
+td:first-child{font-weight:600}
+td:last-child{text-align:right;color:var(--gl)}
+tr.today{background:#d4af3717}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.cc{display:block;border:1px solid var(--ln);border-radius:16px;padding:28px 22px;background:#121217;text-align:center;text-decoration:none}
+.cc:hover{border-color:var(--g)}
+.cl{display:block;color:var(--cr);font-size:1.05rem;margin-top:10px}
+.cc:hover .cl{color:var(--g)}
+footer{border-top:1px solid var(--ln);padding:26px 0;text-align:center;font-size:.82rem}
+.rv{animation:up .8s .1s both}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+@media(max-width:760px){.menu{position:fixed;top:62px;left:0;right:0;flex-direction:column;background:#0a0a0cf2;padding:18px 22px;gap:16px;border-bottom:1px solid var(--ln);display:none}.menu.open{display:flex}#bars{display:block}.ab,.cg{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav><div class="w nav"><a class="logo" href="#top"><i>HK</i><span>Aesthetics &amp; Beauty</span></a><ul class="menu" id="menu"><li><a href="#services">Services</a></li><li><a href="#training">Training</a></li><li><a href="#about">About</a></li><li><a href="#hours">Hours</a></li><li><a href="#contact">Contact</a></li></ul><button id="bars" aria-label="Menu">☰</button></div></nav>
+<header class="hero" id="top"><div class="w"><span class="eb rv">Nottingham &amp; Birmingham</span><h1 class="rv">HK Aesthetics <span class="g">&amp;</span> Beauty</h1><p class="tag rv">Hair, beauty &amp; aesthetics — refined treatments and accredited training.</p><div class="cta rv"><a class="btn solid" href="#contact">Book Your Visit</a><a class="btn ghost" href="#services">Explore Services</a></div></div></header>
+<section id="services"><div class="w"><span class="eb rv">What We Do</span><h2 class="rv">Our <span class="g">Services</span></h2><div class="grid">
+<div class="card rv"><div class="ico">H</div><h3>Hair</h3><p>Tailored hair services for a polished finish.</p></div>
+<div class="card rv"><div class="ico">B</div><h3>Beauty Treatments</h3><p>Beauty treatments with a meticulous touch.</p></div>
+<div class="card rv"><div class="ico">A</div><h3>Aesthetics</h3><p>Precise, client-first aesthetic treatments.</p></div>
+<div class="card rv"><div class="ico">T</div><h3>Accredited Training</h3><p>Accredited courses in hair, beauty &amp; aesthetics.</p></div>
+</div></div></section>
+<section id="training"><div class="w"><div class="train rv"><span class="eb">Accredited Training</span><h2>The HK Training Academy</h2><p>Accredited training courses in hair, beauty and aesthetics — hands-on practice and expert guidance at our Nottingham &amp; Birmingham locations.</p><div class="cta"><a class="btn solid" href="mailto:hkaestheticsltd@gmail.com">Enquire About Courses</a><a class="btn ghost" href="tel:+447380135299">Call to Discuss</a></div></div></div></section>
+<section id="about"><div class="w"><span class="eb rv">Who We Are</span><h2 class="rv">About <span class="g">HK Aesthetics &amp; Beauty</span></h2><div class="ab">
+<div class="rv"><p>Hair, beauty and aesthetics services joined by an accredited training academy — serving clients across Nottingham and Birmingham.</p><p>A luxury salon experience, treatments tailored to the individual, and training that helps every learner grow with confidence.</p></div>
+<div class="panel rv"><h3>Why HK</h3><div class="fact"><b>◆</b><p>Four specialties under one roof</p></div><div class="fact"><b>◆</b><p>Two cities — Nottingham &amp; Birmingham</p></div><div class="fact"><b>◆</b><p>An elegant, client-first experience</p></div></div>
+</div></div></section>
+<section id="hours"><div class="w" style="max-width:760px"><span class="eb rv">Visit Us</span><h2 class="rv">Opening <span class="g">Hours</span></h2><table class="rv">
+<tr data-day="2,3,4,5"><td>Tuesday – Friday</td><td>9:00 – 17:00</td></tr>
+<tr data-day="6"><td>Saturday</td><td>10:00 – 17:00</td></tr>
+<tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+<tr data-day="1"><td>Monday</td><td>Closed</td></tr>
+</table></div></section>
+<section id="contact"><div class="w" style="max-width:760px;text-align:center"><span class="eb rv">Get In Touch</span><h2 class="rv">Contact <span class="g">&amp;</span> Appointments</h2><div class="cg">
+<a class="cc rv" href="tel:+447380135299"><span class="eb">Phone</span><span class="cl">+44 7380 135299</span></a>
+<a class="cc rv" href="mailto:hkaestheticsltd@gmail.com"><span class="eb">Email</span><span class="cl">hkaestheticsltd@gmail.com</span></a>
+</div></div></section>
+<footer><div class="w"><p><span class="g">HK Aesthetics &amp; Beauty</span> — Hair · Beauty · Aesthetics · Accredited Training · Nottingham &amp; Birmingham<br>© 2026 HK Aesthetics &amp; Beauty. All rights reserved.</p></div></footer>
+<script>
+const m=document.getElementById('menu');
+document.getElementById('bars').onclick=()=>m.classList.toggle('open');
+m.onclick=e=>{if(e.target.tagName=='A')m.classList.remove('open')};
+const d=new Date().getDay();
+document.querySelectorAll('[data-day]').forEach(r=>{if(r.dataset.day.split(',').includes(''+d))r.classList.add('today')});
+</script>
+</body>
+</html>

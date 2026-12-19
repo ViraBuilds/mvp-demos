@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glam Fairy · Nail Salon in Nottingham</title>
+<meta name="description" content="Glam Fairy — nail salon in Nottingham. Builder gel, nail art, brows & lash lift.">
+<style>
+:root{--pink:#e792c6;--lilac:#a98ee6;--deep:#4c3a5f;--mid:#77688d;--card:rgba(255,255,255,.72);--line:rgba(169,142,230,.3)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--deep);background:linear-gradient(165deg,#fdeef7,#f3eefc 48%,#fdeff8);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;letter-spacing:.4px}
+.sp{background:linear-gradient(135deg,var(--pink),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:60;background:rgba(253,243,250,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:Georgia,serif;font-size:1.28rem;color:var(--deep);text-decoration:none;display:flex;align-items:center;gap:.45rem}
+.links{display:flex;gap:26px}
+.links a{color:var(--mid);text-decoration:none;font-size:.92rem;letter-spacing:.4px;transition:color .2s}
+.links a:hover{color:var(--pink)}
+#mb{display:none;background:none;border:0;font-size:1.5rem;color:var(--deep);cursor:pointer;line-height:1}
+header,section{scroll-margin-top:70px}
+header{position:relative;text-align:center;padding:98px 20px 90px}
+.star{position:absolute;width:16px;height:16px;background:linear-gradient(135deg,var(--pink),var(--lilac));clip-path:polygon(50% 0,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0 50%,37% 37%);opacity:.75;animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.18;transform:scale(.6) rotate(20deg)}}
+.glow{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;pointer-events:none}
+h1{font-size:clamp(2.7rem,7vw,4.3rem);line-height:1.08;margin:14px 0 12px}
+.tag{max-width:580px;margin:0 auto;color:var(--mid);font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.85rem;box-shadow:0 2px 10px rgba(169,142,230,.12)}
+section{padding:62px 0}
+.kicker{text-align:center;font-size:.78rem;letter-spacing:3px;text-transform:uppercase;color:var(--pink);margin-bottom:8px}
+h2{text-align:center;font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:38px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 10px 30px rgba(169,142,230,.14);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(169,142,230,.22)}
+.card h3{font-size:1.16rem;margin-bottom:4px;display:flex;align-items:center;gap:9px}
+.sub{color:var(--mid);font-size:.85rem;margin-bottom:14px}
+.row{display:flex;align-items:baseline;gap:8px;padding:7px 0;font-size:.95rem}
+.dots{flex:1;border-bottom:2px dotted rgba(122,103,144,.32);transform:translateY(-4px)}
+.price{font-weight:700;white-space:nowrap;color:var(--pink)}
+.about{max-width:760px;margin:0 auto;text-align:center;color:var(--mid);font-size:1.03rem}
+.about b{color:var(--deep)}
+.divider{width:120px;height:22px;margin:26px auto 0;background:linear-gradient(135deg,var(--pink),var(--lilac));clip-path:polygon(50% 0,63% 37%,100% 50%,63% 63%,50% 100%,37% 63%,0 50%,37% 37%);opacity:.8}
+#hr .card{max-width:480px;margin:0 auto;padding:26px 28px}
+.hrow{display:flex;justify-content:space-between;gap:14px;padding:10px 14px;border-radius:12px;font-size:.97rem}
+.hrow .d{font-weight:600}
+.hrow .t{color:var(--mid);font-variant-numeric:tabular-nums}
+.hrow.today{background:linear-gradient(90deg,rgba(231,146,198,.16),rgba(169,142,230,.18));box-shadow:inset 0 0 0 1px var(--line)}
+.hrow.today .t{color:var(--deep)}
+#ct{text-align:center}
+#ct .lead{color:var(--mid)}
+.btn{display:inline-block;margin:20px 0 8px;padding:14px 36px;border-radius:999px;background:linear-gradient(135deg,var(--pink),var(--lilac));color:#fff;text-decoration:none;font-weight:600;letter-spacing:.4px;box-shadow:0 10px 26px rgba(196,132,220,.42);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(196,132,220,.5)}
+.loc{font-size:.92rem;letter-spacing:.5px;margin-top:16px}
+footer{border-top:1px solid var(--line);padding:22px 20px;text-align:center;color:var(--mid);font-size:.85rem}
+a:focus-visible,button:focus-visible{outline:2px solid var(--lilac);outline-offset:3px;border-radius:4px}
+@media(max-width:680px){#mb{display:block}.links{display:none;position:absolute;top:60px;left:0;right:0;background:rgba(253,243,250,.97);flex-direction:column;gap:0;padding:8px 0 14px;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{padding:11px 26px;font-size:1rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body id="top">
+<nav><div class="wrap"><a class="brand" href="#top">Glam Fairy <span class="sp">✦</span></a><button id="mb" aria-label="Toggle menu" aria-expanded="false">☰</button><div class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#hours">Hours</a><a href="#contact">Contact</a></div></div></nav>
+<header>
+<span class="glow" style="width:380px;height:380px;background:#f3c3e3;top:-80px;left:6%"></span>
+<span class="glow" style="width:320px;height:320px;background:#cdb9f5;bottom:-60px;right:5%"></span>
+<span class="star" style="top:22%;left:14%"></span>
+<span class="star" style="top:30%;right:16%;animation-delay:.7s;width:12px;height:12px"></span>
+<span class="star" style="bottom:24%;left:20%;animation-delay:1.3s;width:11px;height:11px"></span>
+<span class="star" style="bottom:30%;right:22%;animation-delay:2s"></span>
+<span class="star" style="top:16%;right:38%;animation-delay:1.8s;width:10px;height:10px"></span>
+<p class="kicker">Nail salon · Nottingham</p>
+<h1><span class="sp">Glam Fairy</span></h1>
+<p class="tag">A little fairy dust for your fingertips — builder gel and nail art in every shade of sparkle, with brows and lash lift too.</p>
+<div class="chips"><span class="chip">✦ Builder Gel</span><span class="chip">✦ Nail Art</span><span class="chip">✦ Brows</span><span class="chip">✦ Lash Lift</span></div>
+</header>
+<main>
+<section id="services"><div class="wrap">
+<p class="kicker">✦ Treatments &amp; prices</p><h2>Services</h2>
+<div class="grid">
+<div class="card"><h3><span class="sp">✦</span> Nails</h3><p class="sub">Builder gel &amp; gel finishes</p>
+<div class="row"><span>Builder Gel</span><span class="dots"></span><span class="price">£40</span></div>
+<div class="row"><span>Builder / Hard Gel Infill</span><span class="dots"></span><span class="price">£40</span></div>
+<div class="row"><span>Gel Polish</span><span class="dots"></span><span class="price">£30</span></div>
+<div class="row"><span>Gel Toes</span><span class="dots"></span><span class="price">£30</span></div>
+<div class="row"><span>Pixi Pedi</span><span class="dots"></span><span class="price">£40</span></div>
+<div class="row"><span>Xtentions Full Cover Tips</span><span class="dots"></span><span class="price">£45</span></div>
+<div class="row"><span>Soak-off &amp; Reapply</span><span class="dots"></span><span class="price">£50</span></div></div>
+<div class="card"><h3><span class="sp">✦</span> Nail Art Tiers</h3><p class="sub">Choose your sparkle level</p>
+<div class="row"><span>Pixie</span><span class="dots"></span><span class="price">£5</span></div>
+<div class="row"><span>Fairy</span><span class="dots"></span><span class="price">£10</span></div>
+<div class="row"><span>Sparkle</span><span class="dots"></span><span class="price">£15</span></div>
+<div class="row"><span>Glam</span><span class="dots"></span><span class="price">£30</span></div>
+<div class="row"><span>Enchanted</span><span class="dots"></span><span class="price">£60</span></div></div>
+<div class="card"><h3><span class="sp">✦</span> Brows &amp; Lashes</h3><p class="sub">The finishing touches</p>
+<div class="row"><span>Brow Lamination</span><span class="dots"></span><span class="price">£35</span></div>
+<div class="row"><span>Lash Lift</span><span class="dots"></span><span class="price">£35</span></div>
+<div class="row"><span>Brow Wax &amp; Tint</span><span class="dots"></span><span class="price">£15</span></div></div>
+</div></div></section>
+<section id="about"><div class="wrap">
+<p class="kicker">✦ Our story</p><h2>About Glam Fairy</h2>
+<p class="about"><b>Glam Fairy</b> is a nail salon in Nottingham where every set leaves the chair looking enchanted. The heart of the menu is <b>builder gel</b> — worn strong, neat and glossy — paired with <b>nail art</b> in five tiers, from a whisper of Pixie sparkle to a full show-stopping Enchanted design. Brows and lashes get the fairy treatment too, with lamination, lash lift and wax &amp; tint to frame it all. <span class="sp">✦</span></p>
+<div class="divider"></div></div></section>
+<section id="hours"><div class="wrap">
+<p class="kicker">✦ When the fairy is in</p><h2>Opening Hours</h2>
+<div class="card" id="hr">
+<div class="hrow"><span class="d">Wednesday – Thursday</span><span class="t">10:30 – 18:00</span></div>
+<div class="hrow"><span class="d">Friday</span><span class="t">10:30 – 18:30</span></div>
+<div class="hrow"><span class="d">Saturday</span><span class="t">10:30 – 16:00</span></div>
+</div></div></section>
+<section id="contact"><div class="wrap">
+<p class="kicker">✦ Say hello</p><h2>Contact</h2>
+<p class="lead">Bookings &amp; enquiries by email — we'll reply as soon as a wand is free.</p>
+<a class="btn" href="mailto:itsglamfairy@gmail.com">itsglamfairy@gmail.com</a>
+<p class="loc"><span class="sp">✦</span> Nottingham <span class="sp">✦</span></p>
+</div></section>
+</main>
+<footer><span class="sp">✦</span> <span id="yr"></span> Glam Fairy · Nottingham <span class="sp">✦</span></footer>
+<script>
+const mb=document.getElementById('mb'),lk=document.querySelector('.links');
+mb.onclick=()=>{const o=lk.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+lk.querySelectorAll('a').forEach(a=>a.onclick=()=>lk.classList.remove('open'));
+document.getElementById('yr').textContent=new Date().getFullYear();
+const m={3:0,4:0,5:1,6:2},r=document.querySelectorAll('#hr .hrow'),t=m[new Date().getDay()];
+if(t!==undefined&&r[t])r[t].classList.add('today');
+</script>
+</body>
+</html>

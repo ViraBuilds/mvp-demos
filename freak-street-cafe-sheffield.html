@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#5c1b25">
+<title>Freak Street Café · Himalayan &amp; Nepalese Café in Walkley, Sheffield</title>
+<meta name="description" content="Freak Street Café — hand-rolled momos, curries, thali and street snacks in Walkley, Sheffield. Open Thursday to Saturday, 5pm–10pm.">
+<style>
+:root{--mar:#5c1b25;--dk:#3f1219;--mar2:#8a2b38;--saf:#e8891a;--saf2:#f4a93c;--crm:#fdf4e3;--card:#fffaef;--ink:#31201a;--mut:#7d6156}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font:16px/1.65 "Avenir Next","Segoe UI",system-ui,sans-serif;background:var(--crm);color:var(--ink)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.15}
+h2{font-size:clamp(1.7rem,3.4vw,2.2rem)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:78px 0;scroll-margin-top:66px}
+.kick{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--saf);margin-bottom:10px}
+.sub{color:var(--mut);max-width:620px;margin-top:10px}
+.mut{color:var(--mut);font-size:.85rem}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--saf);outline-offset:2px}
+nav{position:sticky;top:0;z-index:50;background:linear-gradient(90deg,var(--dk),var(--mar) 55%,#6d2029);box-shadow:0 2px 14px rgba(50,8,14,.35)}
+.nbar{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--crm);text-decoration:none;font-family:Georgia,serif;font-size:1.2rem}
+.sun{width:22px;height:22px;flex:none;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--saf2),#df7410 72%);box-shadow:0 0 0 3px rgba(244,169,60,.28)}
+.menu{display:flex;gap:26px;list-style:none}
+.menu a{color:#f6e5cb;text-decoration:none;font-size:.86rem;letter-spacing:.07em;text-transform:uppercase}
+.menu a:hover{color:var(--saf2)}
+.burger{display:none;background:none;border:1px solid rgba(253,244,227,.4);border-radius:8px;padding:7px 9px;cursor:pointer}
+.burger b{display:block;width:20px;height:2px;background:var(--crm);border-radius:2px}
+.burger b+b{margin-top:4px}
+@media(max-width:720px){.menu{display:none;position:absolute;top:62px;left:0;right:0;flex-direction:column;gap:14px;background:var(--dk);padding:16px 22px 22px;box-shadow:0 14px 24px rgba(40,5,10,.4)}nav.open .menu{display:flex}.burger{display:block}}
+.hero{position:relative;overflow:hidden;color:var(--crm);background:radial-gradient(120% 100% at 82% -12%,var(--mar2) 0%,rgba(138,43,56,0) 55%),linear-gradient(165deg,#63202b,var(--dk) 78%);padding:100px 0 168px}
+.hero .orb{position:absolute;top:50px;right:10%;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f8b95c,#e0720f 74%);box-shadow:0 0 110px 34px rgba(232,137,26,.34);opacity:.92}
+.hero:before{content:"";position:absolute;left:-4%;right:-4%;bottom:-40px;height:190px;background:rgba(232,137,26,.16);clip-path:polygon(0 70%,14% 30%,26% 58%,44% 18%,58% 55%,72% 24%,86% 56%,100% 34%,100% 100%,0 100%)}
+.hero:after{content:"";position:absolute;left:-4%;right:-4%;bottom:-40px;height:150px;background:#330d14;clip-path:polygon(0 62%,9% 38%,18% 55%,30% 22%,42% 52%,55% 12%,66% 46%,78% 26%,90% 50%,100% 30%,100% 100%,0 100%)}
+.h-in{position:relative;z-index:2;max-width:660px}
+.hero h1{font-size:clamp(2.5rem,6.5vw,4rem)}
+.tag{font-size:clamp(1.02rem,2vw,1.22rem);color:#f3d9b6;margin-top:14px}
+.tag b{color:var(--saf2);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
+.chip{border:1px solid rgba(244,169,60,.45);border-radius:999px;padding:7px 15px;font-size:.82rem;background:rgba(63,18,25,.5)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.92rem;letter-spacing:.03em;transition:.25s}
+.btn.s{background:linear-gradient(135deg,var(--saf2),var(--saf));color:#3c1206;box-shadow:0 6px 18px rgba(232,137,26,.35)}
+.btn.s:hover{transform:translateY(-2px)}
+.btn.o{border:1.5px solid rgba(253,244,227,.55);color:var(--crm)}
+.btn.o:hover{border-color:var(--saf2);color:var(--saf2)}
+@media(max-width:720px){.hero .orb{width:88px;height:88px;top:26px;right:6%}}
+.mhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--card);border:1px solid rgba(92,27,37,.12);border-radius:16px;padding:24px;box-shadow:0 8px 22px rgba(92,27,37,.06);transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(92,27,37,.12);border-color:rgba(232,137,26,.4)}
+.card:before{content:"";display:block;width:34px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--saf2),var(--saf));margin-bottom:14px}
+.card h3{font-size:1.16rem;margin-bottom:8px}
+.card p{color:var(--mut);font-size:.93rem}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px dashed rgba(92,27,37,.32);border-radius:999px;padding:8px 16px;font-size:.85rem;color:#5c3a2e;background:#fff}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--saf);flex:none}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}
+.about{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
+.about p{margin-bottom:16px;color:#4b342b}
+.art{position:relative;height:360px;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#f7b457 0%,#ef8c18 44%,var(--mar2) 44.5%,var(--dk) 100%);box-shadow:0 18px 44px rgba(63,18,25,.28)}
+.art:before,.art:after{content:"";position:absolute;left:-6%;right:-6%;bottom:0;z-index:1}
+.art:before{height:52%;background:#4a141d;clip-path:polygon(0 58%,10% 30%,22% 52%,36% 14%,50% 44%,64% 20%,78% 48%,90% 26%,100% 44%,100% 100%,0 100%)}
+.art:after{height:36%;background:#2e0b12;clip-path:polygon(0 52%,12% 24%,26% 50%,40% 12%,55% 42%,70% 18%,84% 46%,100% 26%,100% 100%,0 100%)}
+.pin{position:absolute;left:50%;top:26%;transform:translateX(-50%);z-index:3;filter:drop-shadow(0 6px 10px rgba(60,10,15,.35))}
+.pin b{display:block;width:42px;height:42px;background:var(--crm);border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.pin i{position:absolute;left:50%;top:11px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--saf)}
+.artcap{position:absolute;left:18px;bottom:14px;z-index:4;color:#f3d9b6;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}
+@media(max-width:860px){.about{grid-template-columns:1fr}.art{height:300px}}
+.band{background:linear-gradient(165deg,var(--mar) 0%,var(--dk) 85%);color:var(--crm)}
+.band h2{color:#fff}
+.band .kick{color:var(--saf2)}
+.cwrap{text-align:center;max-width:560px;margin:0 auto}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:38px 0 22px}
+.day{background:rgba(253,244,227,.06);border:1px solid rgba(244,169,60,.4);border-radius:14px;padding:24px 16px;text-align:center}
+.day h3{font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--saf2)}
+.day p{font-family:Georgia,serif;font-size:1.55rem;margin-top:8px}
+.hnote{text-align:center;color:#f3d9b6;font-size:.95rem}
+@media(max-width:640px){.days{grid-template-columns:1fr}}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.cbox{background:var(--card);border:1px solid rgba(92,27,37,.12);border-radius:16px;padding:26px 24px;box-shadow:0 8px 22px rgba(92,27,37,.06)}
+.cbox h3{font-size:1rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mar);margin-bottom:8px}
+.ln{color:#a85212;font-weight:600;text-decoration:none;border-bottom:2px solid rgba(232,137,26,.4);overflow-wrap:anywhere}
+.ln:hover{color:var(--saf);border-color:var(--saf)}
+@media(max-width:860px){.cgrid{grid-template-columns:1fr}}
+footer{background:var(--dk);color:#e9d6bb;padding:44px 0 30px}
+.frow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;padding-bottom:20px;border-bottom:1px solid rgba(244,169,60,.25)}
+.fmenu{gap:18px}
+.fmenu a{font-size:.78rem}
+.copy{font-size:.78rem;color:rgba(233,214,187,.65);margin-top:18px}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap nbar"><a class="brand" href="#top"><span class="sun"></span>Freak Street Café</a><ul class="menu"><li><a href="#menu">Menu</a></li><li><a href="#about">About</a></li><li><a href="#hours">Hours</a></li><li><a href="#contact">Contact</a></li></ul><button class="burger" id="bg" aria-label="Toggle navigation"><b></b><b></b><b></b></button></div></nav>
+<header class="hero" id="top"><span class="orb" aria-hidden="true"></span><div class="wrap h-in"><span class="kick">Himalayan · Nepalese · Walkley</span><h1>Freak Street Café</h1><p class="tag">Hand-rolled momos, homestyle curries and street-food classics in <b>Walkley, Sheffield</b>.</p><div class="chips"><span class="chip">282 South Road, Walkley, Sheffield S6 3TB</span><span class="chip">Open Thu–Sat · 5pm–10pm</span></div><div class="btns"><a class="btn s" href="#menu">See the menu</a><a class="btn o" href="#contact">Book a table</a></div></div></header>
+<main>
+<section id="menu"><div class="wrap">
+<div class="mhead rv"><div><span class="kick">From the kitchen</span><h2>On the menu</h2><p class="sub">Hand-rolled, home-spiced, made to share — with plenty of vegetarian and vegan options throughout.</p></div><p class="mut">Weekly menu posted on socials.</p></div>
+<div class="grid">
+<div class="card rv"><h3>Momos, hand-rolled</h3><p>Steamed, fried or kothay (pan-fried), served with Nepali achar.</p></div>
+<div class="card rv"><h3>Curries &amp; thali</h3><p>Homestyle curries and thali plates, rich with Himalayan warmth.</p></div>
+<div class="card rv"><h3>Street snacks</h3><p>Samosa chaat, pani puri and paratha — bright, tangy, made for grazing.</p></div>
+<div class="card rv"><h3>Bombay cheese toastie</h3><p>A street-classic toastie with a Bombay twist.</p></div>
+<div class="card rv"><h3>Hariyali 65 chicken</h3><p>Green, herby and fiery — a house favourite.</p></div>
+<div class="card rv"><h3>To drink &amp; sweet things</h3><p>Craft beer and coffee, plus sweet things to finish.</p></div>
+</div>
+<div class="pills rv"><span class="pill"><i></i>Vegetarian options</span><span class="pill"><i></i>Vegan options</span><span class="pill"><i></i>Walk-ins welcome</span><span class="pill"><i></i>Bookings by phone or email</span></div>
+</div></section>
+<section id="about"><div class="wrap about">
+<div class="rv"><span class="kick">Our story</span><h2>A little Himalayan corner of Walkley</h2><p style="margin-top:14px">Freak Street Café brings the flavours of the Himalayas and Nepal to South Road in Walkley — hand-rolled momos with Nepali achar, comforting curries and thali, and the bright street snacks of samosa chaat and pani puri.</p><p>Everything is made for sharing and grazing, with vegetarian and vegan options woven through the menu. Pair it with a craft beer or a coffee, and finish with something sweet. Walk-ins are always welcome.</p></div>
+<div class="art rv" role="img" aria-label="Illustrated Himalayan peaks at sunset"><span class="pin"><b></b><i></i></span><span class="artcap">282 South Road · Walkley</span></div>
+</div></section>
+<section class="band" id="hours"><div class="wrap cwrap rv">
+<span class="kick">Opening hours</span><h2>Open Thursday to Saturday</h2>
+<div class="days">
+<div class="day"><h3>Thursday</h3><p>5pm–10pm</p></div>
+<div class="day"><h3>Friday</h3><p>5pm–10pm</p></div>
+<div class="day"><h3>Saturday</h3><p>5pm–10pm</p></div>
+</div>
+<p class="hnote">Food served until 9pm. Walk-ins welcome — bookings by phone or email.</p>
+</div></section>
+<section id="contact"><div class="wrap">
+<div class="rv"><span class="kick">Find us</span><h2>Visit &amp; book</h2><p class="sub">Drop in on a Thursday, Friday or Saturday evening, or get in touch to book a table.</p></div>
+<div class="cgrid">
+<div class="cbox rv"><h3>Address</h3><p>282 South Road<br>Walkley, Sheffield S6 3TB</p></div>
+<div class="cbox rv"><h3>Phone</h3><a class="ln" href="tel:+441146985259">0114 698 5259</a><p class="mut" style="margin-top:8px">Bookings by phone.</p></div>
+<div class="cbox rv"><h3>Email</h3><a class="ln" href="mailto:freakstreetcafewalkley@gmail.com">freakstreetcafewalkley@gmail.com</a><p class="mut" style="margin-top:8px">Bookings by email.</p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="frow"><a class="brand" href="#top"><span class="sun"></span>Freak Street Café</a><ul class="menu fmenu"><li><a href="#menu">Menu</a></li><li><a href="#about">About</a></li><li><a href="#hours">Hours</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<p class="copy">© <span id="yr">2026</span> Freak Street Café · 282 South Road, Walkley, Sheffield S6 3TB · Thu–Sat 5pm–10pm (food until 9pm)</p>
+</div></footer>
+<script>
+var bg=document.getElementById('bg'),nav=document.getElementById('nav');
+bg.addEventListener('click',function(){nav.classList.toggle('open')});
+nav.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

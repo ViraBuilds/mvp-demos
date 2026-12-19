@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 109 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 114 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -128,3 +128,8 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 
 
 
+- [Glam Fairy](./glam-fairy-nottingham.html) — Nottingham
+- [HK Aesthetics & Beauty](./hk-aesthetics-beauty.html) — Nottingham & Birmingham
+- [Freak Street Café](./freak-street-cafe-sheffield.html) — Walkley, Sheffield
+- [FranklinSmiths – The Kitchen](./franklinsmiths-kitchen-morley.html) — Morley, Leeds
+- [Days](./days-cafe-york.html) — York

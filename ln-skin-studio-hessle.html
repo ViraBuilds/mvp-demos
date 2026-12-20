@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LN Skin Studio — Skin Clinic &amp; Beauty Studio in Hessle, Hull</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+:root{--sage:#a9b8a2;--sage-soft:#e1e7da;--sage-deep:#6e8166;--ivory:#faf7f1;--cream:#f1ecdf;--bronze:#a67f54;--bronze-dark:#8a6742;--bronze-soft:#c9a97e;--ink:#333d2e;--ink-soft:#5f6a55;--white:#ffffff}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+.nav{position:sticky;top:0;z-index:50;background:rgba(250,247,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--sage-soft)}
+.nav-inner{max-width:1040px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 20px}
+.logo{font-family:Georgia,serif;font-size:1.12rem;letter-spacing:.14em;color:var(--ink);text-decoration:none}
+.logo b{color:var(--bronze);font-weight:normal}
+.links{display:flex;gap:26px;flex-wrap:wrap}.links a:hover{color:var(--bronze-dark)}
+.links a{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);text-decoration:none;transition:color .2s}
+.hero{position:relative;overflow:hidden;text-align:center;padding:104px 24px 112px;background:radial-gradient(circle at 12% 18%,var(--sage-soft) 0%,transparent 34%),radial-gradient(circle at 88% 80%,var(--cream) 0%,transparent 40%),linear-gradient(180deg,var(--ivory) 0%,#f4f0e5 100%)}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%}
+.hero::before{width:220px;height:220px;right:-70px;top:-70px;opacity:.35;background:radial-gradient(circle at 35% 35%,var(--sage) 0%,var(--sage-deep) 100%)}
+.hero::after{width:140px;height:140px;left:-50px;bottom:-40px;opacity:.7;border:1px solid var(--bronze-soft)}
+.eyebrow{display:inline-block;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--bronze-dark);margin-bottom:18px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);letter-spacing:.02em;color:var(--ink)}
+.hero p{max-width:580px;margin:18px auto 34px;color:var(--ink-soft);font-size:1.02rem}
+.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+.btn{display:inline-block;padding:13px 30px;border-radius:999px;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-solid{background:var(--bronze);color:var(--white);box-shadow:0 6px 18px rgba(166,127,84,.3)}
+.btn-solid:hover{background:var(--bronze-dark);transform:translateY(-2px)}
+.btn-line{border:1px solid var(--sage-deep);color:var(--sage-deep);background:rgba(255,255,255,.55)}
+.btn-line:hover{background:var(--sage-deep);color:var(--white)}
+.hero-note{margin-top:28px;font-size:.8rem;letter-spacing:.08em;color:var(--ink-soft)}
+section{padding:84px 0}.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 52px}
+.sec-head h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+.sec-head .rule{width:44px;height:2px;background:var(--bronze);margin:16px auto 0}
+.sec-head p{color:var(--ink-soft);margin-top:14px;font-size:.95rem}
+.services{background:var(--white);border-top:1px solid var(--sage-soft);border-bottom:1px solid var(--sage-soft)}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--ivory);border:1px solid var(--sage-soft);border-radius:14px;padding:34px 28px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(51,61,46,.08)}
+.card .glyph{width:52px;height:52px;border-radius:50%;margin-bottom:18px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--sage-soft),var(--cream));color:var(--sage-deep);font-size:1.25rem}
+.card h3{font-size:1.1rem;margin-bottom:10px}.card p{font-size:.9rem;color:var(--ink-soft)}
+.card .more{display:block;margin-top:16px;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze-dark)}
+.about-grid{display:grid;gap:44px;grid-template-columns:1.1fr .9fr;align-items:center}
+.about-copy h2{font-size:clamp(1.6rem,3vw,2.1rem);margin-bottom:18px}
+.about-copy p{color:var(--ink-soft);margin-bottom:14px;font-size:.95rem}
+.about-panel{background:linear-gradient(150deg,var(--sage-deep),var(--sage));border-radius:16px;padding:42px 36px;color:var(--white);box-shadow:0 18px 40px rgba(110,129,102,.35)}
+.about-panel h3{font-size:1rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+.about-panel li{list-style:none;padding:10px 0;font-size:.92rem;border-bottom:1px solid rgba(255,255,255,.25)}
+.about-panel li:last-child{border-bottom:none}.about-panel .dot{color:#f1e6d4;margin-right:10px}
+.contact{background:var(--cream)}
+.contact-grid{max-width:900px;margin:0 auto;display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.contact-card{background:var(--white);border:1px solid var(--sage-soft);border-radius:14px;padding:32px 26px;text-align:center}
+.contact-card .label{font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--bronze-dark)}
+.contact-card .value{margin-top:12px;font-size:1rem;word-break:break-word}
+.contact-card a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--bronze-soft)}
+.contact-card a:hover{color:var(--bronze-dark)}
+.appointment{max-width:660px;margin:44px auto 0;text-align:center;background:var(--white);border:1px dashed var(--bronze-soft);border-radius:12px;padding:22px 26px;font-size:.92rem;color:var(--ink-soft)}
+footer{background:var(--ink);color:#cfd6c8;text-align:center;padding:38px 24px;font-size:.85rem}
+footer .f-logo{font-family:Georgia,serif;letter-spacing:.16em;color:var(--white);font-size:1rem;margin-bottom:8px}
+footer .demo{margin-top:14px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}
+@media (max-width:720px){section{padding:64px 0}.hero{padding:78px 20px 88px}.about-grid{grid-template-columns:1fr}.links{gap:16px}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner">
+<a class="logo" href="#top">LN <b>Skin Studio</b></a>
+<div class="links"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+</div></nav>
+<header class="hero" id="top">
+<span class="eyebrow">Skin Clinic &amp; Beauty Studio · Hessle, Hull</span>
+<h1>LN Skin Studio</h1>
+<p>A calm, clinical space for skin treatments, facial sculpting and beauty therapy — quiet, unhurried care in the heart of Hessle.</p>
+<div class="cta-row"><a class="btn btn-solid" href="tel:+447745640421">Call +44 7745 640421</a><a class="btn btn-line" href="mailto:lenanewlove@hotmail.co.uk">Email the Studio</a></div>
+<div class="hero-note">Open by appointment — contact us to book</div>
+</header>
+<section class="services" id="services"><div class="wrap">
+<div class="sec-head"><h2>Treatments</h2><div class="rule"></div><p>Every appointment begins with you — your skin, your goals, your pace.</p></div>
+<div class="grid">
+<div class="card"><div class="glyph">&#10022;</div><h3>Skin Treatments &amp; Facial Sculpting</h3><p>Targeted skin care and sculpting facial treatments, tailored to your skin.</p><span class="more">By appointment</span></div>
+<div class="card"><div class="glyph">&#10023;</div><h3>Massage</h3><p>Relaxing, restorative massage to ease tension and leave you feeling rebalanced.</p><span class="more">By appointment</span></div>
+<div class="card"><div class="glyph">&#10047;</div><h3>Waxing</h3><p>Smooth, precise waxing carried out with gentle, hygienic care.</p><span class="more">By appointment</span></div>
+<div class="card"><div class="glyph">&#10045;</div><h3>Lashes</h3><p>Lash treatments designed to open, define and lift your natural look.</p><span class="more">By appointment</span></div>
+<div class="card"><div class="glyph">&#10042;</div><h3>Brows</h3><p>Brow shaping and styling to frame your face with soft, natural definition.</p><span class="more">By appointment</span></div>
+<div class="card"><div class="glyph">&#9788;</div><h3>Spray Tan</h3><p>A natural, even glow with professional spray tanning.</p><span class="more">By appointment</span></div>
+</div></div></section>
+<section id="about"><div class="wrap about-grid">
+<div class="about-copy"><h2>A quiet space, considered care</h2>
+<p>LN Skin Studio is a skin clinic and beauty studio in Hessle, near Hull. We keep things calm and unhurried: personalised treatments, honest advice and an airy, restorative setting where you can simply switch off.</p>
+<p>All treatments are by appointment. To arrange a visit, or to talk through which treatment is right for you, call or email the studio and we will find a time that suits you.</p></div>
+<div class="about-panel"><h3>Your visit, at a glance</h3><ul>
+<li><span class="dot">&#10022;</span>By appointment only — contact us to book</li>
+<li><span class="dot">&#10022;</span>Personalised treatment plans</li>
+<li><span class="dot">&#10022;</span>A calm, clinical spa setting</li>
+<li><span class="dot">&#10022;</span>50 Cottesmore Road, Hessle HU13 9JQ</li>
+</ul></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap">
+<div class="sec-head"><h2>Visit &amp; Contact</h2><div class="rule"></div><p>Find us in Hessle — call or email to arrange your appointment.</p></div>
+<div class="contact-grid">
+<div class="contact-card"><div class="label">Visit</div><div class="value">50 Cottesmore Road,<br>Hessle HU13 9JQ</div></div>
+<div class="contact-card"><div class="label">Call</div><div class="value"><a href="tel:+447745640421">+44 7745 640421</a></div></div>
+<div class="contact-card"><div class="label">Email</div><div class="value"><a href="mailto:lenanewlove@hotmail.co.uk">lenanewlove@hotmail.co.uk</a></div></div>
+</div>
+<div class="appointment">Opening hours are not publicly listed — the studio opens by appointment. Please call or email to check availability and book your visit.</div>
+</div></section>
+<footer>
+<div class="f-logo">LN Skin Studio</div>
+<div>50 Cottesmore Road, Hessle HU13 9JQ · +44 7745 640421 · lenanewlove@hotmail.co.uk</div>
+<div class="demo">Demo preview</div>
+</footer>
+</body>
+</html>

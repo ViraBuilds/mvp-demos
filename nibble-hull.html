@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nibble @ The Dock — Brunch Café &amp; Bakery, Hull</title>
+<meta name="description" content="Nibble @ The Dock, Queen Street, Hull. Breakfast, brunch and lunch with an ever-changing menu. Homemade cakes, bakes, soups and savouries made fresh daily. Dog-friendly.">
+<style>
+:root{--mustard:#e3a82b;--mustard-d:#c98d18;--mustard-l:#f5cf6e;--cream:#fdf7ea;--cream-d:#f4e7cd;--forest:#234c3a;--forest-l:#336850;--forest-xl:#e4ede6;--ink:#2c2417;--muted:#6e604a}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}section{scroll-margin-top:76px}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--forest);line-height:1.15}
+a{color:var(--forest)}
+.wrap{width:min(1060px,92%);margin:0 auto}
+.nav{position:sticky;top:0;z-index:20;background:rgba(253,247,234,.95);backdrop-filter:blur(6px);border-bottom:3px solid var(--mustard)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{font-family:Georgia,serif;font-size:1.3rem;font-weight:700;color:var(--forest);text-decoration:none;letter-spacing:.3px}
+.logo .at{color:var(--mustard-d)}.logo small{display:block;font-family:inherit;font-size:.68rem;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted)}
+.links{display:flex;gap:22px;list-style:none;flex-wrap:wrap}.links a{text-decoration:none;font-weight:600;font-size:.92rem}.links a:hover{color:var(--mustard-d)}
+.hero{text-align:center;padding:86px 20px 96px;background:radial-gradient(ellipse at 18% 8%,rgba(227,168,43,.30),transparent 55%),radial-gradient(ellipse at 88% 20%,rgba(51,104,80,.20),transparent 55%),linear-gradient(180deg,#fef9ee,var(--cream-d));border-bottom:6px solid var(--forest)}
+.badge{display:inline-block;background:var(--forest);color:#ffe9b0;font-size:.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:7px 16px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem)}.hero h1 .at{color:var(--mustard-d)}
+.tag{max-width:620px;margin:18px auto 6px;font-size:1.12rem;color:var(--muted)}
+.dog{font-weight:700;color:var(--forest);margin-bottom:30px}.dog::before{content:"\1F43E ";color:var(--mustard-d)}
+.btn{display:inline-block;margin:5px;padding:13px 28px;border-radius:999px;text-decoration:none;font-weight:700;transition:transform .15s ease,box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}.btn-call{background:var(--mustard);color:var(--forest);box-shadow:0 8px 20px rgba(227,168,43,.4)}
+.btn-call:hover{background:var(--mustard-l)}.btn-mail{background:transparent;color:var(--forest);border:2px solid var(--forest)}
+.btn-mail:hover{background:var(--forest-xl)}
+section{padding:70px 0}
+.kicker{text-align:center;font-size:.78rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--mustard-d);margin-bottom:10px}
+h2{text-align:center;font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:14px}
+.sub{text-align:center;max-width:640px;margin:0 auto 44px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.card{background:#fff;border-radius:16px;padding:28px 24px;border:1px solid var(--cream-d);box-shadow:0 6px 18px rgba(35,76,58,.07)}
+.card:hover{transform:translateY(-3px)}.card{transition:transform .15s ease}
+.card .ico{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:var(--forest-xl);font-size:1.5rem;margin-bottom:16px}
+.card:nth-child(even) .ico{background:#fbeec8}.card h3{font-size:1.18rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}.chip{display:inline-block;margin-top:14px;background:#fbeec8;color:var(--mustard-d);font-size:.74rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+.visit{background:linear-gradient(160deg,var(--forest),var(--forest-l));color:#fdf7ea}
+.visit h2,.visit h3{color:#fff}.visit .kicker{color:var(--mustard-l)}.visit .sub{color:#cfe0d4}
+.visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.vcard{background:rgba(253,247,234,.08);border:1px solid rgba(253,247,234,.22);border-radius:16px;padding:26px 24px;text-align:center}
+.vcard .big{font-family:Georgia,serif;font-size:1.9rem;color:var(--mustard-l);margin:6px 0}
+.vcard h3{font-size:.85rem;letter-spacing:2px;text-transform:uppercase}
+.vcard p{color:#dbe7dd;font-size:.95rem}.vcard a{color:#ffe9b0;text-decoration:none;word-break:break-word}.vcard a:hover{text-decoration:underline}
+.note{text-align:center;margin-top:34px;color:#cfe0d4;font-size:.95rem}.note strong{color:#ffe9b0}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.ccard{background:#fff;border-radius:16px;padding:28px 24px;text-align:center;border-top:5px solid var(--mustard);box-shadow:0 6px 18px rgba(35,76,58,.07)}
+.ccard:nth-child(2){border-top-color:var(--forest)}
+.ccard .ico{font-size:1.6rem;margin-bottom:10px}.ccard h3{font-size:1.1rem;margin-bottom:8px}
+.ccard p{color:var(--muted);font-size:.96rem}.ccard a{color:var(--forest);font-weight:700;text-decoration:none;word-break:break-word}.ccard a:hover{color:var(--mustard-d)}
+footer{background:var(--forest);color:#cfe0d4;text-align:center;padding:38px 20px;border-top:6px solid var(--mustard)}
+footer .f-logo{font-family:Georgia,serif;font-size:1.35rem;color:#fff}footer .f-logo .at{color:var(--mustard-l)}
+footer p{margin-top:8px;font-size:.92rem}footer a{color:#ffe9b0;text-decoration:none}footer a:hover{text-decoration:underline}
+.demo{margin-top:18px;font-size:.76rem;letter-spacing:1.5px;text-transform:uppercase;color:#93b39d}
+@media (max-width:640px){.links{display:none}.hero{padding:64px 16px 74px}section{padding:54px 0}.btn{display:block;max-width:330px;margin:10px auto}}
+</style>
+</head>
+<body>
+<nav class="nav"><div class="wrap nav-in">
+<a class="logo" href="#top">Nibble <span class="at">@</span> The Dock<small>Brunch Café &amp; Bakery · Hull</small></a>
+<ul class="links"><li><a href="#menu">Menu</a></li><li><a href="#visit">Visit</a></li><li><a href="#contact">Contact</a></li></ul>
+</div></nav>
+<header class="hero" id="top">
+<span class="badge">Brunch Café &amp; Bakery · Hull</span>
+<h1>Nibble <span class="at">@</span> The Dock</h1>
+<p class="tag">Homemade cakes, bakes, soups, specials, savouries and granola — all made fresh daily, with a menu that keeps changing.</p>
+<p class="dog">Dog-friendly — four-legged friends are very welcome.</p>
+<div><a class="btn btn-call" href="tel:01482321506">Call 01482 321506</a><a class="btn btn-mail" href="mailto:hello@nibblehull.co.uk">Email hello@nibblehull.co.uk</a></div>
+</header>
+<main>
+<section id="menu"><div class="wrap">
+<p class="kicker">What We Serve</p><h2>Fresh from the counter</h2>
+<p class="sub">Breakfast, brunch and lunch with an ever-changing menu — there's always something new to nibble on.</p>
+<div class="grid">
+<article class="card"><div class="ico">&#127859;</div><h3>Breakfast, Brunch &amp; Lunch</h3><p>An ever-changing menu of breakfast, brunch and lunch favourites, so every visit brings something different.</p><span class="chip">Ever-changing menu</span></article>
+<article class="card"><div class="ico">&#127856;</div><h3>Homemade Cakes &amp; Bakes</h3><p>Homemade cakes and bakes, made fresh daily in our bakery.</p><span class="chip">Made fresh daily</span></article>
+<article class="card"><div class="ico">&#127858;</div><h3>Soups &amp; Specials</h3><p>Daily soups and specials — perfect for a cosy lunch.</p><span class="chip">Made fresh daily</span></article>
+<article class="card"><div class="ico">&#129384;</div><h3>Savouries &amp; Granola</h3><p>Savouries and granola, all made fresh daily.</p><span class="chip">Made fresh daily</span></article>
+<article class="card"><div class="ico">&#127793;</div><h3>Gluten-Free &amp; Vegan</h3><p>Plenty of gluten-free and vegan options across the menu.</p><span class="chip">Options for everyone</span></article>
+<article class="card"><div class="ico">&#9749;</div><h3>Eat In or Take Away</h3><p>Settle in inside, enjoy our outside seating, or grab something delicious to take away.</p><span class="chip">Outside seating</span></article>
+</div></div></section>
+<section class="visit" id="visit"><div class="wrap">
+<p class="kicker">Plan Your Visit</p><h2>Come and say hello</h2>
+<p class="sub">We're open every day from 9am to 3pm on Queen Street in Hull — and yes, your dog is invited too.</p>
+<div class="visit-grid">
+<div class="vcard"><h3>Opening Hours</h3><div class="big">9am – 3pm</div><p>Open daily, every day of the week.</p></div>
+<div class="vcard"><h3>Find Us</h3><div class="big">Queen Street</div><p>Queen Street, Hull HU1 1UU</p></div>
+<div class="vcard"><h3>Good to Know</h3><div class="big">Dog-Friendly</div><p>Eat in, outside seating or take away.</p></div>
+</div>
+<p class="note">Questions? Call <a href="tel:01482321506"><strong>01482 321506</strong></a> or email <a href="mailto:hello@nibblehull.co.uk"><strong>hello@nibblehull.co.uk</strong></a>.</p>
+</div></section>
+<section id="contact"><div class="wrap">
+<p class="kicker">Get in Touch</p><h2>Contact &amp; Location</h2>
+<p class="sub">Pop in for brunch, or get in touch before your visit.</p>
+<div class="contact-grid">
+<div class="ccard"><div class="ico">&#128205;</div><h3>Visit</h3><p>Queen Street<br>Hull HU1 1UU</p></div>
+<div class="ccard"><div class="ico">&#128222;</div><h3>Call</h3><p><a href="tel:01482321506">01482 321506</a></p></div>
+<div class="ccard"><div class="ico">&#9993;</div><h3>Email</h3><p><a href="mailto:hello@nibblehull.co.uk">hello@nibblehull.co.uk</a></p></div>
+</div></div></section>
+</main>
+<footer>
+<p class="f-logo">Nibble <span class="at">@</span> The Dock</p>
+<p>Queen Street, Hull HU1 1UU · <a href="tel:01482321506">01482 321506</a> · <a href="mailto:hello@nibblehull.co.uk">hello@nibblehull.co.uk</a></p>
+<p>Open daily 9am – 3pm · Dog-friendly</p>
+<p class="demo">Demo preview</p>
+</footer>
+</body>
+</html>

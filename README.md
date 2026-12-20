@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 114 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 119 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -53,6 +53,12 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Patrick Wakeley Plumbing & Heating Ltd](./patrick-wakeley-plumbing.html) — Ivybridge, Devon
 - [Heatwave Plumbing and Heating](./heatwave-plumbing-heating.html) — Launceston, Cornwall
 - [Plumbazing](./plumbazing.html) — Camborne, Cornwall
+
+- [Camilla Luxe Nails & Spa](./camilla-luxe-nails-sheffield.html) — Sheffield
+- [LN Skin Studio](./ln-skin-studio-hessle.html) — Hessle, Hull
+- [The Street Cafe](./the-street-cafe-norwich.html) — Norwich
+- [Cafe Marina](./cafe-marina-ipswich.html) — Ipswich
+- [Nibble @ The Dock](./nibble-hull.html) — Hull
 
 - [L Drew Plumbing and Heating Services](./l-drew-plumbing.html) — Totnes, Devon
 - [Jack Squires Plumbing and Heating](./jack-squires-plumbing.html) — Cullompton, Devon

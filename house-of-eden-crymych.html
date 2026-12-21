@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>House of Eden — Beauty &amp; Aesthetics, Crymych, Pembrokeshire</title>
+<meta name="description" content="House of Eden is a beauty &amp; aesthetics salon in Crymych, Pembrokeshire.">
+<style>
+:root{--green:#1e3a2b;--green-2:#2c4f3c;--deep:#152b20;--cream:#f6f1e5;--cream-2:#efe7d3;--gold:#c6a15b;--gold-soft:#e3cf9e;--ink:#243329;--muted:#5c6b5f;--white:#fdfbf5}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.65}
+h1,h2,h3{font-family:'Palatino Linotype',Palatino,Georgia,serif;color:var(--deep);font-weight:600;line-height:1.2}
+h2{font-size:1.9rem;letter-spacing:.02em}p{max-width:62ch}a{color:var(--green-2)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}.section{padding:64px 0}
+.kicker{font-family:'Trebuchet MS',Verdana,sans-serif;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:bold}
+.center{text-align:center}.center p{margin:0 auto}
+header{position:sticky;top:0;z-index:50;background:rgba(246,241,229,.96);border-bottom:1px solid rgba(198,161,91,.35)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--deep)}
+.brand-name{font-family:'Palatino Linotype',Palatino,Georgia,serif;font-size:1.15rem;letter-spacing:.04em;display:block;line-height:1.1}
+.brand-sub{font-family:'Trebuchet MS',Verdana,sans-serif;font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);display:block}
+nav ul{list-style:none;display:flex;gap:20px;flex-wrap:wrap}
+nav a{font-family:'Trebuchet MS',Verdana,sans-serif;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--green)}
+@media(max-width:720px){nav ul{display:none}}
+.hero{background:linear-gradient(160deg,var(--deep) 0%,var(--green) 55%,var(--green-2) 100%);color:var(--cream);text-align:center;padding:84px 0 78px;position:relative;overflow:hidden}
+.hero .glow{position:absolute;border-radius:50%;opacity:.14;background:radial-gradient(circle,var(--gold-soft),transparent 70%)}
+.hero .g1{width:420px;height:420px;top:-140px;right:-120px}.hero .g2{width:340px;height:340px;bottom:-160px;left:-100px}
+.hero .inner{position:relative;z-index:2;max-width:640px;margin:0 auto;padding:0 20px}
+.hero h1{font-size:clamp(2.3rem,6vw,3.4rem);color:var(--white);margin:18px 0 8px}
+.hero .place{font-family:'Trebuchet MS',Verdana,sans-serif;letter-spacing:.3em;text-transform:uppercase;font-size:.78rem;color:var(--gold-soft)}
+.hero p{color:#dfe6d9;margin:16px auto 26px}
+.btn{display:inline-block;background:var(--gold);color:#1c1608;text-decoration:none;padding:13px 30px;border-radius:999px;font-family:'Trebuchet MS',Verdana,sans-serif;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:bold}
+.btn.ghost{background:transparent;color:var(--white);border:1px solid var(--gold)}
+.hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.arch{border-radius:170px 170px 18px 18px;padding:30px 24px 26px;background:var(--white);border:1px solid rgba(198,161,91,.4);box-shadow:0 10px 26px rgba(21,43,32,.08)}
+.grid{display:grid;gap:20px}.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:860px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.g3{grid-template-columns:1fr}}
+.svc h3{font-size:1.18rem;margin:14px 0 8px}.svc p{font-size:.94rem;color:var(--muted);margin:0}
+.about{background:var(--cream-2)}.about-flex{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}
+@media(max-width:760px){.about-flex{grid-template-columns:1fr}}
+.arch-frame{background:linear-gradient(170deg,var(--green),var(--green-2));border-radius:200px 200px 16px 16px;aspect-ratio:4/5;max-width:320px;margin:0 auto;display:flex;align-items:center;justify-content:center;border:1px solid var(--gold)}
+.about-flex p{margin-bottom:14px}
+.fact{display:inline-flex;background:var(--white);border:1px solid rgba(198,161,91,.45);border-radius:999px;padding:7px 16px;font-family:'Trebuchet MS',Verdana,sans-serif;font-size:.76rem;color:var(--green-2);margin:4px 6px 0 0}
+.hours{background:var(--deep);color:var(--cream)}.hours h2{color:var(--white)}.hours .kicker{color:var(--gold-soft)}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:760px;margin:32px auto 0}
+@media(max-width:640px){.hours-grid{grid-template-columns:1fr}}
+.day-row{display:flex;justify-content:space-between;gap:16px;padding:11px 4px;border-bottom:1px solid rgba(227,207,158,.2)}
+.day-row span:last-child{color:var(--gold-soft)}.closed span:last-child{color:#9fb3a4;font-style:italic}
+.contact-card{background:var(--white);border:1px solid rgba(198,161,91,.4);border-radius:26px;max-width:640px;margin:36px auto 0;padding:34px;box-shadow:0 12px 30px rgba(21,43,32,.08)}
+.c-list{list-style:none;display:grid;gap:14px}
+.c-list a{color:var(--green-2);text-decoration:none;border-bottom:1px solid var(--gold);word-break:break-word}
+.c-list .label{font-family:'Trebuchet MS',Verdana,sans-serif;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);display:block}
+footer{background:var(--deep);color:#a9b8ab;text-align:center;padding:34px 20px;font-size:.85rem;font-family:'Trebuchet MS',Verdana,sans-serif}
+footer .fbrand{font-family:'Palatino Linotype',Palatino,Georgia,serif;color:var(--gold-soft);font-size:1.15rem;letter-spacing:.06em;margin-bottom:6px}
+footer a{color:var(--gold-soft)}footer p{max-width:none;margin:4px auto}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="House of Eden home">
+<svg width="34" height="34" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="19" stroke="#c6a15b" stroke-width="1.5"/><path d="M20 30c0-8 2-14 9-18-1 9-3 14-9 18z" fill="#2c4f3c"/><path d="M20 30c0-8-2-14-9-18 1 9 3 14 9 18z" fill="#1e3a2b"/></svg>
+<span><span class="brand-name">House of Eden</span><span class="brand-sub">Crymych · Est. 2014</span></span></a>
+<nav aria-label="Main"><ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#hours">Hours</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+</div></header>
+<main id="top">
+<section class="hero"><span class="glow g1"></span><span class="glow g2"></span><div class="inner">
+<svg width="52" height="52" viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="19" stroke="#e3cf9e" stroke-width="1.2"/><path d="M20 30c0-8 2-14 9-18-1 9-3 14-9 18z" fill="#e3cf9e"/><path d="M20 30c0-8-2-14-9-18 1 9 3 14 9 18z" fill="#c6a15b"/></svg>
+<h1>House of Eden</h1>
+<span class="place">Beauty &amp; Aesthetics · Crymych, Pembrokeshire</span>
+<p>A small team salon tucked into the west Wales hills, welcoming you since 2014 — where careful craft and a quiet, garden-like calm come as standard.</p>
+<div class="hero-cta"><a class="btn" href="tel:+441239832966">Call the salon</a><a class="btn ghost" href="#services">Our treatments</a></div>
+</div></section>
+<section class="section about" id="about"><div class="wrap about-flex">
+<div class="arch-frame" aria-hidden="true"><svg width="120" height="120" viewBox="0 0 60 60" fill="none"><path d="M30 48c0-14 3-24 16-30-2 15-6 24-16 30z" fill="#e3cf9e"/><path d="M30 48c0-14-3-24-16-30 2 15 6 24 16 30z" fill="#c6a15b"/><path d="M30 48V38" stroke="#f6f1e5" stroke-width="1.6"/><circle cx="30" cy="14" r="3" fill="#f6f1e5"/></svg></div>
+<div><span class="kicker">Welcome</span><h2>A little garden of Eden in Crymych</h2>
+<p style="margin-top:18px">House of Eden has been part of life in Crymych since 2014. We are a team salon, which means every guest is looked after by people who genuinely know their craft — and know their regulars by name.</p>
+<p>From beautifully built brows and lash sets to Gelish nails and aesthetics treatments, we take our time and do things properly, in a space designed to feel calm from the moment you arrive.</p>
+<div><span class="fact">Established 2014</span><span class="fact">Team salon</span><span class="fact">Welsh Hair &amp; Beauty Awards 2026 finalist</span></div>
+</div></div></section>
+<section class="section" id="services"><div class="wrap">
+<div class="center"><span class="kicker">Our services</span><h2>Crafted with care</h2>
+<p style="margin-top:14px">A focused menu of treatments we love doing well. Give us a call to chat through what would suit you.</p></div>
+<div class="grid g3" style="margin-top:44px">
+<div class="arch svc center"><h3>Brows</h3><p>Microblading and combo brows — shaped, detailed brow work designed around your own features.</p></div>
+<div class="arch svc center"><h3>Lashes</h3><p>Hybrid, volume and angel lash sets, individually styled for everything from subtle to show-stopping.</p></div>
+<div class="arch svc center"><h3>Nails</h3><p>Gelish gel nails — colour that carries you through the week with a glossy, long-wearing finish.</p></div>
+<div class="arch svc center"><h3>Aesthetics</h3><p>Aesthetics treatments delivered by an experienced, steady-handed team in calm surroundings.</p></div>
+<div class="arch svc center"><h3>Not sure?</h3><p>Not sure what to book? Ring us on <a href="tel:+441239832966">01239 832966</a> and we will happily help you choose.</p></div>
+</div></div></section>
+<section class="section hours" id="hours"><div class="wrap center">
+<span class="kicker">Opening hours</span><h2>When to find us</h2>
+<div class="hours-grid" style="text-align:left">
+<div><div class="day-row"><span>Monday</span><span>10:00 – 20:00</span></div><div class="day-row"><span>Tuesday</span><span>13:00 – 20:00</span></div><div class="day-row closed"><span>Wednesday</span><span>Closed</span></div><div class="day-row"><span>Thursday</span><span>10:00 – 20:00</span></div></div>
+<div><div class="day-row"><span>Friday</span><span>10:00 – 15:00</span></div><div class="day-row"><span>Saturday</span><span>10:00 – 15:00</span></div><div class="day-row closed"><span>Sunday</span><span>Closed</span></div></div>
+</div></div></section>
+<section class="section" id="contact"><div class="wrap">
+<div class="center"><span class="kicker">Visit us</span><h2>Find your way to Eden</h2>
+<p style="margin-top:14px">You will find us in Crymych, Pembrokeshire — get in touch by phone or email.</p></div>
+<div class="contact-card"><ul class="c-list">
+<li><div><span class="label">Address</span>No 1 Tivy Bank, Crymych SA41 3RN</div></li>
+<li><div><span class="label">Phone</span><a href="tel:+441239832966">+44 1239 832966</a></div></li>
+<li><div><span class="label">Email</span><a href="mailto:edenbeautylounge@hotmail.com">edenbeautylounge@hotmail.com</a></div></li>
+</ul></div></div></section>
+</main>
+<footer><div class="fbrand">House of Eden</div>
+<p>No 1 Tivy Bank, Crymych SA41 3RN · <a href="tel:+441239832966">+44 1239 832966</a> · <a href="mailto:edenbeautylounge@hotmail.com">Email us</a></p>
+<p>© 2026 House of Eden · Beauty &amp; aesthetics in Crymych, Pembrokeshire · Est. 2014</p></footer>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumina Skin Clinic — Radcliffe, Manchester</title>
+<style>
+:root{--teal:#2e7d78;--blush:#f3d9d4;--pearl:#fdfbf8;--ink:#37474a;--soft:#6b7f83}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);
+background:var(--pearl);line-height:1.65}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.kicker{color:#c98d84;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+font-weight:700;margin-bottom:8px}
+h2{font-size:1.7rem;color:var(--teal);line-height:1.25;margin-bottom:10px}
+section{padding:56px 0}
+.card{background:#fff;border-radius:18px;padding:22px;
+box-shadow:0 6px 24px rgba(46,125,120,.08)}
+.hero{position:relative;overflow:hidden;text-align:center;padding:92px 20px 76px;
+background:linear-gradient(160deg,#fdf6f2,#eaf4f2)}
+.hero .kicker{color:var(--teal)}
+.hero h1{font-size:2.35rem;color:var(--teal);line-height:1.15;margin-bottom:14px}
+.hero p{max-width:520px;margin:0 auto;color:var(--soft)}
+.circle{position:absolute;border-radius:50%;opacity:.55;pointer-events:none}
+.c1{width:280px;height:280px;background:radial-gradient(circle,#f7d9d2,transparent 70%);
+top:-70px;left:-70px}
+.c2{width:320px;height:320px;background:radial-gradient(circle,#cfe7e4,transparent 70%);
+bottom:-110px;right:-90px}
+.c3{width:130px;height:130px;background:radial-gradient(circle,#f7e3dc,transparent 70%);
+top:36px;right:20%}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;text-decoration:none;
+font-weight:600;margin:16px 6px 0;font-size:.95rem}
+.btn-a{background:var(--teal);color:#fff}
+.btn-b{background:#fff;color:var(--teal);border:1px solid #cfe0de}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+margin-top:26px}
+.grid h3{color:var(--teal);font-size:1.05rem;margin-bottom:6px}
+.grid p{font-size:.93rem;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.chip{background:#fff;border:1px solid #ecded9;border-radius:999px;padding:10px 20px;
+font-weight:600;font-size:.92rem}
+.hours{max-width:430px;margin:26px auto 0;background:#fff;border-radius:18px;
+padding:8px 26px;box-shadow:0 6px 24px rgba(46,125,120,.08)}
+.hours div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;
+border-bottom:1px solid #f2e9e5;font-size:.95rem}
+.hours div:last-child{border-bottom:0}
+.hours span:first-child{font-weight:600}
+.contact{background:linear-gradient(160deg,#eaf4f2,#fbf1ed);text-align:center}
+.contact .row{margin-top:12px;font-size:1rem}
+.contact a{color:var(--teal);font-weight:600;text-decoration:none}
+footer{text-align:center;padding:26px 20px;font-size:.85rem;color:var(--soft)}
+@media(max-width:520px){.hero h1{font-size:1.8rem}.hero{padding:70px 16px 60px}
+.hours div{font-size:.85rem}}
+</style>
+</head>
+<body>
+<header class="hero">
+<span class="circle c1"></span><span class="circle c2"></span>
+<span class="circle c3"></span>
+<div class="wrap">
+<p class="kicker">Home-based skin clinic</p>
+<h1>Lumina Skin Clinic</h1>
+<p>Personalised skin treatments in Radcliffe, Manchester — helping with
+pigmentation, acne, texture, fine lines and hydration.</p>
+<a class="btn btn-a" href="tel:+447359204454">Call us</a>
+<a class="btn btn-b" href="#contact">Get in touch</a>
+</div>
+</header>
+<main>
+<section id="about">
+<div class="wrap">
+<p class="kicker">Welcome</p>
+<h2>A friendly, personal approach to your skin</h2>
+<p>Lumina Skin Clinic is a home-based clinic in Radcliffe, Manchester.
+We offer personalised skin treatments, with every visit tailored to you.
+Our goal is simple: honest advice and treatments that help your skin look
+and feel its best.</p>
+</div>
+</section>
+<section id="services" style="background:#fbf6f2">
+<div class="wrap">
+<p class="kicker">Services</p>
+<h2>What we offer</h2>
+<div class="grid">
+<div class="card"><h3>Personalised Skin Treatments</h3>
+<p>A plan built around your skin and your goals.</p></div>
+<div class="card"><h3>Microneedling</h3>
+<p>Helps improve skin texture and fine lines.</p></div>
+<div class="card"><h3>Chemical Peels</h3>
+<p>Targets pigmentation and texture for renewed skin.</p></div>
+<div class="card"><h3>Dermaplaning</h3>
+<p>Gentle exfoliation to smooth and refresh the skin.</p></div>
+<div class="card"><h3>Skin Boosters</h3>
+<p>Deep hydration for a healthy, refreshed look.</p></div>
+<div class="card"><h3>Polynucleotides</h3>
+<p>Supports fine lines and skin hydration.</p></div>
+</div>
+</div>
+</section>
+<section id="concerns">
+<div class="wrap">
+<p class="kicker">Skin concerns</p>
+<h2>We can help with</h2>
+<div class="chips">
+<span class="chip">Pigmentation</span>
+<span class="chip">Acne</span>
+<span class="chip">Texture</span>
+<span class="chip">Fine lines</span>
+<span class="chip">Hydration</span>
+</div>
+</div>
+</section>
+<section id="hours" style="background:#fbf6f2">
+<div class="wrap" style="text-align:center">
+<p class="kicker">Opening hours</p>
+<h2>When we're open</h2>
+<div class="hours">
+<div><span>Monday</span><span>18:00 – 21:00</span></div>
+<div><span>Tuesday</span><span>19:00 – 21:00</span></div>
+<div><span>Wednesday – Thursday</span><span>18:00 – 21:00</span></div>
+<div><span>Friday</span><span>18:30 – 21:00</span></div>
+<div><span>Saturday – Sunday</span><span>09:00 – 17:00</span></div>
+</div>
+</div>
+</section>
+<section id="contact" class="contact">
+<div class="wrap">
+<p class="kicker">Contact</p>
+<h2>Book your visit</h2>
+<p class="row">Phone:
+<a href="tel:+447359204454">+44 7359 204454</a></p>
+<p class="row">Email:
+<a href="mailto:luminaskinclinic@hotmail.com">luminaskinclinic@hotmail.com</a></p>
+<p class="row">Address:
+Fernside, Radcliffe, Manchester M26 1EQ</p>
+</div>
+</section>
+</main>
+<footer>
+Lumina Skin Clinic · Radcliffe, Manchester
+</footer>
+</body>
+</html>

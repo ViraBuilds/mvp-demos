@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nowhere Man — Brighton | Pancakes, Bagels & Coffee</title>
+<meta name="description" content="Nowhere Man is an independent pancake, bagel and coffee cafe at 53 Upper North Street, Brighton. Walk-ins only, dogs welcome.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#1d7874;--teal-dk:#12504d;--mustard:#e8a935;--mustard-dk:#c98a1e;--cream:#fff6e5;--ink:#2b2118}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Nunito',sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3,.logo{font-family:'Baloo 2',cursive}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.kicker{display:inline-block;background:var(--mustard);color:var(--ink);font-weight:900;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:4px 14px;border-radius:999px;margin-bottom:14px}
+h2{font-size:2rem;font-weight:800;line-height:1.2;margin-bottom:12px}
+nav{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:3px solid var(--ink)}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;max-width:1060px;margin:0 auto}
+.logo{font-size:1.35rem;font-weight:800;color:var(--teal);text-decoration:none;white-space:nowrap}
+.logo span{color:var(--mustard-dk)}
+.navlinks{display:flex;gap:20px;list-style:none}
+.navlinks a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}
+.navlinks a:hover{color:var(--teal)}
+.navcall{background:var(--teal);color:#fff !important;padding:7px 16px;border-radius:999px;white-space:nowrap}
+header{background:var(--teal);color:var(--cream);padding:76px 0 88px;position:relative;overflow:hidden;background-image:radial-gradient(rgba(255,246,229,.14) 2.5px,transparent 2.5px);background-size:26px 26px}
+header h1{font-size:clamp(2.3rem,6vw,3.8rem);font-weight:800;line-height:1.08;max-width:640px}
+header h1 em{font-style:normal;color:var(--mustard)}
+header p{max-width:520px;margin:16px 0 26px;font-size:1.08rem}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;font-weight:900;text-decoration:none;border:3px solid var(--ink);box-shadow:0 4px 0 var(--ink);transition:.12s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 var(--ink)}
+.btn-mustard{background:var(--mustard);color:var(--ink)}
+.btn-ghost{background:transparent;color:var(--cream);border-color:var(--cream);box-shadow:0 4px 0 rgba(0,0,0,.35)}
+.stack{position:absolute;right:4%;bottom:-12px;font-size:6.5rem;transform:rotate(-10deg);filter:drop-shadow(0 8px 0 rgba(0,0,0,.2))}
+.about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}
+.badges{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.badge{background:#fff;border:3px solid var(--ink);border-radius:16px;padding:14px;text-align:center;font-weight:800}
+.badge b{display:block;font-size:1.6rem}
+.menu{background:var(--mustard);background-image:radial-gradient(rgba(43,33,24,.08) 2.5px,transparent 2.5px);background-size:26px 26px}
+.menu h2{color:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:26px}
+.card{background:var(--cream);border:3px solid var(--ink);border-radius:18px;padding:20px;box-shadow:0 5px 0 var(--ink)}
+.card .ico{font-size:2.1rem}
+.card h3{font-size:1.15rem;margin:8px 0 4px;color:var(--teal-dk)}
+.card p{font-size:.92rem}
+.duo{display:grid;grid-template-columns:1fr 1.2fr;gap:26px;align-items:start}
+.panel{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:26px;box-shadow:0 5px 0 var(--ink)}
+.hours-panel{background:var(--teal);color:var(--cream)}
+.hours-panel h2{color:var(--cream)}
+.hours-line{display:flex;align-items:center;gap:12px;background:var(--teal-dk);border-radius:12px;padding:12px 16px;font-weight:700}
+.hours-line b{color:var(--mustard)}
+.contact-list{list-style:none;display:grid;gap:12px;margin-top:14px}
+.contact-list a{color:var(--teal-dk);font-weight:800;text-decoration:none}
+.contact-list a:hover{text-decoration:underline}
+.perks{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.perk{background:var(--cream);border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-size:.85rem;font-weight:800}
+.cta{background:var(--teal-dk);color:var(--cream);text-align:center;background-image:radial-gradient(rgba(255,246,229,.1) 2.5px,transparent 2.5px);background-size:26px 26px}
+.cta h2{color:var(--mustard)}
+.cta p{max-width:520px;margin:0 auto 24px}
+footer{background:var(--ink);color:var(--cream);padding:26px 0;font-size:.9rem;text-align:center}
+footer a{color:var(--mustard);text-decoration:none;font-weight:700}
+@media(max-width:760px){
+.navlinks li:not(:last-child){display:none}
+section{padding:48px 0}
+.about-grid,.duo{grid-template-columns:1fr}
+.stack{display:none}
+header{padding:56px 0 64px}
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="navin">
+<a class="logo" href="#top">🍳 Nowhere <span>Man</span></a>
+<ul class="navlinks">
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#visit">Visit</a></li>
+<li><a class="navcall" href="tel:07443971349">☎ 07443 971349</a></li>
+</ul>
+</div>
+</nav>
+<header id="top">
+<div class="wrap">
+<span class="kicker">Independent cafe · Brighton</span>
+<h1>Flipping <em>good</em> pancakes on Upper North Street</h1>
+<p>A cosy, independent pancake, bagel &amp; coffee shop in Brighton. American-style stacks with maple butter, stuffed bagels and coffee — walk-ins only, dogs welcome.</p>
+<div class="btnrow">
+<a class="btn btn-mustard" href="tel:07443971349">☎ Call us</a>
+<a class="btn btn-ghost" href="mailto:nowheremanbrighton@gmail.com">✉ Email us</a>
+</div>
+</div>
+<div class="stack" aria-hidden="true">🥞</div>
+</header>
+<section id="about">
+<div class="wrap about-grid">
+<div>
+<span class="kicker">About us</span>
+<h2>Somewhere between breakfast &amp; nowhere</h2>
+<p>Nowhere Man is a small, independent cafe on Upper North Street serving American-style pancake stacks, stuffed bagels, coffee, tea and milkshakes.</p>
+<p>Dogs are very much part of the plan, and when the sun's out there's outdoor garden seating too. Vegan and gluten-free options are on the menu.</p>
+</div>
+<div class="badges" aria-hidden="true">
+<div class="badge"><b>🥞</b>Pancake stacks</div>
+<div class="badge"><b>🥯</b>Stuffed bagels</div>
+<div class="badge"><b>☕</b>Coffee</div>
+<div class="badge"><b>🐕</b>Dogs welcome</div>
+</div>
+</div>
+</section>
+<section id="menu" class="menu">
+<div class="wrap">
+<span class="kicker" style="background:var(--cream)">Menu highlights</span>
+<h2>Sweet stacks &amp; savoury fillings</h2>
+<div class="cards">
+<div class="card"><div class="ico">🫐</div><h3>Blueberry stack</h3><p>American-style pancake stack finished with maple butter.</p></div>
+<div class="card"><div class="ico">🍓</div><h3>Strawberry / Chocolate</h3><p>Fluffy pancakes layered with strawberry and chocolate.</p></div>
+<div class="card"><div class="ico">🍌</div><h3>Banana / Chocolate</h3><p>A classic combo on a tall pancake stack.</p></div>
+<div class="card"><div class="ico">🌀</div><h3>Cinnamon-bun stack</h3><p>Our swirly cinnamon-bun stack, served with maple butter.</p></div>
+<div class="card"><div class="ico">🥯</div><h3>Stuffed bagels</h3><p>Generously filled bagels.</p></div>
+<div class="card"><div class="ico">☕</div><h3>Coffee, tea &amp; shakes</h3><p>Coffee, tea and milkshakes to go with your stack.</p></div>
+</div>
+</div>
+</section>
+<section id="visit">
+<div class="wrap duo">
+<div class="panel hours-panel">
+<span class="kicker">Opening hours</span>
+<h2>When we're open</h2>
+<div class="hours-line">🕘 <span>Open from <b>9:30am</b> Monday to Friday</span></div>
+<div class="hours-line" style="margin-top:10px">🌞 <span>From <b>9am</b> at weekends</span></div>
+<p style="margin-top:14px;font-size:.9rem">Walk-ins only — no bookings needed. Just turn up hungry.</p>
+</div>
+<div class="panel">
+<span class="kicker">Find us</span>
+<h2>Contact &amp; location</h2>
+<ul class="contact-list">
+<li>📍 53 Upper North Street, Brighton BN1 3FH</li>
+<li>☎ <a href="tel:07443971349">07443 971349</a></li>
+<li>✉ <a href="mailto:nowheremanbrighton@gmail.com">nowheremanbrighton@gmail.com</a></li>
+</ul>
+<div class="perks">
+<span class="perk">🚶 Walk-ins only</span>
+<span class="perk">🐕 Dogs welcome</span>
+<span class="perk">🌿 Outdoor / garden seating</span>
+<span class="perk">🌱 Vegan options</span>
+<span class="perk">🌾 Gluten-free options</span>
+</div>
+</div>
+</div>
+</section>
+<section class="cta">
+<div class="wrap">
+<h2>Breakfast is calling 🥞</h2>
+<p>Next time you're in Brighton, swing by Upper North Street for a stack, a bagel and a coffee. Give us a call or drop us an email.</p>
+<div class="btnrow" style="justify-content:center">
+<a class="btn btn-mustard" href="tel:07443971349">☎ 07443 971349</a>
+<a class="btn btn-ghost" href="mailto:nowheremanbrighton@gmail.com">✉ Email Nowhere Man</a>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<p class="logo" style="color:var(--mustard)">🍳 Nowhere Man</p>
+<p>53 Upper North Street, Brighton BN1 3FH · <a href="tel:07443971349">07443 971349</a> · <a href="mailto:nowheremanbrighton@gmail.com">nowheremanbrighton@gmail.com</a></p>
+<p style="opacity:.75;margin-top:6px">Independent pancake, bagel &amp; coffee shop · Walk-ins only · Dogs welcome</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vine. Beauty Salon — Vegan & Eco Beauty, Droitwich</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+--sage:#7d8f69;--sage-deep:#4f5f44;--sage-dark:#3a4633;
+--cream:#faf6ec;--cream-2:#f3ecdc;--ink:#2f332a;
+--gold:#b6a27a;--white:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-weight:300}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--sage-dark)}
+img{max-width:100%}
+a{color:var(--sage-deep)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+section{padding:4.5rem 0}
+.kicker{letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;color:var(--sage);font-weight:500}
+.lead{max-width:60ch;margin:0 auto}
+nav{position:sticky;top:0;z-index:50;background:rgba(250,246,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e9e1cd}
+.navin{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;color:var(--sage-dark);text-decoration:none}
+.logo span{color:var(--sage)}
+.navlinks{display:flex;gap:1.4rem;list-style:none;align-items:center}
+.navlinks a{text-decoration:none;font-size:.9rem;color:var(--ink);letter-spacing:.04em}
+.navlinks a:hover{color:var(--sage-deep)}
+.navcta{background:var(--sage-deep);color:var(--white)!important;padding:.5rem 1.1rem;border-radius:999px}
+.navcta:hover{background:var(--sage-dark)}
+#menu{display:none}
+.burger{display:none;background:none;border:0;font-size:1.5rem;color:var(--sage-dark);cursor:pointer}
+@media(max-width:820px){
+.burger{display:block}
+.navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:var(--cream);flex-direction:column;padding:1rem;gap:.8rem}
+#menu:checked~.navlinks{display:flex}
+}
+header.hero{padding:0;min-height:88vh;display:flex;align-items:center;position:relative;overflow:hidden;
+background:
+radial-gradient(ellipse at 85% 15%,rgba(182,162,122,.25),transparent 55%),
+radial-gradient(ellipse at 10% 90%,rgba(125,143,105,.35),transparent 55%),
+linear-gradient(160deg,var(--cream) 0%,var(--cream-2) 100%)}
+.vines{position:absolute;inset:0;pointer-events:none;opacity:.5}
+.heroin{position:relative;text-align:center;padding:5rem 1.25rem;margin:0 auto}
+.hero h1{font-size:clamp(2.6rem,6vw,4.3rem);line-height:1.08}
+.hero h1 em{font-style:italic;color:var(--sage)}
+.hero p.sub{margin:1.2rem auto 2rem;font-size:1.1rem;max-width:46ch;color:#5a6152}
+.btn{display:inline-block;padding:.85rem 1.9rem;border-radius:999px;text-decoration:none;font-weight:500;letter-spacing:.04em;transition:.25s}
+.btn-solid{background:var(--sage-deep);color:var(--white)}
+.btn-solid:hover{background:var(--sage-dark);transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid var(--sage-deep);color:var(--sage-deep)}
+.btn-ghost:hover{background:var(--sage-deep);color:var(--white)}
+.badges{margin-top:2.4rem;display:flex;gap:1.6rem;justify-content:center;flex-wrap:wrap;font-size:.85rem;color:#5a6152}
+.badges span{display:flex;align-items:center;gap:.45rem}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.about-art{background:linear-gradient(150deg,var(--sage) 0%,var(--sage-deep) 100%);border-radius:18px;min-height:340px;display:flex;align-items:center;justify-content:center;padding:2rem}
+.about-art svg{width:70%;opacity:.85}
+.about h2{font-size:2.3rem;margin-bottom:1rem}
+.about p{margin-bottom:1rem}
+.pill{display:inline-block;background:var(--cream-2);border:1px solid #e5ddc9;border-radius:999px;padding:.35rem .9rem;font-size:.82rem;margin:.25rem .35rem 0 0}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr}}
+.services{background:linear-gradient(180deg,var(--cream-2),var(--cream))}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2.5rem}
+.card{background:var(--white);border:1px solid #eae3d0;border-radius:16px;padding:1.5rem;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(79,95,68,.12)}
+.card .ico{font-size:1.5rem}
+.card h3{font-size:1.25rem;margin:.5rem 0 .4rem}
+.card p{font-size:.9rem;color:#5a6152}
+.price{display:block;margin-top:.7rem;font-weight:500;color:var(--sage-deep);font-size:.95rem}
+.price b{font-family:'Cormorant Garamond',serif;font-size:1.25rem}
+.wide{grid-column:span 3;background:linear-gradient(120deg,var(--sage-deep),var(--sage-dark));color:var(--cream)}
+.wide h3{color:var(--cream)}
+.wide p{color:#dfe4d3}
+.wide .price{color:var(--cream)}
+.note{margin-top:1.8rem;text-align:center;font-size:.9rem;color:#6b7261}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr)}.wide{grid-column:span 2}}
+@media(max-width:600px){.cards{grid-template-columns:1fr}.wide{grid-column:span 1}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+table.hours{width:100%;border-collapse:collapse;margin-top:1.2rem;background:var(--white);border-radius:14px;overflow:hidden;border:1px solid #eae3d0}
+table.hours td{padding:.75rem 1.2rem;font-size:.95rem;border-bottom:1px solid #f0ead9}
+table.hours tr:last-child td{border-bottom:0}
+table.hours td:last-child{text-align:right;color:var(--sage-deep);font-weight:400}
+table.hours td.closed{color:#b0a88f}
+.contact p{margin:.4rem 0;font-size:1rem}
+.contact .row{display:flex;gap:.6rem;align-items:flex-start;margin:.9rem 0}
+.contact .row span:first-child{font-size:1.15rem}
+.mapcard{margin-top:1.4rem;background:linear-gradient(140deg,#e7e9dc,#f3ecdc);border-radius:14px;padding:1.2rem;border:1px solid #e5ddc9}
+.cta{background:linear-gradient(150deg,var(--sage-dark),var(--sage-deep));color:var(--cream);text-align:center;position:relative;overflow:hidden}
+.cta h2{color:var(--cream);font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:1rem}
+.cta p{max-width:52ch;margin:0 auto 2rem;color:#dde3d0}
+.cta .btn-solid{background:var(--cream);color:var(--sage-dark)}
+.cta .btn-solid:hover{background:var(--white)}
+.cta .small{margin-top:1.4rem;font-size:.85rem;color:#c9d2b8}
+footer{background:var(--sage-dark);color:#c9d2b8;padding:2.5rem 0;text-align:center;font-size:.85rem}
+footer .flogo{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--cream)}
+footer a{color:var(--cream);text-decoration:none}
+footer .links{margin:.8rem 0;display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<nav>
+<div class="wrap navin">
+<a class="logo" href="#top">Vine<span>.</span> Beauty Salon</a>
+<label class="burger" for="menu" aria-label="Menu">☰</label>
+<input type="checkbox" id="menu">
+<ul class="navlinks">
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services &amp; Prices</a></li>
+<li><a href="#hours">Hours</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a class="navcta" href="https://booksolo.co/vinebeautysalon" target="_blank" rel="noopener">Book Now</a></li>
+</ul>
+</div>
+</nav>
+<header class="hero" id="top">
+<svg class="vines" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g fill="none" stroke="#7d8f69" stroke-width="2" opacity=".55">
+<path d="M-40 80 C 200 140, 340 40, 520 120 S 860 220, 1080 120 S 1340 60, 1500 140"/>
+<path d="M-40 850 C 220 760, 420 880, 640 800 S 1000 700, 1220 810 S 1400 760, 1520 820"/>
+<path d="M200 900 C 240 700, 160 600, 240 460"/>
+<path d="M1240 0 C 1200 180, 1300 260, 1240 420"/>
+</g>
+<g fill="#7d8f69" opacity=".5">
+<ellipse cx="240" cy="440" rx="26" ry="14" transform="rotate(-35 240 440)"/>
+<ellipse cx="212" cy="560" rx="22" ry="12" transform="rotate(30 212 560)"/>
+<ellipse cx="1244" cy="200" rx="24" ry="13" transform="rotate(40 1244 200)"/>
+<ellipse cx="1268" cy="330" rx="20" ry="11" transform="rotate(-28 1268 330)"/>
+<circle cx="1080" cy="120" r="7"/><circle cx="520" cy="120" r="7"/><circle cx="640" cy="800" r="7"/>
+</g>
+</svg>
+<div class="heroin">
+<p class="kicker">Droitwich · Worcestershire</p>
+<h1>Beauty, <em>rooted</em><br>in nature.</h1>
+<p class="sub">Vine. is a vegan, eco-conscious beauty salon on Droitwich High Street — a quiet place for bespoke facials, massage and skin rituals, by Heather &amp; Lorna.</p>
+<a class="btn btn-solid" href="https://booksolo.co/vinebeautysalon" target="_blank" rel="noopener">Book an Appointment</a>
+<a class="btn btn-ghost" href="#services" style="margin-left:.6rem">View Treatments</a>
+<div class="badges">
+<span>🌿 Vegan &amp; eco-conscious</span>
+<span>🎓 Salon + training academy</span>
+<span>🤍 Bespoke to you</span>
+</div>
+</div>
+</header>
+<section class="about" id="about">
+<div class="wrap about-grid">
+<div>
+<p class="kicker">Our Story</p>
+<h2>A salon that grows with care</h2>
+<p>Vine. Beauty Salon was born from a simple idea — that professional beauty care should be kind to you and to the planet. Run by Heather and Lorna, Vine. blends vegan, eco-conscious products with a calm, unhurried approach to beauty.</p>
+<p>Alongside the salon premises, we also run a training academy offering accredited courses, sharing our approach with the next generation of beauty professionals.</p>
+<div>
+<span class="pill">🌿 Vegan products</span><span class="pill">♻️ Eco-minded</span><span class="pill">🎓 Accredited training</span><span class="pill">🤝 Heather &amp; Lorna</span>
+</div>
+</div>
+<div class="about-art" aria-hidden="true">
+<svg viewBox="0 0 200 260" fill="none" stroke="#faf6ec" stroke-width="3">
+<path d="M100 250 C 100 190, 60 160, 100 100 C 140 160, 100 190, 100 250"/>
+<path d="M100 100 C 100 60, 80 40, 100 10 C 120 40, 100 60, 100 100"/>
+<ellipse cx="82" cy="140" rx="24" ry="13" transform="rotate(-35 82 140)" fill="#faf6ec" fill-opacity=".25"/>
+<ellipse cx="120" cy="180" rx="22" ry="12" transform="rotate(30 120 180)" fill="#faf6ec" fill-opacity=".25"/>
+<ellipse cx="85" cy="40" rx="20" ry="11" transform="rotate(-30 85 40)" fill="#faf6ec" fill-opacity=".25"/>
+<circle cx="100" cy="10" r="6" fill="#faf6ec"/>
+</svg>
+</div>
+</div>
+</section>
+<section class="services" id="services">
+<div class="wrap">
+<div style="text-align:center">
+<p class="kicker">Services &amp; Prices</p>
+<h2 style="font-size:2.3rem">Treatments, tailored to you</h2>
+<p class="lead" style="margin-top:.8rem">Every treatment begins with a conversation — we shape each ritual around your skin, your body and your day.</p>
+</div>
+<div class="cards">
+<div class="card"><span class="ico">💆</span><h3>Bespoke Massage</h3><p>Unhurried, intuitive bodywork, tailored from head to toe.</p><span class="price">30 min <b>£30</b> · 45 min <b>£40</b> · 60 min <b>£50</b> · 75 min <b>£60</b> · 90 min <b>£70</b></span></div>
+<div class="card"><span class="ico">✨</span><h3>Hydro Facial</h3><p>A deep-cleansing, hydrating facial for a fresh, luminous glow.</p><span class="price"><b>£45</b></span></div>
+<div class="card"><span class="ico">🌙</span><h3>Microdermabrasion</h3><p>Gentle resurfacing to smooth, refine and renew the skin.</p><span class="price"><b>£45</b></span></div>
+<div class="card"><span class="ico">🫧</span><h3>Skin Rituals</h3><p>Restorative bespoke facial rituals for calm, healthy skin.</p><span class="price"><b>£40</b></span></div>
+<div class="card"><span class="ico">🪞</span><h3>Dermaplaning &amp; LED Ritual</h3><p>Silky-smooth skin paired with LED light therapy.</p><span class="price"><b>£55</b></span></div>
+<div class="card"><span class="ico">🦶</span><h3>Reflexology</h3><p>Balancing pressure-point therapy through the feet.</p><span class="price">45 min <b>£40</b></span></div>
+<div class="card"><span class="ico">🧘</span><h3>Reiki</h3><p>Gentle energy work to restore stillness and balance.</p><span class="price">Enquire for details</span></div>
+<div class="card"><span class="ico">💅</span><h3>Hands &amp; Feet</h3><p>Manicures and pedicures, finished with care.</p><span class="price">Enquire for details</span></div>
+<div class="card"><span class="ico">🌸</span><h3>Body Scrubs &amp; Wraps</h3><p>Polish and nourish from shoulders to soles.</p><span class="price">Enquire for details</span></div>
+<div class="card"><span class="ico">👁️</span><h3>Brows &amp; Lashes</h3><p>Brow &amp; lash tinting (PPD-free), henna brows, eyebrow wax.</p><span class="price">Eyebrow wax <b>£12</b></span></div>
+<div class="card"><span class="ico">🧖</span><h3>Bespoke Facials</h3><p>Facials designed entirely around your skin's needs.</p><span class="price">Enquire for details</span></div>
+<div class="card"><span class="ico">🎓</span><h3>Training Academy</h3><p>Accredited training courses from our Droitwich academy.</p><span class="price">Enquire for details</span></div>
+<div class="card wide"><h3>🌿 Combos — bundle &amp; save</h3><p>Stack your favourite treatments into one visit.</p><span class="price">Combo60 <b>£50</b> · Combo90 <b>£65</b> · Combo120 <b>£90</b></span></div>
+</div>
+<p class="note">Not sure what to choose? Call us on <a href="tel:+447424209341">07424 209341</a> and we'll help you decide.</p>
+</div>
+</section>
+<section id="hours">
+<div class="wrap split">
+<div>
+<p class="kicker">Opening Hours</p>
+<h2 style="font-size:2.1rem">Find your moment</h2>
+<table class="hours" aria-label="Opening hours">
+<tr><td>Monday</td><td>10:00 – 18:00</td></tr>
+<tr><td>Tuesday</td><td>10:00 – 20:00</td></tr>
+<tr><td>Wednesday</td><td>10:00 – 17:30</td></tr>
+<tr><td>Thursday</td><td>10:00 – 20:00</td></tr>
+<tr><td>Friday</td><td>10:00 – 20:00</td></tr>
+<tr><td>Saturday</td><td>10:00 – 16:00</td></tr>
+<tr><td class="closed">Sunday</td><td class="closed">Closed</td></tr>
+</table>
+</div>
+<div class="contact" id="contact">
+<p class="kicker">Contact &amp; Location</p>
+<h2 style="font-size:2.1rem">Come say hello</h2>
+<div class="row"><span>📍</span><p>27 High Street, Droitwich, Worcestershire, WR9 8EJ</p></div>
+<div class="row"><span>📞</span><p><a href="tel:+447424209341">07424 209341</a></p></div>
+<div class="row"><span>✉️</span><p><a href="mailto:vinebeautysalon@gmail.com">vinebeautysalon@gmail.com</a></p></div>
+<div class="mapcard">
+<strong style="color:var(--sage-dark)">Right on the High Street 🌿</strong><br>
+You'll find us in the heart of Droitwich.
+</div>
+</div>
+</div>
+</section>
+<section class="cta">
+<svg style="position:absolute;bottom:0;left:0;width:100%;height:120px;opacity:.25" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+<path d="M0 100 C 240 40, 480 120, 720 70 S 1200 20, 1440 90" fill="none" stroke="#faf6ec" stroke-width="2"/>
+<circle cx="240" cy="58" r="5" fill="#faf6ec"/><circle cx="720" cy="70" r="5" fill="#faf6ec"/><circle cx="1200" cy="45" r="5" fill="#faf6ec"/>
+</svg>
+<div class="wrap" style="position:relative">
+<p class="kicker" style="color:#c9d2b8">Ready when you are</p>
+<h2>Book your Vine. ritual</h2>
+<p>Choose your treatment, pick a time that suits you, and let Heather &amp; Lorna take it from there.</p>
+<a class="btn btn-solid" href="https://booksolo.co/vinebeautysalon" target="_blank" rel="noopener">Book Online Now</a>
+<p class="small">Prefer to talk? Call <a href="tel:+447424209341" style="color:var(--cream)">07424 209341</a> or email <a href="mailto:vinebeautysalon@gmail.com" style="color:var(--cream)">vinebeautysalon@gmail.com</a></p>
+</div>
+</section>
+<footer>
+<div class="wrap">
+<p class="flogo">Vine. Beauty Salon</p>
+<div class="links">
+<a href="tel:+447424209341">07424 209341</a>
+<a href="mailto:vinebeautysalon@gmail.com">vinebeautysalon@gmail.com</a>
+<a href="https://booksolo.co/vinebeautysalon" target="_blank" rel="noopener">Book Online</a>
+</div>
+<p>27 High Street, Droitwich, Worcestershire, WR9 8EJ</p>
+<p style="margin-top:.6rem">© 2026 Vine. Beauty Salon · Vegan &amp; eco beauty, grown with care 🌿</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 129 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 134 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -150,3 +150,9 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Essential Beauty Edit](./essential-beauty-edit-brighouse.html) — Brighouse, West Yorkshire
 - [Pacamara Food & Drink](./pacamara-dundee.html) — Dundee
 - [Nowhere Man](./nowhere-man-brighton.html) — Brighton
+
+- [SKINBYHOLLYJANE](./skinbyhollyjane-southampton.html) — Southampton
+- [Natural Era](./natural-era-oldham.html) — Oldham
+- [Beauty by Keelie](./beauty-by-keelie-newton-abbot.html) — Newton Abbot
+- [Tuck](./tuck-lancaster.html) — Lancaster
+- [Hops & Grounds](./hops-and-grounds-hailsham.html) — Hailsham

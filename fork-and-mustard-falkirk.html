@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Fork &amp; Mustard — Family-Run Cafe, Falkirk</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--mustard:#D9A421;--mustard-deep:#B9870F;--cream:#FBF4E4;--cream-soft:#F6EBD3;--teal:#15494B;--teal-deep:#0E3436;--ink:#2B2A24;--white:#FFFDF7}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Nunito Sans',sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+h1,h2,h3,.brand{font-family:'Fraunces',serif;color:var(--teal)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}section{padding:64px 0}
+.kicker{display:inline-block;background:var(--mustard);color:var(--teal-deep);font-weight:800;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 14px;border-radius:999px;margin-bottom:14px}
+.sec-title{font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:900;line-height:1.15;margin-bottom:10px}
+.sec-sub{color:#5C5A4E;max-width:620px;margin-bottom:30px}
+.hero{background:linear-gradient(150deg,var(--teal),var(--teal-deep) 60%,#0A2A2B);color:var(--white);padding:84px 0 76px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:rgba(217,164,33,.16)}
+.hero::after{content:"";position:absolute;right:70px;bottom:-140px;width:260px;height:260px;border-radius:50%;background:rgba(251,244,228,.07)}
+.hero .wrap{position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(217,164,33,.2);border:1px solid rgba(217,164,33,.5);color:#F3D68A;font-weight:700;font-size:.8rem;padding:7px 16px;border-radius:999px;margin-bottom:20px}
+.hero h1{color:var(--white);font-size:clamp(2.4rem,6vw,3.8rem);font-weight:900;line-height:1.05;max-width:640px}
+.hero h1 em{font-style:normal;color:var(--mustard)}
+.hero p{margin:18px 0 30px;font-size:1.1rem;color:#D8E2DC;max-width:540px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn{display:inline-block;font-weight:800;padding:14px 26px;border-radius:999px;text-decoration:none}
+.btn-mustard{background:var(--mustard);color:var(--teal-deep)}
+.btn-ghost{border:2px solid rgba(251,244,228,.5);color:var(--white)}
+.hero-meta{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:.9rem;color:#B9CCC5}
+.hero-meta span{display:inline-flex;align-items:center;gap:7px}.dot{width:8px;height:8px;border-radius:50%;background:var(--mustard);display:inline-block}
+.fav-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.fav{background:var(--white);border:1px solid #EBDFC4;border-radius:16px;padding:22px;box-shadow:0 3px 12px rgba(21,73,75,.06)}
+.fav .ico{font-size:1.5rem;background:var(--cream-soft);width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.fav h3{font-size:1.08rem;margin-bottom:6px}.fav p{font-size:.9rem;color:#5C5A4E}
+.welcome{background:var(--teal);color:#E7EFEA;border-radius:28px;margin:0 20px;padding:56px 44px}
+.welcome h2{color:var(--white)}.welcome p{max-width:700px;margin-bottom:14px}.welcome strong{color:var(--mustard)}
+.sig{font-family:'Fraunces',serif;font-size:1.25rem;color:var(--mustard);margin-top:18px}
+.know-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.know{background:var(--cream-soft);border-radius:14px;padding:18px 20px;font-weight:600;font-size:.95rem;display:flex;gap:10px;align-items:center}
+.know b{color:var(--teal)}.know .ico{font-size:1.2rem}
+.hours-band{background:linear-gradient(135deg,var(--mustard),var(--mustard-deep));color:var(--teal-deep)}
+.hours-band .sec-title{color:var(--teal-deep)}
+.hours-flex{display:flex;flex-wrap:wrap;gap:20px}.hour-card{background:rgba(255,253,247,.92);border-radius:16px;padding:24px 30px;flex:1 1 260px}
+.hour-card h3{margin-bottom:8px}.hour-card .time,.sunday .time{font-size:1.5rem;font-weight:800;color:var(--teal)}
+.hour-card .note,.sunday .note{font-size:.88rem;color:#6B6455;margin-top:8px}
+.sunday{flex:1 1 260px;background:rgba(21,73,75,.92);color:#DCE7E3;border-radius:16px;padding:24px 30px}
+.sunday h3{color:var(--white);margin-bottom:8px}
+.visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.visit-card{background:var(--white);border:1px solid #EBDFC4;border-radius:16px;padding:24px}
+.visit-card h3{font-size:1.05rem;margin-bottom:10px}.visit-card p{font-size:.95rem;color:#4C4A40}
+.visit-card a{color:var(--teal);font-weight:800;text-decoration:none;border-bottom:2px solid var(--mustard)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.tag{background:var(--cream-soft);border:1px solid #E5D6B2;font-size:.78rem;font-weight:700;color:var(--teal);padding:5px 12px;border-radius:999px}
+footer{background:var(--teal-deep);color:#A9C0BC;padding:34px 0;text-align:center;font-size:.88rem}
+footer .brand{color:var(--white);font-size:1.15rem;margin-bottom:6px}
+footer .preview{margin-top:10px;display:inline-block;border:1px solid rgba(217,164,33,.5);color:#F3D68A;padding:6px 16px;border-radius:999px;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:600px){section{padding:48px 0}.welcome{padding:42px 24px}.hero{padding:64px 0 56px}}
+</style></head><body>
+<header class="hero"><div class="wrap"><span class="badge">🍴 Family-run cafe · Falkirk</span>
+<h1>The Fork &amp; <em>Mustard</em></h1>
+<p>Traditional home cooking and baking in the heart of Falkirk — run by Edward and Louise, where everyone is welcome.</p>
+<div class="hero-btns"><a class="btn btn-mustard" href="#menu">See Menu Favourites</a><a class="btn btn-ghost" href="#visit">Plan Your Visit</a></div>
+<div class="hero-meta"><span><i class="dot"></i>47 Glebe Street, Falkirk FK1 1HX</span><span><i class="dot"></i>Mon–Sat 8am–4pm</span><span><i class="dot"></i>Sit-in, takeaway &amp; delivery</span></div>
+</div></header>
+<section id="menu"><div class="wrap"><span class="kicker">Menu Favourites</span>
+<h2 class="sec-title">Homemade, the way it should be</h2>
+<p class="sec-sub">Traditional home cooking and baking, served all day — with vegan, vegetarian and gluten-free options too.</p><div class="fav-grid">
+<div class="fav"><div class="ico">🍳</div><h3>All-Day Breakfasts</h3><p>Including a proper full Scottish.</p></div>
+<div class="fav"><div class="ico">🥞</div><h3>Homemade Pancakes</h3><p>Fluffy pancakes made fresh.</p></div>
+<div class="fav"><div class="ico">🍲</div><h3>Soup &amp; Homemade Bread</h3><p>Comfort in a bowl, with homemade bread.</p></div>
+<div class="fav"><div class="ico">🥧</div><h3>Macaroni Cheese</h3><p>A cosy classic, done the homemade way.</p></div>
+<div class="fav"><div class="ico">🍽️</div><h3>Steak Pie</h3><p>Rich, hearty and exactly as it should be.</p></div>
+<div class="fav"><div class="ico">🥙</div><h3>Scottish Nachos</h3><p>Our local twist on a sharing favourite.</p></div>
+<div class="fav"><div class="ico">🍔</div><h3>Burgers</h3><p>Juicy burgers, made to order.</p></div>
+<div class="fav"><div class="ico">🍰</div><h3>Cakes &amp; Baking</h3><p>Homemade cakes, plus locally sourced coffee.</p></div>
+</div></div></section>
+<section style="padding-top:8px;padding-bottom:64px"><div class="welcome"><span class="kicker">Welcome</span>
+<h2 class="sec-title">A family-run cafe, a warm welcome</h2>
+<p>The Fork &amp; Mustard is run by <strong>Edward and Louise</strong>, serving traditional home cooking and baking.</p>
+<p>Children and dogs are very welcome — we're proud to be child- and dog-friendly, with a dog menu too.</p>
+<p class="sig">— Edward &amp; Louise</p></div></section>
+<section style="padding-top:0"><div class="wrap"><span class="kicker">Good to Know</span>
+<h2 class="sec-title">Little things that make a difference</h2><p class="sec-sub">Everything you need for an easy, comfortable visit.</p><div class="know-grid">
+<div class="know"><span class="ico">🐕</span><span><b>Dog-friendly</b> — even a dog menu</span></div>
+<div class="know"><span class="ico">👶</span><span><b>Child-friendly</b> for family visits</span></div>
+<div class="know"><span class="ico">🌿</span><span><b>Vegan &amp; vegetarian</b> options</span></div>
+<div class="know"><span class="ico">🍂</span><span><b>Gluten-free</b> options</span></div>
+<div class="know"><span class="ico">☕</span><span><b>Locally sourced</b> coffee</span></div>
+<div class="know"><span class="ico">🛣️</span><span><b>Free parking</b></span></div>
+<div class="know"><span class="ico">📶</span><span><b>Free wifi</b></span></div>
+<div class="know"><span class="ico">🚚</span><span><b>Sit-in, takeaway</b> &amp; delivery</span></div>
+</div></div></section>
+<section class="hours-band"><div class="wrap"><span class="kicker" style="background:var(--teal-deep);color:var(--mustard)">Opening Hours</span>
+<h2 class="sec-title">When to find us</h2><div class="hours-flex" style="margin-top:26px">
+<div class="hour-card"><h3>Monday – Saturday</h3><div class="time">8:00am – 4:00pm</div><p class="note">Breakfast, lunch and homemade baking all day.</p></div>
+<div class="sunday"><h3>Sunday</h3><div class="time" style="color:var(--mustard)">Please check before visiting</div><p class="note" style="color:#B9CCC5">Give us a call on 07403 871062 to confirm Sunday opening.</p></div>
+</div></div></section>
+<section id="visit"><div class="wrap"><span class="kicker">Visit &amp; Contact</span>
+<h2 class="sec-title">Come and see us in Falkirk</h2><p class="sec-sub">Pop in for a sit-in meal, order a takeaway, or get delivery — we'd love to welcome you.</p><div class="visit-grid">
+<div class="visit-card"><h3>📍 Find Us</h3><p>47 Glebe Street<br>Falkirk FK1 1HX</p><div class="tags"><span class="tag">Free parking</span><span class="tag">Sit-in</span><span class="tag">Takeaway</span><span class="tag">Delivery</span></div></div>
+<div class="visit-card"><h3>📞 Call Us</h3><p><a href="tel:07403871062">07403 871062</a></p><p style="margin-top:8px;font-size:.88rem">Best for Sunday opening checks and delivery orders.</p></div>
+<div class="visit-card"><h3>🕗 Hours</h3><p><b>Mon–Sat:</b> 8:00am – 4:00pm<br><b>Sunday:</b> please check before visiting</p></div>
+</div></div></section>
+<footer><div class="wrap"><div class="brand">The Fork &amp; Mustard</div>
+<p>Family-run cafe · 47 Glebe Street, Falkirk FK1 1HX · 07403 871062</p>
+<p>Mon–Sat 8am–4pm · Sunday: please check before visiting</p><span class="preview">Free preview website</span></div></footer>
+</body></html>

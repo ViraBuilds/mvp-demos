@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riva Clinic — Aesthetics in Pendlebury, Manchester</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#FAF6EE;--ivory-2:#F3EDE0;--gold:#B49254;--gold-soft:#D9C79B;--green:#16352A;--green-2:#1F4436;--ink:#2B2A26;--muted:#7A7568}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--ivory);color:var(--ink);font-weight:300;line-height:1.7}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.15}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}section{padding:72px 0}
+.eyebrow{display:inline-block;font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.lead{color:var(--muted);max-width:560px}
+header{position:sticky;top:0;z-index:20;background:rgba(250,246,238,.92);border-bottom:1px solid #E7DFCC}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.12em;color:var(--green)}
+.brand span{color:var(--gold)}nav.links{display:flex;gap:26px}
+nav.links a{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.hero{background:linear-gradient(160deg,var(--green) 0%,var(--green-2) 55%,#254E3E 100%);color:var(--ivory);text-align:center;padding:104px 0 96px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(217,199,155,.28)}
+.hero::before{width:420px;height:420px;top:-160px;right:-120px}.hero::after{width:300px;height:300px;bottom:-130px;left:-90px}
+.hero .eyebrow{color:var(--gold-soft)}.hero h1{font-size:clamp(44px,7vw,74px)}
+.hero h1 em{font-style:italic;color:var(--gold-soft)}
+.hero p.sub{margin:18px auto 0;max-width:520px;color:rgba(250,246,238,.82);font-size:17px}
+.cta{margin-top:36px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 30px;border-radius:999px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+.btn-gold{background:var(--gold);color:#fff}.btn-ghost{border:1px solid rgba(217,199,155,.6);color:var(--ivory)}
+.appt{margin-top:30px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.card{background:#fff;border:1px solid #EAE2CF;border-top:2px solid var(--gold);padding:32px 26px}
+.card h3{font-size:24px;color:var(--green);margin-bottom:10px}.card p{color:var(--muted);font-size:15px}
+.card .num{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:18px}
+.prices{background:var(--ivory-2)}.plist{margin-top:44px;background:#fff;border:1px solid #EAE2CF;overflow:hidden}
+.prow{display:flex;align-items:baseline;gap:12px;padding:18px 30px;border-bottom:1px solid #F0EADA}
+.prow:last-child{border-bottom:none}.prow .name{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--green)}
+.prow .dots{flex:1;border-bottom:1px dotted var(--gold-soft);transform:translateY(-4px)}
+.prow .price{font-size:16px;color:var(--gold);white-space:nowrap}
+.prow .price b{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600}
+.prow .tier{font-size:12px;color:var(--muted)}.price-cta{margin-top:26px;text-align:center}
+.booking{background:var(--green);color:var(--ivory);text-align:center;padding:64px 0}
+.booking .eyebrow{color:var(--gold-soft)}.booking h2{font-size:clamp(28px,4vw,38px);max-width:640px;margin:0 auto}
+.booking h2 b{color:var(--gold-soft)}.booking p{margin:16px auto 0;max-width:520px;color:rgba(250,246,238,.75);font-size:15px}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:44px}
+.vblock{background:#fff;border:1px solid #EAE2CF;padding:34px 30px}
+.vblock h3{font-size:13px;font-family:'Jost',sans-serif;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.vblock a{color:var(--ink);text-decoration:none}.vblock .big{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--green)}
+.vblock small{display:block;margin-top:8px;color:var(--muted);font-size:13px}
+footer{background:#0E241C;color:rgba(250,246,238,.65);text-align:center;padding:34px 0;font-size:13px}
+footer .brand{color:var(--ivory);font-size:20px;display:block;margin-bottom:6px}
+.preview-note{margin-top:12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:820px){.cards,.visit-grid{grid-template-columns:1fr}nav.links{display:none}section{padding:56px 0}.prow{padding:16px 18px;flex-wrap:wrap}.prow .dots{display:none}.prow .price{margin-left:auto}}
+</style></head><body>
+<header><div class="wrap nav"><div class="brand">RIVA <span>CLINIC</span></div>
+<nav class="links"><a href="#philosophy">Philosophy</a><a href="#treatments">Treatments</a><a href="#booking">Booking</a><a href="#visit">Visit</a></nav></div></header>
+<section class="hero"><div class="wrap"><span class="eyebrow">Aesthetics Clinic · Pendlebury, Manchester</span>
+<h1>Riva <em>Clinic</em></h1>
+<p class="sub">A refined aesthetics clinic inside Haus Of Mac — built around facial balance, honest advice and natural, undetectable results.</p>
+<div class="cta"><a class="btn btn-gold" href="tel:+447351373240">Call to Book</a><a class="btn btn-ghost" href="#treatments">View Treatments</a></div>
+<p class="appt">By Appointment Only</p></div></section>
+<section id="philosophy"><div class="wrap"><span class="eyebrow">Our Philosophy</span>
+<h2 style="font-size:clamp(30px,4.5vw,42px);color:var(--green)">Subtle by design,<br>honest by nature</h2>
+<p class="lead" style="margin-top:16px">Every face has its own architecture. Our work begins with listening, assessing facial balance, and giving honest advice.</p>
+<div class="cards">
+<div class="card"><span class="num">01</span><h3>Facial Balance</h3><p>Treatment decisions start with proportion and harmony across the whole face, so each result complements the rest.</p></div>
+<div class="card"><span class="num">02</span><h3>Honest Advice</h3><p>If a treatment isn't right for you, we'll say so. Clear, straightforward guidance comes before anything else.</p></div>
+<div class="card"><span class="num">03</span><h3>Natural &amp; Undetectable</h3><p>The best work is the work nobody can name. We aim for refreshed, refined outcomes that remain completely natural.</p></div>
+</div></div></section>
+<section id="treatments" class="prices"><div class="wrap"><span class="eyebrow">Treatment Price List</span>
+<h2 style="font-size:clamp(30px,4.5vw,42px);color:var(--green)">Treatments &amp; Pricing</h2><div class="plist">
+<div class="prow"><span class="name">Face Assessment &amp; Plan Consultation</span><span class="dots"></span><span class="price"><b>£30</b></span></div>
+<div class="prow"><span class="name">Lip Filler</span><span class="dots"></span><span class="price"><b>£125</b></span></div>
+<div class="prow"><span class="name">Profhilo <span class="tier">Face</span></span><span class="dots"></span><span class="price"><b>£200</b></span></div>
+<div class="prow"><span class="name">Plenhyage XL <span class="tier">Face</span></span><span class="dots"></span><span class="price"><b>£180</b></span></div>
+<div class="prow"><span class="name">Plinest Polynucleotides <span class="tier">Face</span></span><span class="dots"></span><span class="price"><b>£130</b></span></div>
+<div class="prow"><span class="name">Anti-Wrinkle</span><span class="dots"></span><span class="price"><span class="tier">1 area</span> <b>£160</b> · <span class="tier">2 areas</span> <b>£180</b> · <span class="tier">3 areas</span> <b>£200</b></span></div>
+<div class="prow"><span class="name">Lip Flip</span><span class="dots"></span><span class="price"><b>£50</b></span></div>
+<div class="prow"><span class="name">Brow Lift</span><span class="dots"></span><span class="price"><b>£70</b></span></div>
+</div><div class="price-cta"><a class="btn btn-gold" href="tel:+447351373240">Book Your Consultation</a></div></div></section>
+<section id="booking" class="booking"><div class="wrap"><span class="eyebrow">Booking</span>
+<h2>A <b>£30 booking fee</b> secures your appointment — and is deducted from your treatment total.</h2>
+<p>Simple, transparent and put towards the treatment you actually choose. Appointments are by booking only.</p></div></section>
+<section id="visit"><div class="wrap"><span class="eyebrow">Visit &amp; Contact</span>
+<h2 style="font-size:clamp(30px,4.5vw,42px);color:var(--green)">Find us inside Haus Of Mac</h2><div class="visit-grid">
+<div class="vblock"><h3>Location</h3><p class="big">Haus Of Mac</p><p>708 Bolton Rd, Pendlebury,<br>Manchester M27 6EL</p><small>Riva Clinic is located inside Haus Of Mac. Appointments by booking only.</small></div>
+<div class="vblock"><h3>Contact</h3><p>Phone</p><p class="big"><a href="tel:+447351373240">+44 7351 373240</a></p><small>Call to arrange your consultation — open by appointment.</small><div style="margin-top:20px"><a class="btn btn-gold" href="tel:+447351373240">Call to Book</a></div></div>
+</div></div></section>
+<footer><span class="brand">RIVA CLINIC</span><p>Haus Of Mac, 708 Bolton Rd, Pendlebury, Manchester M27 6EL · +44 7351 373240</p><p class="preview-note">Free preview website</p></footer>
+</body></html>

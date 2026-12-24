@@ -1,6 +1,6 @@
 # MVP website demos
 
-Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 134 demos.
+Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for small businesses. 139 demos.
 
 - [T-Town Barbers](./t-town-barbers.html) — Tiverton, Devon
 - [Gregors Barbers](./gregors-barbers.html) — Exeter, Devon
@@ -156,3 +156,9 @@ Free preview websites built by [ViraBuilds](https://github.com/ViraBuilds) for s
 - [Beauty by Keelie](./beauty-by-keelie-newton-abbot.html) — Newton Abbot
 - [Tuck](./tuck-lancaster.html) — Lancaster
 - [Hops & Grounds](./hops-and-grounds-hailsham.html) — Hailsham
+
+- [Tweek Hull](./tweek-hull.html) — Kingston upon Hull
+- [Skin Angels by Malaika](./skin-angels-by-malaika-manchester.html) — Withington, Manchester
+- [Riva Clinic](./riva-clinic-manchester.html) — Pendlebury, Manchester
+- [Jacka Bakery & Delicatessen](./jacka-bakery-plymouth.html) — Plymouth
+- [The Fork & Mustard](./fork-and-mustard-falkirk.html) — Falkirk

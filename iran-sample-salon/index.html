@@ -16,7 +16,7 @@ a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
 ul{list-style:none}
 .container{width:100%;max-width:1200px;margin:0 auto;padding:0 20px}
-.demo-badge{position:fixed;top:20px;left:20px;z-index:1001;background:linear-gradient(135deg,var(--gold),#B8965A);color:white;padding:8px 20px;border-radius:50px;font-size:0.85rem;font-weight:700;box-shadow:0 4px 20px rgba(201,168,106,0.4);letter-spacing:0.5px;animation:pulseBadge 2s infinite}
+.svg-icon{width:1.05em;height:1.05em;vertical-align:-0.15em;display:inline-block;flex-shrink:0}.stars{display:flex;align-items:center;gap:3px}.service-body h4{display:flex;align-items:center;gap:8px}.hours-card h4{display:flex;align-items:center;gap:12px}.float-card .icon,.contact-item .icon{color:var(--primary-dark)}.footer .contact-item .icon{color:#EADCE1}.demo-badge{position:fixed;top:20px;left:20px;z-index:1001;background:linear-gradient(135deg,var(--gold),#B8965A);color:white;padding:8px 20px;border-radius:50px;font-size:0.85rem;font-weight:700;box-shadow:0 4px 20px rgba(201,168,106,0.4);letter-spacing:0.5px;animation:pulseBadge 2s infinite}
 @keyframes pulseBadge{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
 .header{position:sticky;top:0;z-index:1000;background:rgba(255,249,245,0.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid rgba(244,194,194,0.4);padding:14px 0}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -125,7 +125,7 @@ ul{list-style:none}
 .hours-features li{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px;font-weight:600}
 .hours-features .check{flex-shrink:0;width:28px;height:28px;border-radius:50%;background:var(--bg-pink-soft);color:var(--primary-dark);display:flex;align-items:center;justify-content:center;font-size:0.85rem;margin-top:4px}
 .cta{background:linear-gradient(135deg,var(--primary),var(--primary-dark) 55%,#8E3F58);border-radius:var(--radius-lg);padding:64px 40px;text-align:center;color:white;position:relative;overflow:hidden;box-shadow:var(--shadow-lg)}
-.cta::before,.cta::after{content:'✿';position:absolute;font-size:9rem;opacity:0.12;line-height:1}
+.cta::before,.cta::after{content:'';position:absolute;font-size:9rem;opacity:0.12;line-height:1}
 .cta::before{top:-30px;right:24px}
 .cta::after{bottom:-50px;left:24px}
 .cta h3{font-size:2.15rem;font-weight:900;margin-bottom:16px;position:relative;z-index:1}
@@ -170,7 +170,7 @@ ul{list-style:none}
 .reveal{opacity:0;transform:translateY(34px);transition:opacity 0.8s ease,transform 0.8s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 @media(max-width:1024px){.services-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.hero h2{font-size:2.5rem}}
-@media(max-width:820px){.nav{position:absolute;top:100%;right:0;left:0;background:white;flex-direction:column;padding:24px;gap:20px;box-shadow:var(--shadow-md);display:none;border-bottom:3px solid var(--primary-light)}.nav.open{display:flex}.menu-toggle{display:block}.header .btn{display:none}.hero{padding:46px 0 70px}.hero-grid{grid-template-columns:1fr;gap:56px}.hero h2{font-size:2.15rem}.hero-image{max-width:420px;margin:0 auto}.float-1{right:6px}.float-2{left:6px}.reviews-grid{grid-template-columns:1fr}.hours-wrap{grid-template-columns:1fr}.section{padding:64px 0}.section-head h3{font-size:1.8rem}.pricing-wrap{padding:30px 22px}.demo-badge{top:auto;bottom:100px;left:16px;font-size:0.78rem;padding:6px 15px}}
+@media(max-width:820px){.nav{position:absolute;top:100%;right:0;left:0;background:white;flex-direction:column;padding:24px;gap:20px;box-shadow:var(--shadow-md);display:none;border-bottom:3px solid var(--primary-light)}.nav.open{display:flex}.menu-toggle{display:block}.header .btn{display:none}.hero{padding:46px 0 70px}.hero-grid{grid-template-columns:1fr;gap:56px}.hero h2{font-size:2.15rem}.hero-image{max-width:420px;margin:0 auto}.float-1{right:6px}.float-2{left:6px}.reviews-grid{grid-template-columns:1fr}.hours-wrap{grid-template-columns:1fr}.section{padding:64px 0}.section-head h3{font-size:1.8rem}.pricing-wrap{padding:30px 22px}.svg-icon{width:1.05em;height:1.05em;vertical-align:-0.15em;display:inline-block;flex-shrink:0}.stars{display:flex;align-items:center;gap:3px}.service-body h4{display:flex;align-items:center;gap:8px}.hours-card h4{display:flex;align-items:center;gap:12px}.float-card .icon,.contact-item .icon{color:var(--primary-dark)}.footer .contact-item .icon{color:#EADCE1}.demo-badge{top:auto;bottom:100px;left:16px;font-size:0.78rem;padding:6px 15px}}
 @media(max-width:540px){.services-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.footer-grid{grid-template-columns:1fr}.hero-stats{gap:24px}.stat b{font-size:1.4rem}.hero-actions .btn{flex:1}.form-row{grid-template-columns:1fr}.modal{padding:36px 24px}.cta{padding:48px 24px}.cta h3{font-size:1.7rem}.hours-card{padding:32px 24px}.price-name{font-size:0.92rem}}
 </style>
 </head>
@@ -178,18 +178,18 @@ ul{list-style:none}
 <div class="demo-badge">✦ نمونه طراحی</div>
 <header class="header">
 <div class="container header-inner">
-<a href="#" class="logo"><span class="logo-icon">🌙</span><span class="logo-text"><h1>سالن زیبایی ماه</h1><span>MAH BEAUTY SALON</span></span></a>
+<a href="#" class="logo"><span class="logo-icon"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="logo-text"><h1>سالن زیبایی ماه</h1><span>MAH BEAUTY SALON</span></span></a>
 <nav class="nav" id="mainNav">
 <a href="#services">خدمات</a><a href="#pricing">لیست قیمت</a><a href="#gallery">نمونه‌کارها</a><a href="#reviews">نظرات مشتریان</a><a href="#hours">ساعات کاری</a><a href="#contact">تماس با ما</a>
 </nav>
-<button class="btn btn-primary" onclick="openBooking()">📅 رزرو نوبت</button>
+<button class="btn btn-primary" onclick="openBooking()"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> رزرو نوبت</button>
 <button class="menu-toggle" id="menuToggle" aria-label="منو">☰</button>
 </div>
 </header>
 <section class="hero">
 <div class="container hero-grid">
 <div>
-<span class="hero-tag">✨ زیبایی شما، هنر دست ماست</span>
+<span class="hero-tag"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg> زیبایی شما، هنر دست ماست</span>
 <h2>جایی که زیبایی‌ات<br><span class="highlight">مثل ماه می‌درخشد</span></h2>
 <p class="lead">در سالن زیبایی ماه با تیمی از متخصصان باتجربه و بهترین برندهای روز دنیا، تجربه‌ای لوکس و آرامش‌بخش از زیبایی را برای شما رقم می‌زنیم. همین حالا نوبت خود را آنلاین رزرو کنید.</p>
 <div class="hero-actions">
@@ -199,13 +199,13 @@ ul{list-style:none}
 <div class="hero-stats">
 <div class="stat"><b>+۱۲</b><span>سال تجربه</span></div>
 <div class="stat"><b>+۸۵۰۰</b><span>مشتری راضی</span></div>
-<div class="stat"><b>۴.۹ ⭐</b><span>امتیاز مشتریان</span></div>
+<div class="stat"><b>۴.۹ <svg class="svg-icon" viewBox="0 0 24 24" fill="#E9B949" stroke="#E9B949" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></b><span>امتیاز مشتریان</span></div>
 </div>
 </div>
 <div class="hero-image-wrap">
 <div class="hero-image"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900&q=80&auto=format&fit=crop" alt="سالن زیبایی ماه"></div>
-<div class="float-card float-1"><span class="icon">💇‍♀️</span><span>متخصصان مجرب<small>با مدرک بین‌المللی</small></span></div>
-<div class="float-card float-2"><span class="icon">🌸</span><span>محیطی آرام و لوکس<small>تجربه‌ای متفاوت</small></span></div>
+<div class="float-card float-1"><span class="icon"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a5 5 0 0 1 5 5v2a5 5 0 0 1-10 0V7a5 5 0 0 1 5-5z"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></span><span>متخصصان مجرب<small>با مدرک بین‌المللی</small></span></div>
+<div class="float-card float-2"><span class="icon"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(72 12 12)"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(144 12 12)"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(216 12 12)"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(288 12 12)"/></svg></span><span>محیطی آرام و لوکس<small>تجربه‌ای متفاوت</small></span></div>
 </div>
 </div>
 </section>
@@ -213,10 +213,10 @@ ul{list-style:none}
 <div class="container">
 <div class="section-head reveal"><span class="kicker">✦ خدمات ما ✦</span><h3>خدمات تخصصی زیبایی</h3><p>مجموعه‌ای کامل از خدمات حرفه‌ای مو، پوست و ناخن با مواد درجه‌یک و تکنیک‌های روز دنیا</p><div class="divider"></div></div>
 <div class="services-grid">
-<article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=700&q=80&auto=format&fit=crop" alt="کوتاهی و رنگ مو"><span class="service-badge">پرفروش‌ترین</span></div><div class="service-body"><h4>✂️ کوتاهی و رنگ مو</h4><p>کوتاهی تخصصی متناسب با فرم صورت، رنگ و لایت حرفه‌ای، بالیاژ و آمبره با رنگ‌های بدون آمونیاک.</p><div class="service-price"><span><span class="from">شروع از</span><span class="amount">۴۵۰,۰۰۰ <small>تومان</small></span></span><button class="mini-btn" onclick="openBooking('کوتاهی و رنگ مو')">رزرو</button></div></div></article>
-<article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=700&q=80&auto=format&fit=crop" alt="کراتین و احیای مو"><span class="service-badge">تخصصی</span></div><div class="service-body"><h4>✨ کراتین و احیا</h4><p>کراتینه، بوتاکس مو، پروتئین‌تراپی و احیای موهای آسیب‌دیده برای موهایی صاف، براق و ابریشمی.</p><div class="service-price"><span><span class="from">شروع از</span><span class="amount">۲,۵۰۰,۰۰۰ <small>تومان</small></span></span><button class="mini-btn" onclick="openBooking('کراتین و احیا')">رزرو</button></div></div></article>
-<article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=700&q=80&auto=format&fit=crop" alt="پوست و فیشیال"><span class="service-badge">جدید</span></div><div class="service-body"><h4>🌸 پوست و فیشیال</h4><p>پاکسازی عمیق، فیشیال تخصصی، آبرسانی و جوانسازی پوست با دستگاه‌های پیشرفته و ماسک‌های گیاهی.</p><div class="service-price"><span><span class="from">شروع از</span><span class="amount">۹۰۰,۰۰۰ <small>تومان</small></span></span><button class="mini-btn" onclick="openBooking('پوست و فیشیال')">رزرو</button></div></div></article>
-<article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700&q=80&auto=format&fit=crop" alt="مانیکور و پدیکور"><span class="service-badge">محبوب</span></div><div class="service-body"><h4>💅 مانیکور و پدیکور</h4><p>مانیکور و پدیکور حرفه‌ای، کاشت و طراحی ناخن، ژلیش و لاک‌های ماندگار با جدیدترین طرح‌های روز.</p><div class="service-price"><span><span class="from">شروع از</span><span class="amount">۳۵۰,۰۰۰ <small>تومان</small></span></span><button class="mini-btn" onclick="openBooking('مانیکور و پدیکور')">رزرو</button></div></div></article>
+<article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=700&q=80&auto=format&fit=crop" alt="کوتاهی و رنگ مو"><span class="service-badge">پرفروش‌ترین</span></div><div class="service-body"><h4><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg> کوتاهی و رنگ مو</h4><p>کوتاهی تخصصی متناسب با فرم صورت، رنگ و لایت حرفه‌ای، بالیاژ و آمبره با رنگ‌های بدون آمونیاک.</p><div class="service-price"><span><span class="from">شروع از</span><span class="amount">۴۵۰,۰۰۰ <small>تومان</small></span></span><button class="mini-btn" onclick="openBooking('کوتاهی و رنگ مو')">رزرو</button></div></div></article>
+<article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=700&q=80&auto=format&fit=crop" alt="کراتین و احیای مو"><span class="service-badge">تخصصی</span></div><div class="service-body"><h4><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z"/></svg> کراتین و احیا</h4><p>کراتینه، بوتاکس مو، پروتئین‌تراپی و احیای موهای آسیب‌دیده برای موهایی صاف، براق و ابریشمی.</p><div class="service-price"><span><span class="from">شروع از</span><span class="amount">۲,۵۰۰,۰۰۰ <small>تومان</small></span></span><button class="mini-btn" onclick="openBooking('کراتین و احیا')">رزرو</button></div></div></article>
+<article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=700&q=80&auto=format&fit=crop" alt="پوست و فیشیال"><span class="service-badge">جدید</span></div><div class="service-body"><h4><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(72 12 12)"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(144 12 12)"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(216 12 12)"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(288 12 12)"/></svg> پوست و فیشیال</h4><p>پاکسازی عمیق، فیشیال تخصصی، آبرسانی و جوانسازی پوست با دستگاه‌های پیشرفته و ماسک‌های گیاهی.</p><div class="service-price"><span><span class="from">شروع از</span><span class="amount">۹۰۰,۰۰۰ <small>تومان</small></span></span><button class="mini-btn" onclick="openBooking('پوست و فیشیال')">رزرو</button></div></div></article>
+<article class="service-card reveal"><div class="service-img"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700&q=80&auto=format&fit=crop" alt="مانیکور و پدیکور"><span class="service-badge">محبوب</span></div><div class="service-body"><h4><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v5H9z"/><path d="M7 11a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2l1 8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2l1-8z"/><line x1="10" y1="14" x2="14" y2="14"/></svg> مانیکور و پدیکور</h4><p>مانیکور و پدیکور حرفه‌ای، کاشت و طراحی ناخن، ژلیش و لاک‌های ماندگار با جدیدترین طرح‌های روز.</p><div class="service-price"><span><span class="from">شروع از</span><span class="amount">۳۵۰,۰۰۰ <small>تومان</small></span></span><button class="mini-btn" onclick="openBooking('مانیکور و پدیکور')">رزرو</button></div></div></article>
 </div>
 </div>
 </section>
@@ -233,7 +233,7 @@ ul{list-style:none}
 <div class="price-row"><span class="price-name">مانیکور + ژلیش<small>همراه با طراحی ساده</small></span><span class="price-dots"></span><span class="price-value">۳۵۰,۰۰۰ <small>تومان</small></span></div>
 <div class="price-row"><span class="price-name">پدیکور اسپا<small>همراه با ماساژ و پارافین‌تراپی</small></span><span class="price-dots"></span><span class="price-value">۴۵۰,۰۰۰ <small>تومان</small></span></div>
 <div class="price-row"><span class="price-name">میکاپ مجلسی<small>با برندهای اورجینال</small></span><span class="price-dots"></span><span class="price-value">۱,۵۰۰,۰۰۰ <small>تومان</small></span></div>
-<p class="pricing-note">💡 مشاوره و تعیین قیمت دقیق قبل از شروع کار، کاملاً رایگان است.</p>
+<p class="pricing-note"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg> مشاوره و تعیین قیمت دقیق قبل از شروع کار، کاملاً رایگان است.</p>
 </div>
 </div>
 </section>
@@ -256,9 +256,9 @@ ul{list-style:none}
 <div class="container">
 <div class="section-head reveal"><span class="kicker">✦ حرف‌های مشتریان ✦</span><h3>نظرات مشتریان ما</h3><p>رضایت شما، بزرگ‌ترین افتخار ماست (نظرات نمونه)</p><div class="divider"></div></div>
 <div class="reviews-grid">
-<div class="review-card reveal"><span class="quote">"</span><div class="stars">★★★★★</div><p>برای عروسی خواهرم اینجا میکاپ و شینیون انجام دادم، واقعاً فوق‌العاده بود! هم برخورد پرسنل عالیه، هم کارشون بی‌نقص. حتماً دوباره میام.</p><div class="reviewer"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80&auto=format&fit=crop" alt="سارا محمدی"><span><b>سارا محمدی</b><span>میکاپ و شینیون</span></span></div></div>
-<div class="review-card reveal"><span class="quote">"</span><div class="stars">★★★★★</div><p>موهام به شدت آسیب دیده بود، با کراتین و احیای سالن ماه دوباره جون گرفت. الان مثل ابریشم نرم و براق شده. ممنون از تیم حرفه‌ای‌تون!</p><div class="reviewer"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80&auto=format&fit=crop" alt="مریم رضایی"><span><b>مریم رضایی</b><span>کراتین و احیا</span></span></div></div>
-<div class="review-card reveal"><span class="quote">"</span><div class="stars">★★★★★</div><p>بهترین فیشیالی بود که تا حالا تجربه کردم. پوستم بعدش شفاف و درخشان شد و محیط سالن انقدر آرامش‌بخشه که آدم دلش نمی‌خواد بره!</p><div class="reviewer"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80&auto=format&fit=crop" alt="نگار احمدی"><span><b>نگار احمدی</b><span>پوست و فیشیال</span></span></div></div>
+<div class="review-card reveal"><span class="quote">"</span><div class="stars"><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p>برای عروسی خواهرم اینجا میکاپ و شینیون انجام دادم، واقعاً فوق‌العاده بود! هم برخورد پرسنل عالیه، هم کارشون بی‌نقص. حتماً دوباره میام.</p><div class="reviewer"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80&auto=format&fit=crop" alt="سارا محمدی"><span><b>سارا محمدی</b><span>میکاپ و شینیون</span></span></div></div>
+<div class="review-card reveal"><span class="quote">"</span><div class="stars"><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p>موهام به شدت آسیب دیده بود، با کراتین و احیای سالن ماه دوباره جون گرفت. الان مثل ابریشم نرم و براق شده. ممنون از تیم حرفه‌ای‌تون!</p><div class="reviewer"><img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80&auto=format&fit=crop" alt="مریم رضایی"><span><b>مریم رضایی</b><span>کراتین و احیا</span></span></div></div>
+<div class="review-card reveal"><span class="quote">"</span><div class="stars"><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><p>بهترین فیشیالی بود که تا حالا تجربه کردم. پوستم بعدش شفاف و درخشان شد و محیط سالن انقدر آرامش‌بخشه که آدم دلش نمی‌خواد بره!</p><div class="reviewer"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=200&q=80&auto=format&fit=crop" alt="نگار احمدی"><span><b>نگار احمدی</b><span>پوست و فیشیال</span></span></div></div>
 </div>
 </div>
 </section>
@@ -266,7 +266,7 @@ ul{list-style:none}
 <div class="container">
 <div class="hours-wrap">
 <div class="hours-card reveal">
-<h4>🕐 ساعات کاری سالن</h4>
+<h4><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg> ساعات کاری سالن</h4>
 <div class="hours-row"><span>شنبه تا پنجشنبه</span><span class="time">۹ صبح تا ۸ شب</span></div>
 <div class="hours-row"><span>جمعه</span><span class="time">۱۰ صبح تا ۶ عصر</span></div>
 <div class="hours-row"><span>تعطیلات رسمی</span><span class="time">با هماهنگی قبلی</span></div>
@@ -288,11 +288,11 @@ ul{list-style:none}
 <section>
 <div class="container">
 <div class="cta reveal">
-<h3>آماده‌ای مثل ماه بدرخشی؟ 🌙</h3>
+<h3>آماده‌ای مثل ماه بدرخشی؟ <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></h3>
 <p>همین حالا نوبت خود را رزرو کنید و اولین تجربه‌تان از زیبایی در سالن ماه را با مشاوره رایگان شروع کنید.</p>
 <div class="hero-actions">
-<button class="btn btn-white" onclick="openBooking()">📅 رزرو آنلاین نوبت</button>
-<a href="tel:+982122334455" class="btn btn-gold">📞 تماس با سالن</a>
+<button class="btn btn-white" onclick="openBooking()"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> رزرو آنلاین نوبت</button>
+<a href="tel:+982122334455" class="btn btn-gold"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> تماس با سالن</a>
 </div>
 </div>
 </div>
@@ -301,12 +301,12 @@ ul{list-style:none}
 <div class="container">
 <div class="footer-grid">
 <div>
-<a href="#" class="logo"><span class="logo-icon">🌙</span><span class="logo-text"><h1>سالن زیبایی ماه</h1><span>MAH BEAUTY SALON</span></span></a>
+<a href="#" class="logo"><span class="logo-icon"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span><span class="logo-text"><h1>سالن زیبایی ماه</h1><span>MAH BEAUTY SALON</span></span></a>
 <p class="footer-about">سالن زیبایی ماه، جایی برای درخشش شما. با بیش از ۱۲ سال تجربه در ارائه خدمات تخصصی مو، پوست و ناخن در قلب تهران. (متن نمونه)</p>
 <div class="socials">
-<a href="https://instagram.com" target="_blank" rel="noopener" aria-label="اینستاگرام" title="اینستاگرام">📸</a>
-<a href="https://t.me" target="_blank" rel="noopener" aria-label="تلگرام" title="تلگرام">✈️</a>
-<a href="https://wa.me/989123456789" target="_blank" rel="noopener" aria-label="واتساپ" title="واتساپ">💬</a>
+<a href="https://instagram.com" target="_blank" rel="noopener" aria-label="اینستاگرام" title="اینستاگرام"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+<a href="https://t.me" target="_blank" rel="noopener" aria-label="تلگرام" title="تلگرام"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></a>
+<a href="https://wa.me/989123456789" target="_blank" rel="noopener" aria-label="واتساپ" title="واتساپ"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
 </div>
 </div>
 <div>
@@ -331,21 +331,21 @@ ul{list-style:none}
 </div>
 <div>
 <h5>تماس با ما</h5>
-<div class="contact-item"><span class="icon">📍</span><span><b>آدرس (نمونه)</b>تهران، خیابان ولیعصر، بالاتر از پارک ساعی، پلاک ۱۲۳، طبقه دوم</span></div>
-<div class="contact-item"><span class="icon">📞</span><span><b>تلفن رزرو</b><a href="tel:+982122334455" dir="ltr">۰۲۱ - ۲۲۳۳ ۴۴۵۵</a></span></div>
-<div class="contact-item"><span class="icon">📱</span><span><b>موبایل / واتساپ</b><a href="tel:+989123456789" dir="ltr">۰۹۱۲ - ۳۴۵ ۶۷۸۹</a></span></div>
-<div class="contact-item"><span class="icon">📸</span><span><b>اینستاگرام</b><a href="https://instagram.com" target="_blank" rel="noopener" dir="ltr">@mah.beauty.salon</a></span></div>
+<div class="contact-item"><span class="icon"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span><b>آدرس (نمونه)</b>تهران، خیابان ولیعصر، بالاتر از پارک ساعی، پلاک ۱۲۳، طبقه دوم</span></div>
+<div class="contact-item"><span class="icon"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><span><b>تلفن رزرو</b><a href="tel:+982122334455" dir="ltr">۰۲۱ - ۲۲۳۳ ۴۴۵۵</a></span></div>
+<div class="contact-item"><span class="icon"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></span><span><b>موبایل / واتساپ</b><a href="tel:+989123456789" dir="ltr">۰۹۱۲ - ۳۴۵ ۶۷۸۹</a></span></div>
+<div class="contact-item"><span class="icon"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></span><span><b>اینستاگرام</b><a href="https://instagram.com" target="_blank" rel="noopener" dir="ltr">@mah.beauty.salon</a></span></div>
 </div>
 </div>
-<div class="footer-bottom">© ۱۴۰۴ سالن زیبایی ماه — این یک <b>نمونه طراحی</b> است و اطلاعات آن واقعی نیست. ساخته‌شده با <span class="heart">♥</span> برای درخشش شما</div>
+<div class="footer-bottom">© ۱۴۰۴ سالن زیبایی ماه — این یک <b>نمونه طراحی</b> است و اطلاعات آن واقعی نیست. ساخته‌شده با <span class="heart"><svg class="svg-icon" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span> برای درخشش شما</div>
 </div>
 </footer>
-<a href="tel:+982122334455" class="float-call" aria-label="تماس با سالن" title="تماس با سالن">📞</a>
+<a href="tel:+982122334455" class="float-call" aria-label="تماس با سالن" title="تماس با سالن"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
 <div class="modal-overlay" id="bookingModal">
 <div class="modal">
 <button class="modal-close" onclick="closeBooking()" aria-label="بستن">✕</button>
 <div id="bookingFormView">
-<h3>رزرو نوبت آنلاین 📅</h3>
+<h3>رزرو نوبت آنلاین <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></h3>
 <p class="modal-sub">فرم زیر را تکمیل کنید؛ کارشناسان ما برای هماهنگی نهایی با شما تماس می‌گیرند. (فرم نمونه)</p>
 <form id="bookingForm">
 <div class="form-group"><label for="fullName">نام و نام خانوادگی *</label><input type="text" id="fullName" placeholder="مثلاً: سارا محمدی" required></div>
@@ -359,7 +359,7 @@ ul{list-style:none}
 </form>
 </div>
 <div class="success-view" id="successView">
-<div class="big-icon">🌸</div>
+<div class="big-icon"><svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(72 12 12)"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(144 12 12)"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(216 12 12)"/><path d="M12 9.5C10 9.5 9.2 7 10.2 5.2 11 3.8 13 3.8 13.8 5.2 14.8 7 14 9.5 12 9.5z" transform="rotate(288 12 12)"/></svg></div>
 <h3>درخواست شما ثبت شد!</h3>
 <p id="successText">ممنون! به‌زودی برای هماهنگی نهایی نوبت با شما تماس می‌گیریم.</p>
 <button class="btn btn-primary" onclick="closeBooking()">بستن</button>
@@ -376,7 +376,7 @@ function openBooking(service){bookingFormView.style.display='block';successView.
 function closeBooking(){bookingModal.classList.remove('active');document.body.style.overflow='';}
 bookingModal.addEventListener('click',function(e){if(e.target===bookingModal)closeBooking();});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeBooking();});
-bookingForm.addEventListener('submit',function(e){e.preventDefault();const name=document.getElementById('fullName').value.trim();const service=serviceSelect.value;document.getElementById('successText').textContent=name+' عزیز، درخواست رزرو «'+service+'» با موفقیت ثبت شد. به‌زودی برای هماهنگی نهایی با شما تماس می‌گیریم. 🌙';bookingFormView.style.display='none';successView.style.display='block';bookingForm.reset();});
+bookingForm.addEventListener('submit',function(e){e.preventDefault();const name=document.getElementById('fullName').value.trim();const service=serviceSelect.value;document.getElementById('successText').textContent=name+' عزیز، درخواست رزرو «'+service+'» با موفقیت ثبت شد. به‌زودی برای هماهنگی نهایی با شما تماس می‌گیریم.';bookingFormView.style.display='none';successView.style.display='block';bookingForm.reset();});
 const menuToggle=document.getElementById('menuToggle');
 const mainNav=document.getElementById('mainNav');
 menuToggle.addEventListener('click',function(){mainNav.classList.toggle('open');menuToggle.textContent=mainNav.classList.contains('open')?'✕':'☰';});

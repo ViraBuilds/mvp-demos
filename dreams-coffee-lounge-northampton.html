@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dreams Coffee Lounge — Award-Winning Tea Room, Northampton</title>
+<style>
+:root{--blue:#647f96;--blue-d:#46596b;--blue-l:#dbe4ec;--rose:#c08a8f;--rose-d:#a96b71;--cream:#faf6ee;--cream-d:#f3ecdf;--ink:#3d4450}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.65}
+.lace{border:1px solid var(--rose);position:relative;background:var(--cream);padding:2.2rem}
+.lace::before{content:"";position:absolute;inset:6px;border:1px dotted var(--rose);pointer-events:none}
+.lace::after{content:"";position:absolute;inset:10px;border:1px solid var(--blue-l);pointer-events:none}
+.scallop{height:12px;background:radial-gradient(circle at 10px -4px,transparent 10px,var(--rose) 10px,var(--rose) 11px,transparent 11px) 0 0/20px 12px repeat-x;opacity:.55}
+.divider{text-align:center;color:var(--rose);letter-spacing:.6em;font-size:.9rem;margin:0 auto}
+.wrap{max-width:1000px;margin:0 auto;padding:0 1.25rem}section{padding:3.5rem 0}
+h1,h2,h3{font-family:'Palatino Linotype',Palatino,Georgia,serif;font-weight:normal;color:var(--blue-d)}
+h2{font-size:2rem;text-align:center;margin-bottom:.4rem}
+h2+.sub{text-align:center;color:var(--rose-d);font-style:italic;margin-bottom:2rem}
+h3{font-size:1.15rem;color:var(--rose-d);margin-bottom:.3rem}p{margin-bottom:.8rem}
+header{background:linear-gradient(180deg,var(--blue) 0%,var(--blue-d) 100%);color:var(--cream);text-align:center;padding:1rem 0 0}
+.brand{letter-spacing:.35em;text-transform:uppercase;font-size:.85rem;color:var(--blue-l)}
+.hero{padding:3rem 1.25rem 2.5rem}.hero h1{font-size:clamp(2.2rem,6vw,3.4rem);color:var(--cream);margin:.4rem 0 .6rem}
+.hero .est{font-style:italic;color:var(--blue-l)}
+.hero .award{display:inline-block;margin-top:1.2rem;border:1px solid var(--rose);color:var(--cream);padding:.5rem 1.3rem;font-size:.9rem;letter-spacing:.08em}
+nav{background:var(--blue-d)}nav ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center}
+nav a{display:block;padding:.7rem 1.2rem;color:var(--cream);text-decoration:none;font-size:.9rem;letter-spacing:.15em;text-transform:uppercase}
+nav a:hover{background:var(--rose-d)}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:start}
+.awards{background:var(--cream-d);border:1px solid var(--rose);padding:1.6rem}
+.awards li{list-style:none;padding:.7rem 0;border-bottom:1px dotted var(--rose);font-size:.95rem}
+.awards li:last-child{border-bottom:none}.awards .yr{color:var(--blue);font-style:italic}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{background:#fff;border:1px solid var(--blue-l);border-top:3px solid var(--rose);padding:1.4rem}
+.card ul{list-style:none;font-size:.95rem}.card li{padding:.35rem 0 .35rem 1.1em;position:relative}
+.card li::before{content:"❧";position:absolute;left:0;color:var(--rose)}
+.visit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}.visit-grid .lace{padding:1.6rem}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+td{padding:.4rem 0;border-bottom:1px dotted var(--blue-l)}td:last-child{text-align:right;color:var(--blue-d)}
+a{color:var(--rose-d);word-break:break-word}
+footer{background:var(--blue-d);color:var(--blue-l);text-align:center;padding:1.6rem 1.25rem;font-size:.9rem}
+footer .note{font-style:italic;opacity:.75;margin-top:.5rem}
+@media(max-width:800px){.about-grid,.menu-grid,.visit-grid{grid-template-columns:1fr}section{padding:2.5rem 0}.lace{padding:1.6rem}}
+</style>
+</head>
+<body>
+<header><div class="scallop"></div><div class="hero"><div class="brand">Northampton · Since 2011</div><h1>Dreams Coffee Lounge</h1><p class="est">An award-winning independent tea room in the heart of St Giles Street</p><span class="award">Independent Tea Room Cafe of the Year · 2016 &amp; 2017</span></div><nav><ul><li><a href="#about">About</a></li><li><a href="#menu">Menu</a></li><li><a href="#visit">Visit</a></li><li><a href="#contact">Contact</a></li></ul></nav><div class="scallop"></div></header>
+<main class="wrap">
+<section id="about"><h2>Our Story</h2><p class="sub">Independent, welcoming and proudly local since 2011</p><div class="about-grid"><div class="lace"><p>Dreams Coffee Lounge is an award-winning independent tea room on St Giles Street in Northampton.</p><p>Whether you settle in for a leisurely brunch with free WiFi or call in for homemade soup and a toasted sandwich, you will find breakfast, brunch, lunch and afternoon tea — with homemade cakes, including gluten- and dairy-free options.</p><p class="divider">❦ ❦ ❦</p></div><div class="awards"><h3>Our Awards</h3><ul><li><span class="yr">2017</span><br>Northamptonshire Food and Drink Awards — Independent Tea Room Cafe of the Year</li><li><span class="yr">2016</span><br>Northamptonshire Food and Drink Awards — Independent Tea Room Cafe of the Year</li></ul></div></div></section>
+<section id="menu"><h2>Menu Highlights</h2><p class="sub">Breakfast · Brunch · Lunch · Afternoon Tea</p><div class="menu-grid">
+<div class="card"><h3>Breakfast &amp; Brunch</h3><ul><li>The Dreams Breakfast</li><li>Vegetarian breakfast</li><li>Breakfast burritos</li><li>Eggs Benedict</li></ul></div>
+<div class="card"><h3>Lunch &amp; Light Bites</h3><ul><li>Homemade soup</li><li>Toasted sandwiches &amp; wraps</li><li>Paninis</li><li>Buffet lunch for up to 20</li></ul></div>
+<div class="card"><h3>Cakes &amp; Afternoon Tea</h3><ul><li>Homemade cakes</li><li>Gluten-free options</li><li>Dairy-free options</li><li>Afternoon tea</li></ul></div>
+</div></section>
+<section id="visit"><h2>Visit Us</h2><p class="sub">Dine in or take away — dogs welcome</p><div class="visit-grid">
+<div class="lace"><h3>Find Us</h3><p>59 St Giles Street<br>Northampton<br>NN1 1JF</p><p>Free WiFi · Dine-in &amp; takeout · Dog-friendly</p></div>
+<div class="lace"><h3>Opening Hours</h3><table><tr><td>Monday – Friday</td><td>10am – 3pm</td></tr><tr><td>Saturday</td><td>9:30am – 3pm</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table></div>
+<div class="lace" id="contact"><h3>Get in Touch</h3><p>Phone:<br><a href="tel:01604815545">01604 815545</a></p><p>Email:<br><a href="mailto:dreamscoffeelounge@gmail.com">dreamscoffeelounge@gmail.com</a></p><p>Also find us on Facebook.</p></div>
+</div></section>
+</main>
+<div class="scallop"></div>
+<footer><p>Dreams Coffee Lounge · 59 St Giles Street, Northampton NN1 1JF · 01604 815545</p><p class="note">Free preview concept — not the official website.</p></footer>
+</body>
+</html>

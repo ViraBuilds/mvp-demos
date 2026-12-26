@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sam&Amy Nail Salon — Aberdeen</title>
+<meta name="description" content="Sam&Amy Nail Salon in Aberdeen. Classic manicures and pedicures, intricate nail art, BIAB, acrylic and gel extensions. Ladies and gentlemen welcome.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FFF9F1;--cream2:#F7EDDC;--lilac:#C4A8D8;--lilac-deep:#8B6BAE;--lilac-soft:#EBE0F4;--ink:#2E2A33;--muted:#6B6575;--pink:#E8B4C8;--mint:#A9CBB8;--butter:#EAD9A8;--r:20px;--shadow:0 12px 34px rgba(90,65,120,.10)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;line-height:1.15}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+section{padding:88px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--lilac-deep);font-weight:600}
+.eyebrow::before,.eyebrow::after{content:"";width:26px;height:1px;background:var(--lilac)}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:16px 0 14px}
+.lead{color:var(--muted);max-width:58ch}
+.sec-head{margin-bottom:48px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,249,241,.88);backdrop-filter:blur(12px);border-bottom:1px solid #EDE3D3}
+.nav-in{display:flex;justify-content:space-between;align-items:center;height:68px}
+.brand{font-family:'Fraunces',serif;font-size:1.45rem;font-weight:600;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--lilac-deep)}
+.nav-links{display:flex;gap:30px;list-style:none;align-items:center}
+.nav-links a{color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:500;position:relative}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;background:var(--lilac);transition:width .3s}
+.nav-links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;transition:all .3s;border:2px solid transparent}
+.btn svg{width:16px;height:16px}
+.btn-solid{background:var(--lilac-deep);color:#fff}
+.btn-solid:hover{background:#7A5A9C;transform:translateY(-2px);box-shadow:0 10px 24px rgba(139,107,174,.35)}
+.btn-ghost{border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream)}
+.hero{position:relative;padding:104px 0 96px;background:radial-gradient(720px 460px at 88% 6%,rgba(196,168,216,.32),transparent 65%),radial-gradient(560px 400px at 4% 96%,rgba(232,180,200,.22),transparent 60%)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.2rem);margin:18px 0 20px}
+.hero h1 em{font-style:italic;color:var(--lilac-deep)}
+.hero .lead{margin-bottom:34px;font-size:1.06rem}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.hero-chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid #EDE3D3;color:var(--lilac-deep)}
+.bottles{display:flex;justify-content:center;align-items:flex-end;gap:28px;min-height:340px}
+.bottle{display:flex;flex-direction:column;align-items:center;animation:float 5.5s ease-in-out infinite}
+.bottle .cap{width:34px;height:56px;background:var(--ink);border-radius:6px 6px 3px 3px;position:relative;z-index:2}
+.bottle .neck{width:22px;height:12px;background:rgba(46,42,51,.22)}
+.bottle .body{width:92px;height:118px;border-radius:16px 16px 22px 22px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.bottle .body::after{content:"";position:absolute;top:14px;left:13px;width:14px;height:70px;border-radius:8px;background:rgba(255,255,255,.45)}
+.bottle .label{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);background:rgba(255,249,241,.92);border-radius:8px;padding:4px 10px;font-size:.6rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);z-index:2;white-space:nowrap}
+.bottle.big .body{width:112px;height:144px}.bottle.big .cap{width:40px;height:66px}
+.bottle.b1{animation-delay:.7s}.bottle.b2{animation-delay:1.4s}.bottle.b3{animation-delay:0s}.bottle.b4{animation-delay:2.1s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-13px) rotate(-1.5deg)}}
+.services{background:var(--lilac-soft)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:#fff;border-radius:var(--r);padding:32px 28px;box-shadow:var(--shadow);transition:transform .35s,box-shadow .35s;position:relative;overflow:hidden}
+.svc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--lilac)}
+.svc:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(90,65,120,.16)}
+.svc .ico{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;margin-bottom:18px;background:var(--lilac-soft);color:var(--lilac-deep)}
+.svc .ico svg{width:27px;height:27px}
+.svc h3{font-size:1.32rem;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:.93rem}
+.welcome-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.welcome-art{border-radius:var(--r);background:linear-gradient(150deg,var(--lilac),var(--lilac-deep));min-height:380px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:16px;padding:44px;text-align:center;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.welcome-art::before,.welcome-art::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.12)}
+.welcome-art::before{width:260px;height:260px;top:-90px;right:-70px}
+.welcome-art::after{width:200px;height:200px;bottom:-80px;left:-60px}
+.welcome-art h3{font-size:2.1rem;position:relative;z-index:1}
+.welcome-art p{max-width:36ch;color:rgba(255,255,255,.88);position:relative;z-index:1}
+.swatches{display:flex;gap:10px;position:relative;z-index:1}
+.swatches i{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.65);display:block}
+.points{list-style:none;display:grid;gap:14px;margin-top:26px}
+.points li{display:flex;gap:14px;align-items:flex-start}
+.points .tick{flex:none;width:26px;height:26px;border-radius:50%;background:var(--lilac-soft);color:var(--lilac-deep);display:grid;place-items:center;margin-top:2px}
+.points .tick svg{width:14px;height:14px}
+.visit{background:var(--cream2)}
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.vcard{background:#fff;border-radius:var(--r);padding:34px;box-shadow:var(--shadow)}
+.vcard h3{font-size:1.45rem;margin-bottom:18px}
+.vline{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-top:1px solid #F0E6D6;font-size:.95rem}
+.vline:first-of-type{border-top:0;padding-top:0}
+.vline svg{flex:none;width:19px;height:19px;color:var(--lilac-deep);margin-top:3px}
+.vline a{color:var(--lilac-deep);text-decoration:none;font-weight:600}
+.vline a:hover{text-decoration:underline}
+.hours{width:100%;border-collapse:collapse;font-size:.94rem}
+.hours td{padding:11px 4px;border-bottom:1px solid #F0E6D6}
+.hours td:last-child{text-align:right;color:var(--muted)}
+.hours tr.closed td{color:#B9B0A4}
+.hours tr.closed td:last-child{font-style:italic}
+.book-note{margin-top:18px;background:var(--lilac-soft);border-radius:14px;padding:16px 18px;font-size:.9rem}
+.book-note b{color:var(--lilac-deep)}
+footer{background:var(--ink);color:#C9C2D4;padding:56px 0 36px}
+.foot-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer h4{font-family:'Fraunces',serif;color:#fff;font-size:1.4rem;font-weight:600;margin-bottom:10px}
+footer a{color:#C9C2D4;text-decoration:none}
+footer a:hover{color:#fff}
+.f-line{display:flex;gap:10px;align-items:center;padding:4px 0;font-size:.9rem}
+.f-line svg{width:15px;height:15px;color:var(--lilac)}
+.foot-note{text-align:center;font-size:.8rem;color:#8B8499;padding-top:26px}
+@media(max-width:880px){.nav-links{display:none}.hero-grid,.welcome-grid,.visit-grid{grid-template-columns:1fr}.svc-grid{grid-template-columns:repeat(2,1fr)}.hero{padding:72px 0}section{padding:64px 0}.bottles{min-height:300px}}
+@media(max-width:560px){.svc-grid{grid-template-columns:1fr}.bottle .body{width:76px;height:100px}.bottle.big .body{width:92px;height:122px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap nav-in">
+<a class="brand" href="#top">Sam<span>&amp;</span>Amy</a>
+<ul class="nav-links"><li><a href="#services">Services</a></li><li><a href="#welcome">Welcome</a></li><li><a href="#visit">Visit Us</a></li></ul>
+<a class="btn btn-solid" href="tel:+441224917333"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call to Book</a>
+</div></nav>
+<header class="hero" id="top"><div class="wrap hero-grid">
+<div class="reveal in">
+<span class="eyebrow">Nail Salon · Aberdeen, Scotland</span>
+<h1>Fresh nails, <em>your way.</em></h1>
+<p class="lead">From classic manicures to intricate bespoke nail art, Sam&amp;Amy is Aberdeen's friendly spot for beautiful hands and feet. Ladies and gentlemen welcome.</p>
+<div class="hero-cta">
+<a class="btn btn-solid" href="tel:+441224917333"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>01224 917333</a>
+<a class="btn btn-ghost" href="#services">Explore Services</a>
+</div>
+<div class="hero-chips"><span class="chip">BIAB</span><span class="chip">Nail Art</span><span class="chip">Gel Extensions</span><span class="chip">Acrylic</span></div>
+</div>
+<div class="bottles reveal in" aria-hidden="true">
+<div class="bottle b1"><div class="cap"></div><div class="neck"></div><div class="body" style="background:linear-gradient(160deg,#D8C2EC,#B08FD4)"><span class="label">Lilac</span></div></div>
+<div class="bottle big b2"><div class="cap"></div><div class="neck"></div><div class="body" style="background:linear-gradient(160deg,#E8B4C8,#D48CA8)"><span class="label">Blush</span></div></div>
+<div class="bottle b3"><div class="cap"></div><div class="neck"></div><div class="body" style="background:linear-gradient(160deg,#A9CBB8,#7FA892)"><span class="label">Mint</span></div></div>
+<div class="bottle b4"><div class="cap"></div><div class="neck"></div><div class="body" style="background:linear-gradient(160deg,#EAD9A8,#D4BC78)"><span class="label">Butter</span></div></div>
+</div>
+</div></header>
+<section class="services" id="services"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">What We Do</span><h2>Services for every style</h2><p class="lead">Whether you love a clean classic finish or a one-of-a-kind design, there is a treatment here with your name on it.</p></div>
+<div class="svc-grid">
+<div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.5-9C.9 8.9 2.6 5 6.2 5c2 0 3.4 1.1 4.3 2.4h3C14.4 6.1 15.8 5 17.8 5c3.6 0 5.3 3.9 3.7 7C19 16.4 12 21 12 21z"/></svg></div><h3>Classic Manicures</h3><p>Timeless care for hands and nails — shaped, tidied and polished to a flawless finish.</p></div>
+<div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 6.9L21 11l-6.6 2.1L12 20l-2.4-6.9L3 11l6.6-2.1z"/></svg></div><h3>Intricate Nail Art</h3><p>Bespoke designs created just for you — bring an idea, leave with a miniature masterpiece.</p></div>
+<div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5-2 8-6.5 8-12V5l-8-3-8 3v5c0 5.5 3 10 8 12z"/></svg></div><h3>BIAB Treatments</h3><p>Builder-in-a-bottle strength and structure for a natural, long-lasting finish.</p></div>
+<div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c6-1 14-7 16-16-9 2-15 10-16 16z"/><path d="M4 20c2-6 6-10 12-12"/></svg></div><h3>Acrylic Nails</h3><p>Strong, sculpted enhancements in the length and shape that suits you best.</p></div>
+<div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8c2 2 4.5 3 7 3s5-1 7-3M5 16c2-2 4.5-3 7-3s5 1 7 3"/></svg></div><h3>Gel Extensions</h3><p>Lightweight gel length with a glossy, natural-looking result.</p></div>
+<div class="svc reveal"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17a9 9 0 0 1 18 0M6 17a6 6 0 0 1 12 0M9 17a3 3 0 0 1 6 0"/></svg></div><h3>Ombre Nails</h3><p>Soft, seamless colour fades — from subtle neutrals to bold statement blends.</p></div>
+</div></div></section>
+<section id="welcome"><div class="wrap welcome-grid">
+<div class="reveal">
+<span class="eyebrow">Everyone Welcome</span>
+<h2>A salon that feels like a treat</h2>
+<p class="lead">Sam&amp;Amy is a fresh, modern nail salon on George Street in Aberdeen. Come in for a quick tidy-up, a full set of extensions, or a bespoke design you have been dreaming about.</p>
+<ul class="points">
+<li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Ladies and gentlemen welcome</b> — great nails are for everyone.</span></li>
+<li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Classic and creative</b> — from manicures and pedicures to intricate art.</span></li>
+<li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Easy booking</b> — via Setmore, Facebook or Instagram.</span></li>
+</ul>
+</div>
+<div class="welcome-art reveal"><h3>Pick your shade</h3><p>Lilac, blush, mint, butter — or something entirely your own. The colour wall is waiting.</p><div class="swatches"><i style="background:#C4A8D8"></i><i style="background:#E8B4C8"></i><i style="background:#A9CBB8"></i><i style="background:#EAD9A8"></i><i style="background:#FFF9F1"></i></div></div>
+</div></section>
+<section class="visit" id="visit"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Find Us</span><h2>Visit Sam&amp;Amy</h2><p class="lead">Pop in on George Street, give us a call, or book through your favourite channel.</p></div>
+<div class="visit-grid">
+<div class="vcard reveal"><h3>Get in touch</h3>
+<div class="vline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>280 George Street<br>Aberdeen AB25 1HL</span></div>
+<div class="vline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+441224917333">01224 917333</a></div>
+<div class="vline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg><a href="mailto:sam_amy_nail_salon@hotmail.com">sam_amy_nail_salon@hotmail.com</a></div>
+<div class="book-note"><b>Booking:</b> Book via Setmore, Facebook, or Instagram <b>@sam_amy_nail_salon</b>.</div>
+</div>
+<div class="vcard reveal"><h3>Opening hours</h3>
+<table class="hours">
+<tr><td>Monday – Friday</td><td>9:00 am – 6:30 pm</td></tr>
+<tr><td>Saturday</td><td>9:00 am – 6:00 pm</td></tr>
+<tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+</table>
+</div>
+</div></div></section>
+<footer><div class="wrap">
+<div class="foot-grid">
+<div><h4>Sam&amp;Amy Nail Salon</h4><p style="font-size:.9rem;max-width:34ch">Fresh, modern nails in the heart of Aberdeen. Ladies and gentlemen welcome.</p></div>
+<div>
+<div class="f-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6-7-11a7 7 0 0 1 14 0c0 5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>280 George Street, Aberdeen AB25 1HL</span></div>
+<div class="f-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+441224917333">01224 917333</a></div>
+<div class="f-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg><a href="mailto:sam_amy_nail_salon@hotmail.com">sam_amy_nail_salon@hotmail.com</a></div>
+</div></div>
+<p class="foot-note">Free preview made for Sam&Amy Nail Salon — happy to adjust anything</p>
+</div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

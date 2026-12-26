@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe St Pierre — French Cafe in Canterbury</title>
+<meta name="description" content="Family-run French-style cafe in Canterbury since 1995. Fresh baguettes, croque monsieur, patisserie and specialty coffee. Courtyard garden, dog-friendly, takeout.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FAF5EA; --cream-2:#F3EAD8; --paper:#FFFDF7;
+  --green:#1E3B2E; --green-deep:#142B21;
+  --brass:#B08D3C; --brass-light:#D9B25F;
+  --ink:#2B2620; --muted:#7A6F5E; --line:#E4D7BE;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:600;line-height:1.15}
+.wrap{width:min(1100px,92%);margin:0 auto}
+/* awning + checker motifs */
+.awning{height:16px;background:repeating-linear-gradient(90deg,var(--green) 0 42px,var(--cream) 42px 84px)}
+.checker{height:24px;background:conic-gradient(var(--green) 25%,var(--cream) 0 50%,var(--green) 0 75%,var(--cream) 0) 0 0/24px 24px}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(250,245,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;justify-content:space-between;align-items:center;padding:14px 0;gap:16px}
+.brand{font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:700;color:var(--green);text-decoration:none}
+.brand span{color:var(--brass);font-style:italic;font-weight:500}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
+.nav-links a{color:var(--green);text-decoration:none;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.nav-links a:hover{color:var(--brass)}
+.nav-call{background:var(--green);color:var(--cream)!important;padding:9px 18px;border-radius:999px;display:inline-flex;gap:8px;align-items:center}
+.nav-call svg{width:14px;height:14px;fill:var(--brass-light)}
+.nav-call:hover{background:var(--green-deep)}
+@media(max-width:760px){.nav-links{gap:16px}.nav-links li:not(:last-child){display:none}}
+/* hero */
+.hero{background:radial-gradient(1000px 500px at 50% -10%,#2A4F3D 0%,var(--green) 55%,var(--green-deep) 100%);color:var(--cream);text-align:center;padding:96px 0 84px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:18px;border:1px solid rgba(217,178,95,.35);pointer-events:none}
+.hero-in{position:relative}
+.est{display:inline-block;border:1px solid var(--brass-light);color:var(--brass-light);padding:7px 20px;border-radius:999px;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:600;margin:28px 0 18px}
+.hero h1 em{color:var(--brass-light);font-style:italic}
+.hero .sub{max-width:600px;margin:0 auto;font-weight:300;font-size:1.08rem;color:rgba(250,245,234,.85)}
+.hero-cta{margin-top:36px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 32px;border-radius:999px;text-decoration:none;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;transition:transform .25s,box-shadow .25s}
+.btn svg{width:16px;height:16px}
+.btn-solid{background:var(--brass);color:#fff;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.btn-solid svg{fill:#fff}
+.btn-solid:hover{transform:translateY(-2px);background:#9C7C33}
+.btn-ghost{border:1px solid rgba(250,245,234,.6);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--brass-light);color:var(--brass-light)}
+.hero-strip{margin:56px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(217,178,95,.25);border:1px solid rgba(217,178,95,.25);max-width:880px}
+.hero-strip div{background:rgba(20,43,33,.55);padding:18px 10px;font-size:.8rem;color:rgba(250,245,234,.8);letter-spacing:.06em}
+.hero-strip b{display:block;font-family:'Playfair Display',serif;color:var(--brass-light);font-size:1rem;margin-bottom:2px}
+@media(max-width:700px){.hero-strip{grid-template-columns:repeat(2,1fr)}}
+section{padding:84px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 52px}
+.kicker{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);font-weight:600;display:block;margin-bottom:12px}
+.sec-head h2{font-size:clamp(2rem,4.5vw,2.9rem);color:var(--green);font-weight:600}
+.sec-head p{margin-top:14px;color:var(--muted);font-weight:300}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.menu{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+@media(max-width:760px){.menu-grid{grid-template-columns:1fr}}
+.menu-card{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:30px 28px;position:relative;overflow:hidden}
+.menu-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--brass),var(--brass-light))}
+.menu-card h3{font-size:1.55rem;color:var(--green);font-weight:600;display:flex;align-items:center;gap:10px}
+.menu-card h3 svg{width:20px;height:20px;fill:var(--brass);flex:none}
+.menu-card ul{list-style:none;margin-top:16px}
+.menu-card li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:.95rem;color:#3D382E;display:flex;justify-content:space-between;gap:14px}
+.menu-card li:last-child{border-bottom:0}
+.menu-card li i{font-style:italic;color:var(--muted);font-family:'Cormorant Garamond',serif;font-size:1rem}
+.menu-note{margin-top:34px;text-align:center;font-size:.85rem;color:var(--muted);letter-spacing:.04em}
+.menu-note b{color:var(--green);font-weight:600}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:36px}}
+.about h2{font-size:clamp(2rem,4vw,2.7rem);color:var(--green);margin:10px 0 18px}
+.about p{color:#4A4438;margin-bottom:14px;font-weight:300}
+.about .drop::first-letter{font-family:'Playfair Display',serif;font-size:3.4em;float:left;line-height:.85;padding:4px 10px 0 0;color:var(--brass);font-weight:600}
+.sig{margin-top:22px;font-family:'Playfair Display',serif;font-style:italic;font-size:1.25rem;color:var(--green)}
+.sig b{display:block;font-family:'Jost',sans-serif;font-style:normal;font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);font-weight:600;margin-top:6px}
+.about-art{position:relative;border-radius:16px;aspect-ratio:4/5;background:radial-gradient(circle at 70% 25%,rgba(217,178,95,.55),transparent 42%),linear-gradient(150deg,var(--green) 0%,var(--green-deep) 100%);overflow:hidden;box-shadow:0 24px 60px rgba(20,43,33,.25)}
+.about-art::before{content:"";position:absolute;inset:14px;border:1px solid rgba(217,178,95,.5);border-radius:10px}
+.about-art::after{content:"";position:absolute;inset:0;background:conic-gradient(rgba(250,245,234,.06) 25%,transparent 0 50%,rgba(250,245,234,.06) 0 75%,transparent 0) 0 0/48px 48px}
+.about-art .art-txt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--cream);z-index:1}
+.about-art .art-txt strong{font-family:'Playfair Display',serif;font-size:clamp(3rem,8vw,4.6rem);font-weight:600;color:var(--brass-light);line-height:1}
+.about-art .art-txt span{font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;margin-top:10px;font-weight:400}
+.features{background:var(--cream-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+@media(max-width:760px){.feat-grid{grid-template-columns:1fr}}
+.feat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:34px 28px;text-align:center;transition:transform .3s,box-shadow .3s}
+.feat:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(30,59,46,.12)}
+.feat-ic{width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center}
+.feat-ic svg{width:26px;height:26px;fill:var(--brass-light)}
+.feat h3{font-size:1.4rem;color:var(--green);font-weight:600}
+.feat p{margin-top:8px;font-size:.93rem;color:var(--muted);font-weight:300}
+.visit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+@media(max-width:760px){.visit-grid{grid-template-columns:1fr}}
+.vcard{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:30px;display:flex;gap:18px;align-items:flex-start}
+.vcard svg{width:22px;height:22px;fill:var(--brass);flex:none;margin-top:4px}
+.vcard h3{font-size:1.25rem;color:var(--green);margin-bottom:6px}
+.vcard p,.vcard a{font-size:.95rem;color:#4A4438;text-decoration:none;font-weight:300}
+.vcard a:hover{color:var(--brass)}
+.hours-row{display:flex;justify-content:space-between;border-bottom:1px dashed var(--line);padding:5px 0;font-size:.95rem;color:#4A4438}
+.hours-row b{font-weight:500;color:var(--green)}
+.visit-cta{margin-top:40px;text-align:center}
+footer{background:var(--green-deep);color:rgba(250,245,234,.85)}
+.foot-in{padding:52px 0 0;text-align:center}
+.foot-brand{font-family:'Playfair Display',serif;font-size:1.6rem;color:var(--cream);font-weight:600}
+.foot-brand span{color:var(--brass-light);font-style:italic;font-weight:500}
+.foot-contact{margin-top:14px;font-size:.9rem;font-weight:300;display:flex;justify-content:center;gap:8px 22px;flex-wrap:wrap}
+.foot-contact a{color:var(--brass-light);text-decoration:none}
+.foot-note{margin-top:34px;padding:18px 0;border-top:1px solid rgba(250,245,234,.14);font-size:.8rem;color:rgba(250,245,234,.6);font-weight:300}
+@media (prefers-reduced-motion:reduce){.rv{transition:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="awning"></div>
+<nav>
+<div class="wrap nav-in">
+<a class="brand" href="#top">Cafe St Pierre <span>· Canterbury</span></a>
+<ul class="nav-links">
+<li><a href="#menu">Menu</a></li>
+<li><a href="#about">Our Story</a></li>
+<li><a href="#features">The Cafe</a></li>
+<li><a href="#visit">Visit Us</a></li>
+<li><a class="nav-call" href="tel:+441227456791"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call Us</a></li>
+</ul>
+</div>
+</nav>
+<header class="hero" id="top">
+<div class="wrap hero-in">
+<span class="est">Established 1995</span>
+<h1>A little piece of <em>Paris</em><br>in Canterbury</h1>
+<p class="sub">Family-run and French at heart — fresh-baked baguettes, proper patisserie and specialty coffee, served with a warm welcome every day of the week.</p>
+<div class="hero-cta">
+<a class="btn btn-solid" href="tel:+441227456791"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call 01227 456791</a>
+<a class="btn btn-ghost" href="#menu">View the Menu</a>
+</div>
+<div class="hero-strip">
+<div><b>Baked Daily</b>Baguettes du Jour</div>
+<div><b>Everyone Welcome</b>Dog-Friendly</div>
+<div><b>Sunny Corner</b>Courtyard Garden</div>
+<div><b>On the Go</b>Takeout Available</div>
+</div>
+</div>
+</header>
+<section class="menu" id="menu">
+<div class="wrap">
+<div class="sec-head rv"><span class="kicker">Menu Highlights</span><h2>From the Kitchen &amp; the Counter</h2><p>Classic French cafe fare, made fresh — with vegetarian, vegan and gluten-free options across the menu.</p></div>
+<div class="menu-grid">
+<div class="menu-card rv"><h3><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 9 9 0 0 0-9-9zm.5 4v5.3l4 2.4-.8 1.3-4.7-2.9V7z"/></svg>Petit Déjeuner</h3><ul>
+<li>Petit déjeuner à la française <i>the traditional French breakfast</i></li>
+<li>Pain au chocolat <i>baked fresh each morning</i></li>
+<li>Apricot danish <i>golden &amp; buttery</i></li>
+<li>Honey cake <i>a sweet house favourite</i></li></ul></div>
+<div class="menu-card rv"><h3><svg viewBox="0 0 24 24"><path d="M4 3h16v2H4zm-1 4h18a1 1 0 0 1 1 1 5 5 0 0 1-4.6 5H14v4h3v2H7v-2h3v-4H6.6A5 5 0 0 1 2 8a1 1 0 0 1 1-1z"/></svg>Savoury</h3><ul>
+<li>Baguette du Jour <i>a changing board, baked fresh daily</i></li>
+<li>Croque monsieur <i>grilled the classic way</i></li>
+<li>Quiches &amp; savoury croissants <i>rotating daily selection</i></li>
+<li>Paninis &amp; seasonal soups <i>warm and hearty</i></li></ul></div>
+<div class="menu-card rv"><h3><svg viewBox="0 0 24 24"><path d="M12 2a4 4 0 0 1 4 4 4 4 0 0 1-.6 2.1A4 4 0 0 1 19 12a4 4 0 0 1-2.4 3.7A4 4 0 0 1 12 22a4 4 0 0 1-4.6-6.3A4 4 0 0 1 5 12a4 4 0 0 1 3.6-3.9A4 4 0 0 1 12 2z"/></svg>Patisserie</h3><ul>
+<li>Tarte tatin <i>caramelised apple, all-butter pastry</i></li>
+<li>Honey cake <i>moist &amp; fragrant</i></li>
+<li>Apricot danish <i>a morning treat</i></li>
+<li>Pain au chocolat <i>flaky layers of chocolate</i></li></ul></div>
+<div class="menu-card rv"><h3><svg viewBox="0 0 24 24"><path d="M18 8h1a3 3 0 0 1 0 6h-1a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6v-2a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6zm1 4a1 1 0 0 0 0-2h-1v2zM4 6h12v2H4z"/></svg>Drinks</h3><ul>
+<li>Specialty coffee <i>carefully brewed</i></li>
+<li>Café au lait <i>a French institution</i></li>
+<li>Hot chocolate <i>rich and comforting</i></li>
+<li>More from the counter <i>ask about today's selection</i></li></ul></div>
+</div>
+<p class="menu-note rv"><b>Vegetarian, vegan and gluten-free options</b> are available across the menu — just ask when you order.</p>
+</div>
+</section>
+<section class="about" id="about">
+<div class="wrap about-grid">
+<div class="rv">
+<span class="kicker">Our Story</span>
+<h2>Family-Run Since 1995</h2>
+<p class="drop">For nearly three decades, Cafe St Pierre has been bringing a taste of France to the heart of Canterbury. What began as a small family venture on St Peters Street remains exactly that today — a family-run cafe where the welcome is as warm as the oven.</p>
+<p>Our baguettes are baked fresh every day, and our Baguette du Jour board changes with whatever inspires the kitchen that morning. Alongside them you'll find classic French cooking — croque monsieur, quiches, tarte tatin — served simply and well, in the courtyard garden or wrapped up for the road.</p>
+<p class="sig">"Bienvenue — we look forward to seeing you."<b>Cafe St Pierre · 41 St Peters Street, Canterbury</b></p>
+</div>
+<div class="about-art rv" aria-hidden="true"><div class="art-txt"><strong>1995</strong><span>Family-Run · French-Style</span><span style="letter-spacing:.14em;margin-top:4px">Canterbury, Kent</span></div></div>
+</div>
+</section>
+<section class="features" id="features">
+<div class="wrap">
+<div class="sec-head rv"><span class="kicker">The Cafe</span><h2>Simple Pleasures, Done Properly</h2></div>
+<div class="feat-grid">
+<div class="feat rv"><div class="feat-ic"><svg viewBox="0 0 24 24"><path d="M12 3 3 10h2v10h4v-6h6v6h4V10h2zM12 5.7 18.3 10H5.7z"/></svg></div><h3>Courtyard Garden</h3><p>Take a seat outside in our courtyard garden — a quiet spot for your morning coffee or a lazy afternoon slice of tarte tatin.</p></div>
+<div class="feat rv"><div class="feat-ic"><svg viewBox="0 0 24 24"><path d="M4.5 9a2.5 2.5 0 1 1 2.5 2.5c-.3 0-.6-.1-.9-.2L4.6 13H7v3H4l1.5 3H7v3H3l-2-4V15l3-4.5V9.7zM17 4h4l-1.7 4.5L21 13v4l-2 4h-4v-3h1.5L18 15h-3v-3h2.4l-1.5-1.7c-.3.1-.6.2-.9.2A2.5 2.5 0 1 1 17 8z"/></svg></div><h3>Dog-Friendly</h3><p>Four-legged friends are always welcome, whether you're settling in for brunch or just stopping by for a panini and a coffee.</p></div>
+<div class="feat rv"><div class="feat-ic"><svg viewBox="0 0 24 24"><path d="M3 4h14v6h2a3 3 0 0 1 3 3v4h-2a2 2 0 0 1-4 0H8a2 2 0 0 1-4 0H2v-4a2 2 0 0 1 2-2V6L3 4zm2 4h10V6H5v2z"/></svg></div><h3>Takeout Available</h3><p>Fresh baguettes, pastries and coffee to go — perfect for a picnic by the river or a walk through the city.</p></div>
+</div>
+</div>
+</section>
+<section class="visit" id="visit">
+<div class="wrap">
+<div class="sec-head rv"><span class="kicker">Visit Us</span><h2>Find Us on St Peters Street</h2><p>Right in the heart of Canterbury — pop in, call ahead, or drop us an email.</p></div>
+<div class="visit-grid">
+<div class="vcard rv"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.2-7 13-7 13S5 14.2 5 9a7 7 0 0 1 7-7zm0 9.5A2.5 2.5 0 1 0 12 6.5a2.5 2.5 0 0 0 0 5z"/></svg><div><h3>Address</h3><p>41 St Peters Street<br>Canterbury CT1 2BG</p></div></div>
+<div class="vcard rv"><svg viewBox="0 0 24 24"><path d="M7 2h2v2h6V2h2v2h3v18H4V4h3V2zm13 8H4v10h16V10zM4 8h16V6H4v2z"/></svg><div style="flex:1"><h3>Opening Hours</h3><div class="hours-row"><b>Monday – Saturday</b><span>8:00am – 6:00pm</span></div><div class="hours-row"><b>Sunday</b><span>9:00am – 5:30pm</span></div></div></div>
+<div class="vcard rv"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><div><h3>Phone</h3><p><a href="tel:+441227456791">01227 456791</a></p></div></div>
+<div class="vcard rv"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2v.4l8 5.3 8-5.3V7H4zm0 2.9V17h16V9.9l-8 5.2-8-5.2z"/></svg><div><h3>Email</h3><p><a href="mailto:cafestpierre41@gmail.com">cafestpierre41@gmail.com</a></p></div></div>
+</div>
+<div class="visit-cta rv"><a class="btn btn-solid" href="tel:+441227456791"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>Call to Reserve Your Table</a></div>
+</div>
+</section>
+<div class="checker"></div>
+<footer>
+<div class="wrap foot-in">
+<div class="foot-brand">Cafe St Pierre <span>· Canterbury</span></div>
+<div class="foot-contact"><span>41 St Peters Street, Canterbury CT1 2BG</span><a href="tel:+441227456791">01227 456791</a><a href="mailto:cafestpierre41@gmail.com">cafestpierre41@gmail.com</a></div>
+<p class="foot-note">Family-run since 1995 · Mon–Sat 8am–6pm, Sun 9am–5:30pm · Free preview made for Cafe St Pierre — happy to adjust anything</p>
+</div>
+</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

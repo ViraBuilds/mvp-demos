@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>سالن زیبایی موژان | تمامی خدمات زیبایی و آرایشی</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#081b24;--teal:#0e2c39;--teal-light:#164254;--coral:#ff8e72;--peach:#ffc0ad;--peach-soft:#ffe6de;--ink:#f7fbfc;--muted:#a9c4cf;--line:rgba(255,192,173,.2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-family:'Vazirmatn',sans-serif;background:var(--navy);color:var(--ink);-webkit-font-smoothing:antialiased}
+body{overflow-x:hidden;padding-bottom:74px;background:var(--navy)}
+a{color:inherit;text-decoration:none}
+.container{width:min(1060px,92%);margin:0 auto}
+header{position:sticky;top:0;z-index:40;background:rgba(8,27,36,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:13px 0;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.08rem;color:var(--peach-soft)}
+.brand svg{width:24px;height:24px;color:var(--coral)}
+.nav-links{display:none;gap:22px;font-size:.9rem;color:var(--muted)}
+.nav-links a:hover{color:var(--peach)}
+.nav-cta{display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border-radius:10px;background:linear-gradient(135deg,var(--coral),#f07154);color:var(--navy);font-weight:800;font-size:.85rem;transition:transform .2s}
+.nav-cta:hover{transform:translateY(-1px)}
+.hero-wrap{position:relative;overflow:hidden;padding:38px 0 88px;background:radial-gradient(circle at 18% 15%,rgba(255,142,114,.18),transparent 42%),linear-gradient(155deg,var(--teal-light),var(--teal) 52%,var(--navy) 100%)}
+.hero-wrap::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:68px;background:var(--navy);clip-path:polygon(0 100%,100% 0,100% 100%);pointer-events:none}
+.diag-band{position:absolute;top:-40px;left:-15%;right:-15%;height:190px;background:linear-gradient(90deg,rgba(255,142,114,.14),rgba(255,192,173,.03));transform:rotate(-5deg);border-top:1px solid rgba(255,192,173,.16);border-bottom:1px solid rgba(255,192,173,.12);pointer-events:none}
+.hero-grid{position:relative;z-index:2;display:grid;gap:28px;align-items:center}
+.hero-copy{text-align:center}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:999px;background:rgba(255,142,114,.15);border:1px solid rgba(255,142,114,.42);color:var(--peach-soft);font-size:.8rem;font-weight:700;margin-bottom:16px}
+.badge svg{width:15px;height:15px;color:var(--coral)}
+h1{font-size:clamp(2rem,6vw,3.2rem);font-weight:800;line-height:1.25;color:#fff;margin-bottom:12px}
+.slogan{font-size:clamp(1.02rem,2.6vw,1.22rem);color:var(--peach);margin-bottom:26px;font-weight:500;line-height:1.8}
+.hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 28px;border-radius:12px;background:linear-gradient(135deg,var(--peach),var(--coral));color:var(--navy);font-weight:800;font-size:1rem;box-shadow:0 14px 30px rgba(255,142,114,.25);transition:transform .25s}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:12px;border:1px solid var(--line);background:rgba(8,27,36,.45);color:var(--peach-soft);font-weight:600;font-size:.95rem}
+.hero-card{background:linear-gradient(145deg,rgba(22,66,84,.85),rgba(8,27,36,.92));border:1px solid rgba(255,192,173,.28);border-radius:20px;padding:24px;position:relative;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.hero-card::before{content:"";position:absolute;top:0;right:0;width:100%;height:5px;background:linear-gradient(90deg,var(--coral),var(--peach))}
+.hc-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed rgba(255,192,173,.18)}
+.hc-row:last-child{border-bottom:none;padding-bottom:0}
+.hc-ico{width:38px;height:38px;border-radius:10px;background:rgba(255,142,114,.16);color:var(--coral);display:grid;place-items:center;flex-shrink:0}
+.hc-ico svg{width:19px;height:19px}
+.hc-lbl{font-size:.78rem;color:var(--muted)}
+.hc-val{font-size:.94rem;font-weight:700;color:var(--peach-soft);margin-top:2px}
+section{padding:42px 0}
+.sec-head{margin-bottom:24px;display:flex;flex-direction:column;gap:5px}
+.sec-kicker{font-size:.82rem;color:var(--coral);font-weight:700}
+.sec-title{font-size:clamp(1.4rem,4vw,1.95rem);font-weight:800;color:#fff}
+.tiles-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tile{background:linear-gradient(160deg,rgba(22,66,84,.65),rgba(14,44,57,.95));border:1px solid var(--line);border-radius:16px;padding:18px 14px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;transition:transform .25s,border-color .25s}
+.tile:hover{transform:translateY(-3px);border-color:rgba(255,142,114,.55)}
+.tile-top{display:flex;align-items:center;gap:10px}
+.tile-ico{width:40px;height:40px;border-radius:11px;background:rgba(255,142,114,.15);border:1px solid rgba(255,142,114,.3);color:var(--peach);display:grid;place-items:center;flex-shrink:0}
+.tile-ico svg{width:20px;height:20px}
+.tile-title{font-size:1rem;font-weight:800;color:#fff;line-height:1.4}
+.tile-price{font-size:.78rem;color:var(--peach);background:rgba(8,27,36,.55);border:1px solid rgba(255,192,173,.16);border-radius:8px;padding:7px 10px;line-height:1.5}
+.hours-band{background:linear-gradient(135deg,rgba(255,142,114,.15),rgba(22,66,84,.75));border:1px solid rgba(255,142,114,.35);border-radius:18px;padding:22px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.hours-main{display:flex;align-items:center;gap:14px}
+.hours-ico{width:48px;height:48px;border-radius:14px;background:linear-gradient(135deg,var(--coral),var(--peach));color:var(--navy);display:grid;place-items:center;flex-shrink:0}
+.hours-ico svg{width:24px;height:24px}
+.hours-lbl{font-size:.82rem;color:var(--peach);font-weight:600}
+.hours-val{font-size:1.12rem;font-weight:800;color:#fff;margin-top:2px}
+.contact-grid{display:grid;gap:14px}
+.c-box{background:linear-gradient(160deg,rgba(14,44,57,.9),rgba(8,27,36,.96));border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;align-items:flex-start;gap:14px}
+.c-ico{width:42px;height:42px;border-radius:12px;background:rgba(255,142,114,.14);color:var(--coral);display:grid;place-items:center;flex-shrink:0}
+.c-ico svg{width:20px;height:20px}
+.c-lbl{font-size:.8rem;color:var(--coral);font-weight:700;margin-bottom:4px}
+.c-val{font-size:.95rem;color:var(--ink);line-height:1.8}
+.phones{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.p-btn{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:10px;background:rgba(255,142,114,.16);border:1px solid rgba(255,142,114,.38);color:var(--peach-soft);font-weight:700;font-size:.92rem}
+.p-btn:hover{background:rgba(255,142,114,.28)}
+.insta{display:inline-flex;align-items:center;gap:9px;margin-top:4px;padding:10px 16px;border-radius:10px;background:linear-gradient(135deg,rgba(255,192,173,.2),rgba(255,142,114,.1));border:1px solid rgba(255,192,173,.35);color:var(--peach-soft);font-weight:700;font-size:.92rem}
+.insta svg{width:17px;height:17px;color:var(--coral)}
+footer{border-top:1px solid var(--line);padding:26px 0 36px;text-align:center;color:var(--muted);font-size:.86rem;line-height:1.9}
+.f-pill{display:inline-block;margin-top:6px;padding:4px 13px;border-radius:999px;border:1px solid var(--line);color:var(--peach);font-size:.8rem}
+.mobile-sticky{position:fixed;bottom:0;left:0;right:0;z-index:50;padding:10px 14px;background:rgba(8,27,36,.95);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ms-title{font-size:.85rem;font-weight:800;color:var(--peach-soft)}
+.ms-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:10px;background:linear-gradient(135deg,var(--peach),var(--coral));color:var(--navy);font-weight:800;font-size:.9rem;white-space:nowrap}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.reveal.show{opacity:1;transform:none}
+@media(min-width:720px){body{padding-bottom:0}.nav-links{display:flex}.hero-grid{grid-template-columns:1.15fr .85fr}.hero-copy{text-align:right}.hero-actions{justify-content:flex-start}.tiles-grid{grid-template-columns:repeat(3,1fr);gap:15px}.contact-grid{grid-template-columns:1fr 1fr}.c-box.full{grid-column:1/-1}.mobile-sticky{display:none}}
+</style>
+</head>
+<body>
+<header><div class="container nav"><a href="#top" class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><polygon points="12 2 15 9 22 9 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9 9 9 12 2"/></svg><span>سالن زیبایی موژان</span></a><nav class="nav-links" aria-label="منو"><a href="#services">خدمات</a><a href="#hours">ساعات کاری</a><a href="#contact">تماس و آدرس</a></nav><a href="tel:+989125067751" class="nav-cta"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.65a16 16 0 0 0 6.26 6.26l1.2-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/></svg><span>رزرو نوبت</span></a></div></header>
+<div id="top" class="hero-wrap"><div class="diag-band"></div><div class="container hero-grid"><div class="hero-copy reveal"><div class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8L12 2z"/></svg><span>پیش‌نمایش رایگان</span></div><h1>سالن زیبایی موژان</h1><p class="slogan">تمامی خدمات زیبایی و آرایشی</p><div class="hero-actions"><a href="tel:+989125067751" class="btn-primary"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.65a16 16 0 0 0 6.26 6.26l1.2-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/></svg><span>رزرو نوبت</span></a><a href="#services" class="btn-secondary">فهرست خدمات</a></div></div><div class="hero-card reveal"><div class="hc-row"><div class="hc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><div class="hc-lbl">ساعات کاری</div><div class="hc-val">هر روز ۱۰ صبح تا ۷ عصر</div></div></div><div class="hc-row"><div class="hc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><div><div class="hc-lbl">محدوده</div><div class="hc-val">تهران، حکیمیه، بلوار عبدالرضا</div></div></div><div class="hc-row"><div class="hc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.65a16 16 0 0 0 6.26 6.26l1.2-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="hc-lbl">رزرو تلفنی</div><div class="hc-val" dir="ltr" style="text-align:right">09125067751</div></div></div></div></div></div>
+<main class="container">
+<section id="services"><div class="sec-head reveal"><span class="sec-kicker">خدمات سالن</span><h2 class="sec-title">خدمات سالن زیبایی موژان</h2></div><div class="tiles-grid"><article class="tile reveal"><div class="tile-top"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 2l2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8L12 2z"/></svg></div><h3 class="tile-title">تمامی خدمات زیبایی و آرایشی</h3></div><div class="tile-price">برای اطلاع از قیمت تماس بگیرید</div></article><article class="tile reveal"><div class="tile-top"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 20V9a5 5 0 0 1 10 0v11"/><path d="M9 12h6"/></svg></div><h3 class="tile-title">ناخن</h3></div><div class="tile-price">برای اطلاع از قیمت تماس بگیرید</div></article><article class="tile reveal"><div class="tile-top"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9l4-6z"/><path d="M2 9h20"/></svg></div><h3 class="tile-title">خدمات عروس</h3></div><div class="tile-price">برای اطلاع از قیمت تماس بگیرید</div></article><article class="tile reveal"><div class="tile-top"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 3l3 3-9.5 9.5-3-3L18 3z"/><path d="M8.5 12.5L5 16c-1.4 1.4-1.4 3.6 0 5 1.4-1.4 3.6-1.4 5 0l3.5-3.5"/></svg></div><h3 class="tile-title">رنگ و بالیاژ</h3></div><div class="tile-price">برای اطلاع از قیمت تماس بگیرید</div></article><article class="tile reveal"><div class="tile-top"><div class="tile-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3c3.5 3 5.5 6 5.5 9.5a5.5 5.5 0 1 1-11 0C6.5 9 8.5 6 12 3z"/></svg></div><h3 class="tile-title">شینیون</h3></div><div class="tile-price">برای اطلاع از قیمت تماس بگیرید</div></article></div></section>
+<section id="hours"><div class="hours-band reveal"><div class="hours-main"><div class="hours-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><div class="hours-lbl">ساعات کاری سالن زیبایی موژان</div><div class="hours-val">هر روز ۱۰ صبح تا ۷ عصر</div></div></div><a href="tel:+989125067751" class="btn-primary">رزرو نوبت</a></div></section>
+<section id="contact"><div class="sec-head reveal"><span class="sec-kicker">اطلاعات تماس</span><h2 class="sec-title">آدرس و راه‌های ارتباطی</h2></div><div class="contact-grid"><div class="c-box full reveal"><div class="c-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 1 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><div><div class="c-lbl">نشانی</div><div class="c-val">تهران، حکیمیه، بلوار عبدالرضا، جنب شیرینی سه کاج، پلاک ۱۰۶</div></div></div><div class="c-box reveal"><div class="c-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.65a16 16 0 0 0 6.26 6.26l1.2-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="c-lbl">تلفن تماس</div><div class="phones"><a href="tel:02177308516" class="p-btn" dir="ltr"><span>02177308516</span></a><a href="tel:09125067751" class="p-btn" dir="ltr"><span>09125067751</span></a></div></div></div><div class="c-box reveal"><div class="c-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></div><div><div class="c-lbl">اینستاگرام</div><a href="https://www.instagram.com/mozhan__beautysaloon/" target="_blank" rel="noopener noreferrer" class="insta"><span>اینستاگرام سالن موژان</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg></a></div></div></div></section>
+</main>
+<footer><div class="container"><div>سالن زیبایی موژان — تمامی خدمات زیبایی و آرایشی</div><div class="f-pill">این صفحه یک پیش‌نمایش رایگان است</div></div></footer>
+<div class="mobile-sticky"><span class="ms-title">سالن زیبایی موژان</span><a href="tel:+989125067751" class="ms-btn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.65a16 16 0 0 0 6.26 6.26l1.2-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/></svg><span>رزرو نوبت</span></a></div>
+<script>
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');obs.unobserve(e.target)}});},{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>

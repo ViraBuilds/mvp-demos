@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Just Good Cake — Bakery-Cafe &amp; Tea Room, Grimsby</title>
+<meta name="description" content="Just Good Cake is a bakery-cafe and tea room on Wellowgate, Grimsby. Homemade cakes, pastries, pies, breakfasts, deli boards and pre-booked afternoon tea.">
+<style>
+  :root{
+    --cream:#FFF9F0;
+    --cream-2:#FBEEDC;
+    --caramel:#C68A4E;
+    --caramel-deep:#A96F35;
+    --berry:#8E3B5C;
+    --berry-deep:#6E2B46;
+    --ink:#3C2A20;
+    --ink-soft:#6E5647;
+    --white:#FFFFFF;
+    --shadow:0 10px 30px rgba(110,43,70,.10);
+    --radius:18px;
+    --maxw:1080px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;line-height:1.2;font-weight:700}
+  h2{font-size:clamp(1.6rem,3.5vw,2.2rem);color:var(--berry-deep)}
+  img,svg{display:block}
+  a{color:var(--berry);text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  section{padding:72px 0}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--caramel-deep);font-weight:600;margin-bottom:12px;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--caramel);border-radius:2px}
+  .lede{color:var(--ink-soft);max-width:56ch;margin-top:10px}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,249,240,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(198,138,78,.25);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-weight:700;font-size:1.15rem;color:var(--berry-deep)}
+  .brand svg{width:30px;height:30px}
+  .brand span b{color:var(--caramel-deep)}
+  nav.links{display:flex;gap:26px}
+  nav.links a{font-size:.92rem;font-weight:600;color:var(--ink);position:relative;padding:6px 0}
+  nav.links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--berry);transition:width .25s}
+  nav.links a:hover::after{width:100%}
+  .burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+  .burger span{display:block;width:24px;height:2.5px;background:var(--berry-deep);margin:5px 0;border-radius:2px;transition:.3s}
+  .burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  .burger.open span:nth-child(2){opacity:0}
+  .burger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    padding:96px 0 110px;
+    background:
+      radial-gradient(circle at 85% 15%, rgba(142,59,92,.10), transparent 42%),
+      radial-gradient(circle at 8% 85%, rgba(198,138,78,.16), transparent 45%),
+      linear-gradient(160deg,var(--cream) 0%,var(--cream-2) 100%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(2.1rem,5vw,3.3rem);color:var(--berry-deep)}
+  .hero h1 em{font-style:italic;color:var(--caramel-deep)}
+  .hero p.sub{margin:18px 0 30px;font-size:1.06rem;color:var(--ink-soft);max-width:50ch}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:13px 26px;border-radius:999px;
+    font-weight:700;font-size:.95rem;transition:.25s;
+  }
+  .btn svg{width:17px;height:17px}
+  .btn-primary{background:var(--berry);color:var(--white);box-shadow:0 8px 20px rgba(142,59,92,.30)}
+  .btn-primary:hover{background:var(--berry-deep);transform:translateY(-2px)}
+  .btn-ghost{border:2px solid var(--caramel);color:var(--caramel-deep);background:transparent}
+  .btn-ghost:hover{background:rgba(198,138,78,.12);transform:translateY(-2px)}
+  .hero-art{position:relative}
+  .cake-card{
+    background:var(--white);border-radius:26px;box-shadow:var(--shadow);
+    padding:34px 30px;border:1px solid rgba(198,138,78,.25);
+    transform:rotate(2deg);
+  }
+  .cake-card .stack{display:flex;justify-content:center;margin-bottom:16px}
+  .cake-card p{font-family:Georgia,serif;font-style:italic;text-align:center;color:var(--ink-soft);font-size:.98rem}
+  .dots{position:absolute;width:90px;height:90px;fill:var(--caramel);opacity:.5}
+  .dots.d1{top:-34px;left:-30px}
+  .dots.d2{bottom:-30px;right:-24px;fill:var(--berry)}
+  .badges{display:flex;gap:22px;margin-top:34px;flex-wrap:wrap}
+  .badge{display:flex;align-items:center;gap:9px;font-size:.88rem;font-weight:600;color:var(--ink-soft)}
+  .badge svg{width:19px;height:19px;flex:none}
+
+  /* ---------- menu ---------- */
+  .menu{background:var(--white)}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px}
+  .card{
+    background:var(--cream);border:1px solid rgba(198,138,78,.28);
+    border-radius:var(--radius);padding:26px 24px;
+    transition:transform .25s, box-shadow .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .card .icon{
+    width:48px;height:48px;border-radius:14px;
+    background:linear-gradient(140deg,var(--berry),var(--berry-deep));
+    display:flex;align-items:center;justify-content:center;margin-bottom:16px;
+  }
+  .card .icon svg{width:24px;height:24px;stroke:var(--cream)}
+  .card h3{font-size:1.12rem;color:var(--berry-deep);margin-bottom:10px}
+  .card p{font-size:.92rem;color:var(--ink-soft)}
+  .card ul{list-style:none;margin-top:10px}
+  .card li{
+    font-size:.9rem;color:var(--ink-soft);padding:5px 0 5px 18px;position:relative;
+    border-bottom:1px dashed rgba(198,138,78,.30);
+  }
+  .card li:last-child{border-bottom:0}
+  .card li::before{content:"";position:absolute;left:2px;top:13px;width:7px;height:7px;border-radius:50%;background:var(--caramel)}
+  .menu-note{
+    margin-top:34px;display:flex;align-items:center;gap:12px;justify-content:center;
+    background:var(--cream-2);border-radius:999px;padding:14px 26px;
+    font-size:.92rem;color:var(--ink-soft);font-weight:600;
+  }
+  .menu-note svg{width:19px;height:19px;stroke:var(--berry);flex:none}
+  .menu-note b{color:var(--berry-deep)}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center}
+  .about-panel{
+    background:linear-gradient(150deg,var(--berry),var(--berry-deep));
+    color:var(--cream);border-radius:26px;padding:38px 34px;box-shadow:var(--shadow);
+  }
+  .about-panel .num{font-family:Georgia,serif;font-size:2.5rem;font-weight:700}
+  .about-panel .lbl{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-top:2px}
+  .about-panel hr{border:0;border-top:1px solid rgba(255,249,240,.25);margin:22px 0}
+  .about-panel p{font-size:.95rem;opacity:.92;margin-top:14px}
+  .about-text p{margin-top:16px;color:var(--ink-soft)}
+
+  /* ---------- hours ---------- */
+  .hours{background:var(--white)}
+  .hours-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:46px;align-items:start;margin-top:40px}
+  table.hours-table{width:100%;border-collapse:collapse;background:var(--cream);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .hours-table th{
+    background:var(--berry);color:var(--cream);text-align:left;
+    padding:14px 22px;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;font-family:inherit;
+  }
+  .hours-table td{padding:13px 22px;border-top:1px solid rgba(198,138,78,.25);font-size:.96rem}
+  .hours-table td.day{font-weight:700;color:var(--berry-deep)}
+  .hours-table td.time{color:var(--ink-soft)}
+  .hours-table tr.today{background:rgba(198,138,78,.18)}
+  .hours-table tr.today td.day::after{
+    content:"today";margin-left:10px;font-size:.68rem;font-weight:700;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--white);background:var(--caramel-deep);
+    padding:3px 9px;border-radius:999px;vertical-align:middle;
+  }
+  .closed{color:var(--berry);font-weight:700}
+  .hours-note{
+    display:flex;gap:14px;align-items:flex-start;
+    background:var(--cream-2);border-left:4px solid var(--caramel);
+    border-radius:14px;padding:18px 20px;margin-top:22px;
+  }
+  .hours-note svg{width:22px;height:22px;stroke:var(--caramel-deep);flex:none;margin-top:2px}
+  .hours-note p{font-size:.93rem;color:var(--ink-soft)}
+  .hours-note b{color:var(--berry-deep)}
+
+  /* ---------- contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px}
+  .contact-card{
+    background:var(--cream);border:1px solid rgba(198,138,78,.28);
+    border-radius:var(--radius);padding:28px 26px;text-align:center;
+    transition:transform .25s, box-shadow .25s;
+  }
+  .contact-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .contact-card .icon{
+    width:52px;height:52px;border-radius:50%;margin:0 auto 16px;
+    background:linear-gradient(140deg,var(--caramel),var(--caramel-deep));
+    display:flex;align-items:center;justify-content:center;
+  }
+  .contact-card .icon svg{width:24px;height:24px;stroke:var(--white)}
+  .contact-card h3{font-size:1.05rem;color:var(--berry-deep);margin-bottom:8px}
+  .contact-card p{font-size:.95rem;color:var(--ink-soft)}
+  .contact-card a.tel{display:inline-block;margin-top:8px;font-weight:700;font-size:1.1rem;color:var(--berry)}
+  .social-strip{
+    margin-top:34px;text-align:center;background:var(--cream-2);
+    border-radius:var(--radius);padding:24px 20px;
+  }
+  .social-strip .icons{display:flex;justify-content:center;gap:14px;margin-bottom:12px}
+  .social-strip .icons svg{width:26px;height:26px;stroke:var(--berry)}
+  .social-strip p{font-weight:700;color:var(--berry-deep);font-size:1rem}
+  .social-strip small{display:block;color:var(--ink-soft);font-size:.85rem;margin-top:4px}
+
+  /* ---------- footer ---------- */
+  footer{background:var(--berry-deep);color:rgba(255,249,240,.85);padding:34px 0}
+  .foot{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .foot .brand{color:var(--cream)}
+  .foot .brand svg{width:26px;height:26px}
+  .foot p{font-size:.85rem;opacity:.85}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:860px){
+    .hero-grid,.about-grid,.hours-grid{grid-template-columns:1fr}
+    .grid-3{grid-template-columns:1fr 1fr}
+    .contact-grid{grid-template-columns:1fr}
+    .hero{padding:70px 0 80px}
+    .hero-art{order:-1;max-width:380px;margin:0 auto}
+    .cake-card{transform:rotate(0)}
+    section{padding:56px 0}
+  }
+  @media (max-width:600px){
+    .grid-3{grid-template-columns:1fr}
+    .burger{display:block}
+    nav.links{
+      position:absolute;top:66px;left:0;right:0;
+      background:var(--cream);flex-direction:column;gap:0;
+      border-bottom:1px solid rgba(198,138,78,.3);
+      max-height:0;overflow:hidden;transition:max-height .35s ease;
+    }
+    nav.links.open{max-height:280px}
+    nav.links a{padding:14px 24px;border-top:1px solid rgba(198,138,78,.18)}
+    nav.links a::after{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Just Good Cake home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#8E3B5C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 21h16"/><path d="M5 21v-6a7 7 0 0 1 14 0v6"/>
+        <path d="M12 8V5"/><path d="M12 5c-.8-.6-1.2-1.2-1.2-1.8 0-.7.5-1.2 1.2-1.2s1.2.5 1.2 1.2c0 .6-.4 1.2-1.2 1.8z" fill="#C68A4E"/>
+        <path d="M5 15c1.5 1 3 1 4.5 0s3-1 4.5 0 3 1 4.5 0" stroke="#C68A4E"/>
+      </svg>
+      <span>Just Good <b>Cake</b></span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#hours">Opening Hours</a>
+      <a href="#contact">Find Us</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Bakery-Cafe &amp; Tea Room · Grimsby</span>
+        <h1>Homemade bakes, made <em>just good</em> — every single day</h1>
+        <p class="sub">From Biscoff stuffed cookies and brownie stacks to sausage rolls, homemade pies and proper breakfasts — all baked with care on Wellowgate, in the heart of Grimsby.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 19h16"/><path d="M6 19v-5a6 6 0 0 1 12 0v5"/><circle cx="12" cy="5" r="1.6"/></svg>
+            See the menu
+          </a>
+          <a class="btn btn-ghost" href="tel:+447907084987">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            Call us
+          </a>
+        </div>
+        <div class="badges">
+          <span class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8E3B5C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>
+            Vegetarian &amp; vegan options
+          </span>
+          <span class="badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#8E3B5C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 8c1.5-1.5 2-3.5 1-4.5S14.5 3 13 4.5L5 12.5V17h4.5z"/><path d="M3 21h9"/><path d="M14 14l6 6"/></svg>
+            Baked fresh in-house
+          </span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg class="dots d1" viewBox="0 0 40 40" aria-hidden="true"><circle cx="6" cy="6" r="4"/><circle cx="22" cy="6" r="4"/><circle cx="38" cy="6" r="4"/><circle cx="6" cy="22" r="4"/><circle cx="22" cy="22" r="4"/><circle cx="38" cy="22" r="4"/><circle cx="6" cy="38" r="4"/><circle cx="22" cy="38" r="4"/><circle cx="38" cy="38" r="4"/></svg>
+        <svg class="dots d2" viewBox="0 0 40 40" aria-hidden="true"><circle cx="6" cy="6" r="4"/><circle cx="22" cy="6" r="4"/><circle cx="38" cy="6" r="4"/><circle cx="6" cy="22" r="4"/><circle cx="22" cy="22" r="4"/><circle cx="38" cy="22" r="4"/><circle cx="6" cy="38" r="4"/><circle cx="22" cy="38" r="4"/><circle cx="38" cy="38" r="4"/></svg>
+        <div class="cake-card">
+          <div class="stack">
+            <svg width="150" height="130" viewBox="0 0 150 130" fill="none" aria-hidden="true">
+              <ellipse cx="75" cy="118" rx="58" ry="7" fill="#FBEEDC"/>
+              <rect x="25" y="82" width="100" height="32" rx="8" fill="#C68A4E"/>
+              <rect x="33" y="56" width="84" height="26" rx="8" fill="#FFF9F0" stroke="#E5C79E"/>
+              <rect x="41" y="32" width="68" height="24" rx="8" fill="#8E3B5C"/>
+              <path d="M41 40c8 5 14-5 22 0s14-5 22 0 14-5 24 0" stroke="#FFF9F0" stroke-width="3" stroke-linecap="round" fill="none"/>
+              <path d="M75 32V16" stroke="#A96F35" stroke-width="3" stroke-linecap="round"/>
+              <path d="M75 16c-5-4-7-8-5-11 1.6-2.4 8.4-2.4 10 0 2 3 0 7-5 11z" fill="#8E3B5C"/>
+              <circle cx="52" cy="44" r="2.6" fill="#FFF9F0"/><circle cx="75" cy="42" r="2.6" fill="#FFF9F0"/><circle cx="97" cy="45" r="2.6" fill="#FFF9F0"/>
+            </svg>
+          </div>
+          <p>Cakes &amp; pastries, baked in-house on Wellowgate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MENU ================= -->
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">Menu highlights</span>
+        <h2>What you will find on the counter</h2>
+        <p class="lede">Everything is homemade, from the sweet bakes on the counter to the pies and quiche in the oven. Availability varies day to day — and the counter always has something new.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M5 20v-5a7 7 0 0 1 14 0v5"/><path d="M4 15c2 1.4 4 1.4 6 0s4-1.4 6 0"/><path d="M12 8V5"/><circle cx="12" cy="3.6" r="1.2"/></svg></div>
+          <h3>Cakes &amp; sweet bakes</h3>
+          <p>Our signature homemade bakes, made fresh in small batches.</p>
+          <ul>
+            <li>Biscoff stuffed cookies</li>
+            <li>Brownie stacks</li>
+            <li>Blondies</li>
+            <li>Malteser tiffin</li>
+            <li>Pistachio cake</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16"/><path d="M5 18c0-3 1-6 3-7h8c2 1 3 4 3 7"/><path d="M8 11c0-2.5 1.5-4 4-4s4 1.5 4 4"/><path d="M12 7V4"/></svg></div>
+          <h3>Savoury &amp; breakfasts</h3>
+          <p>Proper homely food, served in the cafe through the day.</p>
+          <ul>
+            <li>Sausage rolls</li>
+            <li>Homemade pies</li>
+            <li>Quiche</li>
+            <li>Breakfasts</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h12a4 4 0 0 1 4 4v0a6 6 0 0 1-6 6h-2a8 8 0 0 1-8-8v-2z"/><path d="M4 11c0-2 1.5-3.5 3.5-3.5"/><path d="M9 7c0-2 1-3 2.5-3"/><path d="M20 4c-1.5.5-2.5 1.5-3 3"/></svg></div>
+          <h3>Afternoon tea &amp; deli boards</h3>
+          <p>A treat to share — ideal for catch-ups and celebrations.</p>
+          <ul>
+            <li>Pre-booked afternoon tea — <b>booking essential</b></li>
+            <li>Deli boards</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21l1-8h12l1 8"/><path d="M12 13V9"/><path d="M12 9C10 7.5 9.5 5.5 12 4c2.5 1.5 2 3.5 0 5z"/><path d="M7 9l-1-2M17 9l1-2"/></svg></div>
+          <h3>Celebration cakes</h3>
+          <p>Made to order for birthdays, weddings and every occasion worth marking. Tell us what you are celebrating and we will bake for it.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg></div>
+          <h3>Everyone is catered for</h3>
+          <p>We offer vegetarian and vegan options across the menu, so nobody has to miss out on the good stuff.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8"/><path d="M8 12h8"/><path d="M8 16h5"/></svg></div>
+          <h3>Booking afternoon tea</h3>
+          <p>Afternoon tea is pre-booked only and booking is essential. Give us a call to reserve your table and we will have everything ready for you.</p>
+        </div>
+      </div>
+      <div class="menu-note reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>
+        <span>Availability varies day to day — <b>check our social page for counter days before visiting</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-panel reveal">
+        <div>
+          <div class="num">2012</div>
+          <div class="lbl">The business began</div>
+        </div>
+        <hr>
+        <div>
+          <div class="num">2017</div>
+          <div class="lbl">Our premises opened on Wellowgate</div>
+        </div>
+        <hr>
+        <p>What started as a love of baking for owner Becky has grown into a proper Grimsby bakery-cafe and tea room.</p>
+      </div>
+      <div class="about-text reveal">
+        <span class="eyebrow">About us</span>
+        <h2>A small bakery with a big heart</h2>
+        <p>Just Good Cake is owned by Becky, who has been baking for Grimsby since 2012. In 2017 the business opened its own premises on Wellowgate, giving the counter, the cafe tables and the tea room a proper home in the town centre.</p>
+        <p>Everything here is homemade — the cakes, the pastries, the pies and the quiche. It is simple, honest baking: good ingredients, small batches and recipes that keep people coming back. Whether you are popping in for a coffee and a brownie stack, ordering a celebration cake or settling in for a pre-booked afternoon tea, you will be looked after.</p>
+        <p>We keep things friendly and unhurried. Vegetarian and vegan options are always part of the picture, and there is something on the counter for every kind of sweet tooth.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= HOURS ================= -->
+  <section class="hours" id="hours">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">Opening hours</span>
+        <h2>When to find us</h2>
+        <p class="lede">Counter days can vary, so it is always worth checking before you set off.</p>
+      </div>
+      <div class="hours-grid">
+        <div class="reveal">
+          <table class="hours-table">
+            <thead><tr><th>Day</th><th>Open</th></tr></thead>
+            <tbody>
+              <tr data-day="1"><td class="day">Monday</td><td class="time closed">Closed</td></tr>
+              <tr data-day="2"><td class="day">Tuesday</td><td class="time closed">Closed</td></tr>
+              <tr data-day="3"><td class="day">Wednesday</td><td class="time">10:00 am – 2:30 pm</td></tr>
+              <tr data-day="4"><td class="day">Thursday</td><td class="time">10:00 am – 2:30 pm</td></tr>
+              <tr data-day="5"><td class="day">Friday</td><td class="time">10:00 am – 2:30 pm</td></tr>
+              <tr data-day="6"><td class="day">Saturday</td><td class="time">10:00 am – 3:00 pm</td></tr>
+              <tr data-day="0"><td class="day">Sunday</td><td class="time closed">Closed</td></tr>
+            </tbody>
+          </table>
+          <div class="hours-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v.5"/><path d="M12 11.5v4.5"/><path d="M12 19.5h.01"/></svg>
+            <p><b>Please note:</b> counter days can vary — check our social page for counter days before visiting.</p>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="about-panel" style="transform:rotate(0)">
+            <div class="num serif" style="font-size:1.6rem">Planning a visit?</div>
+            <p>Afternoon tea is pre-booked only and booking is essential — call ahead and we will have the table ready. Celebration cakes are made to order, so the more notice the better.</p>
+            <p style="margin-top:18px"><a class="btn btn-ghost" style="border-color:rgba(255,249,240,.6);color:var(--cream)" href="tel:+447907084987">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+              Ring the bakery
+            </a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="reveal" style="text-align:center">
+        <span class="eyebrow" style="justify-content:center">Find us</span>
+        <h2>Come and say hello</h2>
+        <p class="lede" style="margin-left:auto;margin-right:auto">You will find us on Wellowgate in Grimsby. Call ahead for afternoon tea bookings and celebration cake orders.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11s-8-5-8-11a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3>Address</h3>
+          <p>22 Wellowgate<br>Grimsby</p>
+        </div>
+        <div class="contact-card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg></div>
+          <h3>Phone</h3>
+          <a class="tel" href="tel:+447907084987">07907 084987</a>
+          <p>Afternoon tea — booking essential</p>
+        </div>
+        <div class="contact-card reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-5"/><path d="M12 8h.01"/><path d="M9 11h2v5"/><path d="M9 13.5h2"/></svg></div>
+          <h3>Social media</h3>
+          <p>Find us on social media</p>
+        </div>
+      </div>
+      <div class="social-strip reveal">
+        <div class="icons">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3h3l-7.5 8.5L22 21h-6.5l-5-6.5L5 21H2l8-9L2.5 3H9l4.5 6z"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 0-9 9"/><path d="M12 7v5l3 3"/></svg>
+        </div>
+        <p>Find us on social media</p>
+        <small>Keep an eye on our social page for counter days, news and what is baking</small>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#FFF9F0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 21h16"/><path d="M5 21v-6a7 7 0 0 1 14 0v6"/>
+        <path d="M12 8V5"/><path d="M12 5c-.8-.6-1.2-1.2-1.2-1.8 0-.7.5-1.2 1.2-1.2s1.2.5 1.2 1.2c0 .6-.4 1.2-1.2 1.8z" fill="#C68A4E"/>
+      </svg>
+      <span>Just Good <b style="color:#E5C79E">Cake</b></span>
+    </a>
+    <p>Bakery-cafe &amp; tea room · 22 Wellowgate, Grimsby · 07907 084987</p>
+    <p>&copy; Just Good Cake</p>
+  </div>
+</footer>
+
+<script>
+  // mobile nav
+  const burger = document.getElementById('burger');
+  const links = document.getElementById('navLinks');
+  burger.addEventListener('click', () => {
+    const open = links.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open);
+  });
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    links.classList.remove('open');
+    burger.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }));
+
+  // highlight today's row in opening hours
+  const jsDay = new Date().getDay(); // 0 Sun .. 6 Sat
+  const row = document.querySelector('tr[data-day="' + jsDay + '"]');
+  if (row) row.classList.add('today');
+
+  // reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>

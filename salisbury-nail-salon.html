@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salisbury Nail Salon — Nails in Salisbury</title>
+<meta name="description" content="Salisbury Nail Salon — gel nails, acrylics, BIAB, pedicures and more at 12 Milford Street, Salisbury. Gift vouchers available, 10% student discount with valid ID.">
+<style>
+  :root{
+    --sage:#9aab97;
+    --sage-deep:#6f816c;
+    --sage-dark:#4a5a48;
+    --cream:#f7f3ea;
+    --cream-soft:#fdfbf6;
+    --charcoal:#2f352f;
+    --charcoal-soft:#4b524b;
+    --line:#e3dccd;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(47,53,47,.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif;
+    background:var(--cream);
+    color:var(--charcoal);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,243,234,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.5px;color:var(--charcoal);text-decoration:none;font-size:1.02rem}
+  .brand .mark{
+    width:34px;height:34px;border-radius:50%;
+    background:linear-gradient(135deg,var(--sage),var(--sage-deep));
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .brand .mark svg{width:18px;height:18px;stroke:#fff}
+  .nav-links{display:flex;gap:26px;align-items:center}
+  .nav-links a{color:var(--charcoal-soft);text-decoration:none;font-size:.92rem;transition:color .2s}
+  .nav-links a:hover{color:var(--sage-dark)}
+  .nav-cta{
+    background:var(--sage-dark);color:#fff !important;
+    padding:8px 16px;border-radius:999px;font-weight:600;font-size:.88rem !important;
+    transition:background .2s;
+  }
+  .nav-cta:hover{background:var(--charcoal)}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px;cursor:pointer}
+  .menu-btn svg{width:20px;height:20px;stroke:var(--charcoal);display:block}
+  #menu-toggle{display:none}
+  @media(max-width:760px){
+    .menu-btn{display:block}
+    .nav-links{
+      display:none;position:absolute;top:64px;left:0;right:0;
+      background:var(--cream-soft);flex-direction:column;gap:0;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    }
+    .nav-links a{padding:14px 20px;width:100%;text-align:center;border-top:1px solid var(--line)}
+    .nav-links a.nav-cta{border-radius:0;margin:0}
+    #menu-toggle:checked ~ .nav-links{display:flex}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(1100px 500px at 85% -10%,rgba(154,171,151,.35),transparent 60%),
+      radial-gradient(800px 420px at -10% 110%,rgba(154,171,151,.28),transparent 60%),
+      linear-gradient(180deg,var(--cream-soft),var(--cream));
+    text-align:center;
+    padding:96px 20px 100px;
+    position:relative;overflow:hidden;
+  }
+  .hero .kicker{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:7px 16px;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;
+    color:var(--sage-dark);font-weight:600;margin-bottom:26px;
+  }
+  .hero .kicker svg{width:14px;height:14px;stroke:var(--sage-dark)}
+  .hero h1{
+    font-size:clamp(2.1rem,5.5vw,3.4rem);
+    line-height:1.15;font-weight:800;letter-spacing:-.5px;
+    max-width:720px;margin:0 auto 18px;
+  }
+  .hero h1 em{font-style:normal;color:var(--sage-deep)}
+  .hero p{max-width:560px;margin:0 auto 34px;color:var(--charcoal-soft);font-size:1.06rem}
+  .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:14px 28px;border-radius:999px;text-decoration:none;
+    font-weight:600;font-size:.95rem;transition:transform .15s,background .2s,color .2s;
+  }
+  .btn svg{width:16px;height:16px}
+  .btn-primary{background:var(--sage-dark);color:#fff}
+  .btn-primary:hover{background:var(--charcoal);transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--charcoal);border:1.5px solid var(--sage-deep)}
+  .btn-ghost:hover{background:var(--sage);color:#fff;border-color:var(--sage)}
+  .hero-chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:38px}
+  .chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.85rem;color:var(--charcoal-soft)}
+  .chip svg{width:14px;height:14px;stroke:var(--sage-deep)}
+
+  /* ---------- Sections ---------- */
+  section{padding:78px 0}
+  .sec-head{text-align:center;margin-bottom:44px}
+  .sec-head .tag{font-size:.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--sage-deep);font-weight:700}
+  .sec-head h2{font-size:clamp(1.6rem,3.5vw,2.2rem);margin-top:8px;letter-spacing:-.3px}
+  .sec-head p{color:var(--charcoal-soft);max-width:540px;margin:10px auto 0}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--cream-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .svc{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 22px;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--sage)}
+  .svc .icon{
+    width:44px;height:44px;border-radius:12px;
+    background:linear-gradient(135deg,rgba(154,171,151,.25),rgba(154,171,151,.45));
+    display:flex;align-items:center;justify-content:center;margin-bottom:16px;
+  }
+  .svc .icon svg{width:22px;height:22px;stroke:var(--sage-dark)}
+  .svc h3{font-size:1.02rem;margin-bottom:6px}
+  .svc p{font-size:.88rem;color:var(--charcoal-soft)}
+  @media(max-width:860px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.svc-grid{grid-template-columns:1fr}}
+
+  /* ---------- Vouchers / Discount ---------- */
+  .offers-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .offer{
+    border-radius:var(--radius);padding:38px 32px;position:relative;overflow:hidden;
+  }
+  .offer.voucher{
+    background:linear-gradient(135deg,var(--sage-dark),var(--sage-deep));
+    color:#fff;
+  }
+  .offer.student{
+    background:linear-gradient(135deg,var(--charcoal),#3d443d);
+    color:#fff;
+  }
+  .offer::after{
+    content:"";position:absolute;width:220px;height:220px;border-radius:50%;
+    background:rgba(255,255,255,.07);top:-80px;right:-80px;
+  }
+  .offer .icon{
+    width:48px;height:48px;border-radius:12px;background:rgba(255,255,255,.16);
+    display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  }
+  .offer .icon svg{width:24px;height:24px;stroke:#fff}
+  .offer h3{font-size:1.35rem;margin-bottom:10px}
+  .offer p{font-size:.95rem;opacity:.92;max-width:420px}
+  .offer .note{
+    display:inline-flex;align-items:center;gap:8px;margin-top:18px;
+    font-size:.82rem;background:rgba(255,255,255,.14);
+    border-radius:999px;padding:7px 14px;
+  }
+  .offer .note svg{width:14px;height:14px;stroke:#fff;flex-shrink:0}
+  @media(max-width:760px){.offers-grid{grid-template-columns:1fr}}
+
+  /* ---------- Hours & Contact ---------- */
+  .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:34px 30px;box-shadow:var(--shadow);
+  }
+  .card h3{display:flex;align-items:center;gap:10px;font-size:1.15rem;margin-bottom:20px}
+  .card h3 svg{width:20px;height:20px;stroke:var(--sage-deep)}
+  .hours-row{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:11px 0;border-bottom:1px dashed var(--line);font-size:.95rem;
+  }
+  .hours-row:last-child{border-bottom:none}
+  .hours-row .day{font-weight:600}
+  .hours-row .time{color:var(--charcoal-soft)}
+  .hours-row.closed .time{color:var(--sage-deep);font-style:italic}
+  .contact-line{
+    display:flex;align-items:flex-start;gap:14px;padding:13px 0;
+    border-bottom:1px dashed var(--line);font-size:.95rem;
+  }
+  .contact-line:last-of-type{border-bottom:none}
+  .contact-line svg{width:20px;height:20px;stroke:var(--sage-deep);flex-shrink:0;margin-top:3px}
+  .contact-line a{color:var(--sage-dark);font-weight:600;text-decoration:none}
+  .contact-line a:hover{text-decoration:underline}
+  .contact-line .label{font-size:.75rem;text-transform:uppercase;letter-spacing:1px;color:var(--charcoal-soft);display:block;margin-bottom:2px}
+  .social-note{
+    margin-top:16px;display:inline-flex;align-items:center;gap:10px;
+    background:var(--cream);border:1px solid var(--line);border-radius:999px;
+    padding:9px 18px;font-size:.88rem;color:var(--charcoal-soft);
+  }
+  .social-note svg{width:16px;height:16px;stroke:var(--sage-deep)}
+  @media(max-width:760px){.info-grid{grid-template-columns:1fr}}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{
+    background:linear-gradient(135deg,var(--sage-deep),var(--sage-dark));
+    color:#fff;text-align:center;padding:70px 20px;
+  }
+  .cta-band h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin-bottom:12px;letter-spacing:-.3px}
+  .cta-band p{opacity:.9;margin-bottom:28px}
+  .cta-band .btn{background:#fff;color:var(--sage-dark)}
+  .cta-band .btn:hover{background:var(--cream);transform:translateY(-2px)}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--charcoal);color:#c9cfc7;padding:46px 0 30px;font-size:.88rem}
+  .foot{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;flex-wrap:wrap}
+  .foot .brand{color:#fff}
+  .foot .brand .mark{width:30px;height:30px}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+  .foot-links a{color:#c9cfc7;text-decoration:none}
+  .foot-links a:hover{color:#fff}
+  .foot-bottom{
+    margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#9aa29a;
+  }
+</style>
+</head>
+<body>
+
+<!-- ======= Header ======= -->
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Salisbury Nail Salon home">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"/><path d="M9 5h6l1 5a4 4 0 0 1-8 0l1-5z"/><path d="M10 14v6a2 2 0 0 0 4 0v-6"/></svg>
+      </span>
+      Salisbury Nail Salon
+    </a>
+    <input type="checkbox" id="menu-toggle" aria-hidden="true">
+    <label class="menu-btn" for="menu-toggle" aria-label="Toggle menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </label>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#offers">Vouchers &amp; Offers</a>
+      <a href="#visit">Visit Us</a>
+      <a class="nav-cta" href="tel:01722703119">Call 01722 703 119</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ======= Hero ======= -->
+<main id="top">
+<div class="hero">
+  <span class="kicker">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+    Nail Salon · Salisbury
+  </span>
+  <h1>Beautiful nails, <em>done properly</em> — in the heart of Salisbury</h1>
+  <p>From long-lasting gel and BIAB to detailed nail art, chrome finishes and relaxing pedicures — all delivered with care at 12 Milford Street.</p>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="tel:01722703119">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call to book
+    </a>
+    <a class="btn btn-ghost" href="#services">
+      See our services
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+    </a>
+  </div>
+  <div class="hero-chips">
+    <span class="chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      Mon–Sat · 9:30am–7pm
+    </span>
+    <span class="chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      12 Milford Street, SP1 2AJ
+    </span>
+    <span class="chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+      Student discount available
+    </span>
+  </div>
+</div>
+
+<!-- ======= Services ======= -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">What we do</span>
+      <h2>Our Services</h2>
+      <p>A full menu of nail treatments, from everyday elegance to statement finishes.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2 3-4 5-4 8a4 4 0 0 0 8 0c0-3-2-5-4-8z"/></svg></span>
+        <h3>Gel Nails</h3>
+        <p>High-shine, chip-resistant colour cured for a flawless finish that lasts.</p>
+      </div>
+      <div class="svc">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M4 9h16"/></svg></span>
+        <h3>Acrylic Nails</h3>
+        <p>Strong, sculpted extensions shaped exactly how you like them.</p>
+      </div>
+      <div class="svc">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <h3>BIAB</h3>
+        <p>Builder-in-a-bottle overlays that strengthen and protect natural nails.</p>
+      </div>
+      <div class="svc">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12c2-4 6-6 8-6s6 2 8 6c-2 4-6 6-8 6s-6-2-8-6z"/><path d="M12 12h.01"/></svg></span>
+        <h3>Pedicure Treatments</h3>
+        <p>Soothing foot care that leaves toes tidy, smooth and refreshed.</p>
+      </div>
+      <div class="svc">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.5 5.5L20 10l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-1.5L12 3z"/></svg></span>
+        <h3>Dip Powder Nails</h3>
+        <p>Lightweight, durable colour without the need for UV curing.</p>
+      </div>
+      <div class="svc">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v4"/><path d="M16 3v4"/><path d="M5 7h14v6a7 7 0 0 1-14 0V7z"/></svg></span>
+        <h3>Gel Extensions</h3>
+        <p>Natural-looking length built with gel for a flexible, glossy wear.</p>
+      </div>
+      <div class="svc">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="8" r="2.5"/><circle cx="16.5" cy="7" r="1.5"/><circle cx="12" cy="15" r="3"/><circle cx="18" cy="16" r="1.5"/></svg></span>
+        <h3>Nail Art</h3>
+        <p>Hand-finished designs, from minimal detailing to full creative sets.</p>
+      </div>
+      <div class="svc">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 9l8 12 8-12-8-6z"/></svg></span>
+        <h3>Nexgen Overlay</h3>
+        <p>A fine-milled powder overlay known for strength with a natural feel.</p>
+      </div>
+      <div class="svc">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4a8 8 0 0 1 8 8h-4a4 4 0 0 0-4-4V4z"/><path d="M12 12v8"/><circle cx="12" cy="12" r="9"/></svg></span>
+        <h3>Cat Eye &amp; Chrome</h3>
+        <p>Magnetic and mirror effects that catch the light on every hand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Vouchers & Student Discount ======= -->
+<section id="offers">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Treat someone</span>
+      <h2>Gift Vouchers &amp; Student Discount</h2>
+    </div>
+    <div class="offers-grid">
+      <div class="offer voucher">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M5 12v9h14v-9"/><path d="M7.5 8a2.5 2.5 0 1 1 2-4c1 1 2.5 4 2.5 4s1.5-3 2.5-4a2.5 2.5 0 1 1 2 4"/></svg></span>
+        <h3>Gift Vouchers</h3>
+        <p>Give the gift of a little self-care. Gift vouchers are available at the salon — ideal for birthdays, thank-yous or just because.</p>
+        <span class="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+          Ask in salon for details
+        </span>
+      </div>
+      <div class="offer student">
+        <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg></span>
+        <h3>10% Student Discount</h3>
+        <p>Students receive 10% off — our way of keeping great nails affordable while you study.</p>
+        <span class="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+          Valid student ID required
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= Hours & Contact ======= -->
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="tag">Find us</span>
+      <h2>Opening Hours &amp; Contact</h2>
+      <p>Drop in or give us a call — we're on Milford Street, a short walk from Salisbury city centre.</p>
+    </div>
+    <div class="info-grid">
+      <div class="card">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Opening Hours
+        </h3>
+        <div class="hours-row"><span class="day">Monday</span><span class="time">9:30am – 7:00pm</span></div>
+        <div class="hours-row"><span class="day">Tuesday</span><span class="time">9:30am – 7:00pm</span></div>
+        <div class="hours-row"><span class="day">Wednesday</span><span class="time">9:30am – 7:00pm</span></div>
+        <div class="hours-row"><span class="day">Thursday</span><span class="time">9:30am – 7:00pm</span></div>
+        <div class="hours-row"><span class="day">Friday</span><span class="time">9:30am – 7:00pm</span></div>
+        <div class="hours-row"><span class="day">Saturday</span><span class="time">9:30am – 7:00pm</span></div>
+        <div class="hours-row closed"><span class="day">Sunday</span><span class="time">Closed</span></div>
+      </div>
+      <div class="card">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Get In Touch
+        </h3>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <span class="label">Address</span>
+            12 Milford Street, Salisbury SP1 2AJ
+          </div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div>
+            <span class="label">Phone</span>
+            <a href="tel:01722703119">01722 703 119</a>
+          </div>
+        </div>
+        <div class="social-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8h.01"/><rect x="3" y="3" width="18" height="18" rx="5"/></svg>
+          Find us on social media
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= CTA Band ======= -->
+<div class="cta-band">
+  <h2>Ready for your next set?</h2>
+  <p>Call the salon and we'll find a time that suits you.</p>
+  <a class="btn" href="tel:01722703119">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call 01722 703 119
+  </a>
+</div>
+</main>
+
+<!-- ======= Footer ======= -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3"/><path d="M9 5h6l1 5a4 4 0 0 1-8 0l1-5z"/><path d="M10 14v6a2 2 0 0 0 4 0v-6"/></svg>
+        </span>
+        Salisbury Nail Salon
+      </a>
+      <nav class="foot-links">
+        <a href="#services">Services</a>
+        <a href="#offers">Vouchers &amp; Offers</a>
+        <a href="#visit">Visit Us</a>
+        <a href="tel:01722703119">01722 703 119</a>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>Salisbury Nail Salon · 12 Milford Street, Salisbury SP1 2AJ</span>
+      <span>Mon–Sat 9:30am–7pm · Sun closed</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

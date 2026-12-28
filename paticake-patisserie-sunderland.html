@@ -69,14 +69,16 @@
   }
   .nav-links a:hover{color:var(--rasp)}
   .nav-links a:hover::after{width:100%}
-  .nav-call{
+  /* CALL US pill: this selector out-ranks .nav-links a so the text stays cream/white */
+  .nav-links a.nav-call{
     display:inline-flex;align-items:center;gap:8px;
     background:var(--rasp);color:#fff;text-decoration:none;
     padding:10px 18px;border-radius:999px;
     font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;
     transition:background .2s, transform .2s;
   }
-  .nav-call:hover{background:var(--rasp-deep);transform:translateY(-1px)}
+  .nav-links a.nav-call:hover{background:var(--rasp-deep);transform:translateY(-1px);color:#fff}
+  .nav-links a.nav-call::after{display:none}
   .nav-burger{
     display:none;background:none;border:0;cursor:pointer;
     width:42px;height:42px;color:var(--choc);padding:8px;
@@ -96,8 +98,8 @@
     .nav-links li{border-bottom:1px solid rgba(58,40,28,.08)}
     .nav-links li:last-child{border-bottom:0}
     .nav-links a{display:block;padding:14px 0;font-size:.85rem}
-    .nav-call{margin-top:14px;justify-content:center}
-    .nav-call .icon{width:1.1em;height:1.1em}
+    .nav-links a.nav-call{margin-top:14px;justify-content:center;text-align:center;color:#fff}
+    .nav-links a.nav-call .icon{width:1.1em;height:1.1em}
   }
 
   /* ---------- Hero ---------- */

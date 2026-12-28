@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kimmy's Nails &amp; Beauty — Nail &amp; Beauty Salon in Bedminster, Bristol</title>
+<meta name="description" content="Kimmy's Nails & Beauty is a nail and beauty salon in Bedminster, Bristol. Manicures, pedicures, acrylic & gel extensions, BIAB, nail art, eyelash extensions and waxing. Walk-ins welcome, appointments available.">
+<style>
+  /* ============ RESET & BASE ============ */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --lilac-50:  #faf8fc;
+    --lilac-100: #f3eef8;
+    --lilac-200: #e7dcf1;
+    --lilac-300: #d5c4e6;
+    --lilac-400: #bda6d6;
+    --plum-500:  #8a5aa0;
+    --plum-600:  #6d3f85;
+    --plum-700:  #553067;
+    --plum-900:  #381d44;
+    --ink:       #3b2c44;
+    --muted:     #7c6d86;
+    --white:     #ffffff;
+    --gold:      #b08d57;
+    --serif:     "Playfair Display", "Didot", "Bodoni MT", Georgia, "Times New Roman", serif;
+    --sans:      "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --radius:    18px;
+    --shadow:    0 10px 30px rgba(85, 48, 103, 0.10);
+    --shadow-sm: 0 4px 14px rgba(85, 48, 103, 0.08);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--white);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img, svg { display: block; }
+  a { color: inherit; text-decoration: none; }
+  ul { list-style: none; }
+
+  .container { width: min(1120px, 100% - 3rem); margin-inline: auto; }
+
+  h1, h2, h3 { font-family: var(--serif); color: var(--plum-900); font-weight: 600; line-height: 1.18; }
+
+  h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); letter-spacing: 0.01em; }
+
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    font-size: 0.78rem; font-weight: 600; letter-spacing: 0.22em;
+    text-transform: uppercase; color: var(--plum-500);
+  }
+  .eyebrow::before, .eyebrow::after {
+    content: ""; width: 26px; height: 1px; background: var(--lilac-400);
+  }
+
+  .section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+  .section-head { max-width: 620px; margin: 0 auto clamp(2.2rem, 5vw, 3.5rem); text-align: center; }
+  .section-head p { margin-top: 0.9rem; color: var(--muted); font-size: 1.02rem; }
+
+  /* ============ BUTTONS ============ */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem;
+    padding: 0.9rem 1.7rem; border-radius: 999px;
+    font-weight: 600; font-size: 0.95rem; letter-spacing: 0.03em;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    cursor: pointer; border: none;
+  }
+  .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+  .btn-primary { background: var(--plum-600); color: var(--white); box-shadow: 0 8px 22px rgba(109, 63, 133, 0.35); }
+  .btn-primary:hover { background: var(--plum-700); transform: translateY(-2px); }
+  .btn-ghost { background: transparent; color: var(--plum-700); border: 1.5px solid var(--lilac-400); }
+  .btn-ghost:hover { background: var(--lilac-100); transform: translateY(-2px); }
+  .btn-light { background: var(--white); color: var(--plum-700); box-shadow: var(--shadow-sm); }
+  .btn-light:hover { transform: translateY(-2px); }
+
+  /* ============ HEADER / NAV ============ */
+  .header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--lilac-200);
+  }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 72px; gap: 1rem;
+  }
+  .brand { display: flex; align-items: center; gap: 0.7rem; }
+  .brand-mark {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--lilac-300), var(--plum-600));
+    display: grid; place-items: center; flex-shrink: 0;
+  }
+  .brand-mark svg { width: 20px; height: 20px; color: var(--white); }
+  .brand-name { font-family: var(--serif); font-size: 1.15rem; color: var(--plum-900); line-height: 1.1; }
+  .brand-name small { display: block; font-family: var(--sans); font-size: 0.62rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--plum-500); font-weight: 600; }
+
+  .nav-links { display: flex; align-items: center; gap: 1.8rem; }
+  .nav-links a { font-size: 0.92rem; font-weight: 500; color: var(--ink); position: relative; padding: 0.3rem 0; }
+  .nav-links a::after {
+    content: ""; position: absolute; left: 0; bottom: -2px;
+    width: 100%; height: 2px; background: var(--plum-500);
+    transform: scaleX(0); transform-origin: left; transition: transform 0.2s ease;
+  }
+  .nav-links a:hover::after { transform: scaleX(1); }
+
+  .nav-toggle {
+    display: none; background: none; border: none; cursor: pointer;
+    width: 44px; height: 44px; border-radius: 10px;
+    align-items: center; justify-content: center; color: var(--plum-700);
+  }
+  .nav-toggle svg { width: 26px; height: 26px; }
+
+  @media (max-width: 860px) {
+    .nav-toggle { display: inline-flex; }
+    .nav-cta { display: none; }
+    .nav-links {
+      position: absolute; top: 72px; left: 0; right: 0;
+      flex-direction: column; align-items: stretch; gap: 0;
+      background: var(--white); border-bottom: 1px solid var(--lilac-200);
+      box-shadow: var(--shadow);
+      max-height: 0; overflow: hidden; transition: max-height 0.3s ease;
+    }
+    .nav-links.open { max-height: 320px; }
+    .nav-links a { padding: 1rem 1.6rem; border-top: 1px solid var(--lilac-100); }
+    .nav-links a::after { display: none; }
+  }
+
+  /* ============ HERO ============ */
+  .hero {
+    position: relative; overflow: hidden;
+    background:
+      radial-gradient(ellipse 60% 80% at 85% 15%, var(--lilac-200) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 70% at 10% 90%, var(--lilac-100) 0%, transparent 60%),
+      linear-gradient(160deg, var(--lilac-50) 0%, var(--lilac-100) 55%, var(--lilac-200) 100%);
+  }
+  .hero-inner {
+    display: grid; grid-template-columns: 1.15fr 0.85fr;
+    align-items: center; gap: clamp(2rem, 5vw, 4rem);
+    padding: clamp(4rem, 9vw, 7rem) 0;
+  }
+  .hero h1 {
+    font-size: clamp(2.6rem, 6vw, 4.2rem);
+    margin: 1.1rem 0 1.2rem;
+  }
+  .hero h1 .accent { color: var(--plum-600); font-style: italic; }
+  .hero-tagline {
+    font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--muted);
+    max-width: 30rem; margin-bottom: 2.2rem;
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+  .hero-badges {
+    display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 2.4rem;
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: var(--white); border: 1px solid var(--lilac-200);
+    padding: 0.5rem 1rem; border-radius: 999px;
+    font-size: 0.82rem; font-weight: 600; color: var(--plum-700);
+    box-shadow: var(--shadow-sm);
+  }
+  .badge svg { width: 15px; height: 15px; color: var(--plum-500); }
+
+  .hero-card {
+    background: var(--white); border-radius: 26px;
+    box-shadow: var(--shadow); padding: 2rem;
+    border: 1px solid var(--lilac-200);
+    max-width: 380px; justify-self: end; width: 100%;
+  }
+  .hero-card h3 { font-size: 1.25rem; margin-bottom: 1.2rem; }
+  .hero-card .hours-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0.55rem 0; border-bottom: 1px dashed var(--lilac-200);
+    font-size: 0.92rem;
+  }
+  .hero-card .hours-row:last-of-type { border-bottom: none; }
+  .hours-day { color: var(--ink); font-weight: 500; }
+  .hours-time { color: var(--plum-600); font-weight: 600; }
+  .hours-time.closed { color: #b06060; }
+  .hero-card-note {
+    margin-top: 1.2rem; padding: 0.75rem 1rem;
+    background: var(--lilac-100); border-radius: 12px;
+    font-size: 0.83rem; color: var(--plum-700); font-weight: 500;
+  }
+  .hero-card .btn { width: 100%; margin-top: 1.3rem; }
+
+  .hero-ornament { position: absolute; pointer-events: none; color: var(--lilac-300); opacity: 0.55; }
+  .orn-1 { top: -40px; right: -40px; width: 220px; height: 220px; }
+  .orn-2 { bottom: -60px; left: -50px; width: 260px; height: 260px; }
+
+  @media (max-width: 860px) {
+    .hero-inner { grid-template-columns: 1fr; padding: 3.2rem 0 4rem; }
+    .hero-card { justify-self: stretch; max-width: none; }
+    .orn-1, .orn-2 { opacity: 0.3; }
+  }
+
+  /* ============ SERVICES ============ */
+  .services { background: var(--white); }
+  .services-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.4rem;
+  }
+  .service-card {
+    background: var(--lilac-50);
+    border: 1px solid var(--lilac-200);
+    border-radius: var(--radius);
+    padding: 1.8rem 1.6rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+  .service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+    border-color: var(--lilac-300);
+  }
+  .service-icon {
+    width: 52px; height: 52px; border-radius: 14px;
+    background: linear-gradient(135deg, var(--lilac-200), var(--plum-600));
+    display: grid; place-items: center; margin-bottom: 1.1rem;
+  }
+  .service-icon svg { width: 24px; height: 24px; color: var(--white); }
+  .service-card h3 { font-size: 1.18rem; margin-bottom: 0.5rem; }
+  .service-card p { font-size: 0.9rem; color: var(--muted); }
+  .services-note {
+    margin-top: 2.4rem; text-align: center;
+    display: flex; align-items: center; justify-content: center; gap: 0.6rem;
+    color: var(--plum-700); font-weight: 600; font-size: 0.95rem;
+    background: var(--lilac-100); border-radius: 999px;
+    padding: 0.85rem 1.6rem; width: fit-content; margin-inline: auto;
+  }
+  .services-note svg { width: 18px; height: 18px; color: var(--plum-500); }
+
+  /* ============ HOURS ============ */
+  .hours-section {
+    background:
+      radial-gradient(ellipse 55% 90% at 15% 20%, rgba(109, 63, 133, 0.35) 0%, transparent 65%),
+      linear-gradient(150deg, var(--plum-700) 0%, var(--plum-900) 100%);
+    color: var(--white);
+  }
+  .hours-section .eyebrow { color: var(--lilac-300); }
+  .hours-section .eyebrow::before, .hours-section .eyebrow::after { background: var(--plum-500); }
+  .hours-section h2 { color: var(--white); }
+  .hours-wrap {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 6vw, 4.5rem); align-items: center;
+  }
+  .hours-list { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 22px; padding: 1.8rem; backdrop-filter: blur(6px); }
+  .hours-list .hours-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 0.85rem 0.2rem; border-bottom: 1px dashed rgba(255,255,255,0.18);
+    font-size: 1rem;
+  }
+  .hours-list .hours-row:last-child { border-bottom: none; }
+  .hours-list .hours-day { color: var(--lilac-100); }
+  .hours-list .hours-time { color: var(--white); }
+  .hours-list .hours-time.closed { color: var(--lilac-300); }
+  .hours-side h2 { margin-bottom: 1rem; }
+  .hours-side p { color: var(--lilac-200); margin-bottom: 1.6rem; max-width: 26rem; }
+  .hours-side .btn { margin-bottom: 1.2rem; }
+  .walkin-strip {
+    display: flex; align-items: center; gap: 0.7rem;
+    font-size: 0.92rem; color: var(--lilac-100); font-weight: 500;
+  }
+  .walkin-strip svg { width: 20px; height: 20px; color: var(--lilac-300); flex-shrink: 0; }
+
+  @media (max-width: 860px) {
+    .hours-wrap { grid-template-columns: 1fr; }
+  }
+
+  /* ============ VISIT / CONTACT ============ */
+  .visit-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 5vw, 3.5rem); align-items: start;
+  }
+  .visit-cards { display: grid; gap: 1.2rem; }
+  .visit-card {
+    display: flex; gap: 1.1rem; align-items: flex-start;
+    background: var(--lilac-50); border: 1px solid var(--lilac-200);
+    border-radius: var(--radius); padding: 1.4rem 1.5rem;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+  }
+  .visit-card:hover { box-shadow: var(--shadow-sm); transform: translateY(-2px); }
+  .visit-card-icon {
+    width: 46px; height: 46px; border-radius: 12px; flex-shrink: 0;
+    background: var(--lilac-200); display: grid; place-items: center;
+  }
+  .visit-card-icon svg { width: 22px; height: 22px; color: var(--plum-700); }
+  .visit-card h3 { font-size: 1.05rem; margin-bottom: 0.3rem; }
+  .visit-card p, .visit-card a { font-size: 0.94rem; color: var(--muted); word-break: break-word; }
+  .visit-card a:hover { color: var(--plum-600); text-decoration: underline; }
+
+  .visit-cta {
+    background:
+      radial-gradient(ellipse 70% 100% at 90% 10%, var(--lilac-200) 0%, transparent 60%),
+      linear-gradient(160deg, var(--lilac-100), var(--lilac-50));
+    border: 1px solid var(--lilac-200);
+    border-radius: 24px; padding: clamp(1.8rem, 4vw, 2.6rem);
+    box-shadow: var(--shadow-sm);
+  }
+  .visit-cta h3 { font-size: clamp(1.5rem, 3vw, 1.9rem); margin-bottom: 0.8rem; }
+  .visit-cta p { color: var(--muted); margin-bottom: 1.6rem; }
+  .visit-cta .btn { width: 100%; margin-bottom: 0.9rem; font-size: 1.05rem; padding: 1.05rem 1.7rem; }
+  .visit-cta-fineprint {
+    text-align: center; font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem;
+  }
+  .visit-cta-fineprint strong { color: var(--plum-700); }
+
+  @media (max-width: 860px) {
+    .visit-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ============ FOOTER ============ */
+  .footer { background: var(--plum-900); color: var(--lilac-200); padding: 3.2rem 0 0; }
+  .footer-grid {
+    display: grid; grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 2.5rem; padding-bottom: 2.6rem;
+  }
+  .footer h4 {
+    font-family: var(--serif); color: var(--white);
+    font-size: 1.05rem; margin-bottom: 0.9rem; letter-spacing: 0.02em;
+  }
+  .footer-brand { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 1rem; }
+  .footer-brand .brand-mark { width: 36px; height: 36px; }
+  .footer-brand .brand-name { color: var(--white); }
+  .footer p, .footer a { font-size: 0.9rem; color: var(--lilac-200); }
+  .footer a:hover { color: var(--white); text-decoration: underline; }
+  .footer ul li { margin-bottom: 0.5rem; display: flex; align-items: flex-start; gap: 0.5rem; }
+  .footer ul svg { width: 15px; height: 15px; color: var(--plum-500); flex-shrink: 0; margin-top: 0.3rem; }
+  .footer-links a { display: inline-block; margin-bottom: 0.5rem; }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.12);
+    padding: 1.3rem 0; text-align: center; font-size: 0.82rem;
+    color: var(--lilac-300);
+  }
+  @media (max-width: 860px) {
+    .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+  }
+
+  /* ============ REVEAL ANIMATION ============ */
+  .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header">
+  <div class="container nav">
+    <a href="#top" class="brand" aria-label="Kimmy's Nails and Beauty, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2 3.2-4.5 5.6-4.5 9a4.5 4.5 0 0 0 9 0c0-3.4-2.5-5.8-4.5-9z"/><path d="M12 12v6"/></svg>
+      </span>
+      <span class="brand-name">Kimmy's Nails &amp; Beauty<small>Bedminster, Bristol</small></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#hours">Opening Hours</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+
+    <a href="tel:+441179668889" class="btn btn-primary nav-cta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg>
+      Call Us
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <svg id="iconMenu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      <svg id="iconClose" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <svg class="hero-ornament orn-1" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+    <circle cx="100" cy="100" r="88"/><circle cx="100" cy="100" r="60"/><path d="M100 12 Q140 100 100 188 Q60 100 100 12"/>
+  </svg>
+  <svg class="hero-ornament orn-2" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+    <circle cx="100" cy="100" r="88"/><circle cx="100" cy="100" r="52"/><path d="M12 100 Q100 140 188 100 Q100 60 12 100"/>
+  </svg>
+
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow">Nail &amp; Beauty Salon, Bedminster, Bristol</span>
+      <h1>Beautiful nails, <span class="accent">beautifully</span> done</h1>
+      <p class="hero-tagline">Kimmy's Nails &amp; Beauty is your friendly neighbourhood salon on East Street — walk in for a treat, or book ahead for a little time that's all yours.</p>
+      <div class="hero-actions">
+        <a href="#services" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 13.9 8.1 20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9z"/></svg>
+          View Our Services
+        </a>
+        <a href="#visit" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Find The Salon
+        </a>
+      </div>
+      <div class="hero-badges">
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
+          Walk-ins welcome
+        </span>
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Appointments available
+        </span>
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          East Street, BS3
+        </span>
+      </div>
+    </div>
+
+    <aside class="hero-card" aria-label="Opening hours summary">
+      <h3>Opening Hours</h3>
+      <div class="hours-row"><span class="hours-day">Monday – Friday</span><span class="hours-time">9:00am – 6:30pm</span></div>
+      <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">9:00am – 6:30pm</span></div>
+      <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div>
+      <div class="hero-card-note">Walk-ins welcome — appointments available too.</div>
+      <a href="tel:+441179668889" class="btn btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg>
+        Call 0117 966 8889
+      </a>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What We Offer</span>
+      <h2>Our Services</h2>
+      <p>From everyday polish to a full set of statement nails, plus lashes and waxing — all under one roof on East Street.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2 3.2-4.5 5.6-4.5 9a4.5 4.5 0 0 0 9 0c0-3.4-2.5-5.8-4.5-9z"/><path d="M12 12v6"/><path d="M9 21h6"/></svg>
+        </div>
+        <h3>Manicures</h3>
+        <p>Hands shaped, cuticles tidied and nails finished with the polish of your choice.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-6 4-11 8-11s8 5 8 11"/><path d="M4 20h16"/><path d="M12 9V4"/><path d="M9 4h6"/></svg>
+        </div>
+        <h3>Pedicures</h3>
+        <p>Put your feet up while we soak, smooth and polish them back to their best.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l-1 7a5 5 0 0 1-10 0z"/><path d="M12 15v4"/><path d="M8 21h8"/></svg>
+        </div>
+        <h3>Acrylic &amp; Gel Extensions</h3>
+        <p>Length and strength built for you, with a smooth, long-lasting finish.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2"/></svg>
+        </div>
+        <h3>BIAB</h3>
+        <p>Builder-in-a-bottle overlays that give natural nails extra strength and durability.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.5-3.8-7-7-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 14 16.5 17.2 12 21z"/><path d="M12 7c0-2 1.5-4 4-4-.5 2.5-2 4-4 4z"/></svg>
+        </div>
+        <h3>Nail Art</h3>
+        <p>From subtle accents to full designs — tell us the look and we'll create it.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c3-4.5 6.5-7 10-7s7 2.5 10 7c-3 4.5-6.5 7-10 7s-7-2.5-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <h3>Eyelash Extensions</h3>
+        <p>Individual lashes applied for fuller, longer-looking lashes without mascara.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 3.5c-4 0-11 3-13.5 10.5L5 16l3 3 2-2C17.5 14.5 20.5 7.5 20.5 3.5z"/><path d="M5 19c-1 1-2.5 1.5-3.5 1.5C2 19.5 2.5 18 3.5 17"/></svg>
+        </div>
+        <h3>Waxing</h3>
+        <p>Smooth, long-lasting hair removal, carried out carefully and hygienically.</p>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M9 15l2 2 4-4"/></svg>
+        </div>
+        <h3>Walk-Ins &amp; Appointments</h3>
+        <p>Drop in whenever suits you, or call ahead and we'll have the time reserved for you.</p>
+      </article>
+    </div>
+
+    <div class="services-note reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
+      Walk-ins welcome — appointments available
+    </div>
+  </div>
+</section>
+
+<!-- ============ OPENING HOURS ============ -->
+<section class="section hours-section" id="hours">
+  <div class="container hours-wrap">
+    <div class="hours-side reveal">
+      <span class="eyebrow">Opening Hours</span>
+      <h2>We're open six days a week</h2>
+      <p>Pop in after work, on your lunch break or on a Saturday morning — no appointment needed, though bookings are always welcome.</p>
+      <a href="tel:+441179668889" class="btn btn-light">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg>
+        Call 0117 966 8889
+      </a>
+      <div class="walkin-strip">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7z"/></svg>
+        Walk-ins welcome during all opening hours.
+      </div>
+    </div>
+
+    <div class="hours-list reveal" role="table" aria-label="Opening hours by day">
+      <div class="hours-row"><span class="hours-day">Monday</span><span class="hours-time">9:00am – 6:30pm</span></div>
+      <div class="hours-row"><span class="hours-day">Tuesday</span><span class="hours-time">9:00am – 6:30pm</span></div>
+      <div class="hours-row"><span class="hours-day">Wednesday</span><span class="hours-time">9:00am – 6:30pm</span></div>
+      <div class="hours-row"><span class="hours-day">Thursday</span><span class="hours-time">9:00am – 6:30pm</span></div>
+      <div class="hours-row"><span class="hours-day">Friday</span><span class="hours-time">9:00am – 6:30pm</span></div>
+      <div class="hours-row"><span class="hours-day">Saturday</span><span class="hours-time">9:00am – 6:30pm</span></div>
+      <div class="hours-row"><span class="hours-day">Sunday</span><span class="hours-time closed">Closed</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT / CONTACT ============ -->
+<section class="section" id="visit">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Visit Us</span>
+      <h2>Find Us in Bedminster</h2>
+      <p>You'll find the salon on East Street, in the heart of Bedminster. Give us a call, send an email, or simply walk in.</p>
+    </div>
+
+    <div class="visit-grid">
+      <div class="visit-cards">
+        <div class="visit-card reveal">
+          <div class="visit-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h3>Address</h3>
+            <p>141 East Street, Bedminster,<br>Bristol BS3 4EJ</p>
+          </div>
+        </div>
+
+        <div class="visit-card reveal">
+          <div class="visit-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg>
+          </div>
+          <div>
+            <h3>Phone</h3>
+            <a href="tel:+441179668889">0117 966 8889</a>
+          </div>
+        </div>
+
+        <div class="visit-card reveal">
+          <div class="visit-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </div>
+          <div>
+            <h3>Email</h3>
+            <a href="mailto:kimmynailsltd@gmail.com">kimmynailsltd@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="visit-card reveal">
+          <div class="visit-card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div>
+            <h3>Opening Hours</h3>
+            <p>Monday – Saturday: 9:00am – 6:30pm<br>Sunday: Closed</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="visit-cta reveal">
+        <h3>Ready when you are</h3>
+        <p>Call the salon to book an appointment or to check availability — or drop in and see us on East Street.</p>
+        <a href="tel:+441179668889" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg>
+          Call 0117 966 8889
+        </a>
+        <a href="mailto:kimmynailsltd@gmail.com" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          Email The Salon
+        </a>
+        <p class="visit-cta-fineprint"><strong>Walk-ins welcome</strong> &middot; <strong>Appointments available</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="width:18px;height:18px"><path d="M12 3c-2 3.2-4.5 5.6-4.5 9a4.5 4.5 0 0 0 9 0c0-3.4-2.5-5.8-4.5-9z"/><path d="M12 12v6"/></svg>
+        </span>
+        <span class="brand-name" style="color:#fff">Kimmy's Nails &amp; Beauty<small>Bedminster, Bristol</small></span>
+      </div>
+      <p>A nail &amp; beauty salon on East Street in Bedminster, Bristol. Manicures, pedicures, extensions, nail art, lashes and waxing.</p>
+    </div>
+
+    <div>
+      <h4>Visit</h4>
+      <ul>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>141 East Street, Bedminster,<br>Bristol BS3 4EJ</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <span>Mon – Sat: 9:00am – 6:30pm<br>Sunday: Closed</span>
+        </li>
+      </ul>
+    </div>
+
+    <div>
+      <h4>Contact</h4>
+      <ul class="footer-links">
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.6 2z"/></svg>
+          <a href="tel:+441179668889">0117 966 8889</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          <a href="mailto:kimmynailsltd@gmail.com">kimmynailsltd@gmail.com</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">&copy; 2026 Kimmy's Nails &amp; Beauty. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  // Mobile navigation toggle
+  (function () {
+    var toggle = document.getElementById('navToggle');
+    var links = document.getElementById('navLinks');
+    var iconMenu = document.getElementById('iconMenu');
+    var iconClose = document.getElementById('iconClose');
+
+    function setMenu(open) {
+      links.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      iconMenu.style.display = open ? 'none' : 'block';
+      iconClose.style.display = open ? 'block' : 'none';
+    }
+
+    toggle.addEventListener('click', function () {
+      setMenu(!links.classList.contains('open'));
+    });
+
+    // Close the menu after tapping a link (mobile)
+    links.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { setMenu(false); });
+    });
+
+    // Close on Escape
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setMenu(false);
+    });
+  })();
+
+  // Scroll reveal animation
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('visible'); });
+      return;
+    }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { observer.observe(el); });
+  })();
+</script>
+
+</body>
+</html>

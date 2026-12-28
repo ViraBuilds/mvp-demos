@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paticake Patisserie — Luxury Homemade Cakes &amp; Cafe in Sunderland</title>
+<meta name="description" content="Paticake Patisserie is a patisserie and cafe in Sunderland offering luxury homemade cakes, cheesecake, Polish savouries, afternoon tea and celebration cakes. 3 Tunstall Road, Sunderland SR2 7AP.">
+<script>document.documentElement.className += ' js';</script>
+<style>
+  :root{
+    --cream:#FBF4E6;
+    --cream-2:#F5EAD5;
+    --cream-3:#EFE0C3;
+    --choc:#3A281C;
+    --choc-soft:#5D4531;
+    --choc-faint:#8A715B;
+    --rasp:#A83054;
+    --rasp-deep:#8C2544;
+    --rasp-soft:#F3D9DF;
+    --gold:#C9A24B;
+    --serif:"Didot","Bodoni MT","Playfair Display","Cormorant Garamond",Georgia,"Times New Roman",serif;
+    --sans:"Avenir Next","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+    --shadow:0 20px 60px -25px rgba(58,40,28,.35);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    background:var(--cream);
+    color:var(--choc);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img,svg{display:block}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .icon{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+  /* ---------- Navigation ---------- */
+  .nav{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,244,230,.88);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(58,40,28,.12);
+  }
+  .nav-inner{
+    max-width:1120px;margin:0 auto;padding:14px 24px;
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+  }
+  .brand{
+    font-family:var(--serif);
+    font-size:1.35rem;letter-spacing:.04em;
+    text-decoration:none;color:var(--choc);
+    display:flex;align-items:center;gap:10px;
+    white-space:nowrap;
+  }
+  .brand .brand-cake{width:26px;height:26px;color:var(--rasp)}
+  .nav-links{display:flex;align-items:center;gap:26px;list-style:none}
+  .nav-links a{
+    text-decoration:none;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--choc-soft);transition:color .2s;
+    padding:6px 0;position:relative;
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+    background:var(--rasp);transition:width .25s;
+  }
+  .nav-links a:hover{color:var(--rasp)}
+  .nav-links a:hover::after{width:100%}
+  .nav-call{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--rasp);color:#fff;text-decoration:none;
+    padding:10px 18px;border-radius:999px;
+    font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;
+    transition:background .2s, transform .2s;
+  }
+  .nav-call:hover{background:var(--rasp-deep);transform:translateY(-1px)}
+  .nav-burger{
+    display:none;background:none;border:0;cursor:pointer;
+    width:42px;height:42px;color:var(--choc);padding:8px;
+  }
+  .nav-burger svg{width:100%;height:100%}
+  @media (max-width:820px){
+    .nav-burger{display:block}
+    .nav-links{
+      position:absolute;top:100%;left:0;right:0;
+      background:var(--cream);
+      flex-direction:column;align-items:stretch;gap:0;
+      border-bottom:1px solid rgba(58,40,28,.12);
+      padding:8px 24px 16px;
+      display:none;
+    }
+    .nav-links.open{display:flex}
+    .nav-links li{border-bottom:1px solid rgba(58,40,28,.08)}
+    .nav-links li:last-child{border-bottom:0}
+    .nav-links a{display:block;padding:14px 0;font-size:.85rem}
+    .nav-call{margin-top:14px;justify-content:center}
+    .nav-call .icon{width:1.1em;height:1.1em}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;padding:72px 0 96px;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(600px 300px at 85% 10%, rgba(168,48,84,.08), transparent 70%),
+      radial-gradient(500px 350px at 8% 90%, rgba(201,162,75,.10), transparent 70%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;
+    max-width:1120px;margin:0 auto;padding:0 24px;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--rasp);margin-bottom:22px;
+  }
+  .eyebrow::before,.eyebrow::after{
+    content:"";height:1px;width:34px;background:var(--rasp);opacity:.5;
+  }
+  .hero h1{
+    font-family:var(--serif);
+    font-weight:400;
+    font-size:clamp(2.9rem,6.5vw,4.6rem);
+    line-height:1.05;
+    letter-spacing:.01em;
+    margin-bottom:18px;
+  }
+  .hero h1 .h1-accent{
+    display:block;font-style:italic;color:var(--rasp);
+  }
+  .hero .tagline{
+    font-size:1.08rem;color:var(--choc-soft);
+    max-width:46ch;margin-bottom:34px;
+  }
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:15px 28px;border-radius:999px;
+    font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;
+    text-decoration:none;transition:transform .2s, background .2s, color .2s, box-shadow .2s;
+  }
+  .btn .icon{width:1.05em;height:1.05em}
+  .btn-primary{
+    background:var(--rasp);color:#fff;box-shadow:0 12px 28px -12px rgba(140,37,68,.55);
+  }
+  .btn-primary:hover{background:var(--rasp-deep);transform:translateY(-2px)}
+  .btn-ghost{
+    border:1.5px solid rgba(58,40,28,.35);color:var(--choc);
+  }
+  .btn-ghost:hover{border-color:var(--rasp);color:var(--rasp);transform:translateY(-2px)}
+  .hero-badges{
+    display:flex;flex-wrap:wrap;gap:10px;margin-top:38px;
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:9px;
+    background:#fff;border:1px solid rgba(58,40,28,.14);
+    border-radius:999px;padding:9px 16px;
+    font-size:.82rem;color:var(--choc-soft);
+  }
+  .badge .icon{color:var(--rasp);width:1.15em;height:1.15em}
+
+  /* arched illustration panel */
+  .hero-art{position:relative;justify-self:center;width:min(400px,100%)}
+  .arch{
+    position:relative;
+    background:linear-gradient(170deg,#fff 0%,var(--cream-2) 100%);
+    border:1.5px solid rgba(58,40,28,.16);
+    border-radius:220px 220px 26px 26px;
+    padding:44px 30px 34px;
+    box-shadow:var(--shadow);
+    overflow:hidden;
+  }
+  .arch::before{
+    content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);
+    width:calc(100% - 60px);height:calc(100% - 32px);
+    border:1px dashed rgba(168,48,84,.4);
+    border-radius:200px 200px 18px 18px;
+    pointer-events:none;
+  }
+  .arch svg{width:100%;height:auto}
+  .arch-caption{
+    text-align:center;margin-top:18px;
+    font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--choc-soft);
+  }
+  .art-float{
+    position:absolute;background:#fff;border-radius:999px;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 14px 30px -14px rgba(58,40,28,.4);
+  }
+  .art-float .icon{width:46%;height:46%}
+  .af-1{width:58px;height:58px;top:8%;left:-26px;color:var(--rasp);animation:drift 6s ease-in-out infinite}
+  .af-2{width:50px;height:50px;bottom:16%;right:-22px;color:var(--gold);animation:drift 7s ease-in-out 1.2s infinite}
+  @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+  @media (max-width:880px){
+    .hero{padding:48px 0 72px}
+    .hero-inner{grid-template-columns:1fr;gap:52px}
+    .hero-art{width:min(340px,88%)}
+  }
+
+  /* ---------- Scallop divider ---------- */
+  .scallop{
+    height:22px;
+    background:
+      radial-gradient(circle at 11px 22px, var(--choc) 11px, transparent 12px);
+    background-size:22px 22px;
+    background-repeat:repeat-x;
+  }
+  .scallop-rasp{
+    background:
+      radial-gradient(circle at 11px 22px, var(--rasp) 11px, transparent 12px);
+    background-size:22px 22px;
+    background-repeat:repeat-x;
+  }
+
+  /* ---------- Section scaffolding ---------- */
+  section{scroll-margin-top:84px}
+  .section-pad{padding:88px 0}
+  .sec-head{max-width:640px;margin:0 auto 54px;text-align:center}
+  .sec-head .eyebrow{margin-bottom:16px}
+  .sec-head h2{
+    font-family:var(--serif);font-weight:400;
+    font-size:clamp(2rem,4.4vw,2.9rem);line-height:1.12;
+    margin-bottom:14px;
+  }
+  .sec-head p{color:var(--choc-soft);font-size:1rem}
+  .rule{
+    width:64px;height:3px;border-radius:2px;margin:18px auto 0;
+    background:linear-gradient(90deg,var(--rasp),var(--gold));
+  }
+
+  /* ---------- Offerings ---------- */
+  .offerings{background:var(--cream)}
+  .offer-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+  }
+  .offer-card{
+    background:#fff;
+    border:1px solid rgba(58,40,28,.13);
+    border-radius:20px;
+    padding:30px 26px 28px;
+    position:relative;
+    transition:transform .25s, box-shadow .25s, border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .offer-card:hover{
+    transform:translateY(-6px);
+    box-shadow:var(--shadow);
+    border-color:rgba(168,48,84,.4);
+  }
+  .offer-ico{
+    width:52px;height:52px;border-radius:16px;
+    background:var(--rasp-soft);color:var(--rasp);
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:20px;
+  }
+  .offer-ico .icon{width:26px;height:26px}
+  .offer-card h3{
+    font-family:var(--serif);font-weight:400;
+    font-size:1.3rem;margin-bottom:8px;
+  }
+  .offer-card p{font-size:.92rem;color:var(--choc-soft)}
+  .offer-tag{
+    margin-top:auto;padding-top:16px;
+    font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold);font-weight:600;
+  }
+  .offer-card.featured{
+    background:linear-gradient(160deg,var(--rasp) 0%,var(--rasp-deep) 100%);
+    border-color:transparent;color:#fff;
+  }
+  .offer-card.featured h3{color:#fff}
+  .offer-card.featured p{color:rgba(255,255,255,.85)}
+  .offer-card.featured .offer-ico{background:rgba(255,255,255,.16);color:#fff}
+  .offer-card.featured .offer-tag{color:#F1C87E}
+  @media (max-width:980px){.offer-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:620px){.offer-grid{grid-template-columns:1fr}}
+
+  /* ---------- Hours & visit info ---------- */
+  .hours-sec{background:var(--cream-2);position:relative}
+  .hours-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:stretch;
+  }
+  .panel{
+    background:#fff;border:1px solid rgba(58,40,28,.13);
+    border-radius:22px;padding:36px 34px;box-shadow:0 14px 40px -28px rgba(58,40,28,.4);
+  }
+  .panel h3{
+    font-family:var(--serif);font-weight:400;font-size:1.5rem;margin-bottom:6px;
+    display:flex;align-items:center;gap:12px;
+  }
+  .panel h3 .icon{width:1.15em;height:1.15em;color:var(--rasp)}
+  .panel .sub{font-size:.88rem;color:var(--choc-faint);margin-bottom:22px}
+  table.hours{width:100%;border-collapse:collapse}
+  table.hours td{
+    padding:11px 4px;font-size:.95rem;
+    border-bottom:1px dashed rgba(58,40,28,.18);
+  }
+  table.hours tr:last-child td{border-bottom:0}
+  table.hours td.day{font-weight:600;letter-spacing:.02em}
+  table.hours td.time{text-align:right;color:var(--choc-soft);font-variant-numeric:tabular-nums}
+  table.hours tr.closed td.time{color:var(--rasp);font-style:italic}
+  table.hours tr.today td{color:var(--rasp-deep)}
+  table.hours tr.today td.day::after{
+    content:"Today";display:inline-block;margin-left:10px;
+    background:var(--rasp);color:#fff;font-size:.62rem;font-weight:700;
+    letter-spacing:.12em;text-transform:uppercase;
+    padding:3px 9px;border-radius:999px;vertical-align:middle;
+  }
+  .know-list{list-style:none;display:flex;flex-direction:column;gap:14px;margin-top:6px}
+  .know-list li{
+    display:flex;gap:14px;align-items:flex-start;
+    padding:14px 16px;border-radius:14px;
+    background:var(--cream);border:1px solid rgba(58,40,28,.1);
+  }
+  .know-list .icon{width:22px;height:22px;color:var(--rasp);margin-top:2px}
+  .know-list strong{display:block;font-size:.95rem;margin-bottom:2px}
+  .know-list span{font-size:.86rem;color:var(--choc-soft)}
+  @media (max-width:880px){.hours-grid{grid-template-columns:1fr}}
+
+  /* ---------- Visit / contact ---------- */
+  .visit{background:var(--choc);color:var(--cream);position:relative;overflow:hidden}
+  .visit::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(700px 340px at 90% 0%, rgba(168,48,84,.22), transparent 70%);
+    pointer-events:none;
+  }
+  .visit .sec-head h2{color:var(--cream)}
+  .visit .sec-head p{color:rgba(251,244,230,.72)}
+  .visit .eyebrow{color:var(--gold)}
+  .visit .eyebrow::before,.visit .eyebrow::after{background:var(--gold)}
+  .visit-grid{
+    position:relative;
+    display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;
+  }
+  .contact-list{list-style:none;display:flex;flex-direction:column;gap:20px}
+  .contact-list li{display:flex;gap:16px;align-items:flex-start}
+  .contact-ico{
+    width:46px;height:46px;border-radius:14px;flex:none;
+    background:rgba(251,244,230,.08);
+    border:1px solid rgba(251,244,230,.18);
+    color:var(--gold);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .contact-ico .icon{width:22px;height:22px}
+  .contact-list .label{
+    font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
+    color:rgba(251,244,230,.55);margin-bottom:3px;
+  }
+  .contact-list .value{font-size:1.02rem}
+  .contact-list a.value{
+    text-decoration:none;color:var(--cream);
+    border-bottom:1px solid rgba(201,162,75,.5);
+    transition:color .2s,border-color .2s;
+  }
+  .contact-list a.value:hover{color:var(--gold);border-color:var(--gold)}
+  .visit-cta{margin-top:32px}
+  .visit-cta .btn-primary{background:var(--rasp)}
+  .visit-cta .btn-primary:hover{background:#9C2C4E}
+  .visit-note{
+    margin-top:18px;font-size:.85rem;color:rgba(251,244,230,.6);
+    display:flex;align-items:center;gap:8px;
+  }
+  .visit-note .icon{color:var(--gold);width:1.2em;height:1.2em}
+  .visit-art{justify-self:center;width:min(380px,100%)}
+  .visit-art svg{width:100%;height:auto}
+  @media (max-width:880px){
+    .visit-grid{grid-template-columns:1fr;gap:44px}
+    .visit-art{width:min(300px,80%)}
+  }
+
+  /* ---------- Footer ---------- */
+  footer{background:#2E1F15;color:rgba(251,244,230,.65);padding:34px 0}
+  .footer-inner{
+    max-width:1120px;margin:0 auto;padding:0 24px;
+    display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;
+    font-size:.82rem;
+  }
+  .footer-brand{
+    font-family:var(--serif);font-size:1.05rem;color:var(--cream);
+    display:flex;align-items:center;gap:9px;
+  }
+  .footer-brand .icon{width:20px;height:20px;color:var(--rasp)}
+  .footer-links{display:flex;gap:20px;list-style:none}
+  .footer-links a{text-decoration:none;color:rgba(251,244,230,.65);transition:color .2s}
+  .footer-links a:hover{color:var(--gold)}
+
+  /* ---------- Reveal animation (JS-gated so content is never hidden without JS) ---------- */
+  html.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  html.js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html.js .reveal{opacity:1;transform:none;transition:none}
+    .af-1,.af-2{animation:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-cake" viewBox="0 0 24 24">
+      <path d="M4 20h16"/><path d="M5 20v-5h14v5"/><path d="M8 15v-4h8v4"/><path d="M10.5 11V7h3v4"/>
+      <path d="M12 7V4.5"/><circle cx="12" cy="3.4" r="1.1"/>
+    </symbol>
+    <symbol id="i-slice" viewBox="0 0 24 24">
+      <path d="M3 20h18"/><path d="M5.5 20 12 6l6.5 14"/><path d="M8.6 14.5c1.1.8 2.3.8 3.4 0s2.3-.8 3.4 0"/><path d="M12 6V3.6"/>
+    </symbol>
+    <symbol id="i-tower" viewBox="0 0 24 24">
+      <path d="M3 21h18"/><path d="M4 21v-4h16v4"/><path d="M6.5 17v-4h11v4"/><path d="M9 13V9.5h6V13"/><path d="M12 9.5V6"/>
+      <circle cx="12" cy="4.8" r="1.3"/>
+    </symbol>
+    <symbol id="i-pierogi" viewBox="0 0 24 24">
+      <path d="M3 17a9 9 0 0 1 18 0"/><path d="M3 17h18"/>
+      <circle cx="8" cy="13.2" r=".6"/><circle cx="12" cy="11.4" r=".6"/><circle cx="16" cy="13.2" r=".6"/>
+    </symbol>
+    <symbol id="i-toastie" viewBox="0 0 24 24">
+      <path d="M3 13h18L12 5 3 13z"/><path d="M3 16.5h18"/><path d="M3 20h18"/>
+    </symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24">
+      <path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.8a2.6 2.6 0 0 1 0 5.2H17"/>
+      <path d="M8 6c0-1 .9-1 .9-2M12 6c0-1 .9-1 .9-2"/>
+    </symbol>
+    <symbol id="i-tea-stand" viewBox="0 0 24 24">
+      <path d="M12 4.6v2.4"/><circle cx="12" cy="3.6" r="1.1"/>
+      <ellipse cx="12" cy="8.6" rx="7.5" ry="2.1"/>
+      <path d="M12 10.7v2.2"/><ellipse cx="12" cy="14.6" rx="5" ry="1.7"/>
+      <path d="M12 16.3v2"/><path d="M9 21h6l-.7-2.7h-4.6z"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M12 21.5S5 15.8 5 10a7 7 0 1 1 14 0c0 5.8-7 11.5-7 11.5z"/><circle cx="12" cy="10" r="2.6"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="2.5" y="5" width="19" height="14" rx="2.2"/><path d="m3.5 7.2 8.5 5.8 8.5-5.8"/>
+    </symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24">
+      <circle cx="6.2" cy="9.4" r="1.7"/><circle cx="10.2" cy="6.6" r="1.7"/><circle cx="15" cy="7.2" r="1.7"/><circle cx="18.4" cy="11" r="1.6"/>
+      <path d="M12.3 12.4c2.4 0 4.7 1.9 4.7 4 0 1.7-1.3 2.8-3 2.8-1 0-1.8-.4-2.7-.4s-1.7.4-2.7.4c-1.7 0-3-1.1-3-2.8 0-2.1 2.3-4 4.7-4z"/>
+    </symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24">
+      <path d="M6 21C6 12 12 6.2 21 5c0 9.2-5.2 15-15 16z"/><path d="M6 21c2.2-6 6.2-10 11.5-12.2"/>
+    </symbol>
+    <symbol id="i-grain-off" viewBox="0 0 24 24">
+      <path d="M12 8.5V21"/><path d="M12 9c-3 0-5-2-5.2-4.8C9.6 4.3 11.8 6.2 12 9z"/><path d="M12 9c3 0 5-2 5.2-4.8C14.4 4.3 12.2 6.2 12 9z"/>
+      <path d="M12 15c-3 0-5-2-5.2-4.8 2.8.1 5 2 5.2 4.8z"/><path d="M12 15c3 0 5-2 5.2-4.8-2.8.1-5 2-5.2 4.8z"/>
+      <path d="M4 4l16 16"/>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 3.5l2.4 5.1 5.6.7-4.1 3.9 1 5.5L12 16l-4.9 2.7 1-5.5L4 9.3l5.6-.7z"/>
+    </symbol>
+    <symbol id="i-whisk" viewBox="0 0 24 24">
+      <path d="M13.5 3.5 20.5 10.5"/><path d="M12 5 19 12"/>
+      <path d="M11 6.5c-3.2 3.2-6 7.5-6.5 11.5 4-.5 8.3-3.3 11.5-6.5"/>
+      <path d="M4.5 18c-1 1-1.3 2.3-1 3 1.3.3 2.6 0 3.6-1"/>
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18"/>
+    </symbol>
+    <symbol id="i-heart-off" viewBox="0 0 24 24">
+      <path d="M12 20.5S4 15 4 9.6C4 6.9 6 5 8.4 5c1.5 0 2.8.8 3.6 2 .8-1.2 2.1-2 3.6-2C18 5 20 6.9 20 9.6c0 5.4-8 10.9-8 10.9z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ================= NAVIGATION ================= -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-cake" aria-hidden="true"><use href="#i-cake"/></svg>
+      Paticake Patisserie
+    </a>
+    <button class="nav-burger" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <svg class="icon" id="navToggleIcon" aria-hidden="true"><use href="#i-menu"/></svg>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#offerings">Offerings</a></li>
+      <li><a href="#hours">Opening Hours</a></li>
+      <li><a href="#visit">Visit &amp; Contact</a></li>
+      <li>
+        <a class="nav-call" href="tel:+441917317597">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+          Call Us
+        </a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="eyebrow">Patisserie &amp; Cafe in Sunderland</span>
+      <h1>
+        Paticake Patisserie
+        <span class="h1-accent">luxury homemade cakes, baked with love</span>
+      </h1>
+      <p class="tagline">
+        A cosy patisserie and cafe on Tunstall Road, serving luxury homemade cakes,
+        cheesecake and tower cakes alongside Polish savouries, toasties, teas and coffees.
+        Celebration and wedding cakes made to order.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#visit">
+          <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+          Plan Your Visit
+        </a>
+        <a class="btn btn-ghost" href="#offerings">
+          <svg class="icon" aria-hidden="true"><use href="#i-cake"/></svg>
+          See Our Offerings
+        </a>
+      </div>
+      <div class="hero-badges">
+        <span class="badge">
+          <svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg>
+          Dog-friendly
+        </span>
+        <span class="badge">
+          <svg class="icon" aria-hidden="true"><use href="#i-grain-off"/></svg>
+          Gluten-free options
+        </span>
+        <span class="badge">
+          <svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg>
+          Vegan options
+        </span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="art-float af-1"><svg class="icon" aria-hidden="true"><use href="#i-whisk"/></svg></div>
+      <div class="art-float af-2"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></div>
+      <div class="arch">
+        <!-- decorative tiered cake illustration -->
+        <svg viewBox="0 0 300 300" role="img" aria-label="Illustration of a tiered celebration cake">
+          <circle cx="150" cy="150" r="118" fill="none" stroke="#C9A24B" stroke-width="1" opacity=".45"/>
+          <circle cx="150" cy="150" r="132" fill="none" stroke="#A83054" stroke-width="1" stroke-dasharray="2 7" opacity=".55"/>
+          <!-- plate -->
+          <ellipse cx="150" cy="248" rx="92" ry="12" fill="#EFE0C3"/>
+          <ellipse cx="150" cy="245" rx="92" ry="12" fill="#FBF4E6" stroke="#8A715B" stroke-width="1.4"/>
+          <!-- bottom tier -->
+          <path d="M92 244 v-46 a10 10 0 0 1 10-10 h96 a10 10 0 0 1 10 10 v46 z" fill="#F5EAD5" stroke="#3A281C" stroke-width="2"/>
+          <!-- raspberry dots bottom tier -->
+          <circle cx="112" cy="226" r="4.5" fill="#A83054"/>
+          <circle cx="138" cy="214" r="4.5" fill="#A83054"/>
+          <circle cx="166" cy="228" r="4.5" fill="#A83054"/>
+          <circle cx="192" cy="212" r="4.5" fill="#A83054"/>
+          <circle cx="150" cy="234" r="4.5" fill="#A83054"/>
+          <path d="M92 210 q14 12 29 0 q14 12 29 0 q14 12 29 0 q14 12 29 0" fill="none" stroke="#3A281C" stroke-width="2"/>
+          <!-- middle tier -->
+          <path d="M114 188 v-38 a8 8 0 0 1 8-8 h56 a8 8 0 0 1 8 8 v38 z" fill="#FBF4E6" stroke="#3A281C" stroke-width="2"/>
+          <path d="M114 162 q11 10 23 0 q11 10 23 0 q11 10 23 0" fill="none" stroke="#3A281C" stroke-width="2"/>
+          <circle cx="128" cy="176" r="4" fill="#A83054"/>
+          <circle cx="150" cy="180" r="4" fill="#A83054"/>
+          <circle cx="172" cy="176" r="4" fill="#A83054"/>
+          <!-- top tier -->
+          <path d="M132 142 v-30 a7 7 0 0 1 7-7 h22 a7 7 0 0 1 7 7 v30 z" fill="#F3D9DF" stroke="#3A281C" stroke-width="2"/>
+          <path d="M132 122 q9 8 18 0 q9 8 18 0" fill="none" stroke="#3A281C" stroke-width="2"/>
+          <!-- candle -->
+          <path d="M150 105 v-14" stroke="#3A281C" stroke-width="2"/>
+          <path d="M150 84 c-5 6 -3 10 0 12 c3 -2 5 -6 0 -12 z" fill="#C9A24B" stroke="#3A281C" stroke-width="1.5"/>
+          <!-- sparkles -->
+          <path d="M62 96 l0 14 M55 103 l14 0" stroke="#C9A24B" stroke-width="2" stroke-linecap="round"/>
+          <path d="M238 118 l0 12 M232 124 l12 0" stroke="#A83054" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="228" cy="72" r="3" fill="#A83054" opacity=".7"/>
+          <circle cx="74" cy="180" r="3" fill="#C9A24B" opacity=".8"/>
+          <circle cx="236" cy="196" r="3" fill="#3A281C" opacity=".35"/>
+        </svg>
+        <p class="arch-caption">Baked fresh in our Sunderland kitchen</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="scallop-rasp" aria-hidden="true"></div>
+
+<!-- ================= OFFERINGS ================= -->
+<section class="offerings section-pad" id="offerings">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Our Offerings</span>
+      <h2>From the oven, with care</h2>
+      <p>Everything is made homemade in small batches, from indulgent cakes to comforting Polish savouries.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="offer-grid">
+      <article class="offer-card reveal">
+        <div class="offer-ico"><svg class="icon" aria-hidden="true"><use href="#i-cake"/></svg></div>
+        <h3>Luxury Homemade Cakes</h3>
+        <p>A rotating selection of luxury homemade cakes and creamy cheesecake, baked fresh in our kitchen.</p>
+        <span class="offer-tag">Baked in house</span>
+      </article>
+      <article class="offer-card reveal">
+        <div class="offer-ico"><svg class="icon" aria-hidden="true"><use href="#i-tower"/></svg></div>
+        <h3>Tower Cakes</h3>
+        <p>Show-stopping tower cakes, layered and finished by hand for occasions that deserve a centrepiece.</p>
+        <span class="offer-tag">Made to order</span>
+      </article>
+      <article class="offer-card reveal">
+        <div class="offer-ico"><svg class="icon" aria-hidden="true"><use href="#i-pierogi"/></svg></div>
+        <h3>Polish Savouries</h3>
+        <p>Traditional Polish savouries, including pierogi and bigos, prepared the proper way.</p>
+        <span class="offer-tag">Homemade</span>
+      </article>
+      <article class="offer-card reveal">
+        <div class="offer-ico"><svg class="icon" aria-hidden="true"><use href="#i-toastie"/></svg></div>
+        <h3>Toasties</h3>
+        <p>Warm, toasted toasties, perfect alongside a fresh coffee for a simple, satisfying lunch.</p>
+        <span class="offer-tag">Served fresh</span>
+      </article>
+      <article class="offer-card reveal">
+        <div class="offer-ico"><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg></div>
+        <h3>Teas, Coffees &amp; Iced Drinks</h3>
+        <p>Proper teas, fresh coffees and iced drinks, ideal with a slice of something sweet.</p>
+        <span class="offer-tag">Cafe menu</span>
+      </article>
+      <article class="offer-card reveal">
+        <div class="offer-ico"><svg class="icon" aria-hidden="true"><use href="#i-tea-stand"/></svg></div>
+        <h3>Afternoon Tea</h3>
+        <p>A pre-order afternoon tea, arranged ahead of your visit so everything is ready when you arrive.</p>
+        <span class="offer-tag">Pre-order</span>
+      </article>
+      <article class="offer-card featured reveal">
+        <div class="offer-ico"><svg class="icon" aria-hidden="true"><use href="#i-slice"/></svg></div>
+        <h3>Celebration &amp; Wedding Cakes</h3>
+        <p>Celebration and wedding cakes designed and baked to order, made personally for your day.</p>
+        <span class="offer-tag">To order</span>
+      </article>
+      <article class="offer-card reveal">
+        <div class="offer-ico"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></div>
+        <h3>Gluten-Free &amp; Vegan Options</h3>
+        <p>Gluten-free and vegan options are available, so more of your table can join in.</p>
+        <span class="offer-tag">Always available</span>
+      </article>
+      <article class="offer-card reveal">
+        <div class="offer-ico"><svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg></div>
+        <h3>Dog-Friendly Cafe</h3>
+        <p>Well-behaved four-legged friends are welcome, so no one has to wait outside.</p>
+        <span class="offer-tag">Dogs welcome</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="scallop" aria-hidden="true"></div>
+
+<!-- ================= HOURS ================= -->
+<section class="hours-sec section-pad" id="hours">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Opening Hours</span>
+      <h2>Find time for cake</h2>
+      <p>We are open six days a week and closed on Tuesdays.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="hours-grid">
+      <div class="panel reveal">
+        <h3><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Weekly Hours</h3>
+        <p class="sub">Last orders are served within opening hours. Please call ahead for afternoon tea and cake orders.</p>
+        <table class="hours" id="hoursTable">
+          <tbody>
+            <tr data-day="1"><td class="day">Monday</td><td class="time">10:30 am – 4:00 pm</td></tr>
+            <tr data-day="2" class="closed"><td class="day">Tuesday</td><td class="time">Closed</td></tr>
+            <tr data-day="3"><td class="day">Wednesday</td><td class="time">10:30 am – 4:00 pm</td></tr>
+            <tr data-day="4"><td class="day">Thursday</td><td class="time">10:30 am – 4:00 pm</td></tr>
+            <tr data-day="5"><td class="day">Friday</td><td class="time">10:30 am – 4:00 pm</td></tr>
+            <tr data-day="6"><td class="day">Saturday</td><td class="time">10:30 am – 5:00 pm</td></tr>
+            <tr data-day="0"><td class="day">Sunday</td><td class="time">11:00 am – 4:00 pm</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="panel reveal">
+        <h3><svg class="icon" aria-hidden="true"><use href="#i-heart-off"/></svg> Good to Know</h3>
+        <p class="sub">A few things that make a visit to Paticake feel like home.</p>
+        <ul class="know-list">
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-paw"/></svg>
+            <div>
+              <strong>Dog-friendly</strong>
+              <span>Bring your dog along and enjoy your visit together.</span>
+            </div>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-grain-off"/></svg>
+            <div>
+              <strong>Gluten-free options</strong>
+              <span>Ask us what is available on the day of your visit.</span>
+            </div>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg>
+            <div>
+              <strong>Vegan options</strong>
+              <span>Plant-based choices are available alongside our regular bakes.</span>
+            </div>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="#i-tea-stand"/></svg>
+            <div>
+              <strong>Pre-order recommended</strong>
+              <span>Afternoon tea, tower cakes, celebration and wedding cakes should be ordered in advance.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="scallop-rasp" aria-hidden="true"></div>
+
+<!-- ================= VISIT / CONTACT ================= -->
+<section class="visit section-pad" id="visit">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Visit &amp; Contact</span>
+      <h2>We would love to see you</h2>
+      <p>Call, email or simply pop in to say hello and try something from the counter.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="visit-grid">
+      <ul class="contact-list reveal">
+        <li>
+          <div class="contact-ico"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div>
+          <div>
+            <div class="label">Address</div>
+            <div class="value">3 Tunstall Road, Sunderland SR2 7AP</div>
+          </div>
+        </li>
+        <li>
+          <div class="contact-ico"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></div>
+          <div>
+            <div class="label">Phone</div>
+            <a class="value" href="tel:+441917317597">0191 731 7597</a>
+          </div>
+        </li>
+        <li>
+          <div class="contact-ico"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></div>
+          <div>
+            <div class="label">Email</div>
+            <a class="value" href="mailto:paticake.patisserie@gmail.com">paticake.patisserie@gmail.com</a>
+          </div>
+        </li>
+      </ul>
+      <div class="visit-cta reveal">
+        <a class="btn btn-primary" href="tel:+441917317597">
+          <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+          Call 0191 731 7597
+        </a>
+        <p class="visit-note">
+          <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+          Pre-order afternoon tea and cakes by phone or email.
+        </p>
+        <div class="visit-art" aria-hidden="true">
+          <svg viewBox="0 0 300 170">
+            <!-- decorative cup line illustration -->
+            <ellipse cx="150" cy="150" rx="110" ry="10" fill="rgba(251,244,230,.08)"/>
+            <path d="M92 62 h96 v34 a34 34 0 0 1 -34 34 h-28 a34 34 0 0 1 -34 -34 z" fill="none" stroke="#FBF4E6" stroke-width="2.5"/>
+            <path d="M188 72 h16 a15 15 0 0 1 0 30 h-16" fill="none" stroke="#C9A24B" stroke-width="2.5"/>
+            <ellipse cx="140" cy="62" rx="48" ry="8" fill="none" stroke="#FBF4E6" stroke-width="2.5"/>
+            <path d="M120 44 c0-7 6-7 6-14 M138 44 c0-7 6-7 6-14 M156 44 c0-7 6-7 6-14" fill="none" stroke="#C9A24B" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="84" cy="34" r="3.5" fill="#A83054"/>
+            <circle cx="222" cy="46" r="3.5" fill="#A83054"/>
+            <path d="M62 58 l0 12 M56 64 l12 0" stroke="#C9A24B" stroke-width="2" stroke-linecap="round"/>
+            <path d="M232 82 l0 12 M226 88 l12 0" stroke="#C9A24B" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <svg class="icon" aria-hidden="true"><use href="#i-cake"/></svg>
+      Paticake Patisserie
+    </div>
+    <ul class="footer-links">
+      <li><a href="#offerings">Offerings</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#visit">Visit &amp; Contact</a></li>
+    </ul>
+    <div>
+      3 Tunstall Road, Sunderland SR2 7AP &middot; 0191 731 7597
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile navigation
+  (function(){
+    var btn=document.getElementById('navToggle');
+    var links=document.getElementById('navLinks');
+    var icon=document.getElementById('navToggleIcon').querySelector('use');
+    btn.addEventListener('click',function(){
+      var open=links.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+      icon.setAttribute('href',open?'#i-close':'#i-menu');
+    });
+    links.addEventListener('click',function(e){
+      if(e.target.closest('a')){
+        links.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        btn.setAttribute('aria-label','Open menu');
+        icon.setAttribute('href','#i-menu');
+      }
+    });
+  })();
+
+  // Highlight today's row in the hours table
+  (function(){
+    var rows=document.querySelectorAll('#hoursTable tr[data-day]');
+    var today=new Date().getDay();
+    rows.forEach(function(r){
+      if(parseInt(r.getAttribute('data-day'),10)===today){
+        r.classList.add('today');
+        if(r.classList.contains('closed')) r.classList.remove('closed');
+      }
+    });
+  })();
+
+  // Reveal on scroll
+  (function(){
+    if(!('IntersectionObserver' in window)){
+      return;
+    }
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wilfrid's Cafe — Family-Run Cafe near Ripon Cathedral</title>
+<meta name="description" content="Wilfrid's Cafe is a family-run cafe at 29 Kirkgate, Ripon, near Ripon Cathedral. Homemade breakfasts, lunches, cakes and more. Vegan, vegetarian and gluten-free options, dog-friendly.">
+<style>
+  :root{
+    --stone:#f4efe6;
+    --stone-deep:#e9e0d0;
+    --cream:#fbf8f1;
+    --ink:#2e2620;
+    --ink-soft:#5d5347;
+    --burgundy:#5e1f2b;
+    --burgundy-dark:#45141f;
+    --brass:#b3873e;
+    --brass-light:#d9b26a;
+    --brass-pale:#f0e2c4;
+    --white:#ffffff;
+    --shadow:0 10px 30px rgba(46,38,32,.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:Georgia,'Times New Roman',serif;
+    background:var(--stone);
+    color:var(--ink);
+    line-height:1.65;
+    -webkit-text-size-adjust:100%;
+  }
+  img,svg{display:block;}
+  a{color:var(--burgundy);}
+
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px;}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,248,241,.96);
+    backdrop-filter:blur(6px);
+    border-bottom:2px solid var(--brass-pale);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 20px;max-width:1080px;margin:0 auto;gap:12px;
+  }
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);}
+  .brand-mark{
+    width:44px;height:52px;flex:none;
+    background:var(--burgundy);
+    border:2px solid var(--brass);
+    border-radius:50% 50% 8px 8px / 62% 62% 8px 8px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .brand-mark svg{width:24px;height:24px;}
+  .brand-name{font-size:1.25rem;font-weight:700;letter-spacing:.5px;}
+  .brand-name small{display:block;font-size:.68rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--brass);font-family:Verdana,Arial,sans-serif;font-weight:400;}
+  nav.links{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;}
+  nav.links a{
+    text-decoration:none;color:var(--ink-soft);
+    font-family:Verdana,Arial,sans-serif;font-size:.8rem;
+    letter-spacing:1.5px;text-transform:uppercase;
+    padding:8px 12px;border-radius:4px;transition:.2s;
+  }
+  nav.links a:hover{color:var(--burgundy);background:var(--brass-pale);}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    background:linear-gradient(160deg,var(--burgundy-dark) 0%,var(--burgundy) 55%,#722b3a 100%);
+    color:var(--cream);
+    padding:84px 20px 100px;
+    overflow:hidden;
+    text-align:center;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(ellipse at 20% 15%,rgba(217,178,106,.14),transparent 55%),
+      radial-gradient(ellipse at 85% 80%,rgba(217,178,106,.10),transparent 50%);
+    pointer-events:none;
+  }
+  .hero-arches{
+    position:absolute;left:0;right:0;bottom:-1px;display:flex;justify-content:center;gap:0;pointer-events:none;
+  }
+  .hero-arches span{
+    width:120px;height:78px;
+    background:var(--stone);
+    border-radius:60px 60px 0 0;
+    margin:0 -6px;
+    opacity:.16;
+  }
+  .hero-arches span:nth-child(2){height:96px;opacity:.22;}
+  .hero-arches span:nth-child(3){height:110px;opacity:.3;}
+  .hero-arches span:nth-child(4){height:96px;opacity:.22;}
+  .hero-arches span:nth-child(5){height:78px;opacity:.16;}
+  .hero-inner{position:relative;max-width:760px;margin:0 auto;}
+  .hero .eyebrow{
+    font-family:Verdana,Arial,sans-serif;
+    font-size:.75rem;letter-spacing:4px;text-transform:uppercase;
+    color:var(--brass-light);
+    display:inline-flex;align-items:center;gap:10px;
+    margin-bottom:18px;
+  }
+  .hero .eyebrow::before,.hero .eyebrow::after{
+    content:"";width:36px;height:1px;background:var(--brass-light);opacity:.7;
+  }
+  .hero h1{
+    font-size:clamp(2.3rem,6vw,3.6rem);
+    font-weight:700;line-height:1.12;margin-bottom:18px;
+  }
+  .hero h1 .thin{display:block;font-size:.42em;font-weight:400;font-style:italic;color:var(--brass-pale);margin-top:8px;letter-spacing:1px;}
+  .hero p.lede{
+    font-size:1.08rem;color:#efe6d5;max-width:560px;margin:0 auto 34px;
+  }
+  .hero-arch{
+    width:120px;height:140px;margin:0 auto 26px;
+    background:rgba(217,178,106,.12);
+    border:2px solid var(--brass-light);
+    border-radius:60px 60px 10px 10px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .hero-arch svg{width:56px;height:56px;}
+  .btn-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:14px 26px;border-radius:999px;
+    font-family:Verdana,Arial,sans-serif;font-size:.85rem;font-weight:700;
+    letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;
+    transition:.2s;border:2px solid transparent;
+  }
+  .btn svg{width:18px;height:18px;flex:none;}
+  .btn-primary{background:var(--brass);color:var(--burgundy-dark);}
+  .btn-primary:hover{background:var(--brass-light);}
+  .btn-ghost{border-color:var(--brass-light);color:var(--cream);}
+  .btn-ghost:hover{background:rgba(217,178,106,.15);}
+
+  /* ---------- Sections ---------- */
+  section{padding:70px 0;}
+  .sec-head{text-align:center;max-width:620px;margin:0 auto 46px;}
+  .sec-head .kicker{
+    font-family:Verdana,Arial,sans-serif;font-size:.72rem;
+    letter-spacing:3.5px;text-transform:uppercase;color:var(--brass);
+    margin-bottom:10px;display:block;
+  }
+  .sec-head h2{font-size:clamp(1.7rem,4vw,2.3rem);color:var(--burgundy);line-height:1.2;}
+  .sec-head .rule{
+    width:70px;height:3px;background:var(--brass);border-radius:2px;
+    margin:16px auto 0;
+  }
+  .sec-head p{margin-top:14px;color:var(--ink-soft);}
+
+  /* ---------- Intro strip ---------- */
+  .intro{background:var(--cream);border-top:1px solid var(--stone-deep);}
+  .intro-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:26px;
+  }
+  .intro-card{
+    text-align:center;padding:30px 22px;
+    background:var(--white);border:1px solid var(--stone-deep);
+    border-radius:70px 70px 12px 12px;
+    box-shadow:var(--shadow);
+  }
+  .icon-ring{
+    width:58px;height:58px;margin:0 auto 16px;
+    border:2px solid var(--brass);border-radius:50% 50% 50% 50% / 55% 55% 45% 45%;
+    background:var(--brass-pale);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .icon-ring svg{width:28px;height:28px;}
+  .intro-card h3{font-size:1.05rem;color:var(--burgundy);margin-bottom:8px;}
+  .intro-card p{font-size:.92rem;color:var(--ink-soft);}
+
+  /* ---------- Food grid ---------- */
+  .food{background:var(--stone);}
+  .food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .food-card{
+    background:var(--white);
+    border:1px solid var(--stone-deep);
+    border-radius:14px;
+    padding:28px 24px 26px;
+    position:relative;
+    box-shadow:0 6px 18px rgba(46,38,32,.08);
+    display:flex;flex-direction:column;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .food-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .food-card .arch-badge{
+    width:52px;height:62px;
+    background:linear-gradient(180deg,var(--burgundy),var(--burgundy-dark));
+    border-radius:26px 26px 8px 8px;
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:16px;
+  }
+  .food-card .arch-badge svg{width:24px;height:24px;}
+  .food-card h3{font-size:1.12rem;color:var(--burgundy);margin-bottom:8px;}
+  .food-card p{font-size:.93rem;color:var(--ink-soft);flex:1;}
+  .food-card .tag{
+    margin-top:16px;align-self:flex-start;
+    font-family:Verdana,Arial,sans-serif;font-size:.68rem;
+    letter-spacing:1.5px;text-transform:uppercase;
+    color:var(--brass);border:1px solid var(--brass);
+    padding:5px 12px;border-radius:999px;background:var(--brass-pale);
+  }
+
+  /* ---------- Dietary / dog band ---------- */
+  .diet{
+    background:var(--burgundy);color:var(--cream);
+    position:relative;overflow:hidden;
+  }
+  .diet::before{
+    content:"";position:absolute;top:-40px;right:-40px;
+    width:260px;height:260px;
+    border:2px solid rgba(217,178,106,.3);
+    border-radius:130px 130px 0 0;
+    transform:rotate(45deg);
+  }
+  .diet .sec-head h2{color:var(--cream);}
+  .diet .sec-head .kicker{color:var(--brass-light);}
+  .diet .sec-head p{color:#e9dccb;}
+  .diet-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:820px;margin:0 auto;}
+  .diet-item{
+    display:flex;align-items:flex-start;gap:16px;
+    background:rgba(251,248,241,.07);
+    border:1px solid rgba(217,178,106,.35);
+    border-radius:12px;padding:20px 22px;
+  }
+  .diet-item .icon-ring{margin:0;flex:none;background:rgba(217,178,106,.15);}
+  .diet-item h3{font-size:1rem;margin-bottom:4px;color:var(--brass-pale);}
+  .diet-item p{font-size:.9rem;color:#e9dccb;}
+
+  /* ---------- Visit ---------- */
+  .visit{background:var(--cream);}
+  .visit-grid{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:stretch;
+  }
+  .visit-card{
+    background:var(--white);border:1px solid var(--stone-deep);
+    border-radius:14px;padding:34px 30px;box-shadow:var(--shadow);
+  }
+  .visit-card h3{
+    font-size:1.25rem;color:var(--burgundy);margin-bottom:20px;
+    display:flex;align-items:center;gap:12px;
+  }
+  .visit-card h3 svg{width:24px;height:24px;flex:none;}
+  .contact-line{
+    display:flex;align-items:flex-start;gap:14px;margin-bottom:16px;
+  }
+  .contact-line svg{width:20px;height:20px;flex:none;margin-top:3px;color:var(--brass);}
+  .contact-line .lbl{
+    display:block;font-family:Verdana,Arial,sans-serif;font-size:.68rem;
+    letter-spacing:2px;text-transform:uppercase;color:var(--brass);margin-bottom:2px;
+  }
+  .contact-line a{color:var(--ink);text-decoration:none;font-weight:700;}
+  .contact-line a:hover{color:var(--burgundy);text-decoration:underline;}
+  .hours-table{width:100%;border-collapse:collapse;}
+  .hours-table td{
+    padding:10px 4px;border-bottom:1px solid var(--stone-deep);
+    font-size:.95rem;
+  }
+  .hours-table tr:last-child td{border-bottom:none;}
+  .hours-table td:first-child{color:var(--ink-soft);font-weight:700;}
+  .hours-table td:last-child{text-align:right;}
+  .closed{color:var(--burgundy);font-style:italic;}
+  .open-now-note{
+    margin-top:18px;font-size:.85rem;color:var(--ink-soft);
+    background:var(--brass-pale);border-left:3px solid var(--brass);
+    padding:10px 14px;border-radius:0 8px 8px 0;
+  }
+  .visit-cta{margin-top:24px;display:flex;flex-direction:column;gap:12px;}
+  .visit-cta .btn{justify-content:center;}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{
+    background:linear-gradient(150deg,var(--burgundy-dark),var(--burgundy));
+    color:var(--cream);text-align:center;padding:64px 20px;
+  }
+  .cta-band h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:12px;}
+  .cta-band p{color:#e9dccb;max-width:520px;margin:0 auto 30px;}
+
+  /* ---------- Footer ---------- */
+  footer.site{
+    background:#241c17;color:#c9bfb2;
+    padding:50px 0 30px;text-align:center;
+  }
+  footer .brand{justify-content:center;margin-bottom:14px;}
+  footer .brand-name{color:var(--cream);}
+  footer .brand-name small{color:var(--brass-light);}
+  footer .foot-links{
+    display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;margin:18px 0 22px;
+  }
+  footer .foot-links a{
+    color:#c9bfb2;text-decoration:none;font-family:Verdana,Arial,sans-serif;
+    font-size:.78rem;letter-spacing:1.5px;text-transform:uppercase;
+  }
+  footer .foot-links a:hover{color:var(--brass-light);}
+  footer .contact-strip{
+    display:flex;justify-content:center;flex-wrap:wrap;gap:10px 28px;
+    font-size:.9rem;margin-bottom:22px;
+  }
+  footer .contact-strip a{color:var(--brass-pale);text-decoration:none;font-weight:700;}
+  footer .contact-strip a:hover{text-decoration:underline;}
+  footer .fine{font-size:.8rem;color:#8f857a;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:860px){
+    .food-grid{grid-template-columns:repeat(2,1fr);}
+    .intro-grid{grid-template-columns:1fr;max-width:420px;margin:0 auto;}
+    .visit-grid{grid-template-columns:1fr;}
+  }
+  @media (max-width:640px){
+    .food-grid{grid-template-columns:1fr;}
+    .diet-grid{grid-template-columns:1fr;}
+    nav.links{display:none;}
+    .hero{padding:64px 20px 92px;}
+    .hero-arches span{width:80px;height:56px;}
+    .hero-arches span:nth-child(2){height:68px;}
+    .hero-arches span:nth-child(3){height:78px;}
+    .hero-arches span:nth-child(4){height:68px;}
+    .hero-arches span:nth-child(5){height:56px;}
+    section{padding:52px 0;}
+    .visit-card{padding:26px 22px;}
+    .diet-item{padding:16px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 21v-7a7 7 0 0 1 14 0v7"/>
+          <path d="M5 21h14"/>
+          <path d="M12 14v-3"/>
+        </svg>
+      </span>
+      <span class="brand-name">Wilfrid's Cafe<small>Ripon</small></span>
+    </a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#food">Food</a>
+      <a href="#notes">Good to Know</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" style="padding-top:84px;">
+  <div class="hero-inner">
+    <div class="hero-arch" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3v18"/>
+        <path d="M12 3l-5 5v10h10V8l-5-5z" opacity=".55"/>
+        <circle cx="12" cy="10" r="1.4"/>
+        <path d="M10.5 14h3"/>
+        <path d="M10.5 17h3"/>
+      </svg>
+    </div>
+    <p class="eyebrow">Family-Run &middot; Near Ripon Cathedral</p>
+    <h1>Wilfrid's Cafe
+      <span class="thin">Homemade food, warm welcome</span>
+    </h1>
+    <p class="lede">A cosy family-run cafe on Kirkgate, just a short stroll from Ripon Cathedral &mdash; serving homemade breakfasts, lunches, cakes and desserts, with vegan, vegetarian and gluten-free options — and a warm welcome for you and your dog.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="tel:+441765278517">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call 01765 278517
+      </a>
+      <a class="btn btn-ghost" href="#visit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Plan Your Visit
+      </a>
+    </div>
+  </div>
+  <div class="hero-arches" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+</section>
+
+<!-- ============ ABOUT / INTRO ============ -->
+<section class="intro" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">About Us</span>
+      <h2>A Family Table by the Cathedral</h2>
+      <div class="rule"></div>
+      <p>Wilfrid's Cafe is a family-run cafe at 29 Kirkgate, Ripon, close to the magnificent Ripon Cathedral. Everything is made with care, from our homemade breakfasts to our cakes and desserts.</p>
+    </div>
+    <div class="intro-grid">
+      <div class="intro-card">
+        <div class="icon-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#5e1f2b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Family-Run</h3>
+        <p>A proper family cafe, where every guest is looked after like one of our own.</p>
+      </div>
+      <div class="intro-card">
+        <div class="icon-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#5e1f2b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7a3 3 0 0 0 6 0V2"/><path d="M6 2v20"/><path d="M18 2c-2 0-3 2.5-3 5s1 4 3 4v11"/></svg>
+        </div>
+        <h3>Homemade Daily</h3>
+        <p>Breakfasts, lunches, pies, cakes and desserts made in our own kitchen.</p>
+      </div>
+      <div class="intro-card">
+        <div class="icon-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#5e1f2b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"/><path d="M12 21v-4"/><path d="M6 3h12l-1.5 8a4.5 4.5 0 0 1-9 0L6 3z"/></svg>
+        </div>
+        <h3>Steps from Kirkgate</h3>
+        <p>Find us at 29 Kirkgate, Ripon HG4 1PB &mdash; an easy walk from Ripon Cathedral.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOD HIGHLIGHTS ============ -->
+<section class="food" id="food">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Food &amp; Drink</span>
+      <h2>Highlights from Our Kitchen</h2>
+      <div class="rule"></div>
+      <p>Hearty, homemade and made to be enjoyed slowly &mdash; here are some of the things our regulars come back for.</p>
+    </div>
+    <div class="food-grid">
+      <article class="food-card">
+        <div class="arch-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2.5"/></svg>
+        </div>
+        <h3>Homemade Breakfasts</h3>
+        <p>Start the day properly with a Yorkshire breakfast or a full English, made at home in our kitchen.</p>
+        <span class="tag">Yorkshire / Full English</span>
+      </article>
+      <article class="food-card">
+        <div class="arch-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16"/><path d="M3 11a9 9 0 0 1 18 0"/><path d="M6 11v7a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-7"/></svg>
+        </div>
+        <h3>Lunches &amp; Sandwiches</h3>
+        <p>Freshly prepared lunches and sandwiches &mdash; simple, generous and made to order.</p>
+        <span class="tag">Made to Order</span>
+      </article>
+      <article class="food-card">
+        <div class="arch-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18"/><path d="M4 10l3-5h10l3 5"/><path d="M5 10v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9"/></svg>
+        </div>
+        <h3>Charcuterie Board</h3>
+        <p>A sharing board of cured meats and accompaniments &mdash; perfect for a leisurely visit with friends.</p>
+        <span class="tag">For Sharing</span>
+      </article>
+      <article class="food-card">
+        <div class="arch-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 3 6 6.5 6 10a6 6 0 0 1-12 0c0-3.5 2-7 6-10z"/></svg>
+        </div>
+        <h3>Steak &amp; Ale Pie</h3>
+        <p>Rich, slow-cooked steak and ale pie &mdash; proper comfort food for a Yorkshire afternoon.</p>
+        <span class="tag">Comfort Classic</span>
+      </article>
+      <article class="food-card">
+        <div class="arch-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="13" rx="8" ry="6"/><path d="M12 7V4"/><path d="M9 4h6"/></svg>
+        </div>
+        <h3>Cottage Pie</h3>
+        <p>A golden-topped cottage pie, just like it should be &mdash; warming and full of flavour.</p>
+        <span class="tag">Homemade</span>
+      </article>
+      <article class="food-card">
+        <div class="arch-badge" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17c0-5 3.6-9 8-9s8 4 8 9"/><path d="M2 17h20"/><path d="M12 8c0-2 1-3 2.5-3.5"/></svg>
+        </div>
+        <h3>Cakes, Desserts &amp; Cream Scones</h3>
+        <p>Homemade cakes and desserts, plus cream scones &mdash; the perfect companion to a pot of tea.</p>
+        <span class="tag">Baked In-House</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DIETARY & DOG-FRIENDLY ============ -->
+<section class="diet" id="notes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Good to Know</span>
+      <h2>Everyone Is Welcome Here</h2>
+      <p>We want every visit to be an easy one &mdash; whatever you eat, and whoever you bring along.</p>
+    </div>
+    <div class="diet-grid">
+      <div class="diet-item">
+        <div class="icon-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7a3 3 0 0 0 6 0V2"/><path d="M6 2v20"/><path d="M18 2c-2 0-3 2.5-3 5s1 4 3 4v11"/></svg>
+        </div>
+        <div>
+          <h3>Vegan Options</h3>
+          <p>Vegan choices are available alongside our regular menu &mdash; just ask.</p>
+        </div>
+      </div>
+      <div class="diet-item">
+        <div class="icon-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c4.97 0 9-4.03 9-9V4l-4 2c-1.5-.7-3.2-1-5-1s-3.5.3-5 1L3 4v8c0 4.97 4.03 9 9 9z"/><path d="M12 21V8"/></svg>
+        </div>
+        <div>
+          <h3>Vegetarian Options</h3>
+          <p>Plenty of vegetarian dishes across our breakfasts, lunches and pies.</p>
+        </div>
+      </div>
+      <div class="diet-item">
+        <div class="icon-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/><circle cx="12" cy="12" r="9"/></svg>
+        </div>
+        <div>
+          <h3>Gluten-Free Options</h3>
+          <p>Gluten-free options are available so nobody has to miss out.</p>
+        </div>
+      </div>
+      <div class="diet-item">
+        <div class="icon-ring" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5.5a2.5 2.5 0 0 1 4 0l1 2.5 3 1a3 3 0 0 1 2 3v3h-2"/><path d="M18 15v2a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3v-4"/><path d="M6 13H4a2 2 0 0 1-2-2v-1a3 3 0 0 1 3-3h1l2-1.5"/><path d="M9 20v-2"/><path d="M15 20v-2"/></svg>
+        </div>
+        <div>
+          <h3>Dog-Friendly</h3>
+          <p>Well-behaved dogs are welcome &mdash; bring your four-legged friend along.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT / HOURS ============ -->
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Visit Us</span>
+      <h2>Find Us on Kirkgate</h2>
+      <div class="rule"></div>
+      <p>You will find us at 29 Kirkgate, Ripon HG4 1PB &mdash; just around the corner from Ripon Cathedral.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b3873e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Location &amp; Contact
+        </h3>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b3873e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <span class="lbl">Address</span>
+            29 Kirkgate, Ripon HG4 1PB, United Kingdom
+          </div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b3873e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div>
+            <span class="lbl">Telephone</span>
+            <a href="tel:+441765278517">01765 278517</a>
+          </div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b3873e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>
+          <div>
+            <span class="lbl">Email</span>
+            <a href="mailto:wilfridscafe@gmail.com">wilfridscafe@gmail.com</a>
+          </div>
+        </div>
+        <div class="visit-cta">
+          <a class="btn btn-primary" href="tel:+441765278517">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call the Cafe
+          </a>
+          <a class="btn btn-ghost" style="border-color:var(--burgundy);color:var(--burgundy);" href="mailto:wilfridscafe@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>
+            Email the Cafe
+          </a>
+        </div>
+      </div>
+      <div class="visit-card">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#b3873e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          Opening Hours
+        </h3>
+        <table class="hours-table">
+          <tr><td>Monday</td><td>9:00am &ndash; 4:00pm</td></tr>
+          <tr><td>Tuesday</td><td class="closed">Closed</td></tr>
+          <tr><td>Wednesday</td><td class="closed">Closed</td></tr>
+          <tr><td>Thursday</td><td>9:00am &ndash; 4:00pm</td></tr>
+          <tr><td>Friday</td><td>9:00am &ndash; 4:00pm</td></tr>
+          <tr><td>Saturday</td><td>9:00am &ndash; 4:00pm</td></tr>
+          <tr><td>Sunday</td><td>9:00am &ndash; 4:00pm</td></tr>
+        </table>
+        <p class="open-now-note">Last orders fall within our opening hours &mdash; we recommend giving us a call on 01765 278517 if you are planning a special visit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA BAND ============ -->
+<div class="cta-band">
+  <h2>Calling In Soon?</h2>
+  <p>Whether it is a homemade breakfast, a cream scone by the cathedral, or a table for you and your dog &mdash; we would love to see you.</p>
+  <div class="btn-row">
+    <a class="btn btn-primary" href="tel:+441765278517">Call 01765 278517</a>
+    <a class="btn btn-ghost" href="mailto:wilfridscafe@gmail.com">Email Wilfrid's Cafe</a>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#d9b26a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 21v-7a7 7 0 0 1 14 0v7"/>
+          <path d="M5 21h14"/>
+          <path d="M12 14v-3"/>
+        </svg>
+      </span>
+      <span class="brand-name">Wilfrid's Cafe<small>Ripon</small></span>
+    </a>
+    <div class="contact-strip">
+      <a href="tel:+441765278517">01765 278517</a>
+      <a href="mailto:wilfridscafe@gmail.com">wilfridscafe@gmail.com</a>
+      <span>29 Kirkgate, Ripon HG4 1PB, UK</span>
+    </div>
+    <div class="foot-links">
+      <a href="#about">About</a>
+      <a href="#food">Food</a>
+      <a href="#notes">Good to Know</a>
+      <a href="#visit">Visit</a>
+    </div>
+    <p class="fine">Open Monday and Thursday&ndash;Sunday, 9:00am&ndash;4:00pm. Closed Tuesdays and Wednesdays. Family-run cafe near Ripon Cathedral.</p>
+  </div>
+</footer>
+
+</body>
+</html>

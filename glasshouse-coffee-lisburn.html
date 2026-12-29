@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glasshouse Coffee — Cafe &amp; Deli, Lisburn</title>
+<meta name="description" content="Glasshouse Coffee — cafe and deli at 28 Lisburn Square, Lisburn. Award-winning coffee, 40-variety tea selection, breakfasts, lunches, cakes, gluten-free bakes. Dog-friendly. Private events and catering.">
+<style>
+  :root{
+    --green-deep:#1e3d2b;
+    --green-mid:#2e5540;
+    --green-soft:#3e6b50;
+    --sage:#dfe8dc;
+    --sage-pale:#eef2ea;
+    --sage-glass:rgba(223,232,220,.55);
+    --wood:#a97c50;
+    --wood-deep:#8a6240;
+    --cream:#faf7f1;
+    --ink:#22301f;
+    --ink-soft:#5a6b58;
+    --white:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(30,61,43,.12);
+    --max:1120px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:Georgia,'Times New Roman',serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.65;
+    -webkit-text-size-adjust:100%;
+  }
+  img,svg{display:block;max-width:100%;}
+  a{color:inherit;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(30,61,43,.96);
+    backdrop-filter:blur(6px);
+    color:var(--white);
+    border-bottom:1px solid rgba(223,232,220,.18);
+  }
+  .nav{
+    max-width:var(--max);margin:0 auto;padding:12px 22px;
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    flex-wrap:wrap;
+  }
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
+  .brand-mark{flex:0 0 auto;}
+  .brand-name{font-size:1.15rem;letter-spacing:.06em;}
+  .brand-name small{display:block;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--sage);}
+  nav.links{display:flex;gap:6px;flex-wrap:wrap;}
+  nav.links a{
+    text-decoration:none;color:var(--sage);
+    font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;
+    padding:8px 12px;border-radius:999px;transition:background .2s,color .2s;
+  }
+  nav.links a:hover{background:rgba(223,232,220,.15);color:var(--white);}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--wood);color:var(--white);text-decoration:none;
+    padding:9px 16px;border-radius:999px;font-size:.85rem;letter-spacing:.06em;
+    transition:background .2s;
+  }
+  .nav-cta:hover{background:var(--wood-deep);}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(160deg,var(--green-deep) 0%,var(--green-mid) 55%,var(--green-soft) 100%);
+    color:var(--white);
+  }
+  /* decorative glasshouse panes */
+  .hero-panes{
+    position:absolute;inset:0;pointer-events:none;
+    background:
+      repeating-linear-gradient(90deg, rgba(223,232,220,.07) 0 1px, transparent 1px 90px),
+      repeating-linear-gradient(0deg, rgba(223,232,220,.05) 0 1px, transparent 1px 110px);
+  }
+  .hero-arch{
+    position:absolute;bottom:-40px;right:-30px;width:420px;height:560px;
+    border-radius:210px 210px 0 0;
+    border:2px solid rgba(223,232,220,.22);
+    background:linear-gradient(180deg, rgba(223,232,220,.10), rgba(223,232,220,.02));
+    pointer-events:none;
+  }
+  .hero-arch::before{
+    content:"";position:absolute;inset:26px;
+    border-radius:184px 184px 0 0;
+    border:1px solid rgba(223,232,220,.18);
+  }
+  .hero-arch::after{
+    content:"";position:absolute;left:50%;top:26px;bottom:0;width:1px;
+    background:rgba(223,232,220,.18);
+  }
+  .hero-inner{
+    position:relative;z-index:1;
+    max-width:var(--max);margin:0 auto;padding:84px 22px 110px;
+  }
+  .hero-kicker{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--sage);
+    border:1px solid rgba(223,232,220,.35);border-radius:999px;padding:8px 18px;
+    margin-bottom:26px;
+  }
+  .hero h1{
+    font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.1;font-weight:400;
+    max-width:15ch;
+  }
+  .hero h1 em{font-style:italic;color:#f0e6d2;}
+  .hero p.lede{
+    margin:22px 0 34px;max-width:52ch;font-size:1.12rem;color:var(--sage);
+  }
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    text-decoration:none;border-radius:999px;
+    padding:14px 26px;font-size:1rem;letter-spacing:.03em;
+    transition:transform .15s,background .2s,color .2s,border-color .2s;
+  }
+  .btn:active{transform:translateY(1px);}
+  .btn-primary{background:var(--wood);color:var(--white);border:1px solid var(--wood);}
+  .btn-primary:hover{background:var(--wood-deep);border-color:var(--wood-deep);}
+  .btn-ghost{background:transparent;color:var(--white);border:1px solid rgba(223,232,220,.55);}
+  .btn-ghost:hover{background:rgba(223,232,220,.14);}
+  .hero-strip{
+    position:relative;z-index:1;
+    display:flex;flex-wrap:wrap;gap:10px 26px;
+    padding:16px 22px 30px;max-width:var(--max);margin:0 auto;
+    color:var(--sage);font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;
+  }
+  .hero-strip span{display:inline-flex;align-items:center;gap:8px;}
+
+  /* ---------- Section scaffolding ---------- */
+  section{padding:76px 0;}
+  .section-head{max-width:640px;margin-bottom:44px;}
+  .kicker{
+    font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;
+    color:var(--green-soft);display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;
+  }
+  .kicker::before{content:"";width:34px;height:1px;background:var(--wood);}
+  h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:400;line-height:1.2;color:var(--green-deep);}
+  .section-head p{margin-top:14px;color:var(--ink-soft);}
+
+  /* ---------- Food & drink ---------- */
+  .menu-bg{background:var(--sage-pale);}
+  .cards{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:22px;
+  }
+  .card{
+    background:var(--white);border-radius:var(--radius);padding:28px;
+    box-shadow:var(--shadow);border-top:3px solid var(--wood);
+    display:flex;flex-direction:column;gap:12px;
+  }
+  .card .icon{
+    width:46px;height:46px;border-radius:12px;
+    background:var(--sage);display:flex;align-items:center;justify-content:center;
+    color:var(--green-deep);
+  }
+  .card h3{font-size:1.15rem;font-weight:400;color:var(--green-deep);}
+  .card p{color:var(--ink-soft);font-size:.97rem;}
+  .badge{
+    display:inline-block;align-self:flex-start;
+    background:var(--green-deep);color:var(--sage);
+    font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+    padding:5px 12px;border-radius:999px;
+  }
+  .menu-note{
+    margin-top:34px;text-align:center;color:var(--ink-soft);font-style:italic;
+  }
+
+  /* ---------- Deli gluten-free strip ---------- */
+  .gf-strip{
+    margin-top:38px;background:var(--white);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:26px 30px;
+    display:flex;align-items:center;gap:20px;flex-wrap:wrap;
+  }
+  .gf-strip .icon{
+    width:52px;height:52px;border-radius:50%;flex:0 0 auto;
+    background:var(--green-deep);color:var(--sage);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .gf-strip p{flex:1 1 300px;color:var(--ink-soft);}
+  .gf-strip strong{color:var(--green-deep);font-weight:400;font-style:italic;}
+
+  /* ---------- Events / catering ---------- */
+  .events{background:var(--green-deep);color:var(--white);position:relative;overflow:hidden;}
+  .events .kicker{color:var(--sage);}
+  .events .kicker::before{background:var(--wood);}
+  .events h2{color:var(--white);}
+  .events .section-head p{color:var(--sage);}
+  .events-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;
+  }
+  .event-card{
+    background:rgba(223,232,220,.08);
+    border:1px solid rgba(223,232,220,.25);
+    border-radius:var(--radius);padding:30px;
+    display:flex;flex-direction:column;gap:12px;
+  }
+  .event-card .icon{
+    width:46px;height:46px;border-radius:12px;
+    background:var(--wood);color:var(--white);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .event-card h3{font-weight:400;font-size:1.15rem;}
+  .event-card p{color:var(--sage);font-size:.97rem;}
+  .events-cta{
+    margin-top:40px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+  }
+  .events-cta .btn-primary{background:var(--wood);border-color:var(--wood);}
+  .events-cta .btn-primary:hover{background:#96683f;}
+  .events-cta .btn-ghost{border-color:rgba(223,232,220,.55);}
+  .events-cta .btn-ghost:hover{background:rgba(223,232,220,.12);}
+  .events-cta span{color:var(--sage);font-size:.92rem;font-style:italic;}
+
+  /* ---------- Visit ---------- */
+  .visit-grid{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:stretch;
+  }
+  .visit-card{
+    background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:34px;display:flex;flex-direction:column;gap:18px;
+  }
+  .visit-card h3{
+    font-weight:400;font-size:1.3rem;color:var(--green-deep);
+    display:flex;align-items:center;gap:12px;
+  }
+  .visit-card h3 svg{color:var(--wood);}
+  table.hours{width:100%;border-collapse:collapse;font-size:1rem;}
+  table.hours td{padding:11px 0;border-bottom:1px solid var(--sage);}
+  table.hours tr:last-child td{border-bottom:none;}
+  table.hours td:last-child{text-align:right;color:var(--green-deep);}
+  table.hours .closed td:last-child{color:#a04b3a;}
+  .contact-list{list-style:none;display:flex;flex-direction:column;gap:14px;}
+  .contact-list li{display:flex;align-items:flex-start;gap:14px;color:var(--ink-soft);}
+  .contact-list .icon{
+    width:40px;height:40px;flex:0 0 auto;border-radius:10px;
+    background:var(--sage-pale);color:var(--green-deep);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .contact-list a{text-decoration:none;color:var(--green-deep);border-bottom:1px solid var(--wood);}
+  .contact-list a:hover{color:var(--wood-deep);}
+  .visit-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:10px;}
+  .tag{
+    background:var(--sage-pale);border:1px solid var(--sage);color:var(--green-deep);
+    font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
+    padding:6px 14px;border-radius:999px;
+  }
+  .visit-cta{
+    margin-top:44px;text-align:center;background:var(--sage-pale);
+    border:1px solid var(--sage);border-radius:var(--radius);padding:34px 26px;
+  }
+  .visit-cta h3{font-weight:400;font-size:1.4rem;color:var(--green-deep);margin-bottom:8px;}
+  .visit-cta p{color:var(--ink-soft);margin-bottom:20px;}
+  .visit-cta .actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;}
+  .btn-green{background:var(--green-deep);color:var(--white);border:1px solid var(--green-deep);}
+  .btn-green:hover{background:var(--green-mid);}
+  .btn-outline{background:transparent;color:var(--green-deep);border:1px solid var(--green-deep);}
+  .btn-outline:hover{background:var(--sage);}
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:var(--green-deep);color:var(--sage);
+    padding:56px 0 30px;position:relative;overflow:hidden;
+  }
+  .foot-arch{
+    position:absolute;top:-30px;left:50%;transform:translateX(-50%);
+    width:min(760px,90vw);height:120px;
+    border-radius:0 0 380px 380px;
+    border:1px solid rgba(223,232,220,.18);
+    border-top:none;pointer-events:none;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:34px;position:relative;z-index:1;
+  }
+  .foot-grid h4{
+    font-weight:400;font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--white);margin-bottom:14px;
+  }
+  .foot-grid p, .foot-grid li{font-size:.94rem;}
+  .foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+  .foot-grid a{color:var(--sage);text-decoration:none;border-bottom:1px solid rgba(223,232,220,.3);}
+  .foot-grid a:hover{color:var(--white);}
+  .foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px;color:var(--white);}
+  .foot-bottom{
+    position:relative;z-index:1;margin-top:44px;padding-top:22px;
+    border-top:1px solid rgba(223,232,220,.18);
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+    font-size:.82rem;color:rgba(223,232,220,.75);
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:860px){
+    .visit-grid{grid-template-columns:1fr;}
+    .hero-inner{padding:64px 22px 84px;}
+  }
+  @media (max-width:560px){
+    section{padding:56px 0;}
+    .nav{justify-content:center;}
+    nav.links{justify-content:center;}
+    .hero-arch{width:300px;height:420px;}
+    .card, .visit-card, .event-card{padding:24px 20px;}
+    .gf-strip{padding:22px 20px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <!-- Glasshouse arch logo -->
+        <svg width="34" height="40" viewBox="0 0 34 40" fill="none">
+          <path d="M4 38 V18 C4 9.7 9.8 3 17 3 C24.2 3 30 9.7 30 18 V38" stroke="#dfe8dc" stroke-width="2"/>
+          <path d="M17 3 V38" stroke="#dfe8dc" stroke-width="1" opacity=".7"/>
+          <path d="M4 22 H30" stroke="#a97c50" stroke-width="2"/>
+          <path d="M4 30 H30" stroke="#a97c50" stroke-width="2"/>
+        </svg>
+      </span>
+      <span class="brand-name">Glasshouse Coffee<small>Cafe &amp; Deli · Lisburn</small></span>
+    </a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#menu">Food &amp; Drink</a>
+      <a href="#events">Events</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="nav-cta" href="tel:+442892106020">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+      028 9210 6020
+    </a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<div class="hero" id="top">
+  <div class="hero-panes" aria-hidden="true"></div>
+  <div class="hero-arch" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <span class="hero-kicker">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21c-4-3-7-6.5-7-11a7 7 0 0 1 14 0c0 4.5-3 8-7 11z"/><path d="M12 10v0"/></svg>
+      Lisburn Square · Northern Ireland
+    </span>
+    <h1>Where good coffee grows<br><em>naturally</em></h1>
+    <p class="lede">A cafe and deli in the heart of Lisburn — award-winning coffee, a 40-variety tea selection, honest breakfasts and lunches, and a counter full of cakes, pastries and gluten-free bakes.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="tel:+442892106020">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        Call us
+      </a>
+      <a class="btn btn-ghost" href="mailto:glasshouselisburn@gmail.com">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        Email us
+      </a>
+    </div>
+  </div>
+  <div class="hero-strip" aria-label="Highlights">
+    <span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v7a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/></svg>
+      Award-winning coffee
+    </span>
+    <span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v4"/><path d="M5 10a7 7 0 0 1 14 0"/><path d="M3 10h18l-1.5 9a3 3 0 0 1-3 2.5h-9A3 3 0 0 1 4.5 19z"/></svg>
+      40 tea varieties
+    </span>
+    <span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8"/><path d="M12 21v-4"/><path d="M4 4h16v4a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/></svg>
+      Breakfasts &amp; lunches
+    </span>
+    <span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4.4-3.6-7-7-7-11a7 7 0 0 1 14 0c0 4-2.6 7.4-7 11z"/></svg>
+      Dog-friendly inside &amp; out
+    </span>
+  </div>
+</div>
+
+<!-- ============ FOOD & DRINK ============ -->
+<section class="menu-bg" id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Food &amp; Drink</span>
+      <h2>From first coffee to last cake</h2>
+      <p>Whether it is a morning flat white, a leisurely lunch or something sweet from the deli counter, everything is made to be enjoyed slowly.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <span class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v7a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z"/></svg>
+        </span>
+        <span class="badge">Award-winning</span>
+        <h3>Coffee</h3>
+        <p>Our award-winning coffee is the heart of the glasshouse — rich, expertly prepared and worth the trip on its own.</p>
+      </article>
+
+      <article class="card">
+        <span class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M5 10a7 7 0 0 1 14 0"/><path d="M3 10h18l-1.5 9a3 3 0 0 1-3 2.5h-9A3 3 0 0 1 4.5 19z"/></svg>
+        </span>
+        <span class="badge">40 varieties</span>
+        <h3>Tea</h3>
+        <p>A 40-variety tea selection, from everyday classics to something a little more special — take your time choosing.</p>
+      </article>
+
+      <article class="card">
+        <span class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v5a8 8 0 0 1-16 0z"/><path d="M4 5H2a3 3 0 0 0 3 5"/><path d="M20 5h2a3 3 0 0 1-3 5"/><path d="M9 21h6"/></svg>
+        </span>
+        <h3>Breakfasts &amp; Lunches</h3>
+        <p>Proper breakfasts and satisfying lunches, served Tuesday to Saturday — the kind of food that makes a slow morning worthwhile.</p>
+      </article>
+
+      <article class="card">
+        <span class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16"/><path d="M5 18a7 7 0 0 1 14 0"/><path d="M12 11V7"/><path d="M10 7c0-1.5.9-3 2-3s2 1.5 2 3"/></svg>
+        </span>
+        <h3>Cakes &amp; Pastries</h3>
+        <p>A counter full of cakes and pastries, baked to pair perfectly with whatever is in your cup.</p>
+      </article>
+    </div>
+
+    <!-- gluten-free strip -->
+    <div class="gf-strip">
+      <span class="icon" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V9"/><path d="M12 9c0-3 1.5-6 4-6 .5 3-1 5-4 6z"/><path d="M12 13c0-2.5-1.5-5-4-5-.5 2.5 1 4.5 4 5z"/><path d="M12 17c0-2 1.2-4 3.2-4 .4 2-1 3.4-3.2 4z"/></svg>
+      </span>
+      <p><strong>12+ gluten-free buns and traybakes</strong> — a proper choice, not an afterthought. Our deli counter also features favourites like Irish stew, Greek flatbread and the honey chilli chicken wrap.</p>
+    </div>
+
+    <p class="menu-note">Menu items are served in season and subject to availability — ask in store for today's counter.</p>
+  </div>
+</section>
+
+<!-- ============ EVENTS & CATERING ============ -->
+<section class="events" id="events">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Private Events &amp; Catering</span>
+      <h2>Your celebration, under glass</h2>
+      <p>From intimate gatherings to full-scale catering, we can host it here or bring it to you.</p>
+    </div>
+
+    <div class="events-grid">
+      <article class="event-card">
+        <span class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a9 9 0 0 0-18 0z"/><path d="M12 2v3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 14v4"/><path d="M9 21h6"/><path d="M12 18c-1.5 0-2.5 1-2.5 3h5c0-2-1-3-2.5-3z"/></svg>
+        </span>
+        <h3>Private events &amp; baby showers</h3>
+        <p>Our space is available for private events and baby showers — a bright, welcoming setting for your celebration, with the food and drink taken care of.</p>
+      </article>
+
+      <article class="event-card">
+        <span class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/><path d="M8 8V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v3"/></svg>
+        </span>
+        <h3>Catering</h3>
+        <p>Let us cater your occasion — from deli favourites to coffee and bakes for the crowd, prepared with the same care as our counter.</p>
+      </article>
+
+      <article class="event-card">
+        <span class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8c1-4-2-6-5-6-4 0-6 3-5 6-3 1-4 4-3 7 1 4 5 6 8 6s7-2 8-6c1-3 0-6-3-7z"/><path d="M12 5v16"/></svg>
+        </span>
+        <h3>Something in between?</h3>
+        <p>Not sure what shape your event should take? Get in touch and we will talk it through — no detail too small.</p>
+      </article>
+    </div>
+
+    <div class="events-cta">
+      <a class="btn btn-primary" href="mailto:glasshouselisburn@gmail.com?subject=Private%20event%20or%20catering%20enquiry">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        Enquire by email
+      </a>
+      <a class="btn btn-ghost" href="tel:+442892106020">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+        Call 028 9210 6020
+      </a>
+      <span>We are happy to talk through dates, numbers and menus.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section id="visit">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Visit Us</span>
+      <h2>Find us in Lisburn Square</h2>
+      <p>Right on the square in the centre of Lisburn — easy to reach, easy to stay a while.</p>
+    </div>
+
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          Opening hours
+        </h3>
+        <table class="hours">
+          <tr><td>Tuesday — Friday</td><td>9:00am – 3:00pm</td></tr>
+          <tr><td>Saturday</td><td>9:00am – 4:00pm</td></tr>
+          <tr><td>Monday</td><td>Closed</td></tr>
+          <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <div class="visit-tags">
+          <span class="tag">Dog-friendly inside &amp; out</span>
+          <span class="tag">Outdoor seating</span>
+        </div>
+      </div>
+
+      <div class="visit-card">
+        <h3>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Contact &amp; location
+        </h3>
+        <ul class="contact-list">
+          <li>
+            <span class="icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span>28 Lisburn Square,<br>Lisburn BT28 1TS, UK</span>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+            </span>
+            <span><a href="tel:+442892106020">028 9210 6020</a></span>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            </span>
+            <span><a href="mailto:glasshouselisburn@gmail.com">glasshouselisburn@gmail.com</a></span>
+          </li>
+        </ul>
+        <div class="visit-tags">
+          <span class="tag">Cafe &amp; Deli</span>
+          <span class="tag">Lisburn Square</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="visit-cta">
+      <h3>Dogs welcome, rain or shine</h3>
+      <p>Bring the whole family — we are dog-friendly inside and out, with outdoor seating for the sunny days.</p>
+      <div class="actions">
+        <a class="btn btn-green" href="tel:+442892106020">Call to check today's counter</a>
+        <a class="btn btn-outline" href="mailto:glasshouselisburn@gmail.com">Send us an email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-arch" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="30" height="36" viewBox="0 0 34 40" fill="none" aria-hidden="true">
+            <path d="M4 38 V18 C4 9.7 9.8 3 17 3 C24.2 3 30 9.7 30 18 V38" stroke="#dfe8dc" stroke-width="2"/>
+            <path d="M17 3 V38" stroke="#dfe8dc" stroke-width="1" opacity=".7"/>
+            <path d="M4 22 H30" stroke="#a97c50" stroke-width="2"/>
+            <path d="M4 30 H30" stroke="#a97c50" stroke-width="2"/>
+          </svg>
+          <span style="letter-spacing:.06em;">Glasshouse Coffee</span>
+        </div>
+        <p>Cafe and deli on Lisburn Square — award-winning coffee, great food and a warm welcome, whatever the weather.</p>
+      </div>
+      <div>
+        <h4>Opening hours</h4>
+        <ul>
+          <li>Tuesday – Friday: 9:00am – 3:00pm</li>
+          <li>Saturday: 9:00am – 4:00pm</li>
+          <li>Monday &amp; Sunday: Closed</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in touch</h4>
+        <ul>
+          <li>28 Lisburn Square, Lisburn BT28 1TS, UK</li>
+          <li><a href="tel:+442892106020">028 9210 6020</a></li>
+          <li><a href="mailto:glasshouselisburn@gmail.com">glasshouselisburn@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#menu">Food &amp; Drink</a></li>
+          <li><a href="#events">Private Events &amp; Catering</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Glasshouse Coffee — Lisburn, Northern Ireland</span>
+      <span>Cafe &amp; Deli · Dog-friendly · Outdoor seating</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

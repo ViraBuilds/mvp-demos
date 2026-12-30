@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bagel Brunch — Bagel Shop &amp; Cafe, Coventry</title>
+<meta name="description" content="Bagel Brunch — family-run bagel shop and cafe at 37 Smithford Way, Coventry. Bagels, breakfasts, shawarma wraps, gourmet espresso and more. Dine in, takeaway or delivery.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FAF4E6;
+    --cream-2:#F3EADA;
+    --mustard:#D9A420;
+    --mustard-deep:#B8860B;
+    --teal:#0E4F4A;
+    --teal-deep:#083834;
+    --ink:#22271F;
+    --white:#FFFFFF;
+    --line:rgba(14,79,74,.16);
+    --radius:18px;
+    --shadow:0 10px 30px rgba(8,56,52,.10);
+    --max:1120px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Work Sans',system-ui,-apple-system,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.brand{font-family:'Fraunces',Georgia,serif}
+  img,svg{display:block}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  .icon{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .icon-lg{width:28px;height:28px}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,244,230,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.25rem;color:var(--teal);text-decoration:none}
+  .brand svg{width:32px;height:32px}
+  .nav-links{display:flex;gap:26px;align-items:center}
+  .nav-links a{font-weight:600;font-size:.92rem;color:var(--teal-deep);text-decoration:none;position:relative;padding:4px 0}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--mustard);transition:width .25s}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{background:var(--teal);color:var(--cream)!important;padding:9px 18px;border-radius:999px;transition:background .2s}
+  .nav-cta::after{display:none}
+  .nav-cta:hover{background:var(--teal-deep)}
+  .burger{display:none;background:none;border:none;color:var(--teal);cursor:pointer;padding:8px}
+  .mobile-menu{display:none;flex-direction:column;gap:4px;padding:10px 20px 18px;border-top:1px solid var(--line);background:var(--cream)}
+  .mobile-menu a{padding:10px 4px;font-weight:600;color:var(--teal-deep);text-decoration:none;border-bottom:1px solid var(--line)}
+  .mobile-menu.open{display:flex}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:var(--teal);
+    color:var(--cream);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 85% 20%, rgba(217,164,32,.22), transparent 42%),
+      radial-gradient(circle at 8% 90%, rgba(217,164,32,.14), transparent 38%);
+  }
+  .hero-inner{
+    position:relative;
+    display:grid;
+    grid-template-columns:1.15fr .85fr;
+    gap:40px;
+    align-items:center;
+    padding:84px 0 92px;
+  }
+  .hero-tag{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(217,164,32,.18);
+    border:1px solid rgba(217,164,32,.45);
+    color:var(--mustard);
+    font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    padding:8px 16px;border-radius:999px;margin-bottom:22px;
+  }
+  .hero h1{font-size:clamp(2.4rem,5.4vw,4rem);font-weight:900;line-height:1.08;letter-spacing:-.01em}
+  .hero h1 em{font-style:normal;color:var(--mustard)}
+  .hero p{margin:20px 0 30px;font-size:1.08rem;max-width:52ch;color:rgba(250,244,230,.85)}
+  .hero-btns{display:flex;flex-wrap:wrap;gap:14px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:14px 26px;border-radius:999px;
+    font-weight:700;font-size:.98rem;text-decoration:none;
+    transition:transform .15s, background .2s, box-shadow .2s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn-mustard{background:var(--mustard);color:var(--teal-deep);box-shadow:0 8px 20px rgba(217,164,32,.35)}
+  .btn-mustard:hover{background:#E6B32B}
+  .btn-outline{border:2px solid rgba(250,244,230,.5);color:var(--cream)}
+  .btn-outline:hover{border-color:var(--cream);background:rgba(250,244,230,.08)}
+  .btn-teal{background:var(--teal);color:var(--cream)}
+  .btn-teal:hover{background:var(--teal-deep)}
+
+  .hero-card{
+    background:var(--cream);color:var(--ink);
+    border-radius:24px;padding:30px 28px;
+    box-shadow:0 24px 50px rgba(0,0,0,.28);
+    max-width:380px;justify-self:end;width:100%;
+  }
+  .hero-card h3{color:var(--teal);font-size:1.3rem;margin-bottom:6px}
+  .hero-card .sub{font-size:.85rem;color:#6B6455;margin-bottom:18px}
+  .hours-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px dashed var(--line);font-size:.95rem}
+  .hours-row .day{font-weight:600;color:var(--teal-deep)}
+  .hours-row .time{font-weight:500}
+  .hours-row.today{background:rgba(217,164,32,.14);border-radius:10px;padding:10px 12px;border-top:1px dashed transparent;margin:0 -12px}
+  .hours-row.today .day::after{content:" — today";font-weight:700;color:var(--mustard-deep);font-size:.8rem}
+  .status-pill{
+    display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+    font-size:.85rem;font-weight:700;padding:8px 14px;border-radius:999px;
+  }
+  .status-open{background:rgba(20,120,80,.12);color:#136B4A}
+  .status-closed{background:rgba(160,60,40,.12);color:#93402C}
+  .status-dot{width:9px;height:9px;border-radius:50%}
+  .status-open .status-dot{background:#1B8A5E}
+  .status-closed .status-dot{background:#B04A32}
+
+  /* ---------- Marquee strip ---------- */
+  .strip{background:var(--mustard);color:var(--teal-deep);overflow:hidden}
+  .strip-track{display:flex;gap:48px;padding:12px 0;white-space:nowrap;font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;animation:slide 30s linear infinite;width:max-content}
+  .strip-track span{display:inline-flex;align-items:center;gap:12px}
+  .strip-track .dot{width:6px;height:6px;border-radius:50%;background:var(--teal-deep);opacity:.55}
+  @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.strip-track{animation:none}}
+
+  /* ---------- Sections ---------- */
+  section{padding:76px 0}
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 48px}
+  .kicker{display:inline-block;color:var(--mustard-deep);font-weight:700;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:12px}
+  .sec-head h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:700;color:var(--teal-deep);line-height:1.15}
+  .sec-head p{margin-top:14px;color:#5E584A;font-size:1.02rem}
+
+  /* ---------- Menu ---------- */
+  .menu-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:40px}
+  .tab-btn{
+    background:transparent;border:2px solid var(--line);color:var(--teal-deep);
+    padding:10px 22px;border-radius:999px;font-weight:600;font-size:.92rem;
+    font-family:inherit;cursor:pointer;transition:all .2s;
+  }
+  .tab-btn:hover{border-color:var(--teal)}
+  .tab-btn.active{background:var(--teal);border-color:var(--teal);color:var(--cream)}
+  .menu-panel{display:none}
+  .menu-panel.active{display:grid;grid-template-columns:1fr 1fr;gap:16px 28px;animation:fade .35s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .dish{
+    display:flex;gap:16px;align-items:flex-start;
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px 22px;transition:transform .18s, box-shadow .18s;
+  }
+  .dish:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .dish-icon{
+    width:44px;height:44px;flex:none;border-radius:12px;
+    background:var(--cream-2);color:var(--teal);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .dish-icon svg{width:24px;height:24px}
+  .dish h3{font-size:1.06rem;color:var(--teal-deep);margin-bottom:3px}
+  .dish p{font-size:.9rem;color:#5E584A}
+  .badge{
+    display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;
+    font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;vertical-align:middle;
+  }
+  .badge-veg{background:#E4EFE0;color:#3E6B34}
+  .badge-vegan{background:#E3F0E7;color:#1B7A4E}
+  .badge-sig{background:rgba(217,164,32,.2);color:var(--mustard-deep)}
+  .menu-note{
+    grid-column:1 / -1;text-align:center;font-size:.85rem;color:#6B6455;
+    border-top:1px dashed var(--line);padding-top:18px;margin-top:8px;
+  }
+
+  /* ---------- Why / features ---------- */
+  .about{background:var(--cream-2)}
+  .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .feat{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;transition:transform .18s, box-shadow .18s;
+  }
+  .feat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+  .feat-icon{
+    width:52px;height:52px;border-radius:14px;margin-bottom:16px;
+    background:var(--teal);color:var(--mustard);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .feat h3{font-size:1.12rem;color:var(--teal-deep);margin-bottom:8px}
+  .feat p{font-size:.93rem;color:#5E584A}
+
+  /* ---------- Visit / contact ---------- */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+  .visit-card{
+    background:var(--teal);color:var(--cream);border-radius:24px;
+    padding:38px 34px;box-shadow:var(--shadow);
+  }
+  .visit-card h3{font-size:1.5rem;margin-bottom:20px;color:var(--cream)}
+  .contact-line{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-top:1px solid rgba(250,244,230,.18)}
+  .contact-line:first-of-type{border-top:none;padding-top:0}
+  .contact-line .icon{margin-top:3px;color:var(--mustard)}
+  .contact-line a{color:var(--cream);text-decoration:none;font-weight:600}
+  .contact-line a:hover{text-decoration:underline}
+  .contact-line .label{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,244,230,.6);display:block;margin-bottom:2px}
+  .visit-hours{
+    background:var(--white);border:1px solid var(--line);border-radius:24px;
+    padding:38px 34px;
+  }
+  .visit-hours h3{font-size:1.5rem;color:var(--teal-deep);margin-bottom:20px}
+  .big-hours .hours-row{font-size:1rem;padding:13px 0}
+  .big-hours .hours-row .day{font-family:'Fraunces',serif;font-size:1.05rem}
+  .visit-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--teal-deep);color:rgba(250,244,230,.75);padding:44px 0 30px}
+  .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+  .foot .brand{color:var(--cream)}
+  .foot-info{font-size:.85rem;line-height:1.7}
+  .foot-info a{color:var(--mustard);text-decoration:none}
+  .foot-info a:hover{text-decoration:underline}
+  .foot-bottom{border-top:1px solid rgba(250,244,230,.15);margin-top:28px;padding-top:20px;font-size:.78rem;text-align:center;color:rgba(250,244,230,.5)}
+
+  /* ---------- Floating call button (mobile) ---------- */
+  .call-fab{
+    display:none;position:fixed;right:18px;bottom:18px;z-index:60;
+    width:58px;height:58px;border-radius:50%;
+    background:var(--mustard);color:var(--teal-deep);
+    align-items:center;justify-content:center;
+    box-shadow:0 10px 26px rgba(8,56,52,.35);
+  }
+  .call-fab svg{width:26px;height:26px}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    .hero-inner{grid-template-columns:1fr;padding:60px 0 70px}
+    .hero-card{justify-self:start;max-width:440px}
+    .menu-panel.active{grid-template-columns:1fr}
+    .feat-grid{grid-template-columns:1fr 1fr}
+    .visit-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .nav-links{display:none}
+    .burger{display:block}
+    section{padding:56px 0}
+    .feat-grid{grid-template-columns:1fr}
+    .call-fab{display:flex}
+    .hero-card{padding:24px 20px}
+    .visit-card,.visit-hours{padding:28px 22px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Bagel Brunch home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0E4F4A"/><path d="M5.5 17.5a3.5 3.5 0 0 1 0-3l2-4.5A9.5 9.5 0 0 1 16 5.5c3.7 0 6.9 2 8.5 4.5l2 4.5a3.5 3.5 0 0 1 0 3l-2 4.5A9.5 9.5 0 0 1 16 26.5c-3.7 0-6.9-2-8.5-4.5Z" fill="#D9A420" opacity=".92"/><path d="M10 13.5h12M9.5 16.5h13M10.5 19.5h11" stroke="#FAF4E6" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+      Bagel Brunch
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#about">Why Us</a>
+      <a href="#visit">Visit</a>
+      <a class="nav-cta" href="tel:02476551852">Call Us</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <svg class="icon icon-lg" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+    <a href="#menu">Menu</a>
+    <a href="#about">Why Us</a>
+    <a href="#visit">Visit</a>
+    <a href="tel:02476551852">Call 024 7655 1852</a>
+    <a href="mailto:bagelbrunch@hotmail.com">Email Us</a>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="hero-tag">
+        <svg class="icon" viewBox="0 0 24 24" style="width:15px;height:15px"><path d="M12 21c-4-3.5-8-6.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 3.5C20 14.4 16 17.5 12 21Z"/></svg>
+        Family-run since 2015 · Coventry
+      </span>
+      <h1>Fresh bagels, <em>proper brunch</em>, brewed with care.</h1>
+      <p>A family-run bagel shop and cafe in the heart of Coventry. Hand-filled bagels, hearty breakfasts from shakshuka to a full English, shawarma wraps, gourmet espresso and Turkish coffee — enjoy them on our covered terrace or take them away.</p>
+      <div class="hero-btns">
+        <a class="btn btn-mustard" href="#menu">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          View the Menu
+        </a>
+        <a class="btn btn-outline" href="tel:02476551852">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+          024 7655 1852
+        </a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="Opening hours">
+      <h3>Opening Hours</h3>
+      <p class="sub">37 Smithford Way, Coventry CV1 1FY</p>
+      <div class="hours-row" data-day="1"><span class="day">Monday</span><span class="time">8:00 – 18:00</span></div>
+      <div class="hours-row" data-day="2"><span class="day">Tuesday</span><span class="time">8:00 – 18:00</span></div>
+      <div class="hours-row" data-day="3"><span class="day">Wednesday</span><span class="time">8:00 – 18:00</span></div>
+      <div class="hours-row" data-day="4"><span class="day">Thursday</span><span class="time">8:00 – 18:00</span></div>
+      <div class="hours-row" data-day="5"><span class="day">Friday</span><span class="time">8:00 – 18:00</span></div>
+      <div class="hours-row" data-day="6"><span class="day">Saturday</span><span class="time">8:00 – 18:00</span></div>
+      <div class="hours-row" data-day="0"><span class="day">Sunday</span><span class="time">9:00 – 18:00</span></div>
+      <div id="openStatus"></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ STRIP ============ -->
+<div class="strip" aria-hidden="true">
+  <div class="strip-track" id="stripTrack">
+    <span>Smoked Salmon Deluxe<span class="dot"></span></span>
+    <span>Lebanese Breakfast<span class="dot"></span></span>
+    <span>Shakshuka<span class="dot"></span></span>
+    <span>Chicken Shawarma Wrap<span class="dot"></span></span>
+    <span>Gourmet Espresso<span class="dot"></span></span>
+    <span>Turkish Coffee<span class="dot"></span></span>
+    <span>Salad Bar<span class="dot"></span></span>
+    <span>Freshly Baked Bagels<span class="dot"></span></span>
+  </div>
+</div>
+
+<!-- ============ MENU ============ -->
+<section id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Our Menu</span>
+      <h2>From the first bagel of the morning to the last wrap of the day</h2>
+      <p>Everything is prepared fresh in-house, seven days a week. Ask us about our vegan options and today's salad bar selections.</p>
+    </div>
+
+    <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+      <button class="tab-btn active" data-tab="bagels" role="tab" aria-selected="true">Bagels</button>
+      <button class="tab-btn" data-tab="breakfast" role="tab" aria-selected="false">Breakfasts</button>
+      <button class="tab-btn" data-tab="wraps" role="tab" aria-selected="false">Wraps &amp; Salad Bar</button>
+      <button class="tab-btn" data-tab="coffee" role="tab" aria-selected="false">Coffee &amp; Cakes</button>
+    </div>
+
+    <!-- Bagels -->
+    <div class="menu-panel active" id="tab-bagels" role="tabpanel">
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.4"/></svg></div>
+        <div>
+          <h3>Freshly Baked Bagels</h3>
+          <p>Baked in-house through the day — fill your favourite with what tempts you from the counter.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M3 12c0-3 3-6 9-6s9 3 9 6"/><path d="M3 12c0 3 3 6 9 6s9-3 9-6"/><path d="M8 9.5c1.5-1 6.5-1 8 0"/></svg></div>
+        <div>
+          <h3>Smoked Salmon Deluxe <span class="badge badge-sig">Signature</span></h3>
+          <p>Our house favourite — a deluxe bagel layered with smoked salmon and the classic trimmings.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M4 15c1-4 4-7 8-7s7 3 8 7"/><path d="M4 15h16"/><path d="M7 12c1.5-1.5 4-2.5 5-2.5s3.5 1 5 2.5"/></svg></div>
+        <div>
+          <h3>Bagel Fillings</h3>
+          <p>A choice of fillings prepared fresh at the counter — just ask what's on today.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M12 3v4M8 5v2M16 5v2"/><path d="M5 11a7 7 0 0 1 14 0Z"/><path d="M4 15c0 3.5 3.5 6 8 6s8-2.5 8-6"/></svg></div>
+        <div>
+          <h3>Bagel with Breakfast Extras</h3>
+          <p>Pair your bagel with extras from the breakfast counter for a heartier start.</p>
+        </div>
+      </div>
+      <p class="menu-note">Menu items are subject to daily availability — call us on 024 7655 1852 to check today's offerings.</p>
+    </div>
+
+    <!-- Breakfasts -->
+    <div class="menu-panel" id="tab-breakfast" role="tabpanel">
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><circle cx="12" cy="12" r="8"/><path d="M8 10c.8-.8 2-.8 2.8 0M13.5 13c.8-.8 2-.8 2.8 0"/><circle cx="10" cy="14.5" r="1"/><path d="M14.5 9.5c.5-.5 1.3-.5 1.8 0"/></svg></div>
+        <div>
+          <h3>Full English Breakfast</h3>
+          <p>The classic cooked breakfast, served fresh from the grill.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M12 21c4-3.5 7-6.6 7-10a7 7 0 0 0-14 0c0 3.4 3 6.5 7 10Z"/><path d="M9 10a3 3 0 0 1 6 0"/></svg></div>
+        <div>
+          <h3>Vegetarian Breakfast <span class="badge badge-veg">Vegetarian</span></h3>
+          <p>All the comfort of a full English, meat-free.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M12 21c4-3.5 7-6.6 7-10a7 7 0 0 0-14 0c0 3.4 3 6.5 7 10Z"/><path d="M8 10h8M12 6v8"/></svg></div>
+        <div>
+          <h3>Vegan Breakfast <span class="badge badge-vegan">Vegan</span></h3>
+          <p>A plant-based breakfast cooked up with the same care.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><circle cx="12" cy="13" r="7"/><path d="M9.5 10c1-1 4-1 5 0"/><circle cx="10" cy="14" r="1"/><circle cx="14" cy="14" r="1"/><path d="M10.5 16.5h3"/></svg></div>
+        <div>
+          <h3>Lebanese Breakfast</h3>
+          <p>A generous spread of Lebanese breakfast favourites, served for sharing or solo.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><circle cx="12" cy="13" r="7"/><path d="M9 12.5a3 3 0 0 1 6 0"/><path d="M9.5 15.5h5"/></svg></div>
+        <div>
+          <h3>Shakshuka</h3>
+          <p>Eggs poached in a rich, spiced tomato sauce — served straight from the pan.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M6 13a6 6 0 0 1 12 0"/><path d="M4 13h16"/><path d="M6 16h12"/><path d="M9 13c0-2 1.5-3 3-3s3 1 3 3"/></svg></div>
+        <div>
+          <h3>Egyptian Foul</h3>
+          <p>Foul medames, the beloved Egyptian breakfast of slow-cooked fava beans, served with the traditional accompaniments.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wraps & Salad -->
+    <div class="menu-panel" id="tab-wraps" role="tabpanel">
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M5 8c0-2 3-4 7-4s7 2 7 4"/><path d="M5 8c0 8 2 13 7 13s7-5 7-13"/><path d="M8 8h8"/></svg></div>
+        <div>
+          <h3>Chicken Shawarma Wrap</h3>
+          <p>Marinated chicken shawarma, wrapped and grilled to order.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M5 8c0-2 3-4 7-4s7 2 7 4"/><path d="M5 8c0 8 2 13 7 13s7-5 7-13"/><path d="M8 8h8M8 12h8"/></svg></div>
+        <div>
+          <h3>Lamb Shawarma Wrap</h3>
+          <p>Slow-seasoned lamb shawarma in a warm wrap with your choice of extras.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M12 4c3 2.5 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 2-6.5 5-9Z"/><path d="M12 10v8M9.5 13h5"/></svg></div>
+        <div>
+          <h3>Salad Bar</h3>
+          <p>Help yourself to our fresh salad bar — build a plate or add a side to your wrap.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M4 9c2-3 14-3 16 0"/><path d="M5 9h14l-2 9a3 3 0 0 1-3 2.5h-4A3 3 0 0 1 7 18Z"/><path d="M12 9V6"/></svg></div>
+        <div>
+          <h3>Takeaway &amp; Delivery</h3>
+          <p>Everything on the menu can be taken away, or delivered to your door — call us to order.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Coffee & Cakes -->
+    <div class="menu-panel" id="tab-coffee" role="tabpanel">
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M4 9h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5Z"/><path d="M16 10h2a2.5 2.5 0 0 1 0 5h-2"/><path d="M8 3.5c-.8 1 .8 1.5 0 2.5M12 3.5c-.8 1 .8 1.5 0 2.5"/></svg></div>
+        <div>
+          <h3>Gourmet Espresso</h3>
+          <p>Espresso-based coffee made properly — from a tight, rich shot to your flat white of choice.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M6 8h12l-1.5 11a2.5 2.5 0 0 1-2.5 2h-4A2.5 2.5 0 0 1 7.5 19Z"/><path d="M6 8c0-2 2.5-4 6-4s6 2 6 4"/><path d="M9 12c1-1 5-1 6 0"/></svg></div>
+        <div>
+          <h3>Turkish Coffee</h3>
+          <p>Brewed the traditional way — thick, aromatic and unapologetically strong.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M5 13c0-2 1-4 2-5l5-5 5 5c1 1 2 3 2 5a7 7 0 0 1-14 0Z"/><path d="M9 13a3 3 0 0 0 3 3"/></svg></div>
+        <div>
+          <h3>Cakes</h3>
+          <p>A rotating selection of cakes at the counter — the perfect partner to an espresso.</p>
+        </div>
+      </div>
+      <div class="dish">
+        <div class="dish-icon"><svg viewBox="0 0 24 24" class="icon"><path d="M4 13h16M6 13a6 6 0 0 1 12 0"/><path d="M3 17h18M5 21h14"/><path d="M12 4v2M8 5.5v1.5M16 5.5v1.5"/></svg></div>
+        <div>
+          <h3>Brunch on the Terrace</h3>
+          <p>Take a seat on our covered terrace, hop on the free WiFi and make an afternoon of it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Why Bagel Brunch</span>
+      <h2>A family-run cafe, right in the city centre</h2>
+      <p>We've been serving Smithford Way since 2015 — the same family, the same fresh counter, every day of the week.</p>
+    </div>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="feat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21c-4-3.5-8-6.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 3.5C20 14.4 16 17.5 12 21Z"/></svg></div>
+        <h3>Family-run since 2015</h3>
+        <p>Nearly a decade of serving Coventry from the same spot — regulars know us and we know their usual.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Open seven days a week</h3>
+        <p>Monday to Saturday from 8:00, Sundays from 9:00 — always through until 18:00.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M3 12h4l2-4 3 8 2-5 2 3h5"/></svg></div>
+        <h3>Something for everyone</h3>
+        <p>From full English to Lebanese and Egyptian breakfasts, plus vegetarian and vegan options.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20c4-1 6-4 6-8h4c0 4 2 7 6 8"/><path d="M12 12V6a2 2 0 0 1 2-2h1"/><path d="M10 6H6"/></svg></div>
+        <h3>Proper coffee</h3>
+        <p>Gourmet espresso and traditional Turkish coffee, made by people who care about the cup.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M4 15V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6"/><path d="M2 15h20v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/></svg></div>
+        <h3>Covered terrace seating</h3>
+        <p>Outdoor seating under cover — bring the laptop, we have free WiFi.</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M3 7h13v8H3Z"/><path d="M16 10h3l2 3v2h-5"/><circle cx="7" cy="17" r="1.6"/><circle cx="17.5" cy="17" r="1.6"/></svg></div>
+        <h3>Takeaway &amp; delivery</h3>
+        <p>Eat in, take away, or have it delivered — call 024 7655 1852 to arrange your order.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VISIT ============ -->
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Visit Us</span>
+      <h2>Find us on Smithford Way</h2>
+      <p>In the heart of Coventry city centre — pop in, call ahead or drop us an email.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Contact</h3>
+        <div class="contact-line">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M12 21c-4-3.5-8-6.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 3.5C20 14.4 16 17.5 12 21Z"/><circle cx="12" cy="10.5" r="2"/></svg>
+          <div><span class="label">Address</span>37 Smithford Way, Coventry CV1 1FY</div>
+        </div>
+        <div class="contact-line">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+          <div><span class="label">Phone</span><a href="tel:02476551852">024 7655 1852</a></div>
+        </div>
+        <div class="contact-line">
+          <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <div><span class="label">Email</span><a href="mailto:bagelbrunch@hotmail.com">bagelbrunch@hotmail.com</a></div>
+        </div>
+        <div class="visit-btns">
+          <a class="btn btn-mustard" href="tel:02476551852">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+            Call Now
+          </a>
+          <a class="btn btn-outline" href="mailto:bagelbrunch@hotmail.com">
+            <svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            Email Us
+          </a>
+        </div>
+      </div>
+      <div class="visit-hours">
+        <h3>Opening Hours</h3>
+        <div class="big-hours">
+          <div class="hours-row" data-day="1"><span class="day">Monday – Saturday</span><span class="time">8:00 – 18:00</span></div>
+          <div class="hours-row" data-day="0"><span class="day">Sunday</span><span class="time">9:00 – 18:00</span></div>
+        </div>
+        <div class="visit-btns">
+          <a class="btn btn-teal" href="https://www.google.com/maps/search/?api=1&query=37+Smithford+Way+Coventry+CV1+1FY" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 21c-4-3.5-8-6.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 3.5C20 14.4 16 17.5 12 21Z"/><circle cx="12" cy="10.5" r="2"/></svg>
+            Get Directions
+          </a>
+        </div>
+        <p style="margin-top:22px;font-size:.88rem;color:#5E584A">Dine in on the covered terrace, or order for takeaway and delivery. Free WiFi for customers throughout.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top" aria-label="Bagel Brunch home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#D9A420"/><path d="M5.5 17.5a3.5 3.5 0 0 1 0-3l2-4.5A9.5 9.5 0 0 1 16 5.5c3.7 0 6.9 2 8.5 4.5l2 4.5a3.5 3.5 0 0 1 0 3l-2 4.5A9.5 9.5 0 0 1 16 26.5c-3.7 0-6.9-2-8.5-4.5Z" fill="#0E4F4A" opacity=".92"/><path d="M10 13.5h12M9.5 16.5h13M10.5 19.5h11" stroke="#FAF4E6" stroke-width="1.4" stroke-linecap="round" fill="none"/></svg>
+      Bagel Brunch
+    </a>
+    <div class="foot-info">
+      37 Smithford Way, Coventry CV1 1FY<br>
+      <a href="tel:02476551852">024 7655 1852</a> · <a href="mailto:bagelbrunch@hotmail.com">bagelbrunch@hotmail.com</a><br>
+      Mon–Sat 8:00–18:00 · Sun 9:00–18:00
+    </div>
+  </div>
+  <div class="wrap foot-bottom">Bagel Brunch — family-run bagel shop &amp; cafe, Coventry, since 2015.</div>
+</footer>
+
+<a class="call-fab" href="tel:02476551852" aria-label="Call Bagel Brunch">
+  <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+</a>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- Mobile menu ---- */
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileMenu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileMenu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---- Menu tabs ---- */
+  var tabs = document.querySelectorAll('.tab-btn');
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabs.forEach(function(b){
+        b.classList.remove('active');
+        b.setAttribute('aria-selected','false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      document.querySelectorAll('.menu-panel').forEach(function(p){
+        p.classList.remove('active');
+      });
+      document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  /* ---- Opening hours: today highlight + open/closed status ---- */
+  var HOURS = {1:[8,0,18,0],2:[8,0,18,0],3:[8,0,18,0],4:[8,0,18,0],5:[8,0,18,0],6:[8,0,18,0],0:[9,0,18,0]};
+  var DAY_NAMES = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+
+  function updateStatus(){
+    var now = new Date();
+    var d = now.getDay();
+    var h = HOURS[d];
+    var open = (now.getHours() > h[0] || (now.getHours() === h[0] && now.getMinutes() >= h[1]))
+            && (now.getHours() < h[2] || (now.getHours() === h[2] && now.getMinutes() < h[3]));
+    var el = document.getElementById('openStatus');
+    var closeH = h[2], closeM = h[3];
+    var msg;
+    if(open){
+      msg = 'Open now — until ' + closeH + ':' + (closeM < 10 ? '0' + closeM : closeM);
+    } else if(now.getHours() < h[0]){
+      msg = 'Closed now — opens today at ' + h[0] + ':' + (h[1] < 10 ? '0' + h[1] : h[1]);
+    } else {
+      var nd = HOURS[(d+1)%7];
+      msg = 'Closed now — opens ' + DAY_NAMES[(d+1)%7] + ' at ' + nd[0] + ':' + (nd[1] < 10 ? '0' + nd[1] : nd[1]);
+    }
+    el.innerHTML = '<span class="status-pill ' + (open ? 'status-open' : 'status-closed') + '">' +
+      '<span class="status-dot"></span>' + msg + '</span>';
+
+    /* Highlight today's row in the hero card (rows carry data-day) */
+    var todayName = DAY_NAMES[d];
+    document.querySelectorAll('.hours-row[data-day]').forEach(function(row){
+      var rowDays = row.textContent;
+      if(row.dataset.day === String(d)){
+        row.classList.add('today');
+      } else {
+        row.classList.remove('today');
+      }
+      /* Handle the combined Mon–Sat row on the visit card */
+      if(rowDays.indexOf('Monday – Saturday') !== -1 && d >= 1 && d <= 6){
+        row.classList.add('today');
+      }
+      if(rowDays.indexOf('Sunday') !== -1 && row.dataset.day === '0' && d === 0){
+        row.classList.add('today');
+      }
+    });
+  }
+  updateStatus();
+  setInterval(updateStatus, 60000);
+
+  /* ---- Marquee: duplicate track content for seamless loop ---- */
+  var track = document.getElementById('stripTrack');
+  track.innerHTML += track.innerHTML;
+})();
+</script>
+</body>
+</html>

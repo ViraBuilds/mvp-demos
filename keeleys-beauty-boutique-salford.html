@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keeley's Beauty Boutique — Beauty Salon &amp; Academy, Salford</title>
+<meta name="description" content="Keeley's Beauty Boutique — beauty salon and training academy in Salford. Lashes, brows, nails, facials, waxing and SPMU. Appointment only. 25 Jones Street, Salford M6 5LP.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --sage-deep:#5c6f5a;
+    --sage:#7d8f78;
+    --sage-soft:#a8b5a1;
+    --sage-mist:#e6ebe2;
+    --cream:#faf6ef;
+    --cream-deep:#f2ecdf;
+    --ink:#3a3f37;
+    --ink-soft:#6b7166;
+    --gold:#b29b74;
+    --white:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(92,111,90,.12);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Jost',sans-serif;
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.15}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(250,246,239,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--sage-mist);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    height:72px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand-mark{
+    width:38px;height:38px;border-radius:50%;
+    background:var(--sage-deep);display:flex;align-items:center;justify-content:center;
+    flex:none;
+  }
+  .brand-mark svg{width:20px;height:20px;stroke:var(--cream)}
+  .brand-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600;letter-spacing:.02em}
+  .brand-name span{color:var(--sage-deep)}
+  nav.links{display:flex;gap:28px;align-items:center}
+  nav.links a{
+    text-decoration:none;font-size:.92rem;font-weight:500;letter-spacing:.04em;
+    color:var(--ink-soft);transition:color .2s;
+  }
+  nav.links a:hover{color:var(--sage-deep)}
+  .nav-cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--sage-deep);color:var(--white)!important;
+    padding:10px 20px;border-radius:999px;font-size:.9rem!important;
+    transition:background .2s;
+  }
+  .nav-cta:hover{background:#4c5d4b}
+  .nav-cta svg{width:16px;height:16px}
+  .burger{
+    display:none;background:none;border:none;cursor:pointer;padding:8px;
+  }
+  .burger svg{width:26px;height:26px;stroke:var(--ink)}
+  .mobile-menu{
+    display:none;flex-direction:column;gap:4px;
+    padding:12px 24px 20px;border-bottom:1px solid var(--sage-mist);
+    background:var(--cream);
+  }
+  .mobile-menu a{
+    text-decoration:none;padding:12px 8px;font-weight:500;color:var(--ink-soft);
+    border-bottom:1px solid var(--sage-mist);
+  }
+  .mobile-menu a:last-child{border-bottom:none}
+  .mobile-menu.open{display:flex}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(ellipse 60% 80% at 85% 20%, rgba(168,181,161,.35), transparent 60%),
+      radial-gradient(ellipse 50% 70% at 10% 90%, rgba(125,143,120,.22), transparent 60%),
+      linear-gradient(160deg, var(--cream) 0%, var(--sage-mist) 100%);
+    padding:96px 0 110px;
+  }
+  .hero-inner{position:relative;z-index:2;max-width:680px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;font-weight:600;
+    color:var(--sage-deep);margin-bottom:22px;
+  }
+  .eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+  .hero h1{
+    font-size:clamp(2.6rem,6vw,4.2rem);
+    color:var(--ink);margin-bottom:20px;
+  }
+  .hero h1 em{font-style:italic;color:var(--sage-deep)}
+  .hero p.lede{
+    font-size:1.12rem;color:var(--ink-soft);max-width:540px;margin-bottom:36px;font-weight:300;
+  }
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:14px 28px;border-radius:999px;
+    font-size:.95rem;font-weight:500;letter-spacing:.03em;text-decoration:none;
+    transition:transform .15s, box-shadow .2s, background .2s;
+  }
+  .btn svg{width:18px;height:18px}
+  .btn-primary{background:var(--sage-deep);color:var(--white);box-shadow:var(--shadow)}
+  .btn-primary:hover{background:#4c5d4b;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--sage-deep);border:1.5px solid var(--sage)}
+  .btn-ghost:hover{background:var(--white);transform:translateY(-2px)}
+  .hero-badges{display:flex;gap:26px;flex-wrap:wrap}
+  .badge{display:flex;align-items:center;gap:9px;font-size:.86rem;color:var(--ink-soft)}
+  .badge svg{width:18px;height:18px;stroke:var(--sage-deep);flex:none}
+  /* decorative botanical shapes */
+  .leaf{position:absolute;opacity:.5;z-index:1;pointer-events:none}
+  .leaf svg{width:100%;height:100%}
+  .leaf-1{top:-40px;right:-60px;width:340px;height:340px;transform:rotate(24deg)}
+  .leaf-2{bottom:-70px;left:-80px;width:300px;height:300px;transform:rotate(-140deg);opacity:.35}
+
+  /* ---------- Section base ---------- */
+  section{padding:88px 0}
+  .sec-head{text-align:center;max-width:620px;margin:0 auto 56px}
+  .sec-head .eyebrow{justify-content:center}
+  .sec-head .eyebrow::after{content:"";width:34px;height:1px;background:var(--gold)}
+  .sec-head h2{font-size:clamp(2rem,4.4vw,2.9rem);margin-bottom:14px}
+  .sec-head p{color:var(--ink-soft);font-weight:300}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--white)}
+  .grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:22px;
+  }
+  .card{
+    background:var(--cream);
+    border:1px solid var(--sage-mist);
+    border-radius:var(--radius);
+    padding:30px 26px;
+    transition:transform .2s, box-shadow .25s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .card-icon{
+    width:48px;height:48px;border-radius:14px;
+    background:var(--sage-mist);display:flex;align-items:center;justify-content:center;
+    margin-bottom:18px;
+  }
+  .card-icon svg{width:24px;height:24px;stroke:var(--sage-deep)}
+  .card h3{font-size:1.35rem;margin-bottom:8px}
+  .card p{font-size:.93rem;color:var(--ink-soft);font-weight:300}
+
+  /* ---------- Academy strip ---------- */
+  .academy{
+    background:linear-gradient(135deg,var(--sage-deep),#4c5d4b);
+    color:var(--white);text-align:center;
+  }
+  .academy .eyebrow{color:var(--sage-mist)}
+  .academy .eyebrow::before,.academy .eyebrow::after{background:var(--gold)}
+  .academy h2{font-size:clamp(2rem,4.4vw,2.8rem);margin-bottom:16px}
+  .academy p{max-width:600px;margin:0 auto 30px;color:rgba(255,255,255,.85);font-weight:300}
+  .academy .btn-primary{background:var(--cream);color:var(--sage-deep)}
+  .academy .btn-primary:hover{background:var(--white)}
+
+  /* ---------- Visit / hours ---------- */
+  .visit-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch;
+  }
+  .panel{
+    background:var(--white);border:1px solid var(--sage-mist);
+    border-radius:var(--radius);padding:38px 34px;box-shadow:var(--shadow);
+  }
+  .panel h3{font-size:1.6rem;margin-bottom:6px}
+  .panel .sub{font-size:.85rem;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:22px}
+  .hours-row{
+    display:flex;justify-content:space-between;align-items:center;
+    padding:12px 0;border-bottom:1px dashed var(--sage-mist);font-size:.98rem;
+  }
+  .hours-row:last-of-type{border-bottom:none}
+  .hours-row .day{font-weight:500}
+  .hours-row .time{color:var(--ink-soft)}
+  .closed-pill{
+    font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a15454;background:#f6e8e8;border-radius:999px;padding:3px 12px;font-weight:600;
+  }
+  .appt-note{
+    margin-top:18px;display:flex;gap:10px;align-items:flex-start;
+    background:var(--sage-mist);border-radius:12px;padding:14px 16px;
+    font-size:.88rem;color:var(--ink);font-weight:400;
+  }
+  .appt-note svg{width:18px;height:18px;stroke:var(--sage-deep);flex:none;margin-top:2px}
+  .contact-line{
+    display:flex;align-items:flex-start;gap:14px;padding:14px 0;
+    border-bottom:1px dashed var(--sage-mist);
+  }
+  .contact-line:last-of-type{border-bottom:none}
+  .contact-line svg{width:20px;height:20px;stroke:var(--sage-deep);flex:none;margin-top:3px}
+  .contact-line .label{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft);font-weight:600}
+  .contact-line .value{font-size:1.02rem;font-weight:400}
+  .contact-line a{text-decoration:none;color:var(--sage-deep);font-weight:500}
+  .contact-line a:hover{text-decoration:underline}
+  .visit-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+  .visit-actions .btn{padding:12px 22px;font-size:.9rem}
+
+  /* ---------- Vegan / cruelty-free strip ---------- */
+  .ethos{
+    background:var(--cream-deep);
+  }
+  .ethos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:center}
+  .ethos-item svg{width:34px;height:34px;stroke:var(--sage-deep);margin:0 auto 14px}
+  .ethos-item h3{font-size:1.3rem;margin-bottom:6px}
+  .ethos-item p{font-size:.9rem;color:var(--ink-soft);font-weight:300;max-width:280px;margin:0 auto}
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:#333a31;color:rgba(255,255,255,.75);
+    padding:56px 0 32px;font-size:.9rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:36px;margin-bottom:40px}
+  footer h4{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--white);margin-bottom:14px;font-weight:600}
+  footer a{text-decoration:none;color:rgba(255,255,255,.75)}
+  footer a:hover{color:var(--white)}
+  .foot-list{list-style:none;display:flex;flex-direction:column;gap:8px}
+  .foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .foot-brand .brand-mark{background:rgba(255,255,255,.12)}
+  .foot-brand .brand-mark svg{stroke:var(--cream)}
+  .foot-brand .brand-name{color:var(--white)}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);padding-top:24px;
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .visit-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    nav.links{display:none}
+    .burger{display:block}
+    section{padding:64px 0}
+    .hero{padding:72px 0 84px}
+    .grid{grid-template-columns:1fr}
+    .ethos-grid{grid-template-columns:1fr;gap:34px}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-actions .btn{width:100%;justify-content:center}
+    .visit-actions .btn{flex:1;justify-content:center}
+    .panel{padding:30px 24px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Keeley's Beauty Boutique — home">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 21c-4-3.5-7-6.8-7-10.5C5 6.5 8 4 12 4s7 2.5 7 6.5c0 3.7-3 7-7 10.5z"/>
+          <path d="M12 21V9"/><path d="M12 13c-1.6-.6-2.8-1.8-3.4-3.4"/><path d="M12 16c1.6-.6 2.8-1.8 3.4-3.4"/>
+        </svg>
+      </span>
+      <span class="brand-name">Keeley's <span>Beauty Boutique</span></span>
+    </a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#academy">Academy</a>
+      <a href="#visit">Visit Us</a>
+      <a class="nav-cta" href="tel:+447522333348">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call to Book
+      </a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#academy">Academy</a>
+    <a href="#visit">Visit Us</a>
+    <a href="tel:+447522333348">Call 07522 333348</a>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" style="padding-top:96px">
+  <div class="leaf leaf-1" aria-hidden="true">
+    <svg viewBox="0 0 100 100" fill="none"><path d="M50 95C20 75 8 50 12 20c30-4 55 8 70 35-15 27-32 40-32 40z" stroke="#7d8f78" stroke-width="1.2" fill="#a8b5a1" fill-opacity=".25"/><path d="M50 95C45 65 40 45 25 28" stroke="#7d8f78" stroke-width="1"/></svg>
+  </div>
+  <div class="leaf leaf-2" aria-hidden="true">
+    <svg viewBox="0 0 100 100" fill="none"><path d="M50 95C20 75 8 50 12 20c30-4 55 8 70 35-15 27-32 40-32 40z" stroke="#7d8f78" stroke-width="1.2" fill="#a8b5a1" fill-opacity=".3"/><path d="M50 95C45 65 40 45 25 28" stroke="#7d8f78" stroke-width="1"/></svg>
+  </div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="eyebrow">Beauty Salon &amp; Academy · Salford</span>
+      <h1>Where beauty is <em>crafted</em>, not rushed.</h1>
+      <p class="lede">A boutique salon and training academy on Jones Street, Salford — offering lashes, brows, nails, skin and SPMU treatments, using predominantly vegan and cruelty-free products. Every visit is by appointment, so the time is entirely yours.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+447522333348">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call 07522 333348
+        </a>
+        <a class="btn btn-ghost" href="mailto:beautyboutiqueacademy24@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Email the Salon
+        </a>
+      </div>
+      <div class="hero-badges">
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+          Predominantly vegan products
+        </span>
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
+          Cruelty-free
+        </span>
+        <span class="badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Appointment only
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our Treatments</span>
+      <h2>Services at the Boutique</h2>
+      <p>From lash lifts to SPMU, every treatment is carried out by appointment in a calm, unhurried setting.</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.5"/></svg></span>
+        <h3>Lash Lifts</h3>
+        <p>Lift and tint your natural lashes for a beautifully defined, low-maintenance look.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c0-6 3-12 8-12s8 6 8 12"/><path d="M9 20c0-4 1.2-8 3-8s3 4 3 8"/></svg></span>
+        <h3>HD Henna Brows</h3>
+        <p>Sharper shape and richer definition with HD brow mapping and henna colour.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18c2-8 6-12 9-12s7 4 9 12"/><path d="M6 15c1.5-2 3.5-3 6-3s4.5 1 6 3"/></svg></span>
+        <h3>Brow Lamination</h3>
+        <p>Smooth, fuller-looking brows set into your ideal shape for weeks at a time.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2.5 3.5 5 6.5 5 10a5 5 0 0 1-10 0c0-3.5 2.5-6.5 5-10z"/></svg></span>
+        <h3>OPI Acrylic Nails</h3>
+        <p>Strong, sculpted acrylic enhancements using professional OPI products.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.2 4.9L19 10l-4.8 2.1L12 17l-2.2-4.9L5 10l4.8-2.1z"/><path d="M19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9z"/></svg></span>
+        <h3>Dipping Powder Nails</h3>
+        <p>Durable, lightweight dipping powder colour with a smooth, even finish.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 3v4h6V3"/></svg></span>
+        <h3>Gel Nails</h3>
+        <p>Glossy, chip-resistant gel colour on natural nails, shaped to suit you.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9 17 7M7 17l-2.1 2.1"/></svg></span>
+        <h3>Facials &amp; Skin Treatments</h3>
+        <p>Facials and advanced skin treatments, including microneedling, tailored to your skin.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v5M16 3v5"/><path d="M4 8h16v3a8 8 0 0 1-16 0z"/><path d="M12 19v3"/><path d="M8 22h8"/></svg></span>
+        <h3>Waxing</h3>
+        <p>Smooth, precise waxing for face and body in a clean, comfortable setting.</p>
+      </div>
+      <div class="card">
+        <span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c3 3.5 5 6.8 5 10a5 5 0 0 1-10 0c0-3.2 2-6.5 5-10z"/><path d="M12 17v5"/><path d="M8 22h8"/></svg></span>
+        <h3>SPMU &amp; Powder Brows</h3>
+        <p>Semi-permanent makeup and powder brows for effortlessly defined features.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ACADEMY ================= -->
+<section class="academy" id="academy">
+  <div class="wrap">
+    <span class="eyebrow">Training Academy</span>
+    <h2>Learn with the Boutique Academy</h2>
+    <p>Keeley's Beauty Boutique is also a training academy. Whether you are starting out in beauty or adding to your skill set, get in touch to find out about academy training and enquiries.</p>
+    <a class="btn btn-primary" href="mailto:beautyboutiqueacademy24@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      Enquire About Training
+    </a>
+  </div>
+</section>
+
+<!-- ================= VISIT / HOURS ================= -->
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Visit Us</span>
+      <h2>Appointments &amp; Opening Hours</h2>
+      <p>The boutique is open by appointment only — please call or email to arrange your visit.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="panel">
+        <h3>Opening Hours</h3>
+        <p class="sub">Monday – Sunday</p>
+        <div class="hours-row"><span class="day">Monday</span><span class="time">11:00 – 19:30</span></div>
+        <div class="hours-row"><span class="day">Tuesday</span><span class="time">11:00 – 19:30</span></div>
+        <div class="hours-row"><span class="day">Wednesday</span><span class="time">11:00 – 19:30</span></div>
+        <div class="hours-row"><span class="day">Thursday</span><span class="time">11:00 – 19:30</span></div>
+        <div class="hours-row"><span class="day">Friday</span><span class="time">11:00 – 19:30</span></div>
+        <div class="hours-row"><span class="day">Saturday</span><span class="closed-pill">Closed</span></div>
+        <div class="hours-row"><span class="day">Sunday</span><span class="closed-pill">Closed</span></div>
+        <div class="appt-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
+          <span>We operate on an appointment-only basis and cannot accept walk-ins — booking ahead ensures your slot.</span>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Find &amp; Contact Us</h3>
+        <p class="sub">Salford</p>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <div class="label">Address</div>
+            <div class="value">25 Jones Street, Salford M6 5LP</div>
+          </div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div>
+            <div class="label">Phone</div>
+            <div class="value"><a href="tel:+447522333348">07522 333348</a></div>
+          </div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <div>
+            <div class="label">Email</div>
+            <div class="value"><a href="mailto:beautyboutiqueacademy24@gmail.com">beautyboutiqueacademy24@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="visit-actions">
+          <a class="btn btn-primary" href="tel:+447522333348">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call to Book
+          </a>
+          <a class="btn btn-ghost" href="mailto:beautyboutiqueacademy24@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            Email Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ETHOS ================= -->
+<section class="ethos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Our Ethos</span>
+      <h2>Kind to You, Kinder to the World</h2>
+    </div>
+    <div class="ethos-grid">
+      <div class="ethos-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+        <h3>Predominantly Vegan</h3>
+        <p>The products we use are predominantly vegan, chosen with care.</p>
+      </div>
+      <div class="ethos-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg>
+        <h3>Cruelty-Free</h3>
+        <p>We favour cruelty-free products across our treatments.</p>
+      </div>
+      <div class="ethos-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20c6 0 11-4 13-10l2-6-6 2C6 8 3 13 3 20z"/><path d="M3 20c2-5 6-9 11-11"/></svg>
+        <h3>By Appointment</h3>
+        <p>Appointment-only opening means an unhurried, personal visit every time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 21c-4-3.5-7-6.8-7-10.5C5 6.5 8 4 12 4s7 2.5 7 6.5c0 3.7-3 7-7 10.5z"/>
+              <path d="M12 21V9"/><path d="M12 13c-1.6-.6-2.8-1.8-3.4-3.4"/><path d="M12 16c1.6-.6 2.8-1.8 3.4-3.4"/>
+            </svg>
+          </span>
+          <span class="brand-name">Keeley's Beauty Boutique</span>
+        </div>
+        <p style="max-width:320px;font-weight:300">A beauty salon and training academy in Salford, using predominantly vegan and cruelty-free products. Open by appointment only.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="foot-list">
+          <li><a href="tel:+447522333348">07522 333348</a></li>
+          <li><a href="mailto:beautyboutiqueacademy24@gmail.com">beautyboutiqueacademy24@gmail.com</a></li>
+          <li>25 Jones Street, Salford M6 5LP</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul class="foot-list">
+          <li>Mon – Fri: 11:00 – 19:30</li>
+          <li>Sat &amp; Sun: Closed</li>
+          <li>Appointment only</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Keeley's Beauty Boutique. All rights reserved.</span>
+      <span>Salford, Greater Manchester</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('mobileMenu');
+  burger.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+
+</body>
+</html>

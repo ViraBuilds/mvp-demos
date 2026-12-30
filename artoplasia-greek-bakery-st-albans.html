@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artoplasia — Greek Bakery &amp; Café, St Albans</title>
+<meta name="description" content="Artoplasia is a Greek bakery-café on London Road, St Albans. Freshly baked breads and pastries, bougatsa, baklava, spanakopita and traditional Greek coffee, with seating inside and out.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF6EB;
+    --sand:#F3E9D7;
+    --sand-deep:#EBDDC3;
+    --terracotta:#BC5B3A;
+    --terracotta-dark:#9E472B;
+    --olive:#6E7B4B;
+    --olive-dark:#4C5733;
+    --ink:#2C241B;
+    --ink-soft:#5C5142;
+    --line:#E2D3B8;
+    --white:#FFFDF8;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(78,55,32,.10);
+    --font-display:"Cormorant Garamond",Georgia,serif;
+    --font-body:"Manrope","Segoe UI",sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--font-body);
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .skip{
+    position:absolute;left:-9999px;top:0;background:var(--terracotta);color:#fff;
+    padding:.6rem 1rem;z-index:100;border-radius:0 0 10px 0;font-weight:600;
+  }
+  .skip:focus{left:0}
+  :focus-visible{outline:3px solid var(--terracotta);outline-offset:3px;border-radius:4px}
+
+  /* ---------- Greek key meander bands ---------- */
+  .meander{
+    height:24px;
+    background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='40'%20height='24'%20viewBox='0%200%2040%2024'%3E%3Cpath%20fill='none'%20stroke='%23BC5B3A'%20stroke-width='3'%20d='M0%2021h36V3H10v12h20'/%3E%3C/svg%3E");
+    background-repeat:repeat-x;
+    background-position:left center;
+    background-size:40px 24px;
+  }
+  .meander.olive{
+    background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='40'%20height='24'%20viewBox='0%200%2040%2024'%3E%3Cpath%20fill='none'%20stroke='%236E7B4B'%20stroke-width='3'%20d='M0%2021h36V3H10v12h20'/%3E%3C/svg%3E");
+  }
+  .meander.cream{
+    background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='40'%20height='24'%20viewBox='0%200%2040%2024'%3E%3Cpath%20fill='none'%20stroke='%23FBF6EB'%20stroke-width='3'%20d='M0%2021h36V3H10v12h20'/%3E%3C/svg%3E");
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:.55rem;
+    padding:.8rem 1.4rem;border-radius:999px;
+    font-weight:700;font-size:.95rem;letter-spacing:.01em;
+    text-decoration:none;border:2px solid transparent;
+    transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+    cursor:pointer;
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(78,55,32,.18)}
+  .btn-primary{background:var(--terracotta);color:#fff}
+  .btn-primary:hover{background:var(--terracotta-dark)}
+  .btn-olive{background:var(--olive);color:#fff}
+  .btn-olive:hover{background:var(--olive-dark)}
+  .btn-outline{border-color:var(--terracotta);color:var(--terracotta);background:transparent}
+  .btn-outline:hover{background:var(--terracotta);color:#fff}
+  .btn-outline-cream{border-color:rgba(255,253,248,.65);color:var(--white);background:transparent}
+  .btn-outline-cream:hover{background:var(--white);color:var(--terracotta-dark)}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,246,235,.92);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;gap:1.25rem;
+    min-height:72px;
+  }
+  .brand{
+    display:flex;align-items:center;gap:.7rem;
+    text-decoration:none;margin-right:auto;
+  }
+  .brand-mark{
+    width:44px;height:44px;flex:none;
+    border-radius:50%;
+    background:var(--terracotta);
+    display:grid;place-items:center;
+    box-shadow:inset 0 0 0 2px rgba(255,253,248,.55);
+  }
+  .brand-mark svg{width:26px;height:26px;stroke:var(--white)}
+  .brand-text{line-height:1.1}
+  .brand-name{
+    font-family:var(--font-display);
+    font-weight:700;font-size:1.45rem;letter-spacing:.01em;
+  }
+  .brand-sub{
+    font-size:.66rem;font-weight:700;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--olive-dark);
+  }
+  .main-nav{display:flex;gap:1.6rem}
+  .main-nav a{
+    text-decoration:none;font-weight:600;font-size:.92rem;
+    color:var(--ink-soft);padding:.4rem 0;position:relative;
+  }
+  .main-nav a::after{
+    content:"";position:absolute;left:0;bottom:0;height:2px;width:0;
+    background:var(--terracotta);transition:width .2s ease;
+  }
+  .main-nav a:hover{color:var(--ink)}
+  .main-nav a:hover::after{width:100%}
+  .header-call{white-space:nowrap}
+  .nav-toggle{
+    display:none;background:none;border:2px solid var(--line);
+    border-radius:10px;padding:.5rem;cursor:pointer;color:var(--ink);
+  }
+  .nav-toggle svg{width:22px;height:22px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 520px at 78% 8%,rgba(188,91,58,.14),transparent 62%),
+      radial-gradient(900px 480px at 12% 92%,rgba(110,123,75,.14),transparent 60%),
+      var(--cream);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='40'%20height='24'%20viewBox='0%200%2040%2024'%3E%3Cpath%20fill='none'%20stroke='%23BC5B3A'%20stroke-width='3'%20d='M0%2021h36V3H10v12h20'/%3E%3C/svg%3E");
+    background-repeat:repeat-x;background-size:40px 24px;
+    opacity:.07;
+    top:auto;bottom:0;left:0;right:0;height:24px;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.15fr .85fr;
+    gap:3rem;align-items:center;
+    padding:4.5rem 0 5rem;
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:.6rem;
+    font-size:.74rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--terracotta-dark);
+    border:1.5px solid var(--terracotta);
+    border-radius:999px;padding:.45rem 1rem;
+    background:rgba(188,91,58,.07);
+    margin-bottom:1.4rem;
+  }
+  .kicker svg{width:15px;height:15px}
+  .hero h1{
+    font-family:var(--font-display);
+    font-weight:700;
+    font-size:clamp(3rem,7vw,4.9rem);
+    line-height:1.02;
+    letter-spacing:-.01em;
+    margin-bottom:1.1rem;
+  }
+  .hero h1 em{
+    font-style:italic;font-weight:500;
+    color:var(--terracotta-dark);
+  }
+  .hero-tag{
+    font-family:var(--font-display);
+    font-size:clamp(1.2rem,2.4vw,1.55rem);
+    font-weight:500;color:var(--olive-dark);
+    margin-bottom:1.1rem;
+  }
+  .hero-copy{
+    max-width:46ch;color:var(--ink-soft);font-size:1.02rem;
+    margin-bottom:2rem;
+  }
+  .hero-ctas{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:2.2rem}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;
+    font-size:.9rem;color:var(--ink-soft);font-weight:600;
+  }
+  .hero-meta span{display:inline-flex;align-items:center;gap:.5rem}
+  .hero-meta svg{width:16px;height:16px;color:var(--olive)}
+
+  .hero-art{position:relative;justify-self:center;width:min(100%,420px)}
+  .hero-art svg{width:100%;height:auto}
+  .status-pill{
+    position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:var(--white);border:1px solid var(--line);
+    border-radius:999px;padding:.55rem 1.1rem;
+    font-size:.85rem;font-weight:700;white-space:nowrap;
+    box-shadow:var(--shadow);
+  }
+  .status-dot{width:9px;height:9px;border-radius:50%;background:var(--olive);flex:none}
+  .status-pill.closed .status-dot{background:var(--terracotta)}
+
+  /* ---------- Feature strip ---------- */
+  .strip{background:var(--olive-dark);color:var(--cream)}
+  .strip-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:1.5rem;padding:2.2rem 0;
+  }
+  .strip-item{display:flex;align-items:center;gap:1rem}
+  .strip-icon{
+    width:46px;height:46px;flex:none;border-radius:50%;
+    background:rgba(251,246,235,.12);
+    display:grid;place-items:center;
+  }
+  .strip-icon svg{width:22px;height:22px;stroke:var(--cream)}
+  .strip-item p{font-weight:600;font-size:.95rem;line-height:1.4}
+  .strip-item small{display:block;font-weight:500;font-size:.8rem;opacity:.8}
+
+  /* ---------- Section scaffolding ---------- */
+  section{padding:5rem 0}
+  .section-head{text-align:center;max-width:640px;margin:0 auto 3rem}
+  .eyebrow{
+    font-size:.74rem;font-weight:800;letter-spacing:.26em;
+    text-transform:uppercase;color:var(--terracotta-dark);
+    display:block;margin-bottom:.7rem;
+  }
+  .section-head h2{
+    font-family:var(--font-display);
+    font-size:clamp(2.1rem,4.5vw,3rem);
+    font-weight:700;line-height:1.1;
+    margin-bottom:.7rem;
+  }
+  .section-head p{color:var(--ink-soft)}
+
+  /* ---------- Menu ---------- */
+  .menu-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    gap:1.6rem;
+  }
+  .menu-card{
+    background:var(--white);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:1.9rem 1.7rem;
+    box-shadow:var(--shadow);
+    position:relative;
+    transition:transform .2s ease,box-shadow .2s ease;
+  }
+  .menu-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(78,55,32,.14)}
+  .menu-card::before{
+    content:"";position:absolute;top:0;left:1.7rem;right:1.7rem;height:3px;
+    border-radius:0 0 4px 4px;
+    background:linear-gradient(90deg,var(--terracotta) 0 40%,var(--olive) 40% 70%,var(--sand-deep) 70%);
+  }
+  .menu-card-head{display:flex;align-items:center;gap:.9rem;margin-bottom:.5rem}
+  .menu-card-icon{
+    width:44px;height:44px;flex:none;border-radius:12px;
+    background:var(--sand);display:grid;place-items:center;
+  }
+  .menu-card-icon svg{width:22px;height:22px;stroke:var(--terracotta-dark)}
+  .menu-card h3{font-family:var(--font-display);font-size:1.5rem;font-weight:700;line-height:1.15}
+  .menu-card .card-note{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem}
+  .menu-list{list-style:none}
+  .menu-list li{
+    display:flex;gap:.7rem;align-items:baseline;
+    padding:.5rem 0;border-top:1px dashed var(--line);
+    font-size:.95rem;
+  }
+  .menu-list li:first-child{border-top:none}
+  .menu-list .diamond{
+    width:8px;height:8px;flex:none;transform:rotate(45deg) translateY(-1px);
+    background:var(--terracotta);
+  }
+  .menu-list b{font-weight:700}
+  .menu-list span{color:var(--ink-soft)}
+  .menu-footnote{
+    text-align:center;margin-top:2.4rem;
+    font-size:.9rem;color:var(--ink-soft);
+  }
+
+  /* ---------- Hours & Visit ---------- */
+  .visit-section{background:var(--sand)}
+  .visit-grid{
+    display:grid;grid-template-columns:1fr 1.1fr;gap:2rem;align-items:stretch;
+  }
+  .panel{
+    background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:2.4rem 2.2rem;
+  }
+  .panel h3{
+    font-family:var(--font-display);font-size:1.8rem;font-weight:700;
+    margin-bottom:1.2rem;display:flex;align-items:center;gap:.7rem;
+  }
+  .panel h3 svg{width:24px;height:24px;stroke:var(--terracotta-dark)}
+  .hours-table{width:100%;border-collapse:collapse}
+  .hours-table td{
+    padding:.8rem 0;border-bottom:1px dashed var(--line);
+    font-size:1rem;
+  }
+  .hours-table tr:last-child td{border-bottom:none}
+  .hours-table td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+  .hours-table .day{font-weight:600}
+  .hours-status{
+    display:inline-flex;align-items:center;gap:.55rem;
+    margin-top:1.3rem;padding:.6rem 1.1rem;border-radius:999px;
+    background:var(--sand);font-weight:700;font-size:.88rem;
+  }
+  .hours-status .status-dot{width:9px;height:9px;border-radius:50%;background:var(--olive)}
+  .hours-status.closed .status-dot{background:var(--terracotta)}
+  .hours-note{margin-top:1rem;font-size:.82rem;color:var(--ink-soft)}
+
+  .contact-rows{list-style:none;margin-bottom:1.6rem}
+  .contact-rows li{
+    display:flex;gap:.9rem;align-items:flex-start;
+    padding:.75rem 0;border-bottom:1px dashed var(--line);
+  }
+  .contact-rows li:last-child{border-bottom:none}
+  .contact-rows svg{width:20px;height:20px;flex:none;margin-top:.2rem;stroke:var(--olive-dark)}
+  .contact-rows a{text-decoration:none;font-weight:600}
+  .contact-rows a:hover{color:var(--terracotta-dark);text-decoration:underline}
+  .contact-rows .label{
+    display:block;font-size:.7rem;font-weight:800;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--ink-soft);margin-bottom:.1rem;
+  }
+  .visit-btns{display:flex;flex-wrap:wrap;gap:.8rem}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{
+    background:var(--terracotta-dark);color:var(--white);
+    text-align:center;padding:3.6rem 0;
+  }
+  .cta-band h2{
+    font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.6rem);
+    font-weight:700;margin-bottom:.6rem;
+  }
+  .cta-band p{opacity:.92;margin-bottom:1.8rem;max-width:52ch;margin-inline:auto}
+  .cta-btns{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}
+  .btn-cream{background:var(--cream);color:var(--terracotta-dark)}
+  .btn-cream:hover{background:var(--white)}
+
+  /* ---------- Footer ---------- */
+  .site-footer{background:var(--ink);color:#D8CDBA;padding:2.6rem 0 2rem}
+  .footer-top{
+    display:flex;flex-wrap:wrap;gap:1.5rem 3rem;
+    justify-content:space-between;align-items:flex-start;
+    margin-bottom:2rem;
+  }
+  .footer-brand{font-family:var(--font-display);font-size:1.5rem;font-weight:700;color:var(--cream)}
+  .footer-brand small{
+    display:block;font-family:var(--font-body);font-size:.68rem;
+    font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--olive);margin-top:.2rem;
+  }
+  .footer-info{font-size:.9rem;line-height:1.9}
+  .footer-info a{color:#EDE4D2;text-decoration:none}
+  .footer-info a:hover{text-decoration:underline}
+  .footer-bottom{
+    border-top:1px solid rgba(216,205,186,.2);
+    padding-top:1.4rem;font-size:.8rem;display:flex;
+    flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;
+  }
+
+  /* ---------- Reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal{opacity:1;transform:none;transition:none}
+    .btn,.menu-card{transition:none}
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:960px){
+    .hero-inner{grid-template-columns:1fr;text-align:center;padding:3.5rem 0 4rem}
+    .hero-copy{margin-inline:auto}
+    .hero-ctas,.hero-meta{justify-content:center}
+    .hero-art{margin-top:1rem}
+    .menu-grid{grid-template-columns:repeat(2,1fr)}
+    .visit-grid{grid-template-columns:1fr}
+    .strip-grid{grid-template-columns:1fr;gap:1.1rem;padding:1.8rem 0}
+  }
+  @media (max-width:640px){
+    section{padding:3.5rem 0}
+    .menu-grid{grid-template-columns:1fr}
+    .main-nav{
+      display:none;position:absolute;top:100%;left:0;right:0;
+      background:var(--white);border-bottom:1px solid var(--line);
+      flex-direction:column;gap:0;padding:.6rem 24px 1rem;
+      box-shadow:0 14px 24px rgba(78,55,32,.12);
+    }
+    .site-header.nav-open .main-nav{display:flex}
+    .main-nav a{padding:.8rem 0;border-bottom:1px dashed var(--line);font-size:1rem}
+    .main-nav a:last-child{border-bottom:none}
+    .nav-toggle{display:inline-grid;place-items:center}
+    .header-call span{display:none}
+    .header-call{padding:.65rem .9rem}
+    .panel{padding:1.8rem 1.4rem}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ======= HEADER ======= -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Artoplasia — back to top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21V9"/>
+          <path d="M12 9c0-3 2-5 5-5 0 3-2 5-5 5Z"/>
+          <path d="M12 13c0-3-2-5-5-5 0 3 2 5 5 5Z"/>
+          <path d="M12 17c0-2.4 1.6-4 4-4 0 2.4-1.6 4-4 4Z"/>
+          <path d="M12 17c0-2.4-1.6-4-4-4 0 2.4 1.6 4 4 4Z"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Artoplasia</span><br>
+        <span class="brand-sub">Greek Bakery &amp; Café</span>
+      </span>
+    </a>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#menu">Menu</a>
+      <a href="#hours">Opening Hours</a>
+      <a href="#visit">Find Us</a>
+    </nav>
+    <a class="btn btn-primary header-call" href="tel:+441727567331">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>01727 567331</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ======= HERO ======= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="kicker">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/>
+          </svg>
+          St Albans &middot; Est. on London Road
+        </p>
+        <h1 id="hero-title">Artoplasia<br><em>Greek Bakery &amp; Caf&eacute;</em></h1>
+        <p class="hero-tag">Freshly baked, the Greek way — every morning, six days early.</p>
+        <p class="hero-copy">A Greek bakery-café in the heart of St Albans, serving freshly baked breads and pastries, sweet cream bougatsa, baklava, golden spanakopita and tiropita, cakes and tarts — alongside traditional Greek coffee, freddo espresso and cappuccino, and frappés. Take a seat inside or out, and let the oven do the talking.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#menu">See the menu</a>
+          <a class="btn btn-outline" href="tel:+441727567331">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call us
+          </a>
+          <a class="btn btn-outline" href="mailto:artoplasia@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            Email us
+          </a>
+        </div>
+        <p class="hero-meta">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            13B London Road, St Albans AL1 1LA
+          </span>
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Mon–Sat from 6:00 &middot; Sun from 7:00
+          </span>
+        </p>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <!-- Stylised bakery arch scene -->
+        <svg viewBox="0 0 420 360" role="img" aria-label="Decorative arch with sun and olive branch">
+          <defs>
+            <linearGradient id="g-arch" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F3E9D7"/>
+              <stop offset="1" stop-color="#EBDDC3"/>
+            </linearGradient>
+            <linearGradient id="g-inner" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFFDF8"/>
+              <stop offset="1" stop-color="#F6EDDB"/>
+            </linearGradient>
+          </defs>
+          <!-- outer arch -->
+          <path d="M60 348 V150 A150 150 0 0 1 360 150 V348 Z" fill="url(#g-arch)" stroke="#6E7B4B" stroke-width="3"/>
+          <!-- inner arch -->
+          <path d="M92 348 V162 A118 118 0 0 1 328 162 V348 Z" fill="url(#g-inner)" stroke="#BC5B3A" stroke-width="2.5"/>
+          <!-- sun -->
+          <circle cx="210" cy="150" r="52" fill="#BC5B3A"/>
+          <g stroke="#BC5B3A" stroke-width="3.5" stroke-linecap="round">
+            <path d="M210 74v-16M210 242v-16M134 150h-16M302 150h-16"/>
+            <path d="M159 99l-11-11M272 212l-11-11M272 99l11-11M159 212l-11 11"/>
+          </g>
+          <!-- counter line -->
+          <path d="M92 348 V282 H328 V348" fill="none" stroke="#6E7B4B" stroke-width="2.5"/>
+          <!-- bread on counter -->
+          <ellipse cx="170" cy="282" rx="34" ry="14" fill="#E4C79A" stroke="#9E472B" stroke-width="2.5"/>
+          <path d="M150 276 q10 -7 20 0 q10 7 20 0" fill="none" stroke="#9E472B" stroke-width="2.5" stroke-linecap="round"/>
+          <ellipse cx="252" cy="282" rx="26" ry="12" fill="#F0DDBB" stroke="#6E7B4B" stroke-width="2.5"/>
+          <path d="M238 277 q7 -5 14 0 q7 5 14 0" fill="none" stroke="#6E7B4B" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- coffee cup -->
+          <path d="M300 270 h24 v14 a10 10 0 0 1 -10 10 h-4 a10 10 0 0 1 -10 -10 Z" fill="#FFFDF8" stroke="#9E472B" stroke-width="2.5"/>
+          <path d="M324 273 h5 a5 5 0 0 1 0 10 h-5" fill="none" stroke="#9E472B" stroke-width="2.5"/>
+          <!-- olive branch -->
+          <g stroke="#4C5733" stroke-width="2.5" fill="none" stroke-linecap="round">
+            <path d="M96 168 q40 -34 92 -22"/>
+            <path d="M128 154 q-2 -12 6 -20M156 146 q2 -12 -4 -20M188 144 q0 -12 8 -18"/>
+          </g>
+          <g fill="#6E7B4B">
+            <ellipse cx="134" cy="131" rx="7" ry="9" transform="rotate(-24 134 131)"/>
+            <ellipse cx="152" cy="123" rx="7" ry="9" transform="rotate(18 152 123)"/>
+            <ellipse cx="196" cy="122" rx="7" ry="9" transform="rotate(-18 196 122)"/>
+          </g>
+          <!-- meander strip inside arch base -->
+          <rect x="104" y="322" width="212" height="14" fill="none"/>
+        </svg>
+        <p class="status-pill" id="open-status" role="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="open-status-text">Checking opening hours&hellip;</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FEATURE STRIP ======= -->
+  <div class="strip" role="presentation">
+    <div class="wrap strip-grid">
+      <div class="strip-item">
+        <span class="strip-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21V9"/><path d="M12 9c0-3 2-5 5-5 0 3-2 5-5 5Z"/><path d="M12 13c0-3-2-5-5-5 0 3 2 5 5 5Z"/>
+          </svg>
+        </span>
+        <p>Freshly baked daily<small>Breads and pastries from the oven</small></p>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/>
+          </svg>
+        </span>
+        <p>Seating inside &amp; out<small>Stay for a coffee, Greek-style</small></p>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a3 3 0 0 1 0 6h-1"/><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z"/>
+            <path d="M8 2v3M12 2v3"/>
+          </svg>
+        </span>
+        <p>Traditional Greek coffee<small>Freddo espresso, cappuccino &amp; frappés</small></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= MENU ======= -->
+  <section id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our Menu</span>
+        <h2 id="menu-title">From our oven, the Greek way</h2>
+        <p>Baked fresh through the morning and served all day — from sweet filo classics to proper Greek coffee.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card reveal">
+          <div class="menu-card-head">
+            <span class="menu-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="14" rx="9" ry="6"/><path d="M5 11 q7 -6 14 0"/><path d="M7 8 q5 -4 10 0"/>
+              </svg>
+            </span>
+            <h3>Breads &amp; Pastries</h3>
+          </div>
+          <p class="card-note">Freshly baked breads and pastries, straight from the oven.</p>
+          <ul class="menu-list">
+            <li><span class="diamond" aria-hidden="true"></span><b>Freshly baked breads</b></li>
+            <li><span class="diamond" aria-hidden="true"></span><b>Freshly baked pastries</b></li>
+          </ul>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card-head">
+            <span class="menu-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19h16"/><path d="M4 15h16"/><path d="M6 15l1-5h10l1 5"/><path d="M12 10V7"/>
+              </svg>
+            </span>
+            <h3>Sweet Greek Classics</h3>
+          </div>
+          <p class="card-note">The classics of the Greek pâtisserie, made with sweet cream and filo.</p>
+          <ul class="menu-list">
+            <li><span class="diamond" aria-hidden="true"></span><b>Bougatsa</b><span>— sweet cream</span></li>
+            <li><span class="diamond" aria-hidden="true"></span><b>Baklava</b></li>
+            <li><span class="diamond" aria-hidden="true"></span><b>Ekmek kataifi</b></li>
+          </ul>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card-head">
+            <span class="menu-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 17h18"/><path d="M12 4 3 17h18Z"/><path d="M12 4v4"/>
+              </svg>
+            </span>
+            <h3>Savoury Pies</h3>
+          </div>
+          <p class="card-note">Traditional Greek filo pies, golden and generous.</p>
+          <ul class="menu-list">
+            <li><span class="diamond" aria-hidden="true"></span><b>Spanakopita</b><span>— spinach &amp; feta pie</span></li>
+            <li><span class="diamond" aria-hidden="true"></span><b>Tiropita</b></li>
+          </ul>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card-head">
+            <span class="menu-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 18h16"/><path d="M4 18a8 8 0 0 1 16 0"/><path d="M12 10V7"/><circle cx="12" cy="5.5" r="1.4"/>
+              </svg>
+            </span>
+            <h3>Cakes &amp; Tarts</h3>
+          </div>
+          <p class="card-note">A selection of cakes and tarts to finish, or to take home.</p>
+          <ul class="menu-list">
+            <li><span class="diamond" aria-hidden="true"></span><b>Cakes</b></li>
+            <li><span class="diamond" aria-hidden="true"></span><b>Tarts</b></li>
+          </ul>
+        </article>
+
+        <article class="menu-card reveal">
+          <div class="menu-card-head">
+            <span class="menu-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a3 3 0 0 1 0 6h-1"/><path d="M4 8h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4Z"/><path d="M8 2v3M12 2v3"/>
+              </svg>
+            </span>
+            <h3>Coffee &amp; Frappés</h3>
+          </div>
+          <p class="card-note">Traditional Greek coffee, served hot or over ice.</p>
+          <ul class="menu-list">
+            <li><span class="diamond" aria-hidden="true"></span><b>Traditional Greek coffee</b></li>
+            <li><span class="diamond" aria-hidden="true"></span><b>Freddo espresso</b></li>
+            <li><span class="diamond" aria-hidden="true"></span><b>Freddo cappuccino</b></li>
+            <li><span class="diamond" aria-hidden="true"></span><b>Frappé</b></li>
+          </ul>
+        </article>
+
+        <article class="menu-card reveal" style="background:var(--sand);">
+          <div class="menu-card-head">
+            <span class="menu-card-icon" style="background:var(--white)" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 21h8M12 17v4"/><path d="M5 17h14a2 2 0 0 0 2-2v-1H3v1a2 2 0 0 0 2 2Z"/><path d="M6 12h12"/>
+                <path d="M7 9c0-3 2-5 5-5s5 2 5 5"/>
+              </svg>
+            </span>
+            <h3>Stay a while</h3>
+          </div>
+          <p class="card-note">Take a seat inside or out — a Greek bakery-café made for lingering.</p>
+          <ul class="menu-list">
+            <li><span class="diamond" aria-hidden="true"></span><b>Indoor seating</b></li>
+            <li><span class="diamond" aria-hidden="true"></span><b>Outdoor seating</b></li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="menu-footnote reveal">Pop in to see today's selection — we're always happy to help you choose.</p>
+    </div>
+  </section>
+
+  <!-- ======= HOURS & VISIT ======= -->
+  <section id="hours" class="visit-section" aria-labelledby="hours-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Visit Us</span>
+        <h2 id="hours-title">Opening hours &amp; finding us</h2>
+        <p>Early ovens, late coffees — we're on London Road, right in St Albans.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="panel reveal" id="hours-panel">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Opening Hours
+          </h3>
+          <table class="hours-table">
+            <tbody>
+              <tr>
+                <td class="day">Monday &ndash; Saturday</td>
+                <td>6:00&ndash;19:30</td>
+              </tr>
+              <tr>
+                <td class="day">Sunday</td>
+                <td>7:00&ndash;19:00</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="hours-status" id="hours-status" role="status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hours-status-text">Checking opening hours&hellip;</span>
+          </p>
+          <p class="hours-note">Fresh from the oven, from early morning to early evening, seven days a week.</p>
+        </div>
+
+        <div class="panel reveal" id="visit">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Find Us
+          </h3>
+          <ul class="contact-rows">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <span class="label">Address</span>
+                13B London Road, St Albans AL1 1LA
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <span class="label">Phone</span>
+                <a href="tel:+441727567331">01727 567331</a>
+              </div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <div>
+                <span class="label">Email</span>
+                <a href="mailto:artoplasia@gmail.com">artoplasia@gmail.com</a>
+              </div>
+            </li>
+          </ul>
+          <div class="visit-btns">
+            <a class="btn btn-primary" href="tel:+441727567331">Call the bakery</a>
+            <a class="btn btn-olive" href="mailto:artoplasia@gmail.com">Email us</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Artoplasia%2C%2013B%20London%20Road%2C%20St%20Albans%20AL1%201LA" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CTA BAND ======= -->
+  <section class="cta-band" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="meander cream" style="width:160px;margin:0 auto 1.6rem;opacity:.85" aria-hidden="true"></div>
+      <h2 id="cta-title">The oven is already on</h2>
+      <p>Whether it's a bougatsa on the go or a slow Greek coffee outside, we'd love to see you. Give us a call or drop us a line.</p>
+      <div class="cta-btns">
+        <a class="btn btn-cream" href="tel:+441727567331">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          01727 567331
+        </a>
+        <a class="btn btn-outline-cream" href="mailto:artoplasia@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          artoplasia@gmail.com
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======= FOOTER ======= -->
+<footer class="site-footer">
+  <div class="meander" style="opacity:.9" aria-hidden="true"></div>
+  <div class="wrap" style="padding-top:2.4rem">
+    <div class="footer-top">
+      <div>
+        <p class="footer-brand">Artoplasia<small>Greek Bakery &amp; Caf&eacute;</small></p>
+      </div>
+      <div class="footer-info">
+        13B London Road, St Albans AL1 1LA<br>
+        <a href="tel:+441727567331">01727 567331</a> &middot;
+        <a href="mailto:artoplasia@gmail.com">artoplasia@gmail.com</a><br>
+        Mon&ndash;Sat 6:00&ndash;19:30 &middot; Sun 7:00&ndash;19:00
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Artoplasia. All rights reserved.</span>
+      <span>Greek bakery &amp; caf&eacute; &mdash; St Albans, Hertfordshire</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ----- Mobile nav toggle ----- */
+  var header = document.querySelector(".site-header");
+  var toggle = document.getElementById("nav-toggle");
+  toggle.addEventListener("click", function () {
+    var open = header.classList.toggle("nav-open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  document.querySelectorAll(".main-nav a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      header.classList.remove("nav-open");
+      toggle.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  /* ----- Open-now status (from stated hours only) ----- */
+  // index 0 = Sunday, 1..6 = Monday..Saturday
+  var SCHEDULE = [
+    { open: [7, 0],  close: [19, 0]  },  // Sun
+    { open: [6, 0],  close: [19, 30] },  // Mon
+    { open: [6, 0],  close: [19, 30] },  // Tue
+    { open: [6, 0],  close: [19, 30] },  // Wed
+    { open: [6, 0],  close: [19, 30] },  // Thu
+    { open: [6, 0],  close: [19, 30] },  // Fri
+    { open: [6, 0],  close: [19, 30] }   // Sat
+  ];
+  var DAY_NAMES = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function fmt(t) { return t[0] + ":" + pad(t[1]); }
+
+  function updateStatus() {
+    var now = new Date();
+    var day = now.getDay();
+    var mins = now.getHours() * 60 + now.getMinutes();
+    var today = SCHEDULE[day];
+    var openMins = today.open[0] * 60 + today.open[1];
+    var closeMins = today.close[0] * 60 + today.close[1];
+
+    var heroText = document.getElementById("open-status-text");
+    var heroPill = document.getElementById("open-status");
+    var hoursText = document.getElementById("hours-status-text");
+    var hoursPill = document.getElementById("hours-status");
+
+    function setOpen(msg) {
+      heroPill.classList.remove("closed");
+      hoursPill.classList.remove("closed");
+      heroText.textContent = msg;
+      hoursText.textContent = msg;
+    }
+    function setClosed(msg) {
+      heroPill.classList.add("closed");
+      hoursPill.classList.add("closed");
+      heroText.textContent = msg;
+      hoursText.textContent = msg;
+    }
+
+    if (mins >= openMins && mins < closeMins) {
+      setOpen("Open now \u00B7 closes " + fmt(today.close));
+    } else if (mins < openMins) {
+      setClosed("Closed \u00B7 opens " + fmt(today.open) + " today");
+    } else {
+      var next = (day + 1) % 7;
+      setClosed("Closed \u00B7 opens " + fmt(SCHEDULE[next].open) + " " + DAY_NAMES[next]);
+    }
+  }
+  updateStatus();
+  setInterval(updateStatus, 60000);
+
+  /* ----- Reveal on scroll ----- */
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>

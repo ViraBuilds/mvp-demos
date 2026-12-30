@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>The Nail Bar Preston — Nail Salon on Fishergate, Preston</title>
+<meta name="description" content="The Nail Bar Preston is a town-centre nail salon at Victoria Building, Fishergate, Preston. BIAB extensions, hand-painted nail art, Shellac, acrylics, gel polish and gel toes. Walk-ins welcome. Open Mon–Sat 10:00–18:00." />
+<meta name="theme-color" content="#1d2226" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d2226'/%3E%3Cpath d='M27 26v-6a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v6' fill='none' stroke='%23a8dcc9' stroke-width='3'/%3E%3Crect x='22' y='26' width='20' height='22' rx='6' fill='%23f0765d'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NailSalon",
+  "name": "The Nail Bar Preston",
+  "telephone": "+441772883818",
+  "email": "thenailbarpreston.2000@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Victoria Building, Unit 1, Fishergate",
+    "addressLocality": "Preston",
+    "postalCode": "PR1 2NJ",
+    "addressCountry": "GB"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "10:00",
+      "closes": "18:00"
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --charcoal:#1d2226;
+    --charcoal-2:#252b30;
+    --charcoal-3:#2f363c;
+    --ink:#20262b;
+    --mint:#a8dcc9;
+    --mint-deep:#5fb897;
+    --mint-soft:#e4f3ec;
+    --coral:#f0765d;
+    --coral-deep:#d95a41;
+    --coral-soft:#fdeae4;
+    --cream:#faf7f2;
+    --paper:#ffffff;
+    --line:rgba(29,34,38,.1);
+    --muted:#5d666d;
+    --muted-light:#b9c2c8;
+    --radius:22px;
+    --shadow:0 20px 50px -20px rgba(29,34,38,.25);
+    --font-display:"Fraunces", Georgia, serif;
+    --font-body:"Outfit", -apple-system, "Segoe UI", sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none !important;transition:none !important}
+  }
+  body{
+    font-family:var(--font-body);
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img,svg{display:block}
+  a{color:inherit}
+  .wrap{width:min(1140px,100% - 3rem);margin-inline:auto}
+  :focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(29,34,38,.88);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+  }
+  .header-inner{display:flex;align-items:center;gap:1.25rem;height:70px}
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:#fff}
+  .brand-mark{
+    width:40px;height:40px;border-radius:12px;flex:none;
+    background:linear-gradient(135deg,var(--charcoal-3),var(--charcoal));
+    display:grid;place-items:center;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);
+  }
+  .brand-name{font-family:var(--font-display);font-size:1.12rem;font-weight:600;letter-spacing:.01em;line-height:1.1}
+  .brand-name small{display:block;font-family:var(--font-body);font-size:.62rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--mint)}
+  .site-nav{margin-left:auto;display:flex;align-items:center;gap:1.6rem}
+  .site-nav a.nav-link{
+    text-decoration:none;color:var(--muted-light);
+    font-size:.92rem;font-weight:500;letter-spacing:.02em;
+    transition:color .2s;
+  }
+  .site-nav a.nav-link:hover{color:var(--mint)}
+  .header-cta{
+    display:inline-flex;align-items:center;gap:.5rem;
+    background:var(--coral);color:#fff;text-decoration:none;
+    font-weight:600;font-size:.92rem;
+    padding:.6rem 1.15rem;border-radius:999px;
+    transition:background .2s, transform .2s;
+  }
+  .header-cta:hover{background:var(--coral-deep);transform:translateY(-1px)}
+  .header-cta svg{width:16px;height:16px}
+  @media (max-width:719px){
+    .site-nav .nav-link{display:none}
+    .brand-name{font-size:1rem}
+    .header-cta span{display:none}
+    .header-cta{padding:.6rem .7rem}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    background:var(--charcoal);
+    color:#fff;
+    overflow:hidden;
+    isolation:isolate;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(38rem 26rem at 8% -6%, rgba(168,220,201,.32), transparent 62%),
+      radial-gradient(34rem 24rem at 96% 110%, rgba(240,118,93,.34), transparent 62%),
+      radial-gradient(20rem 16rem at 78% 12%, rgba(168,220,201,.1), transparent 60%);
+  }
+  .hero-inner{
+    position:relative;
+    padding:5.5rem 0 5rem;
+    display:grid;grid-template-columns:1.15fr .85fr;gap:3.5rem;align-items:center;
+  }
+  @media (max-width:899px){.hero-inner{grid-template-columns:1fr;gap:2.6rem;padding:4rem 0 4.2rem}}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.55rem;
+    font-size:.75rem;font-weight:600;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--mint);
+    margin-bottom:1.3rem;
+  }
+  .eyebrow::before{content:"";width:26px;height:1.5px;background:var(--mint);opacity:.7}
+  .hero h1{
+    font-family:var(--font-display);
+    font-weight:500;
+    font-size:clamp(2.6rem,5.6vw,4.3rem);
+    line-height:1.06;
+    letter-spacing:-.015em;
+  }
+  .hero h1 em{font-style:italic;color:var(--mint)}
+  .hero h1 .coral{color:var(--coral);font-style:italic}
+  .hero-copy{
+    margin-top:1.4rem;max-width:33rem;
+    color:var(--muted-light);font-size:1.06rem;font-weight:300;
+  }
+  .hero-copy strong{color:#fff;font-weight:500}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.6rem;
+    padding:.95rem 1.6rem;border-radius:999px;
+    font-weight:600;font-size:.98rem;text-decoration:none;
+    transition:transform .2s, background .2s, box-shadow .2s, border-color .2s;
+  }
+  .btn svg{width:18px;height:18px}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-coral{background:var(--coral);color:#fff;box-shadow:0 14px 30px -12px rgba(240,118,93,.55)}
+  .btn-coral:hover{background:var(--coral-deep)}
+  .btn-ghost{
+    color:#fff;border:1.5px solid rgba(168,220,201,.45);
+    background:rgba(168,220,201,.06);
+  }
+  .btn-ghost:hover{border-color:var(--mint);background:rgba(168,220,201,.14)}
+  .hero-chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.3rem}
+  .chip{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.82rem;font-weight:500;letter-spacing:.02em;
+    padding:.5rem .95rem;border-radius:999px;
+    border:1px solid rgba(255,255,255,.16);
+    color:#dfe6e9;background:rgba(255,255,255,.05);
+  }
+  .chip svg{width:15px;height:15px;color:var(--mint)}
+
+  /* Hero side card */
+  .hero-card{
+    background:linear-gradient(160deg,var(--charcoal-2),var(--charcoal-3));
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:calc(var(--radius) + 6px);
+    padding:1.9rem 1.9rem 1.7rem;
+    box-shadow:var(--shadow);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-card::before{
+    content:"";position:absolute;top:-40px;right:-40px;width:150px;height:150px;border-radius:50%;
+    background:radial-gradient(circle, rgba(240,118,93,.35), transparent 70%);
+  }
+  .hero-card-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.15rem}
+  .hero-card-top h2{
+    font-family:var(--font-display);font-weight:500;font-size:1.25rem;letter-spacing:.01em;
+    display:flex;align-items:center;gap:.6rem;
+  }
+  .hero-card-top h2 svg{width:20px;height:20px;color:var(--mint)}
+  .status-pill{
+    display:inline-flex;align-items:center;gap:.45rem;
+    font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+    padding:.42rem .8rem;border-radius:999px;white-space:nowrap;
+  }
+  .status-pill .dot{width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 0 3px rgba(255,255,255,.12)}
+  .status-open{background:rgba(168,220,201,.16);color:var(--mint)}
+  .status-closed{background:rgba(240,118,93,.16);color:#f5a48f}
+  .hours-mini{list-style:none;display:grid;gap:.45rem}
+  .hours-mini li{
+    display:flex;justify-content:space-between;gap:1rem;
+    font-size:.92rem;color:var(--muted-light);
+    padding:.42rem .7rem;border-radius:10px;
+  }
+  .hours-mini li.today{background:rgba(168,220,201,.12);color:#fff;font-weight:600;box-shadow:inset 0 0 0 1px rgba(168,220,201,.3)}
+  .hours-mini li .hrs{font-variant-numeric:tabular-nums}
+  .hours-mini li.closed-day .hrs{color:#f5a48f}
+  .hero-card-note{
+    margin-top:1.1rem;padding-top:1rem;border-top:1px dashed rgba(255,255,255,.16);
+    font-size:.85rem;color:var(--muted-light);
+  }
+  .hero-card-note a{color:var(--mint);font-weight:600;text-decoration:none}
+  .hero-card-note a:hover{text-decoration:underline}
+
+  /* ---------- Section headings ---------- */
+  .section{padding:5.2rem 0}
+  @media (max-width:719px){.section{padding:3.6rem 0}}
+  .section-head{max-width:38rem;margin-bottom:2.8rem}
+  .section-head.center{margin-inline:auto;text-align:center}
+  .kicker{
+    display:inline-flex;align-items:center;gap:.55rem;
+    font-size:.74rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--mint-deep);margin-bottom:.9rem;
+  }
+  .section-head.center .kicker::before,
+  .section-head.center .kicker::after{content:"";width:24px;height:1.5px;background:var(--mint-deep);opacity:.6}
+  .section-head:not(.center) .kicker::before{content:"";width:26px;height:1.5px;background:var(--mint-deep);opacity:.6}
+  .section-head h2{
+    font-family:var(--font-display);font-weight:500;
+    font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;letter-spacing:-.01em;
+    color:var(--ink);
+  }
+  .section-head h2 em{font-style:italic;color:var(--coral-deep)}
+  .section-head p{margin-top:.9rem;color:var(--muted);font-size:1.02rem}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--cream)}
+  .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  @media (max-width:899px){.service-grid{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:599px){.service-grid{grid-template-columns:1fr}}
+  .service-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:1.9rem 1.7rem 1.8rem;
+    position:relative;
+    transition:transform .25s, box-shadow .25s, border-color .25s;
+  }
+  .service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(95,184,151,.4)}
+  .service-icon{
+    width:52px;height:52px;border-radius:16px;
+    display:grid;place-items:center;margin-bottom:1.2rem;
+    background:var(--mint-soft);color:var(--mint-deep);
+    transition:background .25s,color .25s;
+  }
+  .service-icon svg{width:24px;height:24px}
+  .service-card:nth-child(even) .service-icon{background:var(--coral-soft);color:var(--coral-deep)}
+  .service-card:hover .service-icon{background:var(--charcoal);color:var(--mint)}
+  .service-card:nth-child(even):hover .service-icon{color:var(--coral)}
+  .service-card h3{
+    font-family:var(--font-display);font-weight:600;
+    font-size:1.22rem;letter-spacing:.005em;margin-bottom:.5rem;
+  }
+  .service-card p{font-size:.94rem;color:var(--muted)}
+
+  /* ---------- Info strip ---------- */
+  .info-strip{background:var(--charcoal);color:#fff;position:relative;overflow:hidden;isolation:isolate}
+  .info-strip::before{
+    content:"";position:absolute;inset:0;z-index:-1;
+    background:
+      radial-gradient(26rem 18rem at 100% 0%, rgba(168,220,201,.14), transparent 60%),
+      radial-gradient(24rem 16rem at 0% 100%, rgba(240,118,93,.16), transparent 60%);
+  }
+  .info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  @media (max-width:799px){.info-grid{grid-template-columns:1fr;max-width:30rem;margin-inline:auto}}
+  .info-item{
+    display:flex;gap:1.1rem;align-items:flex-start;
+    padding:1.6rem;border-radius:var(--radius);
+    background:rgba(255,255,255,.045);
+    border:1px solid rgba(255,255,255,.09);
+  }
+  .info-item svg{width:26px;height:26px;flex:none;color:var(--mint);margin-top:.15rem}
+  .info-item h3{font-family:var(--font-display);font-weight:600;font-size:1.12rem;margin-bottom:.3rem}
+  .info-item p{font-size:.92rem;color:var(--muted-light)}
+
+  /* ---------- Visit / hours + contact ---------- */
+  .visit{background:var(--cream)}
+  .visit-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:1.6rem;align-items:stretch}
+  @media (max-width:899px){.visit-grid{grid-template-columns:1fr}}
+  .panel{
+    background:var(--paper);border:1px solid var(--line);
+    border-radius:calc(var(--radius) + 4px);padding:2.2rem;
+    box-shadow:0 14px 40px -24px rgba(29,34,38,.18);
+  }
+  @media (max-width:599px){.panel{padding:1.7rem}}
+  .panel h3{
+    font-family:var(--font-display);font-weight:500;font-size:1.5rem;
+    display:flex;align-items:center;gap:.65rem;margin-bottom:1.5rem;
+  }
+  .panel h3 svg{width:22px;height:22px;color:var(--coral-deep)}
+  .hours-table{list-style:none;display:grid;gap:.35rem}
+  .hours-table li{
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    padding:.72rem .95rem;border-radius:12px;
+    font-size:.98rem;color:var(--muted);
+  }
+  .hours-table li .day{font-weight:500;color:var(--ink)}
+  .hours-table li .time{font-variant-numeric:tabular-nums;font-weight:500}
+  .hours-table li.today{background:var(--mint-soft);box-shadow:inset 0 0 0 1.5px rgba(95,184,151,.45)}
+  .hours-table li.today .day{color:var(--mint-deep)}
+  .hours-table li.closed .time{color:var(--coral-deep)}
+  .today-tag{
+    font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--mint-deep);margin-left:.45rem;white-space:nowrap;
+  }
+  .hours-footnote{margin-top:1.2rem;font-size:.88rem;color:var(--muted)}
+  .contact-list{list-style:none;display:grid;gap:1rem;margin-top:.2rem}
+  .contact-item{
+    display:flex;gap:1rem;align-items:flex-start;
+    padding:1.05rem 1.15rem;border-radius:16px;
+    background:var(--cream);border:1px solid var(--line);
+    text-decoration:none;transition:border-color .2s, transform .2s, background .2s;
+  }
+  .contact-item:hover{border-color:var(--mint-deep);transform:translateX(4px);background:var(--mint-soft)}
+  .contact-item .c-icon{
+    width:42px;height:42px;border-radius:13px;flex:none;
+    display:grid;place-items:center;
+    background:var(--charcoal);color:var(--mint);
+  }
+  .contact-item .c-icon svg{width:19px;height:19px}
+  .contact-item .c-label{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .contact-item .c-value{font-weight:600;color:var(--ink);line-height:1.4}
+  .contact-item .c-sub{font-size:.85rem;color:var(--muted)}
+  .map-link{
+    margin-top:1.1rem;display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.9rem;font-weight:600;color:var(--coral-deep);text-decoration:none;
+  }
+  .map-link svg{width:16px;height:16px}
+  .map-link:hover{text-decoration:underline}
+  .visit-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .btn-dark{background:var(--charcoal);color:#fff}
+  .btn-dark:hover{background:#0f1315}
+  .btn-outline{border:1.5px solid var(--charcoal);color:var(--charcoal);background:transparent}
+  .btn-outline:hover{background:var(--charcoal);color:#fff}
+  .btn-outline svg,.btn-dark svg{width:18px;height:18px}
+
+  /* ---------- Footer ---------- */
+  .site-footer{background:var(--charcoal);color:var(--muted-light);padding:3.2rem 0 2.2rem}
+  .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.5rem;align-items:start}
+  @media (max-width:799px){.footer-grid{grid-template-columns:1fr;gap:2rem}}
+  .footer-brand p{font-size:.92rem;margin-top:1rem;max-width:24rem}
+  .site-footer h4{
+    color:#fff;font-family:var(--font-body);font-weight:600;font-size:.78rem;
+    letter-spacing:.22em;text-transform:uppercase;margin-bottom:1rem;
+  }
+  .footer-list{list-style:none;display:grid;gap:.6rem;font-size:.94rem}
+  .footer-list a{text-decoration:none;color:var(--muted-light);transition:color .2s}
+  .footer-list a:hover{color:var(--mint)}
+  .footer-hours li{display:flex;justify-content:space-between;gap:1rem;font-variant-numeric:tabular-nums}
+  .footer-hours li span:last-child{color:#e6ebec}
+  .footer-bottom{
+    margin-top:2.6rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.09);
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem;
+    font-size:.82rem;color:#7c868d;
+  }
+
+  /* ---------- Reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none}}
+  @media print{.reveal{opacity:1 !important;transform:none !important}}
+
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+</style>
+</head>
+<body>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="The Nail Bar Preston — back to top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#a8dcc9">
+          <path d="M10 10V6.5A1.5 1.5 0 0 1 11.5 5h1A1.5 1.5 0 0 1 14 6.5V10"/>
+          <rect x="7.5" y="10" width="9" height="10" rx="3" fill="#f0765d" stroke="#f0765d"/>
+        </svg>
+      </span>
+      <span class="brand-name">The Nail Bar Preston<small>Nail Salon</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="nav-link" href="#services">Services</a>
+      <a class="nav-link" href="#hours">Opening Hours</a>
+      <a class="nav-link" href="#find-us">Find Us</a>
+      <a class="header-cta" href="tel:+441772883818">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span>01772 883818</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow">Nail Salon &middot; Fishergate, Preston</p>
+        <h1 id="hero-title">Beautiful nails, <em>right in the heart</em> of <span class="coral">Preston</span></h1>
+        <p class="hero-copy">
+          The Nail Bar Preston is a town-centre nail salon on Fishergate. From
+          <strong>BIAB extensions</strong> and <strong>creative hand-painted nail art</strong> to
+          <strong>Shellac manicures</strong>, acrylics and glossy gel — leave with nails you will want to show off.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-coral" href="tel:+441772883818">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call 01772 883818
+          </a>
+          <a class="btn btn-ghost" href="mailto:thenailbarpreston.2000@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            Email us
+          </a>
+        </div>
+        <div class="hero-chips">
+          <span class="chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 7.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 7.68V20a2 2 0 1 0 4 0Z"/><path d="M8 17h5"/><path d="M8 14H3.5"/><path d="M8 11H3"/></svg>
+            Walk-ins welcome
+          </span>
+          <span class="chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01"/><path d="M18 12h.01"/></svg>
+            Cash only
+          </span>
+          <span class="chip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Town-centre location
+          </span>
+        </div>
+      </div>
+
+      <aside class="hero-card" aria-label="Opening hours summary">
+        <div class="hero-card-top">
+          <h2>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            Opening hours
+          </h2>
+          <span class="status-pill" id="open-status" data-status-open-text="Open now" data-status-closed-text="Closed now">
+            <span class="dot" aria-hidden="true"></span><span class="status-text">Open now</span>
+          </span>
+        </div>
+        <ul class="hours-mini" id="hours-mini">
+          <li data-day="1"><span>Monday</span><span class="hrs">10:00 – 18:00</span></li>
+          <li data-day="2"><span>Tuesday</span><span class="hrs">10:00 – 18:00</span></li>
+          <li data-day="3"><span>Wednesday</span><span class="hrs">10:00 – 18:00</span></li>
+          <li data-day="4"><span>Thursday</span><span class="hrs">10:00 – 18:00</span></li>
+          <li data-day="5"><span>Friday</span><span class="hrs">10:00 – 18:00</span></li>
+          <li data-day="6"><span>Saturday</span><span class="hrs">10:00 – 18:00</span></li>
+          <li data-day="0" class="closed-day"><span>Sunday</span><span class="hrs">Closed</span></li>
+        </ul>
+        <p class="hero-card-note">No appointment needed — just walk in, or call <a href="tel:+441772883818">01772 883818</a>.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ======================= SERVICES ======================= -->
+  <section class="section services" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <p class="kicker">Our Services</p>
+        <h2 id="services-title">Treatments for <em>hands and toes</em></h2>
+        <p>Everything from everyday gel polish to sculpted extensions and one-of-a-kind nail art — all done in salon.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l4 6-10 13L2 9Z"/><path d="M11 3 8 9l4 13 4-13-3-6"/><path d="M2 9h20"/></svg>
+          </span>
+          <h3>BIAB Extensions</h3>
+          <p>Builder-in-a-bottle extensions for stronger, longer-lasting nails with a natural feel and a flawless finish.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m14.62 18.8-2.43-2.43a2 2 0 0 1 0-2.82l1.34-1.34a2 2 0 0 1 2.82 0l2.43 2.43a2 2 0 0 0 2.83 0 2.2 2.2 0 0 0 .3-2.75C19.9 8.5 15.6 4.6 10 4c-.7-.07-1.4.17-1.9.68L4.6 8.2c-.5.5-.75 1.2-.68 1.9.6 5.6 4.5 9.9 8.9 11.9a2.2 2.2 0 0 0 2.75-.3 2 2 0 0 0 0-2.83Z"/></svg>
+          </span>
+          <h3>Hand-Painted Nail Art</h3>
+          <p>Creative, hand-painted designs worked directly onto your nails — from delicate detail to full statement sets.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M10 10V4a2 2 0 0 1 4 0v2"/><path d="M8 12V6a2 2 0 0 1 4 0v6"/><path d="M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg>
+          </span>
+          <h3>Shellac Manicures</h3>
+          <p>High-shine Shellac colour that stays put, paired with a tidy, well-finished manicure for hands that look their best.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m6.08 9.5-3.5 1.6a1 1 0 0 0 0 1.81l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 0-1.83L17.9 9.5"/><path d="m6.08 14.5-3.5 1.6a1 1 0 0 0 0 1.81l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9a1 1 0 0 0 0-1.83L17.9 14.5"/></svg>
+          </span>
+          <h3>Acrylic Extensions</h3>
+          <p>Sculpted acrylic extensions built for length and shape, finished smoothly and ready for any colour or design.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+          </span>
+          <h3>Gel Polish</h3>
+          <p>Glossy, chip-resistant gel polish in a colour to suit you — a quick way to freshen up your look.</p>
+        </article>
+        <article class="service-card reveal">
+          <span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="7" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="5.8" r="1.5" fill="currentColor" stroke="none"/><circle cx="16.3" cy="7.5" r="1.3" fill="currentColor" stroke="none"/><path d="M6.5 12.5c0-1.7 1.3-3 3-3h5c1.7 0 3 1.3 3 3v2.5c0 3.6-2.5 6-5.5 6s-5.5-2.4-5.5-6z"/></svg>
+          </span>
+          <h3>Toe Extensions &amp; Gel Toes</h3>
+          <p>Toe extensions and gel finishes for your feet, so sandals and open-toe shoes are always covered.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= INFO STRIP ======================= -->
+  <section class="section info-strip" aria-label="Good to know">
+    <div class="wrap">
+      <div class="info-grid">
+        <div class="info-item reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 7.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 7.68V20a2 2 0 1 0 4 0Z"/><path d="M8 17h5"/><path d="M8 14H3.5"/><path d="M8 11H3"/></svg>
+          <div>
+            <h3>Walk-ins welcome</h3>
+            <p>Passing by? Drop in — no appointment needed.</p>
+          </div>
+        </div>
+        <div class="info-item reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01"/><path d="M18 12h.01"/></svg>
+          <div>
+            <h3>Cash only</h3>
+            <p>Please pay by cash for all treatments in salon.</p>
+          </div>
+        </div>
+        <div class="info-item reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <h3>Town-centre location</h3>
+            <p>On Fishergate, in Preston city centre — easy to reach while you shop.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= HOURS + FIND US ======================= -->
+  <section class="section visit" id="hours" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Visit Us</p>
+        <h2 id="visit-title">Opening hours &amp; <em>where to find us</em></h2>
+      </div>
+      <div class="visit-grid">
+        <div class="panel reveal" id="hours-panel">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            Opening Hours
+          </h3>
+          <ul class="hours-table" id="hours-table">
+            <li data-day="1"><span class="day">Monday</span><span class="time">10:00 – 18:00</span></li>
+            <li data-day="2"><span class="day">Tuesday</span><span class="time">10:00 – 18:00</span></li>
+            <li data-day="3"><span class="day">Wednesday</span><span class="time">10:00 – 18:00</span></li>
+            <li data-day="4"><span class="day">Thursday</span><span class="time">10:00 – 18:00</span></li>
+            <li data-day="5"><span class="day">Friday</span><span class="time">10:00 – 18:00</span></li>
+            <li data-day="6"><span class="day">Saturday</span><span class="time">10:00 – 18:00</span></li>
+            <li data-day="0" class="closed"><span class="day">Sunday</span><span class="time">Closed</span></li>
+          </ul>
+          <p class="hours-footnote">We are open Monday to Saturday, 10:00&ndash;18:00, and closed on Sundays. Walk-ins welcome — pop in or give us a call.</p>
+        </div>
+
+        <div class="panel reveal" id="find-us">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            Find Us
+          </h3>
+          <ul class="contact-list">
+            <li>
+              <a class="contact-item" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Nail%20Bar%20Preston%2C%20Victoria%20Building%2C%20Unit%201%2C%20Fishergate%2C%20Preston%20PR1%202NJ" target="_blank" rel="noopener">
+                <span class="c-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span>
+                  <span class="c-label">Address</span><br />
+                  <span class="c-value">Victoria Building, Unit 1, Fishergate,<br />Preston PR1 2NJ</span><br />
+                  <span class="c-sub">Town-centre location, on Fishergate</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-item" href="tel:+441772883818">
+                <span class="c-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <span>
+                  <span class="c-label">Phone</span><br />
+                  <span class="c-value">01772 883818</span><br />
+                  <span class="c-sub">Tap to call during opening hours</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-item" href="mailto:thenailbarpreston.2000@gmail.com">
+                <span class="c-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <span>
+                  <span class="c-label">Email</span><br />
+                  <span class="c-value">thenailbarpreston.2000@gmail.com</span><br />
+                  <span class="c-sub">We will get back to you as soon as we can</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Nail%20Bar%20Preston%2C%20Victoria%20Building%2C%20Unit%201%2C%20Fishergate%2C%20Preston%20PR1%202NJ" target="_blank" rel="noopener">
+            Open in Google Maps
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+          <div class="visit-cta">
+            <a class="btn btn-dark" href="tel:+441772883818">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Call the salon
+            </a>
+            <a class="btn btn-outline" href="mailto:thenailbarpreston.2000@gmail.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Send an email
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="The Nail Bar Preston — back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#a8dcc9">
+              <path d="M10 10V6.5A1.5 1.5 0 0 1 11.5 5h1A1.5 1.5 0 0 1 14 6.5V10"/>
+              <rect x="7.5" y="10" width="9" height="10" rx="3" fill="#f0765d" stroke="#f0765d"/>
+            </svg>
+          </span>
+          <span class="brand-name">The Nail Bar Preston<small>Nail Salon</small></span>
+        </a>
+        <p>A town-centre nail salon on Fishergate, Preston. Walk-ins welcome, cash only.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-list">
+          <li><a href="tel:+441772883818">01772 883818</a></li>
+          <li><a href="mailto:thenailbarpreston.2000@gmail.com">thenailbarpreston.2000@gmail.com</a></li>
+          <li>Victoria Building, Unit 1, Fishergate,<br />Preston PR1 2NJ</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Opening Hours</h4>
+        <ul class="footer-list footer-hours">
+          <li><span>Mon – Sat</span><span>10:00 – 18:00</span></li>
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year">2026</span> The Nail Bar Preston. All rights reserved.</span>
+      <span>Walk-ins welcome &middot; Cash only</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* Opening hours: JS getDay() index (0 = Sunday). */
+  var HOURS = {
+    0: null,          // Sunday — closed
+    1: [10 * 60, 18 * 60],
+    2: [10 * 60, 18 * 60],
+    3: [10 * 60, 18 * 60],
+    4: [10 * 60, 18 * 60],
+    5: [10 * 60, 18 * 60],
+    6: [10 * 60, 18 * 60]
+  };
+
+  function minutesNow(d) {
+    return d.getHours() * 60 + d.getMinutes();
+  }
+
+  function isOpen(d) {
+    var today = HOURS[d.getDay()];
+    if (!today) return false;
+    var m = minutesNow(d);
+    return m >= today[0] && m < today[1];
+  }
+
+  /* Highlight today's rows and set the open/closed pill. */
+  var now = new Date();
+  var todayIndex = String(now.getDay());
+
+  ["hours-table", "hours-mini"].forEach(function (id) {
+    var list = document.getElementById(id);
+    if (!list) return;
+    Array.prototype.forEach.call(list.querySelectorAll("li[data-day]"), function (row) {
+      if (row.getAttribute("data-day") === todayIndex) {
+        row.classList.add("today");
+        if (id === "hours-table") {
+          var tag = document.createElement("span");
+          tag.className = "today-tag";
+          tag.textContent = "Today";
+          row.querySelector(".day").appendChild(tag);
+        }
+      }
+    });
+  });
+
+  var statusPill = document.getElementById("open-status");
+  if (statusPill) {
+    var open = isOpen(now);
+    statusPill.classList.add(open ? "status-open" : "status-closed");
+    var statusText = statusPill.querySelector(".status-text");
+    if (statusText) {
+      statusText.textContent = open
+        ? statusPill.getAttribute("data-status-open-text")
+        : statusPill.getAttribute("data-status-closed-text");
+    }
+  }
+
+  /* Reveal-on-scroll animation. */
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var revealEls = document.querySelectorAll(".reveal");
+  if (!reduceMotion && "IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  /* Safety net: never leave content hidden (odd viewports, automation, etc.). */
+  window.setTimeout(function () {
+    revealEls.forEach(function (el) { el.classList.add("in"); });
+  }, 2000);
+
+  /* Current year in footer. */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = String(now.getFullYear());
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Le Lotus Nail Spa — Luxury Nail Salon &amp; Spa in Canterbury</title>
+<meta name="description" content="Le Lotus Nail Spa — a luxury nail salon &amp; spa in Canterbury. Acrylics, SNS, gel polish, BIAB, manicures, luxury pedicures and bespoke nail art. Walk-ins and appointments welcome.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#FBF7F1;
+    --ivory-deep:#F5EDE3;
+    --blush:#F3DCD8;
+    --blush-soft:#F9EAE7;
+    --rose:#D9A8A0;
+    --rose-deep:#B9796F;
+    --gold:#C3A15C;
+    --gold-soft:#E6D3AC;
+    --ink:#4A3F3A;
+    --ink-soft:#7A6E66;
+    --white:#FFFFFF;
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --sans:'Jost', 'Segoe UI', sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    background:var(--ivory);
+    color:var(--ink);
+    line-height:1.7;
+    font-weight:300;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.2;color:var(--ink)}
+  img,svg{display:block}
+  a{color:inherit;text-decoration:none}
+
+  /* ---------- decorative lotus backdrop ---------- */
+  .bg-lotus{
+    position:fixed;
+    right:-160px;
+    top:-120px;
+    width:620px;
+    max-width:110vw;
+    opacity:.5;
+    z-index:0;
+    pointer-events:none;
+  }
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(251,247,241,.88);
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(195,161,92,.25);
+  }
+  .nav{
+    max-width:1120px;
+    margin:0 auto;
+    padding:0 24px;
+    height:72px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .brand svg{width:40px;height:40px;flex-shrink:0}
+  .brand-name{
+    font-family:var(--serif);
+    font-size:1.35rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--ink);
+    white-space:nowrap;
+  }
+  .brand-name span{color:var(--rose-deep)}
+  .nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+  }
+  .nav-links a{
+    font-size:.82rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    transition:color .25s;
+    position:relative;
+    padding:6px 0;
+  }
+  .nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;bottom:0;
+    width:0;height:1px;
+    background:var(--gold);
+    transition:width .3s;
+  }
+  .nav-links a:hover{color:var(--rose-deep)}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{
+    background:linear-gradient(135deg,var(--rose) 0%,var(--rose-deep) 100%);
+    color:var(--white)!important;
+    padding:10px 22px!important;
+    border-radius:999px;
+    font-weight:500;
+  }
+  .nav-cta::after{display:none}
+  .nav-cta:hover{color:var(--white)!important;transform:translateY(-1px);box-shadow:0 6px 18px rgba(185,121,111,.35)}
+  .nav-cta{transition:all .25s}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;
+    z-index:1;
+    padding:96px 24px 110px;
+    text-align:center;
+    background:
+      radial-gradient(ellipse 70% 60% at 50% 0%, rgba(243,220,216,.55) 0%, rgba(251,247,241,0) 70%),
+      linear-gradient(180deg, var(--ivory) 0%, var(--ivory-deep) 100%);
+    overflow:hidden;
+  }
+  .hero-lotus{
+    width:110px;height:110px;
+    margin:0 auto 28px;
+    filter:drop-shadow(0 8px 20px rgba(217,168,160,.35));
+  }
+  .eyebrow{
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    font-size:.78rem;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+    color:var(--gold);
+    font-weight:500;
+    margin-bottom:20px;
+  }
+  .eyebrow::before,.eyebrow::after{
+    content:"";
+    width:36px;height:1px;
+    background:linear-gradient(90deg,transparent,var(--gold));
+  }
+  .eyebrow::after{background:linear-gradient(90deg,var(--gold),transparent)}
+  .hero h1{
+    font-size:clamp(2.6rem,6vw,4.4rem);
+    letter-spacing:.02em;
+    margin-bottom:18px;
+  }
+  .hero h1 em{
+    font-style:italic;
+    background:linear-gradient(120deg,var(--rose-deep),var(--gold));
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+  }
+  .hero-sub{
+    max-width:560px;
+    margin:0 auto 40px;
+    font-size:1.05rem;
+    color:var(--ink-soft);
+  }
+  .hero-actions{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:16px;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:15px 34px;
+    border-radius:999px;
+    font-size:.85rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    font-weight:500;
+    transition:all .3s;
+    cursor:pointer;
+    border:none;
+  }
+  .btn svg{width:17px;height:17px;flex-shrink:0}
+  .btn-primary{
+    background:linear-gradient(135deg,var(--rose) 0%,var(--rose-deep) 100%);
+    color:var(--white);
+    box-shadow:0 10px 26px rgba(185,121,111,.32);
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(185,121,111,.42)}
+  .btn-gold{
+    background:var(--white);
+    color:var(--ink);
+    border:1px solid var(--gold-soft);
+    box-shadow:0 8px 22px rgba(195,161,92,.18);
+  }
+  .btn-gold:hover{transform:translateY(-2px);border-color:var(--gold);color:var(--rose-deep)}
+  .hero-badges{
+    margin-top:52px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+  }
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:9px 20px;
+    border-radius:999px;
+    background:rgba(255,255,255,.75);
+    border:1px solid rgba(195,161,92,.3);
+    font-size:.8rem;
+    letter-spacing:.08em;
+    color:var(--ink-soft);
+  }
+  .badge svg{width:14px;height:14px;color:var(--gold)}
+
+  /* ---------- sections ---------- */
+  section{position:relative;z-index:1}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .section-head{
+    text-align:center;
+    margin-bottom:56px;
+  }
+  .section-head h2{
+    font-size:clamp(2rem,4.4vw,2.9rem);
+    margin:14px 0 14px;
+  }
+  .section-head p{
+    max-width:520px;
+    margin:0 auto;
+    color:var(--ink-soft);
+  }
+  .divider{
+    width:60px;height:1px;
+    margin:0 auto;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  }
+
+  /* services */
+  .services{padding:100px 0 90px;background:var(--ivory)}
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:26px;
+  }
+  .card{
+    background:var(--white);
+    border:1px solid rgba(195,161,92,.22);
+    border-radius:20px;
+    padding:36px 28px 32px;
+    text-align:center;
+    transition:transform .35s, box-shadow .35s, border-color .35s;
+    position:relative;
+    overflow:hidden;
+  }
+  .card::before{
+    content:"";
+    position:absolute;
+    inset:0 0 auto 0;
+    height:3px;
+    background:linear-gradient(90deg,var(--rose),var(--gold),var(--rose));
+    opacity:0;
+    transition:opacity .35s;
+  }
+  .card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 18px 40px rgba(122,110,102,.14);
+    border-color:var(--gold-soft);
+  }
+  .card:hover::before{opacity:1}
+  .card-icon{
+    width:64px;height:64px;
+    margin:0 auto 20px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,var(--blush-soft),var(--ivory-deep));
+    border:1px solid rgba(217,168,160,.35);
+  }
+  .card-icon svg{width:28px;height:28px;color:var(--rose-deep)}
+  .card h3{font-size:1.35rem;margin-bottom:10px}
+  .card p{font-size:.92rem;color:var(--ink-soft)}
+
+  /* experience strip */
+  .experience{
+    padding:90px 0;
+    background:
+      radial-gradient(ellipse 60% 80% at 20% 20%, rgba(217,168,160,.18) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 70% at 85% 80%, rgba(195,161,92,.16) 0%, transparent 60%),
+      linear-gradient(160deg,var(--blush-soft) 0%,var(--ivory-deep) 100%);
+  }
+  .exp-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    align-items:stretch;
+  }
+  .exp-item{
+    text-align:center;
+    padding:28px 18px;
+  }
+  .exp-item svg{width:34px;height:34px;margin:0 auto 16px;color:var(--gold)}
+  .exp-item h3{font-size:1.2rem;margin-bottom:8px}
+  .exp-item p{font-size:.9rem;color:var(--ink-soft)}
+
+  /* hours */
+  .hours{padding:100px 0;background:var(--ivory)}
+  .hours-card{
+    max-width:640px;
+    margin:0 auto;
+    background:var(--white);
+    border:1px solid rgba(195,161,92,.25);
+    border-radius:24px;
+    padding:44px 40px;
+    box-shadow:0 20px 50px rgba(122,110,102,.1);
+  }
+  .hours-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:20px;
+    padding:15px 4px;
+    border-bottom:1px dashed rgba(195,161,92,.35);
+    flex-wrap:wrap;
+  }
+  .hours-row:last-of-type{border-bottom:none}
+  .day{
+    font-family:var(--serif);
+    font-size:1.15rem;
+    color:var(--ink);
+  }
+  .time{
+    font-size:.95rem;
+    color:var(--ink-soft);
+    letter-spacing:.04em;
+  }
+  .time.note{
+    font-style:italic;
+    color:var(--rose-deep);
+    font-size:.92rem;
+  }
+  .hours-cta{
+    margin-top:28px;
+    text-align:center;
+    font-size:.9rem;
+    color:var(--ink-soft);
+  }
+  .hours-cta strong{color:var(--rose-deep);font-weight:500}
+
+  /* contact */
+  .contact{
+    padding:100px 0 110px;
+    background:
+      radial-gradient(ellipse 60% 70% at 80% 10%, rgba(243,220,216,.5) 0%, transparent 65%),
+      linear-gradient(180deg,var(--ivory) 0%,var(--blush-soft) 100%);
+  }
+  .contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:26px;
+    margin-bottom:44px;
+  }
+  .contact-card{
+    background:rgba(255,255,255,.85);
+    border:1px solid rgba(195,161,92,.25);
+    border-radius:20px;
+    padding:32px 28px;
+    text-align:center;
+    transition:transform .3s, box-shadow .3s;
+  }
+  .contact-card:hover{
+    transform:translateY(-4px);
+    box-shadow:0 14px 34px rgba(122,110,102,.14);
+  }
+  .contact-card svg{width:26px;height:26px;margin:0 auto 14px;color:var(--rose-deep)}
+  .contact-card h3{font-size:1.05rem;letter-spacing:.12em;text-transform:uppercase;font-family:var(--sans);font-weight:500;margin-bottom:10px;color:var(--gold)}
+  .contact-card p{font-size:.95rem;color:var(--ink);font-weight:400}
+  .contact-card small{display:block;margin-top:6px;font-size:.8rem;color:var(--ink-soft)}
+  .contact-actions{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:16px;
+  }
+
+  /* footer */
+  footer{
+    background:linear-gradient(160deg,#4A3F3A 0%,#3A322E 100%);
+    color:rgba(255,255,255,.75);
+    padding:56px 24px 40px;
+    position:relative;
+    z-index:1;
+  }
+  .footer-inner{
+    max-width:1120px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:18px;
+    text-align:center;
+  }
+  footer .brand-name{color:var(--ivory)}
+  footer .brand-name span{color:var(--gold-soft)}
+  .footer-lotus{width:44px;height:44px;margin:0 auto}
+  .footer-contact{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px 28px;
+    font-size:.85rem;
+  }
+  .footer-contact a:hover{color:var(--gold-soft)}
+  .footer-line{font-size:.78rem;color:rgba(255,255,255,.45);letter-spacing:.06em}
+
+  /* reveal animation */
+  .reveal{
+    opacity:0;
+    transform:translateY(26px);
+    transition:opacity .8s ease, transform .8s ease;
+  }
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:760px){
+    .nav-links a:not(.nav-cta){display:none}
+    .hero{padding:70px 20px 84px}
+    .hours-card{padding:34px 22px}
+    .bg-lotus{width:420px;right:-120px;top:-90px;opacity:.35}
+  }
+</style>
+</head>
+<body>
+
+<!-- decorative lotus backdrop -->
+<svg class="bg-lotus" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+  <g opacity="0.55">
+    <path d="M100 30 C112 60 118 90 100 120 C82 90 88 60 100 30Z" fill="#F3DCD8"/>
+    <path d="M100 120 C88 90 88 60 100 30 C112 60 112 90 100 120Z" fill="#EFCFC9"/>
+    <path d="M60 55 C88 68 100 92 100 122 C72 112 58 84 60 55Z" fill="#F3DCD8"/>
+    <path d="M140 55 C142 84 128 112 100 122 C100 92 112 68 140 55Z" fill="#F3DCD8"/>
+    <path d="M35 95 C70 100 92 116 100 130 C68 136 44 120 35 95Z" fill="#EBC3BC"/>
+    <path d="M165 95 C156 120 132 136 100 130 C108 116 130 100 165 95Z" fill="#EBC3BC"/>
+    <circle cx="100" cy="128" r="10" fill="#C3A15C" opacity="0.5"/>
+  </g>
+</svg>
+
+<header>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="Le Lotus Nail Spa — home">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M32 8 C38 18 41 28 32 42 C23 28 26 18 32 8Z" fill="#D9A8A0"/>
+        <path d="M32 42 C26 28 26 18 32 8 C38 18 38 28 32 42Z" fill="#C08B82"/>
+        <path d="M14 16 C24 22 30 32 32 44 C20 40 14 28 14 16Z" fill="#E8C0B9"/>
+        <path d="M50 16 C50 28 44 40 32 44 C34 32 40 22 50 16Z" fill="#E8C0B9"/>
+        <path d="M6 34 C18 36 28 42 32 50 C20 52 10 44 6 34Z" fill="#B9796F" opacity="0.85"/>
+        <path d="M58 34 C54 44 44 52 32 50 C36 42 46 36 58 34Z" fill="#B9796F" opacity="0.85"/>
+        <circle cx="32" cy="49" r="4" fill="#C3A15C"/>
+      </svg>
+      <span class="brand-name">Le <span>Lotus</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="tel:01622933088">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:15px;height:15px">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        Call Us
+      </a>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <svg class="hero-lotus" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <path d="M32 4 C39 15 42 27 32 42 C22 27 25 15 32 4Z" fill="#D9A8A0"/>
+      <path d="M32 42 C25 27 25 15 32 4 C39 15 39 27 32 42Z" fill="#C08B82"/>
+      <path d="M12 13 C24 20 30 31 32 44 C19 39 12 26 12 13Z" fill="#E8C0B9"/>
+      <path d="M52 13 C52 26 45 39 32 44 C34 31 40 20 52 13Z" fill="#E8C0B9"/>
+      <path d="M4 33 C17 35 28 42 32 50 C19 53 8 44 4 33Z" fill="#B9796F"/>
+      <path d="M60 33 C56 44 45 53 32 50 C36 42 47 35 60 33Z" fill="#B9796F"/>
+      <circle cx="32" cy="49" r="4.5" fill="#C3A15C"/>
+      <path d="M32 44 L32 49" stroke="#C3A15C" stroke-width="1.4" stroke-linecap="round"/>
+    </svg>
+    <div class="eyebrow">Luxury Nail Salon &amp; Spa · Canterbury</div>
+    <h1>Where every detail<br>blooms <em>beautifully</em></h1>
+    <p class="hero-sub">Le Lotus Nail Spa is a luxury nail salon &amp; spa in the heart of Canterbury — offering everything from timeless manicures to hand-painted bespoke nail art, all delivered with calm, considered care.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="tel:01622933088">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        Call 01622 933 088
+      </a>
+      <a class="btn btn-gold" href="mailto:teamlelotus@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+        Email Us
+      </a>
+    </div>
+    <div class="hero-badges">
+      <span class="badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 0 0 9-9 9 9 0 0 0-9-9 9 9 0 0 0-9 9 9 9 0 0 0 9 9z"/><path d="M12 3v18"/><path d="M12 9c-2 0-4-1.5-4-3s2-3 4-3 4 1.5 4 3-2 3-4 3z" transform="translate(0,3)"/></svg>
+        Complimentary drinks
+      </span>
+      <span class="badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        Walk-ins welcome
+      </span>
+      <span class="badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M3 10h18"/></svg>
+        Appointments available
+      </span>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Our Services</div>
+        <h2>Crafted with care</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="grid">
+        <div class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1.5 3 2.5 6 0 10-2.5-4-1.5-7 0-10z"/><path d="M5 7c3 1 5 3.5 6 8-4-.5-6-3.5-6-8z"/><path d="M19 7c-3 1-5 3.5-6 8 4-.5 6-3.5 6-8z"/><path d="M4 14c3 .3 5.5 1.8 8 4-3.5 1-7-.5-8-4z"/><path d="M20 14c-1 3.5-4.5 5-8 4 2.5-2.2 5-3.7 8-4z"/><circle cx="12" cy="17" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3>Acrylics</h3>
+          <p>Sculpted, durable enhancements shaped and finished to suit you.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c2 4 2 8 0 11-2-3-2-7 0-11z"/><path d="M12 14c-2 3-2 5 0 7 2-2 2-4 0-7z"/><circle cx="12" cy="12" r="9" stroke-dasharray="2.5 3"/></svg>
+          </div>
+          <h3>SNS &amp; Dipping Powder</h3>
+          <p>Lightweight, long-lasting colour with a smooth, natural finish.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v4a3 3 0 0 1-6 0V3z"/><path d="M9 7v14h6V7"/><path d="M10.5 11h3"/><path d="M10.5 14h3"/></svg>
+          </div>
+          <h3>Gel Polish</h3>
+          <p>High-shine, chip-resistant colour that carries you through the week.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c-4 0-7-3-7-7 0-5 7-11 7-11s7 6 7 11c0 4-3 7-7 7z"/><path d="M12 21c-1.8-2-2.5-4-2.5-6.5S12 9 12 9s2.5 3 2.5 5.5S13.8 19 12 21z"/></svg>
+          </div>
+          <h3>BIAB</h3>
+          <p>Builder-in-a-bottle strength for natural nails that grow beautifully.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3v6a4 4 0 0 0 8 0V3"/><path d="M12 13v8"/><path d="M9 21h6"/><circle cx="8" cy="3" r="0.8" fill="currentColor" stroke="none"/><circle cx="16" cy="3" r="0.8" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3>Manicures</h3>
+          <p>Classic and luxurious hand care, from precise shaping to indulgent finishes.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a7 7 0 0 1 7 7c0 3-2 5-2 7H7c0-2-2-4-2-7a7 7 0 0 1 7-7z"/><path d="M7 20h10"/><path d="M9.5 20v1.5"/><path d="M14.5 20v1.5"/><path d="M12 8.5c-1.2 1-1.8 2-1.8 3.2" /></svg>
+          </div>
+          <h3>Luxury Pedicures</h3>
+          <p>Restorative foot care with a spa-level finish — pure relaxation.</p>
+        </div>
+        <div class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4L12 3z"/><path d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9L18 15z"/></svg>
+          </div>
+          <h3>Bespoke Nail Art</h3>
+          <p>Ombre, cat-eye, French and hand-painted designs, created just for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">The Experience</div>
+        <h2>Small touches, savoured</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-item reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 8h1a3 3 0 0 1 0 6h-1"/><path d="M3 8h14v6a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8z"/><path d="M6 2v3"/><path d="M10 2v3"/><path d="M14 2v3"/></svg>
+          <h3>Complimentary Drinks</h3>
+          <p>Sit back with a drink on us while your nails are lovingly worked on.</p>
+        </div>
+        <div class="exp-item reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h5v5"/><path d="M20 4 9 15"/><path d="M20 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h5"/></svg>
+          <h3>Walk-Ins Welcome</h3>
+          <p>Drop in whenever suits you — we will always do our best to fit you in.</p>
+        </div>
+        <div class="exp-item reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4"/><path d="M16 2v4"/><path d="M3 10h18"/><path d="m9.5 15.5 1.8 1.8 3.2-3.6"/></svg>
+          <h3>Easy Appointments</h3>
+          <p>Prefer to plan ahead? Book by phone or email at a time that suits you.</p>
+        </div>
+        <div class="exp-item reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6.5 5.5 5.5 0 0 1 21.5 12C19 16.5 12 21 12 21z"/><path d="M7 12h3l1.5-3 2 5 1.5-2.5H17"/></svg>
+          <h3>Attention to Detail</h3>
+          <p>Every set is finished with precision, patience and a personal touch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS -->
+  <section class="hours" id="hours">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Opening Hours</div>
+        <h2>When to visit</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="hours-card reveal">
+        <div class="hours-row">
+          <span class="day">Monday – Saturday</span>
+          <span class="time">9:30am – 7:00pm</span>
+        </div>
+        <div class="hours-row">
+          <span class="day">Sunday</span>
+          <span class="time note">Sunday hours vary — please check before visiting</span>
+        </div>
+        <p class="hours-cta">Walk-ins welcome, or call <strong>01622 933 088</strong> to secure your appointment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Visit Us</div>
+        <h2>Find your way to Le Lotus</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <h3>Address</h3>
+          <p>12 St Peter's Street<br>Canterbury CT1 2AT, UK</p>
+        </div>
+        <div class="contact-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <h3>Phone</h3>
+          <p>01622 933 088</p>
+          <small>Call to book your appointment</small>
+        </div>
+        <div class="contact-card reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          <h3>Email</h3>
+          <p>teamlelotus@gmail.com</p>
+          <small>We would love to hear from you</small>
+        </div>
+      </div>
+      <div class="contact-actions reveal">
+        <a class="btn btn-primary" href="tel:01622933088">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+        <a class="btn btn-gold" href="mailto:teamlelotus@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Send an Email
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <svg class="footer-lotus" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <path d="M32 8 C38 18 41 28 32 42 C23 28 26 18 32 8Z" fill="#D9A8A0"/>
+      <path d="M14 16 C24 22 30 32 32 44 C20 40 14 28 14 16Z" fill="#E8C0B9"/>
+      <path d="M50 16 C50 28 44 40 32 44 C34 32 40 22 50 16Z" fill="#E8C0B9"/>
+      <path d="M6 34 C18 36 28 42 32 50 C20 52 10 44 6 34Z" fill="#B9796F" opacity="0.8"/>
+      <path d="M58 34 C54 44 44 52 32 50 C36 42 46 36 58 34Z" fill="#B9796F" opacity="0.8"/>
+      <circle cx="32" cy="49" r="4" fill="#C3A15C"/>
+    </svg>
+    <span class="brand-name">Le <span>Lotus</span> Nail Spa</span>
+    <p style="font-size:.88rem;max-width:460px">Luxury nail salon &amp; spa in Canterbury. Walk-ins and appointments welcome.</p>
+    <div class="footer-contact">
+      <span>12 St Peter's Street, Canterbury CT1 2AT, UK</span>
+      <a href="tel:01622933088">01622 933 088</a>
+      <a href="mailto:teamlelotus@gmail.com">teamlelotus@gmail.com</a>
+    </div>
+    <div class="footer-line">Monday – Saturday: 9:30am – 7:00pm · Sunday hours vary — please check before visiting</div>
+  </div>
+</footer>
+
+<script>
+  // Reveal-on-scroll animation
+  (function(){
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function(el){ el.classList.add('in'); });
+      return;
+    }
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function(el){ observer.observe(el); });
+  })();
+</script>
+
+</body>
+</html>

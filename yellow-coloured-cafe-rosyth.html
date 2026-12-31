@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yellow Coloured Cafe — Family Cafe with Soft Play in Rosyth, Fife</title>
+<meta name="description" content="Yellow Coloured Cafe is a family cafe with a small soft-play area in Rosyth, Fife. Fresh home-cooked food, Full Scottish breakfast, Henry's coffee and homemade cheesecakes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --yellow-50:#FFFBEA;
+    --yellow-100:#FFF6D6;
+    --yellow-200:#FFECAD;
+    --yellow-300:#FFDF7E;
+    --yellow-400:#FFD23F;
+    --yellow-500:#FCC419;
+    --yellow-600:#E6A713;
+    --yellow-700:#B08208;
+    --brown-800:#4A3B1E;
+    --brown-900:#33290F;
+    --cream:#FFFDF5;
+    --white:#FFFFFF;
+    --radius:22px;
+    --shadow:0 10px 30px rgba(176,130,8,.18);
+    --shadow-lg:0 16px 44px rgba(176,130,8,.25);
+    --max:1120px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Nunito',system-ui,-apple-system,sans-serif;
+    color:var(--brown-900);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.brand,.btn{
+    font-family:'Baloo 2','Nunito',sans-serif;
+    line-height:1.15;
+  }
+  img,svg{display:block;}
+  a{color:inherit;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px;}
+  .icon{width:1.15em;height:1.15em;flex:none;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,253,245,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:2px solid var(--yellow-200);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:16px;padding:12px 20px;max-width:var(--max);margin:0 auto;
+  }
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.25rem;color:var(--brown-900);text-decoration:none;}
+  .brand-mark{
+    width:44px;height:44px;border-radius:50%;flex:none;
+    background:radial-gradient(circle at 32% 30%, var(--yellow-300), var(--yellow-500) 60%, var(--yellow-600));
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 4px 12px rgba(230,167,19,.45);
+  }
+  .brand-mark svg{width:26px;height:26px;}
+  .brand small{display:block;font-family:'Nunito',sans-serif;font-weight:700;font-size:.72rem;color:var(--yellow-700);letter-spacing:.08em;text-transform:uppercase;}
+  nav.links{display:flex;align-items:center;gap:6px;}
+  nav.links a{
+    text-decoration:none;font-weight:700;font-size:.95rem;color:var(--brown-800);
+    padding:8px 14px;border-radius:999px;transition:background .2s,color .2s;
+  }
+  nav.links a:hover{background:var(--yellow-100);color:var(--brown-900);}
+  .nav-cta{white-space:nowrap;}
+  @media (max-width:820px){nav.links{display:none;}}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    padding:14px 26px;border-radius:999px;font-weight:800;font-size:1.02rem;
+    text-decoration:none;border:none;cursor:pointer;
+    transition:transform .15s,box-shadow .15s,background .2s;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn:active{transform:translateY(0);}
+  .btn-primary{
+    background:linear-gradient(135deg,var(--yellow-400),var(--yellow-500));
+    color:var(--brown-900);box-shadow:0 8px 20px rgba(230,167,19,.45);
+  }
+  .btn-primary:hover{box-shadow:0 12px 26px rgba(230,167,19,.55);}
+  .btn-dark{background:var(--brown-900);color:var(--yellow-200);box-shadow:0 8px 20px rgba(51,41,15,.3);}
+  .btn-white{background:var(--white);color:var(--brown-900);box-shadow:0 8px 20px rgba(51,41,15,.18);}
+  .btn-outline{background:transparent;color:var(--brown-900);box-shadow:inset 0 0 0 2.5px var(--yellow-500);}
+  .btn-outline:hover{background:var(--yellow-100);}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1000px 500px at 85% -10%, var(--yellow-200), transparent 60%),
+      radial-gradient(800px 500px at -10% 110%, var(--yellow-100), transparent 55%),
+      linear-gradient(180deg, var(--yellow-50), var(--cream));
+    padding:72px 0 84px;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--white);border:1.5px solid var(--yellow-300);
+    color:var(--yellow-700);font-weight:800;font-size:.82rem;
+    letter-spacing:.1em;text-transform:uppercase;
+    padding:8px 16px;border-radius:999px;margin-bottom:22px;
+    box-shadow:var(--shadow);
+  }
+  .hero h1{
+    font-size:clamp(2.5rem,6vw,4.2rem);font-weight:800;color:var(--brown-900);
+    margin-bottom:18px;letter-spacing:-.01em;
+  }
+  .hero h1 .sun-word{
+    color:var(--yellow-600);
+    position:relative;white-space:nowrap;
+  }
+  .hero h1 .sun-word::after{
+    content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;
+    background:var(--yellow-300);z-index:-1;border-radius:6px;
+    transform:rotate(-1deg);
+  }
+  .hero p.lede{
+    font-size:1.18rem;color:var(--brown-800);max-width:34em;margin-bottom:30px;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;}
+  .badge{
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--white);border-radius:14px;padding:10px 16px;
+    font-weight:700;font-size:.92rem;color:var(--brown-800);
+    box-shadow:var(--shadow);border:1.5px solid var(--yellow-100);
+  }
+  .badge .icon{color:var(--yellow-600);width:1.3em;height:1.3em;}
+
+  /* sun illustration */
+  .hero-art{display:flex;justify-content:center;}
+  .sun-scene{width:100%;max-width:420px;filter:drop-shadow(0 18px 30px rgba(230,167,19,.3));}
+  @media (max-width:880px){
+    .hero{padding:52px 0 64px;}
+    .hero-grid{grid-template-columns:1fr;gap:36px;}
+    .hero-art{order:-1;}
+    .sun-scene{max-width:280px;}
+  }
+
+  /* ---------- Sections ---------- */
+  section{padding:76px 0;}
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 48px;}
+  .sec-head .eyebrow{
+    display:inline-block;color:var(--yellow-700);font-weight:800;
+    font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px;
+  }
+  .sec-head h2{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800;color:var(--brown-900);}
+  .sec-head p{margin-top:12px;color:var(--brown-800);font-size:1.05rem;}
+
+  /* About cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .card{
+    background:var(--white);border-radius:var(--radius);padding:30px 26px;
+    box-shadow:var(--shadow);border:1.5px solid var(--yellow-100);
+    transition:transform .2s,box-shadow .2s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+  .card .card-icon{
+    width:56px;height:56px;border-radius:16px;margin-bottom:18px;
+    background:linear-gradient(135deg,var(--yellow-200),var(--yellow-400));
+    display:flex;align-items:center;justify-content:center;color:var(--brown-900);
+  }
+  .card .card-icon svg{width:28px;height:28px;}
+  .card h3{font-size:1.22rem;font-weight:800;margin-bottom:8px;}
+  .card p{color:var(--brown-800);font-size:.98rem;}
+  @media (max-width:880px){.cards{grid-template-columns:1fr;}}
+
+  /* Food section */
+  .food{background:linear-gradient(180deg,var(--yellow-50),var(--white));}
+  .food-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+  @media (max-width:760px){.food-grid{grid-template-columns:1fr;}}
+  .food-item{
+    display:flex;gap:18px;align-items:flex-start;
+    background:var(--white);border-radius:18px;padding:22px 24px;
+    border:1.5px solid var(--yellow-100);box-shadow:var(--shadow);
+    transition:transform .2s;
+  }
+  .food-item:hover{transform:translateY(-3px);}
+  .food-item .fi-icon{
+    width:48px;height:48px;flex:none;border-radius:14px;
+    background:var(--yellow-100);color:var(--yellow-700);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .food-item .fi-icon svg{width:24px;height:24px;}
+  .food-item h3{font-size:1.1rem;font-weight:800;margin-bottom:4px;}
+  .food-item p{color:var(--brown-800);font-size:.95rem;}
+  .food-note{
+    margin-top:34px;text-align:center;color:var(--brown-800);
+    font-weight:600;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
+  }
+  .food-note .icon{color:var(--yellow-600);}
+
+  /* Hours */
+  .hours-wrap{
+    display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;
+  }
+  @media (max-width:880px){.hours-wrap{grid-template-columns:1fr;gap:36px;}}
+  .hours-card{
+    background:var(--white);border-radius:var(--radius);
+    box-shadow:var(--shadow-lg);border:1.5px solid var(--yellow-100);
+    padding:34px 30px;
+  }
+  .hours-title{
+    display:flex;align-items:center;gap:12px;margin-bottom:20px;
+    font-size:1.3rem;font-weight:800;
+  }
+  .hours-title .icon{color:var(--yellow-600);width:1.4em;height:1.4em;}
+  table.hours{width:100%;border-collapse:collapse;}
+  table.hours td{
+    padding:12px 6px;border-bottom:1.5px dashed var(--yellow-200);
+    font-size:.98rem;
+  }
+  table.hours tr:last-child td{border-bottom:none;}
+  table.hours td:first-child{font-weight:800;color:var(--brown-900);}
+  table.hours td:last-child{text-align:right;color:var(--brown-800);font-weight:600;}
+  tr.today td{background:var(--yellow-50);}
+  tr.today td:first-child{
+    color:var(--yellow-700);position:relative;padding-left:10px;
+  }
+  tr.today td:first-child::before{
+    content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;
+    background:var(--yellow-500);border-radius:4px;
+  }
+  .open-pill{
+    display:inline-flex;align-items:center;gap:9px;margin-top:18px;
+    background:var(--yellow-50);border:1.5px solid var(--yellow-300);
+    padding:10px 18px;border-radius:999px;font-weight:800;font-size:.95rem;color:var(--brown-800);
+  }
+  .dot{width:10px;height:10px;border-radius:50%;flex:none;}
+  .dot.open{background:#3E9B4F;box-shadow:0 0 0 4px rgba(62,155,79,.18);}
+  .dot.closed{background:#D64545;box-shadow:0 0 0 4px rgba(214,69,69,.15);}
+  .hours-side h2{font-size:clamp(1.8rem,4vw,2.4rem);font-weight:800;margin-bottom:14px;}
+  .hours-side p{color:var(--brown-800);margin-bottom:24px;font-size:1.05rem;}
+  .hours-side .btn{margin-bottom:14px;}
+  .sunrise-note{
+    display:flex;gap:14px;align-items:flex-start;background:var(--yellow-100);
+    border-radius:16px;padding:18px 20px;margin-top:26px;border:1.5px solid var(--yellow-200);
+  }
+  .sunrise-note .icon{color:var(--yellow-700);width:1.5em;height:1.5em;margin-top:2px;}
+  .sunrise-note p{font-size:.95rem;margin:0;}
+
+  /* Contact */
+  .contact{background:linear-gradient(180deg,var(--cream),var(--yellow-50));}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:36px;}
+  @media (max-width:880px){.contact-grid{grid-template-columns:1fr;}}
+  .contact-card{
+    background:var(--white);border-radius:var(--radius);padding:30px 26px;text-align:center;
+    box-shadow:var(--shadow);border:1.5px solid var(--yellow-100);
+  }
+  .contact-card .cc-icon{
+    width:58px;height:58px;border-radius:50%;margin:0 auto 16px;
+    background:linear-gradient(135deg,var(--yellow-300),var(--yellow-500));
+    display:flex;align-items:center;justify-content:center;color:var(--brown-900);
+  }
+  .contact-card .cc-icon svg{width:26px;height:26px;}
+  .contact-card h3{font-size:1.1rem;font-weight:800;margin-bottom:8px;}
+  .contact-card p{color:var(--brown-800);font-size:.98rem;margin-bottom:16px;word-break:break-word;}
+  .contact-card a.link{
+    font-weight:800;color:var(--yellow-700);text-decoration:none;font-size:1.05rem;
+  }
+  .contact-card a.link:hover{text-decoration:underline;}
+  .contact-cta{
+    display:flex;justify-content:center;gap:16px;flex-wrap:wrap;
+  }
+
+  /* Footer */
+  footer{
+    background:var(--brown-900);color:var(--yellow-200);
+    padding:44px 0 34px;
+  }
+  .foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;}
+  .foot .brand{color:var(--yellow-100);}
+  .foot .brand small{color:var(--yellow-500);}
+  .foot p{font-size:.9rem;color:#C9B98A;max-width:44em;}
+  .foot-links{display:flex;gap:20px;flex-wrap:wrap;}
+  .foot-links a{color:var(--yellow-200);text-decoration:none;font-weight:700;font-size:.9rem;}
+  .foot-links a:hover{text-decoration:underline;}
+
+  /* floating mobile call button */
+  .call-fab{
+    position:fixed;right:18px;bottom:18px;z-index:60;
+    display:none;align-items:center;gap:10px;
+    background:linear-gradient(135deg,var(--yellow-400),var(--yellow-500));
+    color:var(--brown-900);font-weight:800;text-decoration:none;
+    padding:14px 20px;border-radius:999px;font-size:1rem;
+    box-shadow:0 10px 26px rgba(230,167,19,.55);
+  }
+  @media (max-width:640px){.call-fab{display:inline-flex;}}
+
+  /* subtle wavy divider */
+  .divider{display:block;width:100%;height:auto;}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#33290F" stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4.5" fill="#FFF6D6" stroke="none"/>
+          <g stroke="#33290F" stroke-width="2">
+            <line x1="12" y1="2.5" x2="12" y2="5.5"/><line x1="12" y1="18.5" x2="12" y2="21.5"/>
+            <line x1="2.5" y1="12" x2="5.5" y2="12"/><line x1="18.5" y1="12" x2="21.5" y2="12"/>
+            <line x1="5.3" y1="5.3" x2="7.4" y2="7.4"/><line x1="16.6" y1="16.6" x2="18.7" y2="18.7"/>
+            <line x1="5.3" y1="18.7" x2="7.4" y2="16.6"/><line x1="16.6" y1="7.4" x2="18.7" y2="5.3"/>
+          </g>
+        </svg>
+      </span>
+      <span>Yellow Coloured Cafe<small>Family Cafe &middot; Rosyth</small></span>
+    </a>
+    <nav class="links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#food">Food &amp; Drink</a>
+      <a href="#softplay">Soft Play</a>
+      <a href="#hours">Hours</a>
+      <a href="#contact">Find Us</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="tel:07496015895">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call Us
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4.5"/><line x1="12" y1="19.5" x2="12" y2="22"/><line x1="2" y1="12" x2="4.5" y2="12"/><line x1="19.5" y1="12" x2="22" y2="12"/><line x1="4.9" y1="4.9" x2="6.7" y2="6.7"/><line x1="17.3" y1="17.3" x2="19.1" y2="19.1"/><line x1="4.9" y1="19.1" x2="6.7" y2="17.3"/><line x1="17.3" y1="6.7" x2="19.1" y2="4.9"/></svg>
+        Rosyth &middot; Fife &middot; Scotland
+      </span>
+      <h1>A <span class="sun-word">sunny</span> welcome to the Yellow Coloured Cafe</h1>
+      <p class="lede">Your friendly family cafe in Rosyth, Fife — serving fresh home-cooked food, proper coffee and homemade treats, with a small soft-play area to keep the little ones happy.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:07496015895">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call 07496 015895
+        </a>
+        <a class="btn btn-outline" href="#hours">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+          Opening Hours
+        </a>
+      </div>
+      <div class="hero-badges">
+        <span class="badge">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18l-1.5 8.5a2 2 0 0 1-2 1.5h-11a2 2 0 0 1-2-1.5L3 11z"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+          Fresh home-cooked food
+        </span>
+        <span class="badge">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
+          Family friendly
+        </span>
+        <span class="badge">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V9a7 7 0 0 1 14 0v12"/><path d="M5 13h14"/><circle cx="12" cy="5" r="1.5" fill="currentColor" stroke="none"/></svg>
+          Small soft-play area
+        </span>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="sun-scene" viewBox="0 0 420 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- big sun -->
+        <g>
+          <circle cx="210" cy="165" r="86" fill="url(#sunGrad)"/>
+          <g stroke="#E6A713" stroke-width="9" stroke-linecap="round">
+            <line x1="210" y1="38" x2="210" y2="62"/>
+            <line x1="210" y1="268" x2="210" y2="292"/>
+            <line x1="83" y1="165" x2="107" y2="165"/>
+            <line x1="313" y1="165" x2="337" y2="165"/>
+            <line x1="117" y1="72" x2="134" y2="89"/>
+            <line x1="286" y1="241" x2="303" y2="258"/>
+            <line x1="117" y1="258" x2="134" y2="241"/>
+            <line x1="286" y1="89" x2="303" y2="72"/>
+          </g>
+          <!-- smiling face -->
+          <circle cx="184" cy="150" r="7" fill="#4A3B1E"/>
+          <circle cx="236" cy="150" r="7" fill="#4A3B1E"/>
+          <path d="M182 178 q28 26 56 0" stroke="#4A3B1E" stroke-width="7" stroke-linecap="round" fill="none"/>
+          <circle cx="170" cy="170" r="9" fill="#FFDF7E" opacity=".9"/>
+          <circle cx="250" cy="170" r="9" fill="#FFDF7E" opacity=".9"/>
+        </g>
+        <!-- small clouds -->
+        <g fill="#FFFFFF">
+          <ellipse cx="80" cy="120" rx="42" ry="18"/>
+          <ellipse cx="105" cy="108" rx="28" ry="14"/>
+          <ellipse cx="340" cy="230" rx="46" ry="18"/>
+          <ellipse cx="362" cy="218" rx="26" ry="13"/>
+        </g>
+        <!-- cup -->
+        <g>
+          <path d="M150 310 h120 v34 a26 26 0 0 1-26 26 h-68 a26 26 0 0 1-26-26 z" fill="#FFFFFF" stroke="#E6A713" stroke-width="5"/>
+          <path d="M270 318 h18 a16 16 0 0 1 0 32 h-20" fill="none" stroke="#E6A713" stroke-width="5" stroke-linecap="round"/>
+          <path d="M172 292 q6-10 0-20 M196 292 q6-10 0-20 M220 292 q6-10 0-20" stroke="#B08208" stroke-width="5" stroke-linecap="round" fill="none" opacity=".7"/>
+          <path d="M150 322 h120" stroke="#FFD23F" stroke-width="5"/>
+        </g>
+        <defs>
+          <radialGradient id="sunGrad" cx="35%" cy="30%" r="80%">
+            <stop offset="0%" stop-color="#FFDF7E"/>
+            <stop offset="55%" stop-color="#FFD23F"/>
+            <stop offset="100%" stop-color="#FCC419"/>
+          </radialGradient>
+        </defs>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">About Us</span>
+      <h2>A family cafe with a warm heart</h2>
+      <p>Yellow Coloured Cafe is a cheerful spot in Rosyth where families can relax over good, honest food — and where children have a little space of their own.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18l-1.5 8.5a2 2 0 0 1-2 1.5h-11a2 2 0 0 1-2-1.5L3 11z"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        </div>
+        <h3>Home-Cooked Food</h3>
+        <p>Fresh, home-cooked food made with care — from a proper Full Scottish breakfast to hot filled breakfast rolls, jacket potatoes and sandwiches.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="10" r="2.5"/><path d="M14.5 20a4.5 4.5 0 0 1 7-3.7"/></svg>
+        </div>
+        <h3>Family First</h3>
+        <p>We are a family cafe at heart — a relaxed, welcoming place where parents can unwind and little ones are always part of the picture.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8"/><path d="M12 21v-4"/><rect x="5" y="4" width="14" height="9" rx="4"/><circle cx="9" cy="8.5" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="8.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <h3>Soft Play for Kids</h3>
+        <p>A small soft-play area gives children a safe, fun space to burn off energy while you enjoy your coffee within sight.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOD & DRINK ================= -->
+<section id="food" class="food">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Food &amp; Drink</span>
+      <h2>Made fresh, served with a smile</h2>
+      <p>Everything on the counter is prepared in-house — hearty breakfasts, comforting lunches and something sweet to finish.</p>
+    </div>
+    <div class="food-grid">
+      <div class="food-item">
+        <div class="fi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21h16"/><path d="M5 21v-6a7 7 0 0 1 14 0v6"/><path d="M2 12h3M19 12h3M4.5 8l2 1.5M19.5 8l-2 1.5"/><circle cx="12" cy="9" r="2"/></svg>
+        </div>
+        <div>
+          <h3>Full Scottish Breakfast</h3>
+          <p>A proper start to the day — the classic full Scottish, cooked fresh in our kitchen.</p>
+        </div>
+      </div>
+      <div class="food-item">
+        <div class="fi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 0 1 16 0z"/><path d="M2.5 12h19"/><path d="M5 12v6a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-6"/><path d="M9 8.5q1.5 1.5 0 3"/></svg>
+        </div>
+        <div>
+          <h3>Hot Filled Breakfast Rolls</h3>
+          <p>Warm rolls filled just the way you like them — perfect for eating in or taking away.</p>
+        </div>
+      </div>
+      <div class="food-item">
+        <div class="fi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3.5 2.5 5.5 5.5 5.5 9a5.5 5.5 0 0 1-11 0c0-3.5 2-6.5 5.5-9z"/><path d="M12 12v9"/><path d="M12 15l3-2M12 17l-3-2"/></svg>
+        </div>
+        <div>
+          <h3>Jacket Potatoes &amp; Sandwiches</h3>
+          <p>Crisp jacket potatoes with your choice of filling, plus fresh sandwiches for a lighter lunch.</p>
+        </div>
+      </div>
+      <div class="food-item">
+        <div class="fi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1.5a3.5 3.5 0 0 1 0 7H17"/><path d="M3 8h14v7a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8z"/><path d="M7 2.5v2M11 2.5v2M15 2.5v2"/></svg>
+        </div>
+        <div>
+          <h3>Henry's Coffee</h3>
+          <p>We serve Henry's coffee — smooth, proper coffee that goes perfectly with a homemade slice.</p>
+        </div>
+      </div>
+      <div class="food-item">
+        <div class="fi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18l-2 9H5l-2-9z"/><path d="M6 11V8a6 6 0 0 1 12 0v3"/><circle cx="12" cy="16" r="1.6" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <div>
+          <h3>Homemade Cheesecakes</h3>
+          <p>Our homemade cheesecakes are available on Tuesdays and Fridays — worth planning your visit around.</p>
+        </div>
+      </div>
+      <div class="food-item">
+        <div class="fi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="14" height="10" rx="2"/><path d="M17 10h2.5a1.5 1.5 0 0 1 1.5 1.5v2a1.5 1.5 0 0 1-1.5 1.5H17"/><path d="M6.5 7V5.5A1.5 1.5 0 0 1 8 4h4a1.5 1.5 0 0 1 1.5 1.5V7"/></svg>
+        </div>
+        <div>
+          <h3>Outside Catering</h3>
+          <p>Planning an event? Ask us about outside catering and bring the cafe's home cooking to your gathering.</p>
+        </div>
+      </div>
+    </div>
+    <p class="food-note">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 6.2L21 9.3l-5 4.4 1.6 6.5L12 16.6 6.4 20.2 8 13.7 3 9.3l6.6-1.1z"/></svg>
+      Homemade cheesecakes every <strong>Tuesday</strong> and <strong>Friday</strong> — give us a call to check what's on today.
+    </p>
+  </div>
+</section>
+
+<!-- ================= SOFT PLAY ================= -->
+<section id="softplay">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">For the Little Ones</span>
+      <h2>A small soft-play area, made for big fun</h2>
+      <p>Enjoy your coffee while the children play safely nearby — our soft-play area is designed especially for younger kids.</p>
+    </div>
+    <div class="cards" style="grid-template-columns:repeat(3,1fr);">
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l2.5-8h4L18 17"/><path d="M9 9l-2-4h3"/></svg>
+        </div>
+        <h3>Play While You Relax</h3>
+        <p>The soft-play area is right here in the cafe, so children can play while grown-ups keep an easy eye on them.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4 0-7-2.5-7-6 0-3 2-5 3.5-7.5L12 3l3.5 4.5C17 10 19 12 19 15c0 3.5-3 6-7 6z"/><path d="M12 21v-4"/><path d="M12 13l2 2M12 15l-2 2"/></svg>
+        </div>
+        <h3>Safe &amp; Sized for Children</h3>
+        <p>A small, friendly space built for little ones — ideal for toddlers and young children to enjoy at their own pace.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="10" width="4" height="8" rx="1"/><rect x="17" y="10" width="4" height="8" rx="1"/><path d="M5 10V7a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v3"/><path d="M7 14h10"/></svg>
+        </div>
+        <h3>The Best of Both</h3>
+        <p>Treat the kids to a play session and yourself to a Full Scottish breakfast or a slice of homemade cheesecake.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOURS ================= -->
+<section id="hours" class="food">
+  <div class="wrap hours-wrap">
+    <div class="hours-side">
+      <span class="eyebrow" style="display:inline-block;color:var(--yellow-700);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px;">Opening Hours</span>
+      <h2>Find your moment in the week</h2>
+      <p>We are open six days a week and closed on Sundays. Cheesecake days are Tuesdays and Fridays — plan ahead.</p>
+      <a class="btn btn-primary" href="tel:07496015895">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call 07496 015895
+      </a>
+      <div class="sunrise-note">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v3M4 8l2 2M20 8l-2 2M2 16h20M6 16a6 6 0 0 1 12 0"/><path d="M2 20h20"/></svg>
+        <p>Early risers are welcome — doors open at 8:00am on weekdays, and 9:00am on Saturdays, so breakfast is always within reach.</p>
+      </div>
+    </div>
+    <div class="hours-card">
+      <div class="hours-title">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>
+        Weekly Opening Hours
+      </div>
+      <table class="hours" id="hoursTable">
+        <tbody>
+          <tr data-day="1"><td>Monday</td><td>8:00am – 4:30pm</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>8:00am – 5:30pm</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>8:00am – 5:30pm</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>8:00am – 4:30pm</td></tr>
+          <tr data-day="5"><td>Friday</td><td>8:00am – 5:30pm</td></tr>
+          <tr data-day="6"><td>Saturday</td><td>9:00am – 4:00pm</td></tr>
+          <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+        </tbody>
+      </table>
+      <div class="open-pill" id="openPill">
+        <span class="dot" id="openDot"></span>
+        <span id="openText">Checking today's hours…</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Find Us</span>
+      <h2>Come along and say hello</h2>
+      <p>You will find us in Rosyth, Fife — give us a call or drop us an email, and we will be delighted to see you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="cc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <h3>Address</h3>
+        <p>10 Unwin Avenue,<br>Rosyth, Dunfermline<br>KY11 2ZQ</p>
+        <span style="color:var(--yellow-700);font-weight:800;font-size:.92rem;">Rosyth &middot; Fife &middot; Scotland</span>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <h3>Phone</h3>
+        <p>Give us a ring to ask about today's menu, soft play or outside catering.</p>
+        <a class="link" href="tel:07496015895">07496 015895</a>
+      </div>
+      <div class="contact-card">
+        <div class="cc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>
+        </div>
+        <h3>Email</h3>
+        <p>Prefer to write? Send us an email and we will get back to you.</p>
+        <a class="link" href="mailto:colouredcafe@outlook.com">colouredcafe@outlook.com</a>
+      </div>
+    </div>
+    <div class="contact-cta">
+      <a class="btn btn-primary" href="tel:07496015895">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call the Cafe
+      </a>
+      <a class="btn btn-dark" href="mailto:colouredcafe@outlook.com">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg>
+        Email the Cafe
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#33290F" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4.5" fill="#FFF6D6" stroke="none"/>
+            <g stroke="#33290F" stroke-width="2">
+              <line x1="12" y1="2.5" x2="12" y2="5.5"/><line x1="12" y1="18.5" x2="12" y2="21.5"/>
+              <line x1="2.5" y1="12" x2="5.5" y2="12"/><line x1="18.5" y1="12" x2="21.5" y2="12"/>
+              <line x1="5.3" y1="5.3" x2="7.4" y2="7.4"/><line x1="16.6" y1="16.6" x2="18.7" y2="18.7"/>
+              <line x1="5.3" y1="18.7" x2="7.4" y2="16.6"/><line x1="16.6" y1="7.4" x2="18.7" y2="5.3"/>
+            </g>
+          </svg>
+        </span>
+        <span>Yellow Coloured Cafe<small>Family Cafe &middot; Rosyth</small></span>
+      </a>
+      <div class="foot-links">
+        <a href="tel:07496015895">07496 015895</a>
+        <a href="mailto:colouredcafe@outlook.com">colouredcafe@outlook.com</a>
+        <a href="#hours">Opening Hours</a>
+      </div>
+    </div>
+    <p style="margin-top:22px;">10 Unwin Avenue, Rosyth, Dunfermline KY11 2ZQ &middot; Family cafe with soft play in Rosyth, Fife, Scotland. Open Monday to Saturday; closed Sundays.</p>
+  </div>
+</footer>
+
+<!-- floating call button (mobile) -->
+<a class="call-fab" href="tel:07496015895" aria-label="Call the cafe">
+  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.2em;height:1.2em;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  Call the Cafe
+</a>
+
+<script>
+(function(){
+  // Highlight today's row + show an open/closed pill.
+  var hours = {
+    1: [[480, 990]],   // Mon 8:00-16:30
+    2: [[480, 1050]],  // Tue 8:00-17:30
+    3: [[480, 1050]],  // Wed 8:00-17:30
+    4: [[480, 990]],   // Thu 8:00-16:30
+    5: [[480, 1050]],  // Fri 8:00-17:30
+    6: [[540, 960]],   // Sat 9:00-16:00
+    0: null            // Sun closed
+  };
+  function fmt(mins){
+    var h = Math.floor(mins/60), m = mins%60;
+    var ampm = h >= 12 ? 'pm' : 'am';
+    var h12 = h % 12; if(h12 === 0) h12 = 12;
+    return h12 + (m ? ':' + (m<10?'0':'')+m : ':00') + ampm;
+  }
+  function update(){
+    var now = new Date();
+    var day = now.getDay();
+    var mins = now.getHours()*60 + now.getMinutes();
+    var rows = document.querySelectorAll('#hoursTable tr');
+    for(var i=0;i<rows.length;i++){ rows[i].classList.remove('today'); }
+    var todayRow = document.querySelector('#hoursTable tr[data-day="'+day+'"]');
+    if(todayRow) todayRow.classList.add('today');
+
+    var dot = document.getElementById('openDot');
+    var text = document.getElementById('openText');
+    var ranges = hours[day];
+    var open = false;
+    if(ranges){
+      for(var j=0;j<ranges.length;j++){
+        if(mins >= ranges[j][0] && mins < ranges[j][1]){ open = true; break; }
+      }
+    }
+    if(open){
+      dot.className = 'dot open';
+      var close = ranges[0][1];
+      for(var k=0;k<ranges.length;k++){ if(mins < ranges[k][1] && ranges[k][1] < close) close = ranges[k][1]; }
+      text.textContent = 'Open now — until ' + fmt(close) + ' today';
+    } else {
+      dot.className = 'dot closed';
+      // find next opening
+      var msg = 'Closed now';
+      if(day === 0){
+        msg += ' — we reopen Monday at 8:00am';
+      } else if(ranges && mins < ranges[0][0]){
+        msg += ' — we open today at ' + fmt(ranges[0][0]);
+      } else {
+        var next = (day + 1) % 7;
+        if(!hours[next]){ next = (next + 1) % 7; } // skip Sunday
+        var names = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+        msg += ' — we reopen ' + names[next] + ' at ' + fmt(hours[next][0][0]);
+      }
+      text.textContent = msg;
+    }
+  }
+  update();
+  setInterval(update, 60000);
+})();
+</script>
+
+</body>
+</html>

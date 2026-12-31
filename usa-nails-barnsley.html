@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>USA Nails — Nail Salon in Barnsley</title>
+<meta name="description" content="USA Nails — nail salon in Barnsley. Manicures, pedicures, gel, acrylic extensions, nail art & spa pedicures. Walk-ins welcome. 60 Market Street, Barnsley S70 1SN.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --coral:#FF6F61;
+    --coral-dark:#E55A4E;
+    --coral-soft:#FFF0EE;
+    --teal:#0FA8A0;
+    --teal-dark:#0B8A84;
+    --teal-soft:#E6F6F5;
+    --ink:#1E2A32;
+    --ink-soft:#5B6B75;
+    --paper:#FFFFFF;
+    --bg:#FDFCFA;
+    --line:#ECE9E6;
+    --radius:20px;
+    --shadow:0 10px 30px rgba(30,42,50,.08);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Nunito Sans',system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.brand{font-family:'Sora',system-ui,sans-serif}
+  img,svg{display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;letter-spacing:.5px}
+  .brand-mark{
+    width:40px;height:40px;border-radius:12px;flex:none;
+    background:linear-gradient(135deg,var(--coral),var(--teal));
+    display:flex;align-items:center;justify-content:center;
+  }
+  .brand-mark svg{width:22px;height:22px;stroke:#fff}
+  .brand span b{color:var(--coral)}
+  nav.links{display:flex;gap:28px;font-weight:600;font-size:.95rem;color:var(--ink-soft)}
+  nav.links a:hover{color:var(--teal)}
+  .nav-cta{display:flex;align-items:center;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    padding:12px 22px;border-radius:999px;font-weight:700;font-size:.95rem;
+    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    border:none;cursor:pointer;font-family:'Nunito Sans',sans-serif;
+  }
+  .btn svg{width:18px;height:18px;flex:none}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-coral{background:var(--coral);color:#fff;box-shadow:0 6px 16px rgba(255,111,97,.35)}
+  .btn-coral:hover{background:var(--coral-dark)}
+  .btn-teal{background:var(--teal);color:#fff;box-shadow:0 6px 16px rgba(15,168,160,.3)}
+  .btn-teal:hover{background:var(--teal-dark)}
+  .btn-outline{background:#fff;color:var(--ink);border:2px solid var(--line)}
+  .btn-outline:hover{border-color:var(--teal);color:var(--teal)}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;background:var(--paper)}
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(600px 400px at 88% 8%, var(--teal-soft), transparent 70%),
+      radial-gradient(560px 420px at 4% 92%, var(--coral-soft), transparent 70%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    position:relative;display:grid;grid-template-columns:1.05fr .95fr;
+    gap:48px;align-items:center;padding:88px 0 96px;
+  }
+  .kicker{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--teal-soft);color:var(--teal-dark);
+    font-weight:700;font-size:.85rem;letter-spacing:1.2px;text-transform:uppercase;
+    padding:8px 16px;border-radius:999px;margin-bottom:20px;
+  }
+  .kicker svg{width:15px;height:15px;stroke:currentColor}
+  .hero h1{font-size:clamp(2.3rem,5.2vw,3.6rem);line-height:1.12;font-weight:800;letter-spacing:-.5px}
+  .hero h1 .accent{
+    background:linear-gradient(90deg,var(--coral),var(--teal));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{margin:20px 0 30px;font-size:1.15rem;color:var(--ink-soft);max-width:34rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:26px}
+  .hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;color:var(--ink-soft);font-weight:600;font-size:.92rem}
+  .hero-facts .fact{display:flex;align-items:center;gap:8px}
+  .hero-facts svg{width:17px;height:17px;stroke:var(--teal);flex:none}
+
+  /* Decorative nail-polish bottle illustration */
+  .hero-art{position:relative;display:flex;justify-content:center}
+  .art-card{
+    position:relative;width:min(420px,100%);aspect-ratio:4/4.6;
+    border-radius:32px;overflow:hidden;
+    background:linear-gradient(160deg,var(--coral) 0%,#FF8A7E 38%,var(--teal) 100%);
+    box-shadow:var(--shadow);
+  }
+  .art-card svg.scene{position:absolute;inset:0;width:100%;height:100%}
+  .float-chip{
+    position:absolute;background:#fff;border-radius:16px;box-shadow:var(--shadow);
+    display:flex;align-items:center;gap:10px;padding:12px 18px;font-weight:700;font-size:.9rem;
+  }
+  .float-chip svg{width:20px;height:20px;stroke:var(--coral);flex:none}
+  .chip-1{top:9%;left:-6%}
+  .chip-2{bottom:12%;right:-5%}
+  .chip-2 svg{stroke:var(--teal)}
+
+  /* ---------- Sections ---------- */
+  section{padding:84px 0}
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 52px}
+  .sec-head h2{font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:800;letter-spacing:-.4px}
+  .sec-head .rule{width:64px;height:4px;border-radius:4px;margin:16px auto;background:linear-gradient(90deg,var(--coral),var(--teal))}
+  .sec-head p{color:var(--ink-soft);font-size:1.05rem}
+
+  /* Services */
+  #services{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .svc{
+    background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px 26px;transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+  }
+  .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:transparent}
+  .svc-icon{
+    width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  }
+  .svc-icon svg{width:26px;height:26px;stroke:#fff}
+  .svc:nth-child(odd) .svc-icon{background:linear-gradient(135deg,var(--coral),#FF8F84)}
+  .svc:nth-child(even) .svc-icon{background:linear-gradient(135deg,var(--teal),#2CC2BA)}
+  .svc h3{font-size:1.08rem;font-weight:700;margin-bottom:8px}
+  .svc p{color:var(--ink-soft);font-size:.95rem}
+  .svc-note{
+    grid-column:1/-1;text-align:center;margin-top:10px;
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    font-weight:700;color:var(--teal-dark);font-size:1.02rem;
+  }
+  .svc-note svg{width:20px;height:20px;stroke:currentColor;flex:none}
+
+  /* Hours & Visit */
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:36px;box-shadow:0 4px 14px rgba(30,42,50,.05);
+  }
+  .card h3{display:flex;align-items:center;gap:12px;font-size:1.25rem;margin-bottom:22px}
+  .card h3 svg{width:24px;height:24px;flex:none}
+  .hours-row{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line);font-weight:600}
+  .hours-row:last-of-type{border-bottom:none}
+  .day{color:var(--ink)}
+  .time{color:var(--ink-soft)}
+  .time.closed{color:var(--coral);font-weight:700}
+  .today-badge{
+    font-size:.72rem;font-weight:800;letter-spacing:.8px;text-transform:uppercase;
+    background:var(--teal);color:#fff;border-radius:999px;padding:3px 10px;margin-left:10px;
+  }
+  .open-now{
+    margin-top:20px;display:inline-flex;align-items:center;gap:10px;
+    font-weight:700;font-size:.95rem;padding:10px 16px;border-radius:12px;
+  }
+  .open-now .dot{width:10px;height:10px;border-radius:50%;flex:none}
+  .open-now.is-open{background:var(--teal-soft);color:var(--teal-dark)}
+  .open-now.is-open .dot{background:var(--teal)}
+  .open-now.is-closed{background:var(--coral-soft);color:var(--coral-dark)}
+  .open-now.is-closed .dot{background:var(--coral)}
+  .contact-line{display:flex;align-items:flex-start;gap:14px;padding:14px 0;border-bottom:1px dashed var(--line)}
+  .contact-line:last-of-type{border-bottom:none}
+  .contact-line svg{width:21px;height:21px;stroke:var(--teal);flex:none;margin-top:3px}
+  .contact-line .lbl{font-size:.78rem;text-transform:uppercase;letter-spacing:1px;color:var(--ink-soft);font-weight:700}
+  .contact-line .val{font-weight:700;font-size:1.02rem;word-break:break-word}
+  .contact-line a.val:hover{color:var(--teal)}
+
+  .visit-cta{
+    grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;
+    margin-top:8px;
+  }
+
+  /* Footer */
+  footer{background:var(--ink);color:#C9D3DA;padding:56px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:44px}
+  .foot-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:14px}
+  .foot-brand svg{width:22px;height:22px;stroke:#fff}
+  .foot-grid p{font-size:.95rem;max-width:32rem}
+  .foot-grid h4{color:#fff;font-size:.85rem;text-transform:uppercase;letter-spacing:1.2px;margin-bottom:14px;font-family:'Sora',sans-serif}
+  .foot-grid ul{list-style:none;font-size:.95rem;display:grid;gap:9px}
+  .foot-grid ul svg{width:15px;height:15px;stroke:var(--coral);display:inline-block;vertical-align:-2px;margin-right:7px}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;text-align:center;font-size:.85rem;color:#8A97A1}
+
+  /* ---------- Responsive ---------- */
+  .menu-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
+  .menu-toggle svg{width:26px;height:26px;stroke:var(--ink)}
+  @media (max-width:900px){
+    .hero-inner{grid-template-columns:1fr;padding:60px 0 72px;text-align:center}
+    .hero p.lead{margin-left:auto;margin-right:auto}
+    .hero-actions,.hero-facts{justify-content:center}
+    .hero-art{margin-top:8px}
+    .chip-1{left:2%}.chip-2{right:2%}
+    .svc-grid{grid-template-columns:repeat(2,1fr)}
+    .visit-grid{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr;gap:30px}
+    nav.links{display:none}
+  }
+  @media (max-width:640px){
+    .svc-grid{grid-template-columns:1fr}
+    section{padding:64px 0}
+    .nav-cta .btn-call-header{display:none}
+    .menu-toggle{display:block}
+    nav.links.open{
+      display:flex;flex-direction:column;position:absolute;top:72px;left:0;right:0;
+      background:#fff;border-bottom:1px solid var(--line);padding:18px 24px;gap:16px;
+      box-shadow:0 12px 24px rgba(30,42,50,.08);
+    }
+    .card{padding:28px 22px}
+    .float-chip{padding:9px 13px;font-size:.8rem}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="USA Nails home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4"/><path d="M9.5 7h5l1.2 9.2a3.2 3.2 0 0 1-3.2 3.6h-1a3.2 3.2 0 0 1-3.2-3.6L9.5 7z" fill="rgba(255,255,255,.25)"/><path d="M10 13.5h4l.6 4.5a2.2 2.2 0 0 1-2.2 2.5h-.8a2.2 2.2 0 0 1-2.2-2.5l.6-4.5z" fill="#fff" stroke="none"/></svg>
+      </span>
+      <span>USA <b>NAILS</b></span>
+    </a>
+    <nav class="links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#hours">Hours</a>
+      <a href="#visit">Visit Us</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-coral btn-call-header" href="tel:01226891671">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Us
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="kicker">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.4 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/></svg>
+        Nail Salon · Barnsley
+      </span>
+      <h1>Beautiful nails, <span class="accent">done with care</span></h1>
+      <p class="lead">Welcome to USA Nails — your friendly nail salon in the heart of Barnsley. From classic manicures to creative nail art and spa pedicures, we take care of hands and feet alike. Walk-ins welcome.</p>
+      <div class="hero-actions">
+        <a class="btn btn-coral" href="tel:01226891671">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call 01226 891671
+        </a>
+        <a class="btn btn-outline" href="#services">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          View Services
+        </a>
+      </div>
+      <div class="hero-facts">
+        <span class="fact">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          60 Market Street, Barnsley
+        </span>
+        <span class="fact">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          Mon – Sat · 9:00am – 6:00pm
+        </span>
+        <span class="fact">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg>
+          Walk-ins welcome
+        </span>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="art-card">
+        <svg class="scene" viewBox="0 0 400 460" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="bottleBody" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".92"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity=".75"/>
+            </linearGradient>
+          </defs>
+          <!-- soft blobs -->
+          <circle cx="330" cy="80" r="110" fill="rgba(255,255,255,.14)"/>
+          <circle cx="60" cy="380" r="130" fill="rgba(255,255,255,.10)"/>
+          <circle cx="350" cy="330" r="70" fill="rgba(255,255,255,.16)"/>
+          <!-- polish bottle -->
+          <g transform="translate(200 235)">
+            <rect x="-18" y="-120" width="36" height="26" rx="8" fill="#1E2A32"/>
+            <rect x="-30" y="-96" width="60" height="34" rx="10" fill="#1E2A32" opacity=".85"/>
+            <rect x="-52" y="-64" width="104" height="180" rx="26" fill="url(#bottleBody)"/>
+            <rect x="-52" y="-64" width="104" height="180" rx="26" fill="none" stroke="rgba(30,42,50,.15)" stroke-width="2"/>
+            <path d="M-38 -30 q 0 -14 14 -14 h 48 q 14 0 14 14 v 96 q 0 14 -14 14 h -48 q -14 0 -14 -14 z" fill="#FF6F61"/>
+            <path d="M-30 -34 q 6 -8 14 -8 l -8 40 q -8 4 -10 -6 z" fill="rgba(255,255,255,.5)"/>
+            <rect x="-46" y="40" width="92" height="34" rx="10" fill="#0FA8A0"/>
+            <!-- brush -->
+            <g transform="translate(96 -60)">
+              <rect x="-6" y="-46" width="12" height="46" rx="5" fill="#1E2A32"/>
+              <path d="M-8 0 h16 l-3 26 q-1 6 -5 6 t-5 -6 z" fill="#FF6F61"/>
+              <path d="M-4 32 q4 10 4 16" stroke="#1E2A32" stroke-width="3" stroke-linecap="round" fill="none"/>
+            </g>
+          </g>
+          <!-- sparkle strokes -->
+          <g stroke="#ffffff" stroke-width="4" stroke-linecap="round">
+            <path d="M96 96 v22 M85 107 h22"/>
+            <path d="M312 176 v16 M304 184 h16"/>
+            <path d="M140 330 v14 M133 337 h14"/>
+          </g>
+          <rect x="0" y="0" width="400" height="460" fill="url(#shine)"/>
+        </svg>
+      </div>
+      <div class="float-chip chip-1">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7-4-4-7 7-1 5z"/><path d="M18 13l-3-3"/></svg>
+        Creative Nail Art
+      </div>
+      <div class="float-chip chip-2">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 12.5l2.5 2.5 4.5-5"/></svg>
+        Gel &amp; Acrylic
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Our Services</h2>
+      <div class="rule"></div>
+      <p>Everything your hands and feet need — from everyday care to something special.</p>
+    </div>
+    <div class="svc-grid">
+
+      <div class="svc">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v5"/><path d="M9.5 7h5l1.3 10.5a3 3 0 0 1-3 3.5h-1.6a3 3 0 0 1-3-3.5L9.5 7z"/></svg>
+        </div>
+        <h3>Manicures</h3>
+        <p>Traditional and gel manicures to keep your nails neat, healthy and polished.</p>
+      </div>
+
+      <div class="svc">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14c2-6 5-9 8-9s6 3 8 9"/><path d="M4 14c0 4 3.6 6 8 6s8-2 8-6"/><path d="M9 5.5C9 4 10.3 3 12 3s3 1 3 2.5"/></svg>
+        </div>
+        <h3>Pedicures</h3>
+        <p>Traditional and gel pedicures, plus a relaxing spa pedicure for the full treat.</p>
+      </div>
+
+      <div class="svc">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 5.6L20 11l-5.8 2.4L12 19l-2.2-5.6L4 11l5.8-2.4z"/><path d="M19 3v4M17 5h4"/></svg>
+        </div>
+        <h3>Extensions</h3>
+        <p>Acrylic and gel extensions for length and shape that lasts.</p>
+      </div>
+
+      <div class="svc">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/></svg>
+        </div>
+        <h3>Nail Art</h3>
+        <p>Creative nail art designed around you — subtle, bold or somewhere in between.</p>
+      </div>
+
+      <div class="svc">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 6.4 5.4 5.4 0 0 1 21.3 12C19 16.4 12 21 12 21z"/><path d="M7 12h3l1.5-2 2 4 1.5-2h2"/></svg>
+        </div>
+        <h3>Spa Pedicure</h3>
+        <p>Unwind with our spa pedicure — soothing care from soak to polish.</p>
+      </div>
+
+      <div class="svc">
+        <div class="svc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></svg>
+        </div>
+        <h3>For Men</h3>
+        <p>Manicures and pedicures tailored for men — tidy, comfortable, no fuss.</p>
+      </div>
+
+      <div class="svc-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><path d="M10 17l5-5-5-5"/><path d="M15 12H3"/></svg>
+        Walk-ins welcome — drop in, or call ahead on 01226 891671
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOURS + VISIT ================= -->
+<section id="hours">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Opening Hours</h2>
+      <div class="rule"></div>
+      <p>Open six days a week — closed on Sundays.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="card">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#0FA8A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          Weekly Hours
+        </h3>
+        <div id="hoursList">
+          <div class="hours-row" data-day="1"><span class="day">Monday</span><span class="time">9:00am – 6:00pm</span></div>
+          <div class="hours-row" data-day="2"><span class="day">Tuesday</span><span class="time">9:00am – 6:00pm</span></div>
+          <div class="hours-row" data-day="3"><span class="day">Wednesday</span><span class="time">9:00am – 6:00pm</span></div>
+          <div class="hours-row" data-day="4"><span class="day">Thursday</span><span class="time">9:00am – 6:00pm</span></div>
+          <div class="hours-row" data-day="5"><span class="day">Friday</span><span class="time">9:00am – 6:00pm</span></div>
+          <div class="hours-row" data-day="6"><span class="day">Saturday</span><span class="time">9:00am – 6:00pm</span></div>
+          <div class="hours-row" data-day="0"><span class="day">Sunday</span><span class="time closed">Closed</span></div>
+        </div>
+        <div class="open-now" id="openNow">
+          <span class="dot"></span><span id="openNowText">Checking opening hours…</span>
+        </div>
+      </div>
+
+      <div class="card" id="visit">
+        <h3>
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FF6F61" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Visit &amp; Contact
+        </h3>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <div class="lbl">Address</div>
+            <div class="val">60 Market Street, Barnsley S70 1SN, UK</div>
+          </div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div>
+            <div class="lbl">Phone</div>
+            <a class="val" href="tel:01226891671">01226 891671</a>
+          </div>
+        </div>
+        <div class="contact-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 6L2 7"/></svg>
+          <div>
+            <div class="lbl">Email</div>
+            <a class="val" href="mailto:rose740119@gmail.com">rose740119@gmail.com</a>
+          </div>
+        </div>
+        <div class="visit-cta">
+          <a class="btn btn-coral" href="tel:01226891671">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call Now
+          </a>
+          <a class="btn btn-teal" href="mailto:rose740119@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 6L2 7"/></svg>
+            Email Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4"/><path d="M9.5 7h5l1.2 9.2a3.2 3.2 0 0 1-3.2 3.6h-1a3.2 3.2 0 0 1-3.2-3.6L9.5 7z"/></svg>
+          USA NAILS
+        </div>
+        <p>A friendly nail salon in Barnsley offering manicures, pedicures, gel and acrylic extensions, creative nail art and spa pedicures. Walk-ins welcome.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>60 Market Street, Barnsley S70 1SN, UK</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:01226891671">01226 891671</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M22 7l-10 6L2 7"/></svg><a href="mailto:rose740119@gmail.com">rose740119@gmail.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>Monday – Saturday: 9:00am – 6:00pm</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M5 12h14"/></svg>Sunday: Closed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">USA Nails — Nail Salon in Barnsley</div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  var toggle = document.getElementById('menuToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ links.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }
+  });
+
+  // Highlight today's hours + open-now badge (visitor's local device time)
+  (function(){
+    var now = new Date();
+    var day = now.getDay();
+    var hour = now.getHours() + now.getMinutes()/60;
+    var rows = document.querySelectorAll('#hoursList .hours-row');
+    for(var i=0;i<rows.length;i++){
+      if(parseInt(rows[i].getAttribute('data-day'),10) === day){
+        var badge = document.createElement('span');
+        badge.className = 'today-badge';
+        badge.textContent = 'Today';
+        rows[i].querySelector('.day').appendChild(badge);
+        break;
+      }
+    }
+    var box = document.getElementById('openNow');
+    var text = document.getElementById('openNowText');
+    var isOpen = (day >= 1 && day <= 6 && hour >= 9 && hour < 18);
+    box.classList.add(isOpen ? 'is-open' : 'is-closed');
+    text.textContent = isOpen
+      ? 'Open now — walk-ins welcome'
+      : 'Currently closed — open Monday to Saturday, 9:00am to 6:00pm';
+  })();
+</script>
+</body>
+</html>

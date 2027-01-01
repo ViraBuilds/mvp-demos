@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glamour Nails — Nail Salon in Wombwell, Barnsley</title>
+<meta name="description" content="Glamour Nails is a recently refurbished nail salon on High Street, Wombwell, Barnsley. Manicures, pedicures, acrylic & gel nails, infills and bespoke nail art. Walk-ins and appointments welcome.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blush:#f6d7de;
+    --blush-deep:#eec3cf;
+    --blush-soft:#fbeef1;
+    --cream:#fdf9f3;
+    --gold:#c2a14d;
+    --gold-deep:#a8863a;
+    --gold-light:#e6d3a3;
+    --ink:#4c3540;
+    --ink-soft:#7d6470;
+    --white:#ffffff;
+    --serif:'Cormorant Garamond', Georgia, serif;
+    --sans:'Jost', 'Segoe UI', sans-serif;
+    --shadow-soft:0 18px 45px -18px rgba(120,70,90,.28);
+    --radius-arch:999px 999px 22px 22px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  img,svg{display:block;}
+  a{color:inherit;}
+  .wrap{width:min(1120px,92%);margin:0 auto;}
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    background:linear-gradient(90deg,var(--blush-deep),var(--blush));
+    color:var(--ink);
+    font-size:.78rem;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    text-align:center;
+    padding:.55rem 1rem;
+  }
+  .topbar a{text-decoration:none;font-weight:500;}
+  .topbar .dot{color:var(--gold-deep);margin:0 .6rem;}
+
+  /* ---------- Header / Nav ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(253,249,243,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(194,161,77,.25);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:.9rem 0;
+  }
+  .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;}
+  .brand-mark{
+    width:44px;height:44px;flex:none;
+    border-radius:50% 50% 50% 8px;
+    background:linear-gradient(135deg,var(--gold-light),var(--gold) 60%,var(--gold-deep));
+    display:grid;place-items:center;
+    box-shadow:0 6px 14px -6px rgba(168,134,58,.55);
+  }
+  .brand-text{font-family:var(--serif);font-size:1.5rem;font-weight:600;letter-spacing:.02em;color:var(--ink);}
+  .brand-text em{font-style:italic;color:var(--gold-deep);}
+  nav ul{list-style:none;display:flex;gap:2rem;align-items:center;}
+  nav a{
+    text-decoration:none;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--ink-soft);font-weight:500;position:relative;padding:.3rem 0;
+    transition:color .25s;
+  }
+  nav a::after{
+    content:"";position:absolute;left:0;bottom:0;height:1px;width:0;
+    background:var(--gold);transition:width .3s ease;
+  }
+  nav a:hover{color:var(--ink);}
+  nav a:hover::after{width:100%;}
+  .nav-cta{
+    display:inline-block;text-decoration:none;
+    background:linear-gradient(135deg,var(--gold),var(--gold-deep));
+    color:var(--white);
+    font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;
+    padding:.7rem 1.5rem;border-radius:999px;
+    box-shadow:0 10px 22px -10px rgba(168,134,58,.6);
+    transition:transform .25s, box-shadow .25s;
+  }
+  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 14px 26px -10px rgba(168,134,58,.7);}
+  .burger{
+    display:none;background:none;border:1px solid rgba(194,161,77,.4);
+    border-radius:12px;padding:.55rem;cursor:pointer;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.3s;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;
+    background:
+      radial-gradient(1100px 520px at 85% -10%, rgba(238,195,207,.55), transparent 60%),
+      radial-gradient(900px 480px at -10% 110%, rgba(230,211,163,.4), transparent 55%),
+      linear-gradient(160deg,var(--blush-soft) 0%,var(--blush) 55%,var(--blush-deep) 100%);
+    padding:5.5rem 0 6.5rem;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.6rem;
+    font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--gold-deep);font-weight:600;
+    margin-bottom:1.3rem;
+  }
+  .eyebrow::before,.eyebrow::after{content:"";width:34px;height:1px;background:var(--gold);}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2.8rem,6vw,4.6rem);
+    line-height:1.05;font-weight:600;letter-spacing:.01em;
+    margin-bottom:1.4rem;
+  }
+  .hero h1 em{
+    font-style:italic;
+    background:linear-gradient(120deg,var(--gold-deep),var(--gold) 55%,var(--gold-deep));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{
+    font-size:1.06rem;color:var(--ink-soft);font-weight:300;max-width:34rem;
+    margin-bottom:2.2rem;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.6rem;
+    text-decoration:none;font-weight:500;letter-spacing:.14em;text-transform:uppercase;
+    font-size:.82rem;padding:1rem 2rem;border-radius:999px;
+    transition:transform .25s, box-shadow .25s, background .25s;
+  }
+  .btn-gold{
+    background:linear-gradient(135deg,var(--gold),var(--gold-deep));color:var(--white);
+    box-shadow:0 14px 30px -12px rgba(168,134,58,.65);
+  }
+  .btn-gold:hover{transform:translateY(-3px);box-shadow:0 18px 34px -12px rgba(168,134,58,.75);}
+  .btn-outline{
+    border:1px solid var(--gold);color:var(--gold-deep);background:rgba(255,255,255,.35);
+  }
+  .btn-outline:hover{background:var(--white);transform:translateY(-3px);}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.6rem;}
+  .badge{display:flex;align-items:center;gap:.65rem;font-size:.85rem;color:var(--ink-soft);}
+  .badge svg{flex:none;}
+
+  /* Arch visual */
+  .hero-visual{position:relative;display:flex;justify-content:center;}
+  .arch-frame{
+    width:min(400px,100%);
+    aspect-ratio:4/5.2;
+    border-radius:var(--radius-arch);
+    background:
+      radial-gradient(320px 300px at 30% 20%, rgba(255,255,255,.75), transparent 60%),
+      linear-gradient(165deg,#fbdfe6 0%, var(--blush-deep) 45%, #df9fb2 100%);
+    box-shadow:var(--shadow-soft), inset 0 0 0 6px rgba(255,255,255,.5);
+    position:relative;overflow:hidden;
+  }
+  .arch-frame::before{
+    content:"";position:absolute;inset:14px;
+    border:1px solid rgba(194,161,77,.55);
+    border-radius:calc(var(--radius-arch) - 14px);
+    pointer-events:none;
+  }
+  .arch-art{position:absolute;inset:0;width:100%;height:100%;}
+  .float-card{
+    position:absolute;
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(6px);
+    border:1px solid rgba(194,161,77,.35);
+    border-radius:18px;
+    padding:.9rem 1.2rem;
+    box-shadow:var(--shadow-soft);
+    display:flex;align-items:center;gap:.8rem;
+    font-size:.85rem;color:var(--ink);
+  }
+  .float-card svg{flex:none;}
+  .fc-1{top:8%;left:-14%;animation:floaty 6s ease-in-out infinite;}
+  .fc-2{bottom:10%;right:-10%;animation:floaty 7s ease-in-out infinite reverse;}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+  .float-card strong{display:block;font-family:var(--serif);font-size:1.05rem;font-weight:600;}
+
+  /* ---------- Section scaffolding ---------- */
+  section{padding:5.5rem 0;}
+  .sec-head{text-align:center;max-width:42rem;margin:0 auto 3.5rem;}
+  .sec-eyebrow{
+    font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;font-weight:600;
+    color:var(--gold-deep);display:inline-flex;align-items:center;gap:.7rem;margin-bottom:1rem;
+  }
+  .sec-eyebrow::before,.sec-eyebrow::after{content:"";width:28px;height:1px;background:var(--gold);}
+  .sec-head h2{
+    font-family:var(--serif);font-size:clamp(2rem,4vw,2.9rem);
+    font-weight:600;line-height:1.15;margin-bottom:.9rem;
+  }
+  .sec-head p{color:var(--ink-soft);font-weight:300;}
+
+  /* ---------- Services ---------- */
+  .services{background:linear-gradient(180deg,var(--cream) 0%, #f8eef0 100%);}
+  .svc-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;
+  }
+  .svc-card{
+    background:var(--white);
+    border:1px solid rgba(194,161,77,.22);
+    border-radius:26px 26px 26px 26px;
+    padding:2.4rem 1.8rem 2.2rem;
+    text-align:center;
+    box-shadow:0 14px 34px -20px rgba(120,70,90,.22);
+    transition:transform .3s, box-shadow .3s;
+    position:relative;overflow:hidden;
+  }
+  .svc-card::before{
+    content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);
+    width:120px;height:4px;border-radius:0 0 6px 6px;
+    background:linear-gradient(90deg,var(--gold-light),var(--gold),var(--gold-light));
+    opacity:0;transition:opacity .3s;
+  }
+  .svc-card:hover{transform:translateY(-8px);box-shadow:0 24px 44px -20px rgba(120,70,90,.3);}
+  .svc-card:hover::before{opacity:1;}
+  .svc-icon{
+    width:76px;height:76px;margin:0 auto 1.4rem;
+    border-radius:999px 999px 18px 18px;
+    background:linear-gradient(165deg,var(--blush-soft),var(--blush));
+    display:grid;place-items:center;
+    box-shadow:inset 0 0 0 1px rgba(194,161,77,.3);
+    transition:transform .3s;
+  }
+  .svc-card:hover .svc-icon{transform:scale(1.06);}
+  .svc-card h3{
+    font-family:var(--serif);font-size:1.4rem;font-weight:600;margin-bottom:.6rem;
+  }
+  .svc-card p{font-size:.9rem;color:var(--ink-soft);font-weight:300;}
+  .svc-note{
+    margin-top:2.6rem;text-align:center;
+    font-family:var(--serif);font-style:italic;font-size:1.15rem;color:var(--gold-deep);
+  }
+
+  /* ---------- About / Visit ---------- */
+  .visit{background:var(--cream);}
+  .visit-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;
+  }
+  .visit-visual{position:relative;display:flex;justify-content:center;}
+  .arch-frame.v2{
+    background:
+      radial-gradient(300px 260px at 70% 25%, rgba(255,255,255,.7), transparent 60%),
+      linear-gradient(200deg,#fbe9ee 0%, var(--blush-deep) 55%, #c98ba0 100%);
+  }
+  .arch-frame.v2::after{
+    content:"";position:absolute;inset:auto 0 0 0;height:38%;
+    background:linear-gradient(180deg,transparent,rgba(168,134,58,.18));
+  }
+  .visit-content h2{
+    font-family:var(--serif);font-size:clamp(2rem,4vw,2.8rem);font-weight:600;
+    line-height:1.15;margin-bottom:1.2rem;
+  }
+  .visit-content p{color:var(--ink-soft);font-weight:300;margin-bottom:1.1rem;}
+  .visit-list{list-style:none;margin:1.8rem 0 2.2rem;display:grid;gap:1rem;}
+  .visit-list li{display:flex;gap:.9rem;align-items:flex-start;font-size:.95rem;}
+  .visit-list svg{flex:none;margin-top:.15rem;}
+  .visit-list strong{font-weight:500;}
+  .visit-list span{color:var(--ink-soft);font-weight:300;}
+
+  /* Hours */
+  .hours-card{
+    background:var(--white);
+    border:1px solid rgba(194,161,77,.3);
+    border-radius:28px;
+    padding:2.4rem 2.2rem;
+    box-shadow:var(--shadow-soft);
+  }
+  .hours-card h3{
+    font-family:var(--serif);font-size:1.6rem;font-weight:600;
+    display:flex;align-items:center;gap:.7rem;margin-bottom:1.4rem;
+  }
+  .hours-table{width:100%;border-collapse:collapse;}
+  .hours-table td{
+    padding:.65rem .2rem;border-bottom:1px dashed rgba(194,161,77,.35);
+    font-size:.95rem;
+  }
+  .hours-table tr:last-child td{border-bottom:none;}
+  .hours-table td:last-child{text-align:right;color:var(--ink-soft);}
+  .hours-table tr.today td{
+    color:var(--gold-deep);font-weight:600;
+  }
+  .hours-table tr.today td::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:.55rem;vertical-align:middle;}
+  .hours-note{
+    margin-top:1.3rem;font-size:.82rem;color:var(--ink-soft);font-weight:300;
+    display:flex;gap:.6rem;align-items:flex-start;
+  }
+  .hours-note svg{flex:none;margin-top:.2rem;}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{
+    background:
+      radial-gradient(600px 300px at 20% 0%, rgba(255,255,255,.28), transparent 60%),
+      linear-gradient(135deg,var(--blush-deep),var(--blush) 60%, var(--gold-light));
+    padding:4.5rem 0;text-align:center;
+  }
+  .cta-band h2{
+    font-family:var(--serif);font-size:clamp(2rem,4vw,2.8rem);font-weight:600;margin-bottom:1rem;
+  }
+  .cta-band p{color:var(--ink);font-weight:300;max-width:34rem;margin:0 auto 2rem;}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;}
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:linear-gradient(180deg,#453040,#372532);
+    color:#e9dbe2;
+    padding:4.5rem 0 2rem;
+    position:relative;
+  }
+  footer::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--gold-light),var(--gold),var(--gold-light));
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:3rem;margin-bottom:3rem;
+  }
+  .foot-brand .brand-text{color:#f7eef2;}
+  .foot-brand p{font-weight:300;font-size:.9rem;color:#c9b2be;margin-top:1rem;max-width:26rem;}
+  .foot-col h4{
+    font-family:var(--serif);font-size:1.25rem;font-weight:600;color:#f7eef2;
+    margin-bottom:1.1rem;
+  }
+  .foot-col ul{list-style:none;display:grid;gap:.7rem;font-size:.9rem;font-weight:300;}
+  .foot-col a{
+    color:#c9b2be;text-decoration:none;display:inline-flex;align-items:center;gap:.6rem;
+    transition:color .25s;
+  }
+  .foot-col a:hover{color:var(--gold-light);}
+  .foot-col svg{flex:none;}
+  .foot-bottom{
+    border-top:1px solid rgba(230,211,163,.18);
+    padding-top:1.6rem;
+    display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;
+    font-size:.8rem;color:#a98e9b;font-weight:300;
+  }
+  .foot-bottom .goldline{
+    font-family:var(--serif);font-style:italic;color:var(--gold-light);font-size:1rem;
+  }
+
+  /* ---------- Reveal animation ---------- */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease, transform .8s ease;}
+  .reveal.in{opacity:1;transform:none;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:940px){
+    .hero-grid{grid-template-columns:1fr;gap:3.5rem;}
+    .hero-visual{order:-1;}
+    .fc-1{left:2%;}
+    .fc-2{right:2%;}
+    .svc-grid{grid-template-columns:repeat(2,1fr);}
+    .visit-grid{grid-template-columns:1fr;gap:3rem;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:640px){
+    section{padding:4rem 0;}
+    .hero{padding:4rem 0 5rem;}
+    .svc-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;gap:2.2rem;}
+    .nav-cta{display:none;}
+    .burger{display:block;}
+    nav ul{
+      position:absolute;top:100%;left:0;right:0;
+      background:var(--cream);flex-direction:column;gap:0;
+      border-bottom:1px solid rgba(194,161,77,.3);
+      max-height:0;overflow:hidden;transition:max-height .4s ease;
+      box-shadow:0 20px 30px -20px rgba(120,70,90,.3);
+    }
+    nav ul.open{max-height:340px;}
+    nav ul li{width:100%;text-align:center;}
+    nav ul a{display:block;padding:1rem 0;border-top:1px solid rgba(194,161,77,.15);}
+    .float-card{font-size:.78rem;padding:.7rem .9rem;}
+    .hours-card{padding:1.8rem 1.4rem;}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  Walk-ins &amp; appointments welcome &nbsp;<span class="dot">&#10022;</span>&nbsp; Call us on <a href="tel:+441226270109">01226 270109</a>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21c-3.5 0-6-2.4-6-5.6C6 12 9 9.5 12 7c3 2.5 6 5 6 8.4C18 18.6 15.5 21 12 21z"/>
+          <path d="M12 7V4"/>
+          <path d="M10 4h4"/>
+        </svg>
+      </span>
+      <span class="brand-text">Glamour <em>Nails</em></span>
+    </a>
+    <nav>
+      <ul id="menu">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="tel:+441226270109">Call to Book</a>
+    <button class="burger" id="burger" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Nail Salon &middot; Wombwell, Barnsley</span>
+      <h1>Beautiful nails,<br><em>beautifully</em> done.</h1>
+      <p class="lead">Welcome to Glamour Nails — a recently refurbished salon on Wombwell High Street. From classic manicures and pedicures to acrylic and gel extensions, infills and bespoke nail art, every set is finished with care.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="tel:+441226270109">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7a2 2 0 0 1 1.7 2.05z"/></svg>
+          Call to Book
+        </a>
+        <a class="btn btn-outline" href="#services">Explore Services</a>
+      </div>
+      <div class="hero-badges">
+        <span class="badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8z"/></svg>
+          Bespoke nail art
+        </span>
+        <span class="badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-4h6v4"/></svg>
+          Recently refurbished salon
+        </span>
+        <span class="badge">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          Walk-ins welcome
+        </span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="arch-frame">
+        <svg class="arch-art" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e6d3a3"/><stop offset="1" stop-color="#a8863a"/>
+            </linearGradient>
+            <linearGradient id="gBottle" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f9e3ea"/><stop offset="1" stop-color="#d990a6"/>
+            </linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="130" fill="none" stroke="url(#gGold)" stroke-width="1.4" opacity=".7"/>
+          <circle cx="200" cy="200" r="160" fill="none" stroke="#ffffff" stroke-width="1" opacity=".5"/>
+          <!-- polish bottle -->
+          <g transform="translate(158 168)">
+            <rect x="28" y="0" width="26" height="26" rx="5" fill="url(#gGold)"/>
+            <rect x="33" y="26" width="16" height="22" rx="3" fill="#c2a14d" opacity=".85"/>
+            <path d="M8 60 a34 34 0 0 1 68 0 v72 a12 12 0 0 1 -12 12 h-44 a12 12 0 0 1 -12 -12 z" fill="url(#gBottle)"/>
+            <rect x="18" y="86" width="46" height="34" rx="8" fill="#ffffff" opacity=".35"/>
+            <ellipse cx="24" cy="70" rx="6" ry="16" fill="#ffffff" opacity=".5"/>
+          </g>
+          <!-- sparkles -->
+          <g stroke="#a8863a" stroke-width="1.6" stroke-linecap="round" fill="none">
+            <path d="M92 120 v22 M81 131 h22"/>
+            <path d="M310 96 v16 M302 104 h16"/>
+            <path d="M300 300 v20 M290 310 h20"/>
+            <path d="M104 320 v14 M97 327 h14"/>
+          </g>
+          <g fill="#ffffff" opacity=".8">
+            <circle cx="140" cy="90" r="3"/>
+            <circle cx="272" cy="140" r="2.6"/>
+            <circle cx="320" cy="230" r="3.2"/>
+            <circle cx="88" cy="230" r="2.4"/>
+            <circle cx="240" cy="400" r="2.8"/>
+          </g>
+          <!-- arch line -->
+          <path d="M80 470 v-60 a120 120 0 0 1 240 0 v60" fill="none" stroke="url(#gGold)" stroke-width="1.6" opacity=".8"/>
+        </svg>
+      </div>
+      <div class="float-card fc-1">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1 4H9z"/><path d="M9 7h6l2 6a5 5 0 0 1-10 0z"/></svg>
+        <span><strong>Gel &amp; Acrylic</strong>Extensions &amp; infills</span>
+      </div>
+      <div class="float-card fc-2">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="10" height="14" rx="4"/><path d="M9 17v4"/><path d="M6 21h6"/></svg>
+        <span><strong>Wide Colour Range</strong>Something for everyone</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-eyebrow">Our Services</span>
+      <h2>Treatments to suit every style</h2>
+      <p>Whatever the occasion — or no occasion at all — our treatments are tailored to you, with a wide colour selection to choose from.</p>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc-card reveal">
+        <div class="svc-icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 3h10l-1.2 5H8.2z"/><path d="M8.2 8h7.6L18 15a6 6 0 0 1-12 0z"/><path d="M12 21v-3"/>
+          </svg>
+        </div>
+        <h3>Manicures</h3>
+        <p>Classic, tidy and elegant — shaped, buffed and finished to perfection, with your choice of colour from our wide selection.</p>
+      </div>
+
+      <div class="svc-card reveal">
+        <div class="svc-icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v9a3 3 0 0 1-6 0z"/><path d="M12 13v7"/><path d="M9 21h6"/>
+          </svg>
+        </div>
+        <h3>Pedicures</h3>
+        <p>Relax and restore — leave with feet feeling refreshed and toenails beautifully groomed and polished.</p>
+      </div>
+
+      <div class="svc-card reveal">
+        <div class="svc-icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="7" width="4" height="12" rx="2"/><rect x="14" y="4" width="4" height="15" rx="2"/><path d="M4 19h16"/><path d="M16 4v0"/>
+          </svg>
+        </div>
+        <h3>Acrylic Nails</h3>
+        <p>Durable, sculpted acrylic sets and extensions built for length and strength, finished in the shape and shade you love.</p>
+      </div>
+
+      <div class="svc-card reveal">
+        <div class="svc-icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3c2 4 5 6.5 5 10a5 5 0 0 1-10 0c0-3.5 3-6 5-10z"/><path d="M10 14a2.5 2.5 0 0 0 2 2.4"/>
+          </svg>
+        </div>
+        <h3>Gel Nails &amp; Extensions</h3>
+        <p>Glossy, long-lasting gel finishes and gel extensions for a smooth, high-shine look that carries you through the week.</p>
+      </div>
+
+      <div class="svc-card reveal">
+        <div class="svc-icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="13" r="8"/><circle cx="12" cy="13" r="4.5"/><path d="M12 5V2"/><path d="M14 2h-4"/>
+          </svg>
+        </div>
+        <h3>Infills</h3>
+        <p>Keep your extensions looking fresh between full sets — neat, seamless infills that restore that just-done feeling.</p>
+      </div>
+
+      <div class="svc-card reveal">
+        <div class="svc-icon">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2l1.8 3.7 4.1.6-3 2.9.7 4.1-3.6-1.9-3.6 1.9.7-4.1-3-2.9 4.1-.6z"/><path d="M8 15.5l-2.5 5.5M16 15.5l2.5 5.5"/><path d="M6.5 21h11"/>
+          </svg>
+        </div>
+        <h3>Bespoke Nail Art</h3>
+        <p>From subtle accents to statement designs — nail art created around your ideas, with a wide colour palette to play with.</p>
+      </div>
+    </div>
+
+    <p class="svc-note reveal">Not sure what you're after? Pop in and see us — walk-ins are always welcome.</p>
+  </div>
+</section>
+
+<!-- ================= ABOUT / VISIT ================= -->
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div class="visit-visual reveal">
+      <div class="arch-frame v2">
+        <svg class="arch-art" viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="gGold2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e6d3a3"/><stop offset="1" stop-color="#a8863a"/>
+            </linearGradient>
+          </defs>
+          <!-- mirror / vanity arch -->
+          <path d="M120 420 v-140 a80 80 0 0 1 160 0 v140 z" fill="#ffffff" opacity=".35"/>
+          <path d="M120 420 v-140 a80 80 0 0 1 160 0 v140" fill="none" stroke="url(#gGold2)" stroke-width="2.5"/>
+          <!-- hand with polished nail -->
+          <g transform="translate(196 250)" fill="#f3c9d5" stroke="#c98ba0" stroke-width="1.2">
+            <path d="M0 120 v-70 a10 10 0 0 1 20 0 v-30 a9 9 0 0 1 18 0 v-14 a9 9 0 0 1 18 0 v22 a9 9 0 0 1 18 0 v92 z"/>
+          </g>
+          <g fill="#a8863a">
+            <ellipse cx="206" cy="256" rx="6" ry="7"/>
+            <ellipse cx="224" cy="240" rx="6" ry="7"/>
+            <ellipse cx="242" cy="234" rx="6" ry="7"/>
+            <ellipse cx="260" cy="246" rx="6" ry="7"/>
+          </g>
+          <!-- sparkles -->
+          <g stroke="#a8863a" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".9">
+            <path d="M96 110 v20 M86 120 h20"/>
+            <path d="M304 130 v18 M295 139 h18"/>
+            <path d="M286 380 v16 M278 388 h16"/>
+          </g>
+          <g fill="#ffffff" opacity=".85">
+            <circle cx="150" cy="80" r="3"/>
+            <circle cx="266" cy="86" r="2.6"/>
+            <circle cx="92" cy="300" r="2.6"/>
+            <circle cx="316" cy="250" r="3"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <div class="visit-content reveal" id="hours">
+      <span class="sec-eyebrow" style="margin-bottom:.8rem;">About &amp; Visit</span>
+      <h2>Your local salon on Wombwell High Street</h2>
+      <p>Glamour Nails is a friendly nail salon right in the heart of Wombwell. We've recently refurbished the salon to create a calm, comfortable space where you can sit back, unwind and leave with nails you'll love showing off.</p>
+      <p>Whether you're booking ahead or passing by on the day, we keep things simple — <strong>walk-ins and appointments are both welcome</strong>.</p>
+      <ul class="visit-list">
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span><strong>Find us at</strong> 93 High Street, Wombwell, Barnsley S73 8HS</span>
+        </li>
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7a2 2 0 0 1 1.7 2.05z"/></svg>
+          <span><strong>Call us on</strong> <a href="tel:+441226270109" style="text-decoration:none;color:var(--gold-deep);">01226 270109</a> to book your visit</span>
+        </li>
+        <li>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 4V2M16 4V2"/><path d="M9 14l2 2 4-4"/></svg>
+          <span><strong>Walk-ins welcome</strong> — appointments available too</span>
+        </li>
+      </ul>
+
+      <div class="hours-card">
+        <h3>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          Opening Hours
+        </h3>
+        <table class="hours-table" id="hoursTable">
+          <tr data-day="1"><td>Monday</td><td>9:00 – 18:00</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>9:00 – 18:00</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>9:00 – 18:00</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>9:00 – 18:00</td></tr>
+          <tr data-day="5"><td>Friday</td><td>9:00 – 18:00</td></tr>
+          <tr data-day="6"><td>Saturday</td><td>9:00 – 18:00</td></tr>
+          <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <p class="hours-note">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a8863a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01"/><path d="M12 12v4"/></svg>
+          Walk-ins are welcome during opening hours; calling ahead helps us reserve your spot.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA BAND ================= -->
+<section class="cta-band">
+  <div class="wrap reveal">
+    <h2>Ready for your next set?</h2>
+    <p>Give us a call to book your appointment, or simply drop in while you're out and about on High Street.</p>
+    <div class="cta-actions">
+      <a class="btn btn-gold" href="tel:+441226270109">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7a2 2 0 0 1 1.7 2.05z"/></svg>
+        01226 270109
+      </a>
+      <a class="btn btn-outline" style="background:rgba(255,255,255,.5);" href="mailto:mabelgt303@gmail.com?subject=Booking%20enquiry%20—%20Glamour%20Nails">Email Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21c-3.5 0-6-2.4-6-5.6C6 12 9 9.5 12 7c3 2.5 6 5 6 8.4C18 18.6 15.5 21 12 21z"/>
+              <path d="M12 7V4"/><path d="M10 4h4"/>
+            </svg>
+          </span>
+          <span class="brand-text">Glamour <em>Nails</em></span>
+        </a>
+        <p>A recently refurbished nail salon in the heart of Wombwell — manicures, pedicures, acrylic &amp; gel nails, infills and bespoke nail art. Walk-ins and appointments welcome.</p>
+      </div>
+
+      <div class="foot-col">
+        <h4>Opening Hours</h4>
+        <ul>
+          <li>Monday – Saturday &middot; 9:00 – 18:00</li>
+          <li>Sunday &middot; Closed</li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=93+High+Street%2C+Wombwell%2C+Barnsley+S73+8HS" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              93 High Street, Wombwell,<br>Barnsley S73 8HS
+            </a>
+          </li>
+          <li>
+            <a href="tel:+441226270109">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7a2 2 0 0 1 1.7 2.05z"/></svg>
+              01226 270109
+            </a>
+          </li>
+          <li>
+            <a href="mailto:mabelgt303@gmail.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              mabelgt303@gmail.com
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span class="goldline">Beautiful nails, beautifully done.</span>
+      <span>&copy; <span id="year"></span> Glamour Nails, Wombwell, Barnsley. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile menu
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('menu');
+  burger.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+  }));
+
+  // Highlight today's hours
+  (function () {
+    const day = new Date().getDay();
+    const row = document.querySelector('#hoursTable tr[data-day="' + day + '"]');
+    if (row) row.classList.add('today');
+  })();
+
+  // Scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anna's Nails — Family-Run Nail Salon in Scunthorpe</title>
+<meta name="description" content="Anna's Nails is a family-run nail salon on Ashby High Street, Scunthorpe. Manicures, pedicures, acrylics, gel polish, dip powder and nail art for ladies and gentlemen. Walk-ins and appointments welcome.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --coral:#ff6f5e;
+    --coral-dark:#e85a49;
+    --peach:#ffd9c2;
+    --peach-soft:#fff1e7;
+    --teal:#0d5c54;
+    --teal-deep:#0a473f;
+    --cream:#fff8f1;
+    --ink:#33302e;
+    --ink-soft:#6f6a66;
+    --white:#ffffff;
+    --radius-lg:28px;
+    --radius-md:20px;
+    --shadow:0 10px 30px rgba(13,92,84,.10);
+    --shadow-hover:0 16px 40px rgba(13,92,84,.16);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Poppins',sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  img,svg{display:block;}
+  a{color:inherit;}
+
+  /* ---------- layout helpers ---------- */
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+  section{position:relative;}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,248,241,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(13,92,84,.08);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    height:72px;gap:16px;
+  }
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
+  .brand-mark{
+    width:44px;height:44px;border-radius:14px;
+    background:linear-gradient(135deg,var(--coral),#ff9b7e);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 6px 14px rgba(255,111,94,.35);
+    flex:none;
+  }
+  .brand-text{display:flex;flex-direction:column;line-height:1.15;}
+  .brand-name{font-weight:800;font-size:1.05rem;color:var(--teal-deep);letter-spacing:.2px;}
+  .brand-tag{font-size:.68rem;color:var(--ink-soft);font-weight:500;letter-spacing:.6px;text-transform:uppercase;}
+  nav.links{display:flex;align-items:center;gap:26px;}
+  nav.links a{
+    text-decoration:none;font-weight:600;font-size:.92rem;color:var(--teal-deep);
+    transition:color .2s;
+  }
+  nav.links a:hover{color:var(--coral);}
+  .nav-call{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--teal);color:#fff;text-decoration:none;
+    padding:10px 18px;border-radius:999px;font-weight:600;font-size:.9rem;
+    box-shadow:0 6px 16px rgba(13,92,84,.25);
+    transition:transform .2s, background .2s;
+    white-space:nowrap;
+  }
+  .nav-call:hover{background:var(--teal-deep);transform:translateY(-1px);}
+  .menu-btn{
+    display:none;background:none;border:none;cursor:pointer;padding:8px;
+    border-radius:12px;
+  }
+  .menu-btn:hover{background:var(--peach-soft);}
+
+  /* ---------- hero ---------- */
+  .hero{padding:72px 0 90px;overflow:hidden;}
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;
+    position:relative;z-index:2;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--peach);color:var(--teal-deep);
+    font-weight:600;font-size:.82rem;letter-spacing:.4px;
+    padding:8px 16px;border-radius:999px;margin-bottom:20px;
+  }
+  h1{
+    font-size:clamp(2.1rem,4.6vw,3.4rem);
+    font-weight:800;color:var(--teal-deep);
+    line-height:1.15;letter-spacing:-.5px;margin-bottom:18px;
+  }
+  h1 .accent{color:var(--coral);}
+  .hero-sub{
+    font-size:1.05rem;color:var(--ink-soft);max-width:520px;margin-bottom:30px;
+  }
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:26px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:14px 26px;border-radius:999px;font-weight:700;font-size:.95rem;
+    text-decoration:none;transition:transform .2s, box-shadow .2s, background .2s;
+  }
+  .btn-primary{
+    background:var(--coral);color:#fff;
+    box-shadow:0 10px 24px rgba(255,111,94,.4);
+  }
+  .btn-primary:hover{background:var(--coral-dark);transform:translateY(-2px);}
+  .btn-secondary{
+    background:var(--white);color:var(--teal-deep);
+    border:2px solid rgba(13,92,84,.15);
+    box-shadow:var(--shadow);
+  }
+  .btn-secondary:hover{border-color:var(--teal);transform:translateY(-2px);}
+  .hero-notes{display:flex;gap:22px;flex-wrap:wrap;}
+  .hero-note{display:flex;align-items:center;gap:9px;font-size:.88rem;font-weight:600;color:var(--teal-deep);}
+  .hero-note svg{flex:none;}
+
+  .hero-art{position:relative;display:flex;justify-content:center;}
+  .blob{
+    position:absolute;z-index:0;pointer-events:none;
+  }
+  .blob-1{width:460px;height:460px;top:-40px;right:-80px;}
+  .blob-2{width:300px;height:300px;bottom:-70px;left:-60px;}
+  .hero-card{
+    position:relative;z-index:2;
+    background:var(--white);border-radius:var(--radius-lg);
+    box-shadow:var(--shadow-hover);
+    padding:34px 30px;max-width:360px;width:100%;
+  }
+  .hero-card h3{font-size:1.05rem;color:var(--teal-deep);font-weight:700;margin-bottom:14px;}
+  .hero-card ul{list-style:none;display:flex;flex-direction:column;gap:12px;}
+  .hero-card li{display:flex;align-items:center;gap:10px;font-size:.9rem;color:var(--ink);}
+  .hero-card li svg{flex:none;}
+  .hero-card .divider{height:1px;background:rgba(13,92,84,.1);margin:16px 0;}
+  .hero-card .walkin{
+    display:flex;align-items:center;gap:10px;
+    background:var(--peach-soft);border-radius:14px;padding:12px 14px;
+    font-size:.85rem;font-weight:600;color:var(--teal-deep);
+  }
+
+  /* ---------- section headings ---------- */
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 46px;}
+  .sec-head .kicker{
+    display:inline-block;background:var(--peach);color:var(--teal-deep);
+    font-weight:700;font-size:.78rem;letter-spacing:1.4px;text-transform:uppercase;
+    padding:7px 18px;border-radius:999px;margin-bottom:16px;
+  }
+  h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800;color:var(--teal-deep);letter-spacing:-.4px;line-height:1.2;margin-bottom:12px;}
+  .sec-head p{color:var(--ink-soft);font-size:.98rem;}
+
+  /* ---------- services ---------- */
+  .services{padding:80px 0;}
+  .services-band{
+    position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;
+  }
+  .svc-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+    position:relative;z-index:1;
+  }
+  .svc-card{
+    background:var(--white);border-radius:var(--radius-lg);
+    padding:30px 26px;box-shadow:var(--shadow);
+    transition:transform .25s, box-shadow .25s;
+    border:1px solid rgba(13,92,84,.06);
+  }
+  .svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+  .svc-icon{
+    width:56px;height:56px;border-radius:18px;
+    display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  }
+  .svc-icon.coral{background:#ffe6e0;color:var(--coral-dark);}
+  .svc-icon.teal{background:#dff0ec;color:var(--teal);}
+  .svc-icon.peach{background:var(--peach);color:#c25a3a;}
+  .svc-card h3{font-size:1.08rem;font-weight:700;color:var(--teal-deep);margin-bottom:8px;}
+  .svc-card p{font-size:.9rem;color:var(--ink-soft);}
+
+  .svc-strip{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+    margin-top:24px;position:relative;z-index:1;
+  }
+  .strip-card{
+    display:flex;align-items:center;gap:16px;
+    background:linear-gradient(135deg,var(--teal),var(--teal-deep));
+    color:#fff;border-radius:var(--radius-lg);padding:24px 26px;
+    box-shadow:0 12px 28px rgba(13,92,84,.25);
+  }
+  .strip-card svg{flex:none;color:#ffb9a6;}
+  .strip-card div strong{display:block;font-weight:700;font-size:.95rem;}
+  .strip-card div span{font-size:.82rem;opacity:.85;}
+
+  /* ---------- visit ---------- */
+  .visit{padding:80px 0 90px;}
+  .visit-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:32px;
+    position:relative;z-index:1;
+  }
+  .visit-card{
+    background:var(--white);border-radius:var(--radius-lg);
+    box-shadow:var(--shadow);padding:36px 34px;
+    border:1px solid rgba(13,92,84,.06);
+  }
+  .visit-card h3{
+    display:flex;align-items:center;gap:12px;
+    font-size:1.25rem;font-weight:800;color:var(--teal-deep);margin-bottom:22px;
+  }
+  .visit-card h3 .icon-chip{
+    width:44px;height:44px;border-radius:14px;background:var(--peach-soft);
+    display:flex;align-items:center;justify-content:center;color:var(--coral);flex:none;
+  }
+  .hours-table{width:100%;border-collapse:collapse;}
+  .hours-table td{
+    padding:13px 4px;font-size:.95rem;
+    border-bottom:1px dashed rgba(13,92,84,.14);
+  }
+  .hours-table tr:last-child td{border-bottom:none;}
+  .hours-table td:first-child{font-weight:600;color:var(--teal-deep);}
+  .hours-table td:last-child{text-align:right;color:var(--ink-soft);font-weight:500;}
+  .hours-table .closed{color:var(--coral);font-weight:600;}
+  .open-note{
+    margin-top:18px;display:flex;align-items:flex-start;gap:10px;
+    background:var(--peach-soft);border-radius:14px;padding:13px 16px;
+    font-size:.85rem;color:var(--teal-deep);font-weight:500;
+  }
+  .open-note svg{flex:none;margin-top:2px;color:var(--coral);}
+  .addr-name{font-weight:700;color:var(--teal-deep);font-size:1.05rem;margin-bottom:6px;}
+  .addr-line{color:var(--ink-soft);font-size:.95rem;margin-bottom:6px;}
+  .contact-lines{margin-top:22px;display:flex;flex-direction:column;gap:12px;}
+  .contact-line{
+    display:flex;align-items:center;gap:12px;text-decoration:none;
+    font-weight:600;font-size:.95rem;color:var(--teal-deep);
+    background:var(--cream);border-radius:14px;padding:13px 16px;
+    transition:background .2s, transform .2s;
+    border:1px solid rgba(13,92,84,.08);
+  }
+  .contact-line:hover{background:var(--peach-soft);transform:translateX(3px);}
+  .contact-line svg{flex:none;color:var(--coral);}
+  .contact-line .lbl{display:block;font-size:.72rem;font-weight:500;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.8px;}
+
+  /* ---------- footer ---------- */
+  footer{
+    background:var(--teal-deep);color:#eaf4f1;
+    padding:60px 0 30px;position:relative;overflow:hidden;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;
+    position:relative;z-index:1;margin-bottom:44px;
+  }
+  .foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:16px;}
+  .foot-brand .brand-name{color:#fff;}
+  .foot-brand .brand-tag{color:#bcd8d0;}
+  footer p, footer a, footer li{font-size:.9rem;color:#cfe2dc;}
+  .foot-about{max-width:340px;}
+  footer h4{color:#fff;font-size:.95rem;font-weight:700;margin-bottom:16px;letter-spacing:.4px;}
+  footer ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+  footer ul a{text-decoration:none;transition:color .2s;display:inline-flex;align-items:center;gap:9px;}
+  footer ul a:hover{color:#ffb9a6;}
+  footer ul a svg{flex:none;color:#8fb8ae;}
+  .foot-hours li{display:flex;justify-content:space-between;gap:16px;border-bottom:1px dashed rgba(255,255,255,.12);padding-bottom:9px;}
+  .foot-hours li span:last-child{color:#fff;font-weight:500;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);
+    padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    position:relative;z-index:1;font-size:.82rem;color:#9dbcb3;
+  }
+
+  .footer-blob{position:absolute;pointer-events:none;opacity:.5;}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:960px){
+    .svc-grid{grid-template-columns:repeat(2,1fr);}
+    .svc-strip{grid-template-columns:1fr;}
+    .hero-grid{grid-template-columns:1fr;gap:40px;}
+    .hero-art{order:-1;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:680px){
+    nav.links{display:none;}
+    .nav-call span{display:none;}
+    .nav-call{padding:11px;}
+    .svc-grid{grid-template-columns:1fr;}
+    .visit-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero{padding:48px 0 64px;}
+    .services,.visit{padding:56px 0;}
+    .hero-card{max-width:100%;}
+    .blob-1{width:320px;height:320px;right:-120px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ======= HEADER ======= -->
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="brand-mark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 3h6v4a3 3 0 0 1-3 3 3 3 0 0 1-3-3V3z"/>
+          <path d="M12 10v8"/>
+          <rect x="9.5" y="18" width="5" height="3" rx="1"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Anna's Nails</span>
+        <span class="brand-tag">Nail Salon · Scunthorpe</span>
+      </span>
+    </a>
+    <nav class="links">
+      <a href="#services">Services</a>
+      <a href="#visit">Visit Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-call" href="tel:+441724859185">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>01724 859185</span>
+    </a>
+  </div>
+</header>
+
+<!-- ======= HERO ======= -->
+<section class="hero" id="top">
+  <svg class="blob blob-1" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#ffd9c2" d="M46.9,-63.6C60.1,-54.9,69.3,-40.3,74.5,-24.3C79.7,-8.3,80.9,9.1,74.9,23.9C68.9,38.7,55.6,50.9,41.1,59.5C26.6,68.1,10.9,73.1,-4.7,72.5C-20.3,71.9,-35.8,65.6,-48.6,55.3C-61.4,45,-71.5,30.6,-75.1,14.6C-78.7,-1.4,-75.8,-19,-67,-32.7C-58.2,-46.4,-43.9,-56.2,-29.4,-64.1C-14.9,-72,-0.2,-78,13.9,-76.2C28,-74.4,33.7,-72.3,46.9,-63.6Z" transform="translate(100 100)"/>
+  </svg>
+  <svg class="blob blob-2" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#0d5c54" opacity="0.12" d="M42.7,-58.9C55.8,-50.5,66.7,-38.2,72.3,-23.4C77.9,-8.6,78.2,8.7,72,23.4C65.8,38.1,53.1,50.2,38.7,58.9C24.3,67.6,8.2,72.9,-8.1,72.4C-24.4,71.9,-40.9,65.6,-53.4,54.5C-65.9,43.4,-74.4,27.5,-76.1,10.7C-77.8,-6.1,-72.7,-23.7,-62.1,-36.2C-51.5,-48.7,-35.4,-56.1,-20.1,-62.4C-4.8,-68.7,9.6,-74,23.4,-71.7C37.2,-69.4,29.6,-67.3,42.7,-58.9Z" transform="translate(100 100)"/>
+  </svg>
+
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+        </svg>
+        Family-run &amp; welcoming
+      </span>
+      <h1>Beautiful nails, done with care at <span class="accent">Anna's Nails</span></h1>
+      <p class="hero-sub">A friendly, family-run nail salon on Ashby High Street in Scunthorpe. From manicures and pedicures to acrylics, gel polish, dip powder and nail art — for ladies and gentlemen, walk-ins and appointments alike.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="tel:+441724859185">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          Call the salon
+        </a>
+        <a class="btn btn-secondary" href="mailto:quangnguyen1410@icloud.com">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-10 6L2 7"/>
+          </svg>
+          Email us
+        </a>
+      </div>
+      <div class="hero-notes">
+        <span class="hero-note">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--coral)">
+            <circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+          </svg>
+          Walk-ins welcome
+        </span>
+        <span class="hero-note">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--coral)">
+            <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+          </svg>
+          Appointments available
+        </span>
+        <span class="hero-note">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--coral)">
+            <path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h.01"/><path d="M9 12h.01"/><path d="M9 15h.01"/><path d="M9 18h.01"/>
+          </svg>
+          On Ashby High Street
+        </span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <svg class="blob" style="width:340px;height:340px;top:-30px;left:50%;transform:translateX(-50%);z-index:0;" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <path fill="#ff6f5e" opacity="0.16" d="M52.7,-67.3C66.7,-58.5,76.4,-42.6,80.1,-25.7C83.8,-8.8,81.5,9.1,74.2,24.1C66.9,39.1,54.6,51.2,40.6,59.9C26.6,68.6,10.9,73.9,-5.2,73.2C-21.3,72.5,-37.8,65.8,-50.9,54.8C-64,43.8,-73.7,28.5,-76.5,12C-79.3,-4.5,-75.2,-22.2,-65.3,-35.5C-55.4,-48.8,-39.7,-57.7,-24.3,-65.5C-8.9,-73.3,6.2,-80,21.2,-77.5C36.2,-75,38.7,-76.1,52.7,-67.3Z" transform="translate(100 100)"/>
+      </svg>
+      <div class="hero-card">
+        <h3>At the salon</h3>
+        <ul>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            263 Ashby High Street, Scunthorpe DN16 2SD
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            01724 859185
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--coral)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            quangnguyen1410@icloud.com
+          </li>
+        </ul>
+        <div class="divider"></div>
+        <div class="walkin">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          Open Mon–Fri 9:00–18:00 · Sat 9:00–17:30
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= SERVICES ======= -->
+<section class="services" id="services">
+  <div class="services-band">
+    <svg class="blob" style="width:380px;height:380px;left:-140px;top:60px;" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#ffd9c2" opacity="0.55" d="M50.3,-66.5C64.6,-58.2,75.1,-43.2,79.7,-26.5C84.3,-9.8,83,8.6,76.2,24.4C69.4,40.2,57.1,53.4,42.4,62.2C27.7,71,10.6,75.4,-6.1,73.9C-22.8,72.4,-39.1,65,-51.9,53.4C-64.7,41.8,-74,26,-76.6,8.9C-79.2,-8.2,-75.1,-26.6,-64.8,-40.1C-54.5,-53.6,-38,-62.2,-22.2,-69.3C-6.4,-76.4,8.7,-82,23.4,-78.9C38.1,-75.8,36,-74.8,50.3,-66.5Z" transform="translate(100 100)"/>
+    </svg>
+    <svg class="blob" style="width:300px;height:300px;right:-100px;bottom:-40px;" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#0d5c54" opacity="0.08" d="M45.7,-62.4C58.9,-54.2,69.1,-41,74.6,-25.6C80.1,-10.2,80.9,7.4,74.7,22.3C68.5,37.2,55.3,49.4,40.6,58.1C25.9,66.8,9.7,72,-6.4,71.1C-22.5,70.2,-38.5,63.2,-50.9,52C-63.3,40.8,-72.1,25.4,-74.2,9.1C-76.3,-7.2,-71.7,-24.4,-61.4,-36.9C-51.1,-49.4,-35.1,-57.2,-20,-64.5C-4.9,-71.8,9.3,-70.6,45.7,-62.4Z" transform="translate(100 100)" transform-origin="100 100"/>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Our Services</span>
+      <h2>Something for every set of hands</h2>
+      <p>Classic care, lasting colour and creative designs — all in a relaxed, family-run salon.</p>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-icon coral">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v6a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        </div>
+        <h3>Manicures</h3>
+        <p>Tidy, shaped and cared-for nails with all the finishing touches, tailored to you.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon teal">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h6v6a3 3 0 0 1-3 3 3 3 0 0 1-3-3V3z"/><path d="M7 12v9"/><path d="M14 3h6v6a3 3 0 0 1-3 3 3 3 0 0 1-3-3V3z"/><path d="M17 12v9"/></svg>
+        </div>
+        <h3>Pedicures</h3>
+        <p>Put your feet first — a comfortable, refreshing treatment from soak to polish.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon peach">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/><path d="m4.9 6.6 7.1 5.4 7.1-5.4"/></svg>
+        </div>
+        <h3>Acrylic Nails</h3>
+        <p>Strong, sculpted length and shape, built neatly and finished your way.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon peach">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="m8.5 6 7 0"/><path d="M9 6 6 14a6 6 0 0 0 12 0l-3-8"/><path d="M9 13h6"/></svg>
+        </div>
+        <h3>Regular &amp; Gel Polish</h3>
+        <p>Classic colour or a glossy gel finish that keeps its shine well beyond the salon.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon teal">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18"/><circle cx="12" cy="12" r="4"/><path d="M12 8v8"/></svg>
+        </div>
+        <h3>Dip Powder</h3>
+        <p>Durable dip powder colour with a smooth, even finish — no lengthy drying time.</p>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon coral">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 19 7-7 3 3-7 7-3-3z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="m2 2 7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+        </div>
+        <h3>Nail Designs &amp; Art</h3>
+        <p>From subtle accents to full designs — creative nail art to suit any occasion.</p>
+      </div>
+    </div>
+
+    <div class="svc-strip">
+      <div class="strip-card">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+        <div>
+          <strong>A wide colour range</strong>
+          <span>Shades to match every mood and season</span>
+        </div>
+      </div>
+      <div class="strip-card">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <div>
+          <strong>Ladies &amp; gentlemen</strong>
+          <span>Everyone is welcome at our salon</span>
+        </div>
+      </div>
+      <div class="strip-card">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
+        <div>
+          <strong>Walk-ins &amp; appointments</strong>
+          <span>Drop in, or book ahead by phone or email</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= VISIT ======= -->
+<section class="visit" id="visit">
+  <svg class="blob" style="width:420px;height:420px;right:-160px;top:-80px;" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#ff6f5e" opacity="0.10" d="M52.7,-67.3C66.7,-58.5,76.4,-42.6,80.1,-25.7C83.8,-8.8,81.5,9.1,74.2,24.1C66.9,39.1,54.6,51.2,40.6,59.9C26.6,68.6,10.9,73.9,-5.2,73.2C-21.3,72.5,-37.8,65.8,-50.9,54.8C-64,43.8,-73.7,28.5,-76.5,12C-79.3,-4.5,-75.2,-22.2,-65.3,-35.5C-55.4,-48.8,-39.7,-57.7,-24.3,-65.5C-8.9,-73.3,6.2,-80,21.2,-77.5C36.2,-75,38.7,-76.1,52.7,-67.3Z" transform="translate(100 100)"/>
+  </svg>
+
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Visit Us</span>
+      <h2>Find us on Ashby High Street</h2>
+      <p>Pop in while you're out and about, or get in touch to arrange a time that suits you.</p>
+    </div>
+
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>
+          <span class="icon-chip">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </span>
+          Opening Hours
+        </h3>
+        <table class="hours-table">
+          <tr><td>Monday – Friday</td><td>9:00 – 18:00</td></tr>
+          <tr><td>Saturday</td><td>9:00 – 17:30</td></tr>
+          <tr><td>Sunday</td><td class="closed">Closed</td></tr>
+        </table>
+        <div class="open-note">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+          Walk-ins are welcome during opening hours, and appointments can be arranged by phone or email.
+        </div>
+      </div>
+
+      <div class="visit-card">
+        <h3>
+          <span class="icon-chip">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          Where to Find Us
+        </h3>
+        <p class="addr-name">Anna's Nails</p>
+        <p class="addr-line">263 Ashby High Street<br>Scunthorpe DN16 2SD</p>
+        <div class="contact-lines">
+          <a class="contact-line" href="tel:+441724859185">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span><span class="lbl">Phone</span>01724 859185</span>
+          </a>
+          <a class="contact-line" href="mailto:quangnguyen1410@icloud.com">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            <span><span class="lbl">Email</span>quangnguyen1410@icloud.com</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======= FOOTER ======= -->
+<footer id="contact">
+  <svg class="footer-blob" style="width:360px;height:360px;top:-120px;right:-120px;" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#ff6f5e" opacity="0.14" d="M50.3,-66.5C64.6,-58.2,75.1,-43.2,79.7,-26.5C84.3,-9.8,83,8.6,76.2,24.4C69.4,40.2,57.1,53.4,42.4,62.2C27.7,71,10.6,75.4,-6.1,73.9C-22.8,72.4,-39.1,65,-51.9,53.4C-64.7,41.8,-74,26,-76.6,8.9C-79.2,-8.2,-75.1,-26.6,-64.8,-40.1C-54.5,-53.6,-38,-62.2,-22.2,-69.3C-6.4,-76.4,8.7,-82,23.4,-78.9C38.1,-75.8,36,-74.8,50.3,-66.5Z" transform="translate(100 100)"/>
+  </svg>
+  <svg class="footer-blob" style="width:280px;height:280px;bottom:-110px;left:-90px;" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#ffd9c2" opacity="0.12" d="M45.7,-62.4C58.9,-54.2,69.1,-41,74.6,-25.6C80.1,-10.2,80.9,7.4,74.7,22.3C68.5,37.2,55.3,49.4,40.6,58.1C25.9,66.8,9.7,72,-6.4,71.1C-22.5,70.2,-38.5,63.2,-50.9,52C-63.3,40.8,-72.1,25.4,-74.2,9.1C-76.3,-7.2,-71.7,-24.4,-61.4,-36.9C-51.1,-49.4,-35.1,-57.2,-20,-64.5C-4.9,-71.8,9.3,-70.6,45.7,-62.4Z" transform="translate(100 100)"/>
+  </svg>
+
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <div class="foot-brand">
+          <span class="brand-mark">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 3h6v4a3 3 0 0 1-3 3 3 3 0 0 1-3-3V3z"/>
+              <path d="M12 10v8"/>
+              <rect x="9.5" y="18" width="5" height="3" rx="1"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name">Anna's Nails</span>
+            <span class="brand-tag">Nail Salon · Scunthorpe</span>
+          </span>
+        </div>
+        <p>A family-run nail salon on Ashby High Street, Scunthorpe — offering manicures, pedicures, acrylics, gel polish, dip powder and nail art in a warm, welcoming setting.</p>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>
+            <a href="tel:+441724859185">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              01724 859185
+            </a>
+          </li>
+          <li>
+            <a href="mailto:quangnguyen1410@icloud.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              quangnguyen1410@icloud.com
+            </a>
+          </li>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=263+Ashby+High+Street+Scunthorpe+DN16+2SD" target="_blank" rel="noopener">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              263 Ashby High Street, Scunthorpe DN16 2SD
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Opening Hours</h4>
+        <ul class="foot-hours">
+          <li><span>Mon – Fri</span><span>9:00 – 18:00</span></li>
+          <li><span>Saturday</span><span>9:00 – 17:30</span></li>
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© <span id="year">2027</span> Anna's Nails. All rights reserved.</span>
+      <span>Family-run nail salon in Scunthorpe</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

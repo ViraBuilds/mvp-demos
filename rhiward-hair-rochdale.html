@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RhiWard Hair | Hair Salon in Rochdale</title>
+  <meta name="description" content="RhiWard Hair in Rochdale, run by Rhi and Niall. Precision cutting, full-head highlights, balayage, and personalised consultations at 513 Bury Road, OL11 4DG.">
+  <style>
+    :root {
+      --bg: #faf7f4;
+      --bg-alt: #f3ede7;
+      --surface: #ffffff;
+      --ink: #2b221e;
+      --ink-muted: #675850;
+      --accent: #b87052;
+      --accent-dark: #945338;
+      --accent-soft: #e9d5ca;
+      --border: #e4d9cf;
+      --shadow: 0 12px 32px rgba(43, 34, 30, 0.06);
+      --radius: 14px;
+      --font-serif: Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 247, 244, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      display: grid;
+      place-items: center;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+    }
+
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-link {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--accent-dark);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.94rem;
+      font-weight: 500;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      background: linear-gradient(135deg, #c27b5d, var(--accent-dark));
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .mobile-nav {
+      display: none;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      padding: 16px 24px 22px;
+    }
+
+    .mobile-nav.is-open {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .mobile-nav .nav-link {
+      padding: 6px 0;
+      font-size: 1rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 56px 0 72px;
+      position: relative;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent-dark);
+      margin-bottom: 16px;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 5vw, 3.35rem);
+      font-weight: 500;
+      line-height: 1.15;
+      margin: 0 0 20px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero h1 span {
+      color: var(--accent-dark);
+      font-style: italic;
+    }
+
+    .hero-copy {
+      font-size: 1.05rem;
+      color: var(--ink-muted);
+      max-width: 54ch;
+      margin: 0 0 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-card {
+      background: linear-gradient(155deg, #ffffff 0%, var(--bg-alt) 100%);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 28px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 18px;
+    }
+
+    .hero-emblem {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 1px solid var(--accent-soft);
+      display: grid;
+      place-items: center;
+      color: var(--accent-dark);
+    }
+
+    .hero-card-title {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      margin: 0;
+    }
+
+    .hero-card-meta {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+      max-width: 30ch;
+    }
+
+    .hero-divider {
+      width: 56px;
+      height: 1px;
+      background: var(--accent-soft);
+    }
+
+    .hero-owners {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-dark);
+      font-weight: 600;
+    }
+
+    /* Sections */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 600px;
+      margin-bottom: 40px;
+    }
+
+    .section-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent-dark);
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      font-weight: 500;
+      line-height: 1.2;
+      margin: 0 0 12px;
+    }
+
+    .section-desc {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 1rem;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      box-shadow: 0 6px 20px rgba(43, 34, 30, 0.03);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-soft);
+    }
+
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--bg-alt);
+      color: var(--accent-dark);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-weight: 600;
+      margin: 4px 0 0;
+    }
+
+    .service-card p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Hours & Contact Grid */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .panel-title {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      margin: 0 0 6px;
+    }
+
+    .panel-subtitle {
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      margin: 0 0 24px;
+    }
+
+    .hours-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.96rem;
+      border-radius: 8px;
+    }
+
+    .hours-row:last-child {
+      border-bottom: none;
+    }
+
+    .hours-row.is-today {
+      background: var(--bg-alt);
+      font-weight: 600;
+      color: var(--accent-dark);
+    }
+
+    .hours-day {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .today-badge {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    .hours-time {
+      color: var(--ink-muted);
+      text-align: right;
+    }
+
+    .hours-row.is-today .hours-time {
+      color: var(--accent-dark);
+    }
+
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 14px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .contact-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--accent-dark);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-details {
+      min-width: 0;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--ink-muted);
+      margin-bottom: 2px;
+    }
+
+    .contact-value {
+      display: block;
+      font-size: 1rem;
+      font-weight: 500;
+      word-break: break-word;
+    }
+
+    .contact-link:hover {
+      color: var(--accent-dark);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: #251d19;
+      color: #e9dfd7;
+      padding: 40px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      margin: 0 0 6px;
+      color: #ffffff;
+    }
+
+    .footer-text {
+      margin: 0;
+      font-size: 0.92rem;
+      color: #cbbdb2;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.92rem;
+    }
+
+    .footer-links a {
+      color: #e7c0ad;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    @media (min-width: 720px) {
+      .nav-desktop {
+        display: flex;
+      }
+
+      .menu-toggle,
+      .mobile-nav.is-open {
+        display: none;
+      }
+
+      .hero {
+        padding: 84px 0 92px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.25fr 0.9fr;
+        gap: 48px;
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+
+      .info-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+
+      .footer-inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="RhiWard Hair home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="6" cy="6" r="3"></circle>
+            <circle cx="6" cy="18" r="3"></circle>
+            <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+            <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+            <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">RhiWard Hair</span>
+          <span class="brand-sub">Rochdale</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#hours" class="nav-link">Opening Hours</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="tel:01706411265" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          01706 411265
+        </a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#hours" class="nav-link">Opening Hours</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="tel:01706411265" class="btn btn-primary">Call 01706 411265</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            513 Bury Road, Rochdale
+          </div>
+          <h1>Thoughtful Hair Design by <span>Rhi &amp; Niall</span></h1>
+          <p class="hero-copy">
+            Welcome to RhiWard Hair, a boutique hair salon in Rochdale run by Rhi and Niall.
+            From precision cutting and seamless balayage to full-head highlights and
+            personalised consultations, every appointment is tailored around you.
+          </p>
+          <div class="hero-actions">
+            <a href="tel:01706411265" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              Call the Salon
+            </a>
+            <a href="#services" class="btn btn-outline">Explore Services</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Salon summary">
+          <div class="hero-emblem" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L14.5 9.5L22 12L14.5 14.5L12 22L9.5 14.5L2 12L9.5 9.5L12 2Z"></path>
+            </svg>
+          </div>
+          <h2 class="hero-card-title">RhiWard Hair</h2>
+          <p class="hero-card-meta">513 Bury Road, Rochdale OL11 4DG</p>
+          <span class="hero-divider" aria-hidden="true"></span>
+          <span class="hero-owners">Run by Rhi &amp; Niall</span>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">What We Offer</p>
+          <h2 class="section-title">Our Salon Services</h2>
+          <p class="section-desc">
+            Every visit begins with attentive care, combining technical skill with an approach tailored to your hair.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3"></circle>
+                <circle cx="6" cy="18" r="3"></circle>
+                <line x1="20" y1="4" x2="8.12" y2="15.88"></line>
+                <line x1="14.47" y1="14.48" x2="20" y2="20"></line>
+                <line x1="8.12" y1="8.12" x2="12" y2="12"></line>
+              </svg>
+            </div>
+            <h3>Precision Cutting</h3>
+            <p>Tailored cuts shaped with careful attention to balance, movement, and natural texture.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"></circle>
+                <path d="M12 2v2"></path>
+                <path d="M12 20v2"></path>
+                <path d="m4.93 4.93 1.41 1.41"></path>
+                <path d="m17.66 17.66 1.41 1.41"></path>
+                <path d="M2 12h2"></path>
+                <path d="M20 12h2"></path>
+                <path d="m6.34 17.66-1.41 1.41"></path>
+                <path d="m19.07 4.93-1.41 1.41"></path>
+              </svg>
+            </div>
+            <h3>Full-Head Highlights</h3>
+            <p>Evenly placed highlights from crown to nape for bright, cohesive, dimensional colour.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <h3>Balayage</h3>
+            <p>Hand-painted colour blended softly through the lengths for a natural, lived-in finish.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3>Personalised Consultations</h3>
+            <p>Dedicated one-to-one discussions with Rhi or Niall to plan the right cut or colour for you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hours">
+      <div class="container">
+        <div class="info-grid">
+          <div class="panel">
+            <h2 class="panel-title">Opening Hours</h2>
+            <p class="panel-subtitle">Open Tuesday to Saturday with late evening appointments on Thursday.</p>
+            <ul class="hours-list" id="hoursList">
+              <li class="hours-row" data-day="1">
+                <span class="hours-day">Monday</span>
+                <span class="hours-time">Closed</span>
+              </li>
+              <li class="hours-row" data-day="2">
+                <span class="hours-day">Tuesday</span>
+                <span class="hours-time">9:30am – 5:30pm</span>
+              </li>
+              <li class="hours-row" data-day="3">
+                <span class="hours-day">Wednesday</span>
+                <span class="hours-time">9:30am – 6:30pm</span>
+              </li>
+              <li class="hours-row" data-day="4">
+                <span class="hours-day">Thursday</span>
+                <span class="hours-time">10:00am – 8:00pm</span>
+              </li>
+              <li class="hours-row" data-day="5">
+                <span class="hours-day">Friday</span>
+                <span class="hours-time">9:30am – 6:30pm</span>
+              </li>
+              <li class="hours-row" data-day="6">
+                <span class="hours-day">Saturday</span>
+                <span class="hours-time">9:00am – 4:00pm</span>
+              </li>
+              <li class="hours-row" data-day="0">
+                <span class="hours-day">Sunday</span>
+                <span class="hours-time">Closed</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="panel" id="contact">
+            <h2 class="panel-title">Visit &amp; Contact</h2>
+            <p class="panel-subtitle">Get in touch by phone or email to arrange your appointment or consultation.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">Address</span>
+                  <span class="contact-value">513 Bury Road, Rochdale OL11 4DG</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">Telephone</span>
+                  <a href="tel:01706411265" class="contact-value contact-link">01706 411265</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="contact-details">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:rhiwardhair@outlook.com" class="contact-value contact-link">rhiwardhair@outlook.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <a href="tel:01706411265" class="btn btn-primary">Call 01706 411265</a>
+              <a href="mailto:rhiwardhair@outlook.com" class="btn btn-outline">Send an Email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">RhiWard Hair</p>
+        <p class="footer-text">513 Bury Road, Rochdale OL11 4DG &middot; Run by Rhi &amp; Niall</p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:01706411265">01706 411265</a>
+        <a href="mailto:rhiwardhair@outlook.com">rhiwardhair@outlook.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById("menuToggle");
+      var mobileNav = document.getElementById("mobileNav");
+
+      if (toggle && mobileNav) {
+        toggle.addEventListener("click", function () {
+          var isOpen = mobileNav.classList.toggle("is-open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        });
+
+        var mobileLinks = mobileNav.querySelectorAll("a");
+        for (var i = 0; i < mobileLinks.length; i++) {
+          mobileLinks[i].addEventListener("click", function () {
+            mobileNav.classList.remove("is-open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        }
+      }
+
+      var today = new Date().getDay();
+      var rows = document.querySelectorAll("#hoursList .hours-row");
+      for (var j = 0; j < rows.length; j++) {
+        if (Number(rows[j].getAttribute("data-day")) === today) {
+          rows[j].classList.add("is-today");
+          var dayCell = rows[j].querySelector(".hours-day");
+          if (dayCell) {
+            var badge = document.createElement("span");
+            badge.className = "today-badge";
+            badge.textContent = "Today";
+            dayCell.appendChild(badge);
+          }
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

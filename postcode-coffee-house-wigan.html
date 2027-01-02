@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Postcode Coffee House | Independent Coffee House in Wigan</title>
+  <style>
+    :root {
+      --espresso: #231712;
+      --espresso-mid: #38251D;
+      --espresso-soft: #594136;
+      --cream: #F7F1E8;
+      --cream-dark: #ECE2D2;
+      --paper: #FFFDF9;
+      --rust: #A84D2F;
+      --rust-light: #C66848;
+      --teal: #34625E;
+      --teal-soft: #E3ECEB;
+      --border: rgba(35, 23, 18, 0.14);
+      --shadow: 0 12px 32px rgba(35, 23, 18, 0.08);
+      --radius: 14px;
+      --font-display: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      background-color: var(--cream);
+      color: var(--espresso);
+      font-family: var(--font-body);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header & Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(247, 241, 232, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background-color: var(--espresso);
+      color: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      color: var(--espresso);
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--rust);
+      font-weight: 600;
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      gap: 28px;
+    }
+
+    .nav-link {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--espresso-mid);
+      padding: 6px 2px;
+      position: relative;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--rust);
+      transition: width 0.22s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link:focus-visible {
+      color: var(--rust);
+      outline: none;
+    }
+
+    .nav-link:hover::after,
+    .nav-link:focus-visible::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      background-color: var(--espresso);
+      color: var(--cream);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover,
+    .nav-cta:focus-visible {
+      background-color: var(--rust);
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      color: var(--espresso);
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    /* Mobile Drawer */
+    .mobile-nav {
+      display: none;
+      background-color: var(--paper);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px 24px;
+    }
+
+    .mobile-nav.is-open {
+      display: block;
+    }
+
+    .mobile-nav ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-nav a {
+      display: block;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-weight: 500;
+      color: var(--espresso);
+    }
+
+    .mobile-nav a:hover {
+      background-color: var(--cream);
+      color: var(--rust);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 64px 0 72px;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(168, 77, 47, 0.11) 0%, transparent 45%),
+        radial-gradient(circle at 12% 85%, rgba(52, 98, 94, 0.1) 0%, transparent 42%),
+        var(--cream);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--teal-soft);
+      color: var(--teal);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.25rem, 4.4vw, 3.6rem);
+      line-height: 1.12;
+      font-weight: 700;
+      color: var(--espresso);
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-title span {
+      color: var(--rust);
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    .hero-lead {
+      font-size: 1.1rem;
+      color: var(--espresso-soft);
+      max-width: 540px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--espresso);
+      color: var(--cream);
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background-color: var(--rust);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: transparent;
+      color: var(--espresso);
+      border: 1.5px solid var(--espresso-mid);
+      padding: 13px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus-visible {
+      background-color: var(--espresso);
+      color: var(--cream);
+      outline: none;
+    }
+
+    /* Hero Feature Card */
+    .hero-card {
+      background-color: var(--espresso);
+      color: var(--cream);
+      border-radius: 20px;
+      padding: 36px 32px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card-accent {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 140px;
+      height: 140px;
+      background: radial-gradient(circle at top right, rgba(198, 104, 72, 0.28), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-card-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #D8B49E;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hero-card-title {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      line-height: 1.25;
+      margin-bottom: 22px;
+      color: var(--paper);
+    }
+
+    .hero-card-info {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      border-top: 1px solid rgba(247, 241, 232, 0.16);
+      padding-top: 20px;
+    }
+
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.94rem;
+      color: var(--cream-dark);
+    }
+
+    .info-row svg {
+      flex-shrink: 0;
+      margin-top: 3px;
+      color: var(--rust-light);
+    }
+
+    .wednesday-pill {
+      display: inline-block;
+      margin-top: 18px;
+      background-color: rgba(168, 77, 47, 0.25);
+      border: 1px solid rgba(198, 104, 72, 0.55);
+      color: #FCE8DF;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    /* Section Commons */
+    .section {
+      padding: 76px 0;
+    }
+
+    .section-alt {
+      background-color: var(--paper);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      max-width: 640px;
+      margin-bottom: 44px;
+    }
+
+    .section-kicker {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--rust);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 3vw, 2.45rem);
+      line-height: 1.2;
+      color: var(--espresso);
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      color: var(--espresso-soft);
+      font-size: 1.02rem;
+    }
+
+    /* Menu Categories Grid */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .menu-card {
+      background-color: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+      border-color: rgba(168, 77, 47, 0.35);
+    }
+
+    .menu-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background-color: var(--paper);
+      border: 1px solid var(--border);
+      color: var(--rust);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .menu-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      color: var(--espresso);
+      line-height: 1.25;
+    }
+
+    .menu-card p {
+      color: var(--espresso-soft);
+      font-size: 0.94rem;
+    }
+
+    /* Events Section */
+    .events-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .event-spotlight {
+      background-color: var(--teal);
+      color: var(--paper);
+      border-radius: 18px;
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .event-spotlight .section-kicker {
+      color: #CBE0DD;
+    }
+
+    .event-spotlight h3 {
+      font-family: var(--font-display);
+      font-size: 1.9rem;
+      line-height: 1.2;
+      color: var(--paper);
+      margin-bottom: 12px;
+    }
+
+    .event-spotlight p {
+      color: #E7F1EF;
+      font-size: 1rem;
+    }
+
+    .event-list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .event-item {
+      background-color: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+    }
+
+    .event-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background-color: var(--teal-soft);
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .event-item h4 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--espresso);
+      margin-bottom: 6px;
+    }
+
+    .event-item p {
+      font-size: 0.94rem;
+      color: var(--espresso-soft);
+    }
+
+    /* Hours & Contact Split */
+    .hours-contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .panel {
+      background-color: var(--cream);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 34px 30px;
+    }
+
+    .panel-title {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      color: var(--espresso);
+      margin-bottom: 8px;
+    }
+
+    .panel-sub {
+      color: var(--espresso-soft);
+      font-size: 0.94rem;
+      margin-bottom: 24px;
+    }
+
+    .hours-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .hours-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background-color: var(--paper);
+      border: 1px solid rgba(35, 23, 18, 0.08);
+      font-size: 0.95rem;
+    }
+
+    .hours-row.is-wednesday {
+      background-color: #FBF0EC;
+      border-color: rgba(168, 77, 47, 0.45);
+    }
+
+    .hours-row.is-today {
+      outline: 2px solid var(--teal);
+      outline-offset: -2px;
+    }
+
+    .day-wrap {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-weight: 600;
+      color: var(--espresso);
+    }
+
+    .late-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background-color: var(--rust);
+      color: var(--paper);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .today-badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background-color: var(--teal);
+      color: var(--paper);
+      padding: 3px 8px;
+      border-radius: 999px;
+    }
+
+    .hours-time {
+      font-weight: 600;
+      color: var(--espresso-mid);
+      white-space: nowrap;
+    }
+
+    .hours-row.is-wednesday .hours-time {
+      color: var(--rust);
+      font-weight: 700;
+    }
+
+    /* Contact Cards */
+    .contact-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 18px;
+      border-radius: 12px;
+      background-color: var(--paper);
+      border: 1px solid rgba(35, 23, 18, 0.08);
+      transition: border-color 0.2s ease;
+    }
+
+    a.contact-item:hover,
+    a.contact-item:focus-visible {
+      border-color: var(--rust);
+      outline: none;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background-color: var(--cream-dark);
+      color: var(--espresso);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--rust);
+      margin-bottom: 3px;
+    }
+
+    .contact-value {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--espresso);
+      word-break: break-word;
+    }
+
+    .contact-note {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--espresso-soft);
+      margin-top: 2px;
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--espresso);
+      color: var(--cream-dark);
+      padding: 44px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      color: var(--paper);
+      margin-bottom: 4px;
+    }
+
+    .footer-address {
+      font-size: 0.9rem;
+      color: #D2C3B5;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 22px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a {
+      color: var(--cream-dark);
+      transition: color 0.2s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--rust-light);
+    }
+
+    .footer-bottom {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(247, 241, 232, 0.14);
+      font-size: 0.84rem;
+      color: #B7A596;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .events-grid,
+      .hours-contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 760px) {
+      .nav-list,
+      .header-cta-wrap {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding: 44px 0 56px;
+      }
+
+      .section {
+        padding: 56px 0;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-card,
+      .panel,
+      .event-spotlight {
+        padding: 26px 22px;
+      }
+
+      .hours-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Postcode Coffee House Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <line x1="6" y1="2" x2="6" y2="4"/>
+            <line x1="10" y1="2" x2="10" y2="4"/>
+            <line x1="14" y1="2" x2="14" y2="4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Postcode Coffee House</span>
+          <span class="brand-sub">The Edge · Wigan</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#events" class="nav-link">Events</a></li>
+          <li><a href="#hours" class="nav-link">Hours</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta-wrap">
+        <a href="tel:01942318008" class="nav-cta">01942 318008</a>
+      </div>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open navigation menu">
+        <svg id="iconOpen" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <svg id="iconClose" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none;">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#hours">Opening Hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:01942318008">Call 01942 318008</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            Independent Coffee House · Wigan
+          </div>
+          <h1 class="hero-title">Warmth, Craft &amp; Community <span>Inside The Edge</span></h1>
+          <p class="hero-lead">
+            Postcode Coffee House is an independent coffee house in Wigan, situated inside The Edge venue on Riveredge. Stop by for artisanal coffees, speciality teas, breakfast, lunch, and fresh baked goods.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn-primary">
+              Explore Our Menu
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"/>
+                <polyline points="12 5 19 12 12 19"/>
+              </svg>
+            </a>
+            <a href="#hours" class="btn-secondary">Opening Hours</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Visit Information">
+          <div class="hero-card-accent"></div>
+          <p class="hero-card-label">Visit Us</p>
+          <h2 class="hero-card-title">Inside The Edge Venue, Riveredge</h2>
+          <div class="hero-card-info">
+            <div class="info-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Riveredge, Southgate, Wigan WN3 5AB</span>
+            </div>
+            <div class="info-row">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <span>Open daily from 8am weekdays &amp; 9am weekends</span>
+            </div>
+          </div>
+          <div class="wednesday-pill">Wednesday Late Opening until 8:30pm</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Menu Highlights -->
+    <section id="menu" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">What We Serve</span>
+          <h2 class="section-title">From Morning Coffee to Afternoon Cakes</h2>
+          <p class="section-desc">
+            Whether you are starting the day, stopping in for lunch, or catching up over a warm cup, everything we serve is centred around comforting coffee house staples.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <line x1="6" y1="2" x2="6" y2="4"/>
+                <line x1="10" y1="2" x2="10" y2="4"/>
+                <line x1="14" y1="2" x2="14" y2="4"/>
+              </svg>
+            </div>
+            <h3>Artisanal Coffees</h3>
+            <p>Carefully crafted coffees prepared for quiet mornings, catch-ups, and unhurried afternoons.</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </div>
+            <h3>Speciality Teas</h3>
+            <p>A welcoming selection of speciality teas brewed for a calm pause at any hour of the day.</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7z"/>
+                <path d="M8 19h8"/>
+                <path d="M10 22h4"/>
+              </svg>
+            </div>
+            <h3>Breakfast</h3>
+            <p>Morning plates and coffee house breakfast favourites served to start your day well.</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="4"/>
+              </svg>
+            </div>
+            <h3>Lunch</h3>
+            <p>Freshly prepared lunch options ideal for a relaxed midday break inside The Edge venue.</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 11h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2z"/>
+                <path d="M6 11V8a6 6 0 0 1 12 0v3"/>
+              </svg>
+            </div>
+            <h3>Baked Goods</h3>
+            <p>Oven-fresh baked goods ready to pair alongside your morning or afternoon brew.</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/>
+                <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/>
+                <path d="M2 21h20"/>
+                <path d="M7 8v3"/>
+                <path d="M12 8v3"/>
+                <path d="M17 8v3"/>
+              </svg>
+            </div>
+            <h3>Cakes &amp; Snacks</h3>
+            <p>Sweet cakes and light snacks made for sharing, unwinding, and lingering a little longer.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Gather Together</span>
+          <h2 class="section-title">Regular Events &amp; Community Space</h2>
+          <p class="section-desc">
+            Postcode Coffee House is a meeting place for Wigan — hosting regular events inside The Edge venue on Riveredge.
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <div class="event-spotlight">
+            <div>
+              <span class="section-kicker">Midweek Evenings</span>
+              <h3>Stay Late on Wednesdays</h3>
+              <p>
+                Every Wednesday we stay open until 8:30pm, giving the space extra hours for evening coffee, conversation, and regular events.
+              </p>
+            </div>
+            <div>
+              <a href="#contact" class="btn-secondary" style="border-color: rgba(255,253,249,0.55); color: #FFFDF9;">
+                Get in Touch About Events
+              </a>
+            </div>
+          </div>
+
+          <div class="event-list">
+            <article class="event-item">
+              <div class="event-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="23"/>
+                  <line x1="8" y1="23" x2="16" y2="23"/>
+                </svg>
+              </div>
+              <div>
+                <h4>Open Mic Nights</h4>
+                <p>Welcoming evenings celebrating local voices and live performances in an intimate coffee house setting.</p>
+              </div>
+            </article>
+
+            <article class="event-item">
+              <div class="event-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <div>
+                <h4>Community Gatherings</h4>
+                <p>Regular community gatherings bringing neighbours, groups, and friends together over good coffee and conversation.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hours & Contact -->
+    <section id="hours" class="section section-alt">
+      <div class="container hours-contact-grid">
+        <div class="panel">
+          <span class="section-kicker">Opening Hours</span>
+          <h2 class="panel-title">When We Are Open</h2>
+          <p class="panel-sub">Open seven days a week, with late evening hours every Wednesday.</p>
+
+          <ul class="hours-list" id="hoursList">
+            <li class="hours-row" data-day="1">
+              <span class="day-wrap">Monday</span>
+              <span class="hours-time">8am – 4pm</span>
+            </li>
+            <li class="hours-row" data-day="2">
+              <span class="day-wrap">Tuesday</span>
+              <span class="hours-time">8am – 4pm</span>
+            </li>
+            <li class="hours-row is-wednesday" data-day="3">
+              <span class="day-wrap">
+                Wednesday
+                <span class="late-badge">Late Opening</span>
+              </span>
+              <span class="hours-time">8am – 8:30pm</span>
+            </li>
+            <li class="hours-row" data-day="4">
+              <span class="day-wrap">Thursday</span>
+              <span class="hours-time">8am – 4pm</span>
+            </li>
+            <li class="hours-row" data-day="5">
+              <span class="day-wrap">Friday</span>
+              <span class="hours-time">8am – 4pm</span>
+            </li>
+            <li class="hours-row" data-day="6">
+              <span class="day-wrap">Saturday</span>
+              <span class="hours-time">9am – 4pm</span>
+            </li>
+            <li class="hours-row" data-day="0">
+              <span class="day-wrap">Sunday</span>
+              <span class="hours-time">9am – 3pm</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="panel" id="contact">
+          <span class="section-kicker">Find &amp; Reach Us</span>
+          <h2 class="panel-title">Contact Postcode Coffee House</h2>
+          <p class="panel-sub">Located inside The Edge venue on Riveredge in Wigan.</p>
+
+          <div class="contact-stack">
+            <div class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Address</span>
+                <span class="contact-value">Riveredge, Southgate, Wigan WN3 5AB</span>
+                <span class="contact-note">Inside The Edge venue, Riveredge</span>
+              </div>
+            </div>
+
+            <a href="tel:01942318008" class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Telephone</span>
+                <span class="contact-value">01942 318008</span>
+                <span class="contact-note">Tap to call us directly</span>
+              </div>
+            </a>
+
+            <a href="mailto:info@postcodecoffeehouse.com" class="contact-item">
+              <div class="contact-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">info@postcodecoffeehouse.com</span>
+                <span class="contact-note">Send us a message anytime</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <p class="footer-brand">Postcode Coffee House</p>
+          <p class="footer-address">Inside The Edge venue · Riveredge, Southgate, Wigan WN3 5AB</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#menu">Menu</a>
+          <a href="#events">Events</a>
+          <a href="#hours">Opening Hours</a>
+          <a href="tel:01942318008">01942 318008</a>
+          <a href="mailto:info@postcodecoffeehouse.com">info@postcodecoffeehouse.com</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Independent Coffee House in Wigan</span>
+        <span>Wednesday Late Opening: 8am – 8:30pm</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById("menuToggle");
+      var mobileNav = document.getElementById("mobileNav");
+      var iconOpen = document.getElementById("iconOpen");
+      var iconClose = document.getElementById("iconClose");
+
+      if (toggle && mobileNav) {
+        toggle.addEventListener("click", function () {
+          var isOpen = mobileNav.classList.toggle("is-open");
+          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          iconOpen.style.display = isOpen ? "none" : "block";
+          iconClose.style.display = isOpen ? "block" : "none";
+        });
+
+        var mobileLinks = mobileNav.querySelectorAll("a");
+        for (var i = 0; i < mobileLinks.length; i++) {
+          mobileLinks[i].addEventListener("click", function () {
+            mobileNav.classList.remove("is-open");
+            toggle.setAttribute("aria-expanded", "false");
+            iconOpen.style.display = "block";
+            iconClose.style.display = "none";
+          });
+        }
+      }
+
+      // Highlight today's day in the opening hours list
+      var today = new Date().getDay();
+      var rows = document.querySelectorAll("#hoursList .hours-row");
+      for (var j = 0; j < rows.length; j++) {
+        if (Number(rows[j].getAttribute("data-day")) === today) {
+          rows[j].classList.add("is-today");
+          var dayWrap = rows[j].querySelector(".day-wrap");
+          if (dayWrap) {
+            var badge = document.createElement("span");
+            badge.className = "today-badge";
+            badge.textContent = "Today";
+            dayWrap.appendChild(badge);
+          }
+        }
+      }
+    })();
+  </script>
+</body>
+</html>

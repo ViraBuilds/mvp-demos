@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Total Makeover — Hair &amp; Beauty Salon, Crewe</title>
+<meta name="description" content="Total Makeover is a family-run hair and beauty salon in Crewe, established in May 2005. Hair care and colouring, hairstyle design, nails and ear piercing.">
+<style>
+  :root{
+    --cream:#fdf8f4;
+    --blush:#f6e7e4;
+    --blush-deep:#eecfc9;
+    --plum:#4a2438;
+    --plum-soft:#6d3a52;
+    --charcoal:#33302f;
+    --ink:#3a3433;
+    --muted:#8a7a78;
+    --gold:#b78b5f;
+    --white:#ffffff;
+    --shadow:0 10px 30px rgba(74,36,56,.10);
+    --radius:18px;
+    --serif:"Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
+    --sans:"Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--sans);
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.65;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img,svg{display:block;}
+  a{color:var(--plum-soft);}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(253,248,244,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid rgba(74,36,56,.08);
+  }
+  .nav{
+    display:flex;align-items:center;justify-content:space-between;
+    height:72px;gap:16px;
+  }
+  .brand{
+    display:flex;align-items:center;gap:12px;
+    text-decoration:none;color:var(--plum);
+  }
+  .brand-mark{
+    width:42px;height:42px;flex:0 0 42px;
+    background:linear-gradient(135deg,var(--plum),var(--plum-soft));
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .brand-mark svg{width:22px;height:22px;stroke:#f6e7e4;}
+  .brand-name{
+    font-family:var(--serif);
+    font-size:1.45rem;font-weight:600;letter-spacing:.5px;
+    line-height:1.1;white-space:nowrap;
+  }
+  .brand-sub{
+    display:block;font-family:var(--sans);
+    font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;
+  }
+  nav ul{list-style:none;display:flex;align-items:center;gap:26px;}
+  nav a{
+    text-decoration:none;color:var(--ink);
+    font-size:.82rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+    padding:6px 0;position:relative;white-space:nowrap;
+  }
+  nav a::after{
+    content:"";position:absolute;left:0;bottom:0;width:0;height:2px;
+    background:var(--plum);transition:width .25s ease;
+  }
+  nav a:hover::after{width:100%;}
+  .nav-cta{
+    background:var(--plum);color:#fff !important;
+    padding:10px 20px;border-radius:999px;letter-spacing:.1em;
+  }
+  .nav-cta::after{display:none;}
+  .nav-cta:hover{background:var(--plum-soft);}
+  .burger{
+    display:none;background:none;border:none;cursor:pointer;padding:8px;
+  }
+  .burger svg{width:26px;height:26px;stroke:var(--plum);stroke-width:2;fill:none;stroke-linecap:round;}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(1000px 500px at 85% -10%, var(--blush-deep) 0%, transparent 60%),
+      radial-gradient(800px 500px at -10% 110%, var(--blush) 0%, transparent 55%),
+      linear-gradient(160deg,#fdf8f4 0%,#f9efe9 100%);
+    padding:96px 0 100px;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.15fr .85fr;
+    align-items:center;gap:56px;
+  }
+  .hero-eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.72rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:18px;
+  }
+  .hero-eyebrow svg{width:16px;height:16px;stroke:var(--gold);}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2.6rem,5.2vw,4.2rem);
+    font-weight:600;line-height:1.08;color:var(--plum);
+    margin-bottom:22px;
+  }
+  .hero h1 em{font-style:italic;color:var(--plum-soft);}
+  .hero p.lede{
+    font-size:1.08rem;color:#5d5351;max-width:34rem;margin-bottom:34px;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    padding:14px 28px;border-radius:999px;
+    font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    text-decoration:none;transition:all .25s ease;border:none;cursor:pointer;
+  }
+  .btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+  .btn-primary{background:var(--plum);color:#fff;}
+  .btn-primary:hover{background:var(--plum-soft);transform:translateY(-2px);box-shadow:0 8px 22px rgba(74,36,56,.25);}
+  .btn-ghost{
+    background:transparent;color:var(--plum);
+    border:1.5px solid rgba(74,36,56,.35);
+  }
+  .btn-ghost:hover{background:rgba(74,36,56,.06);border-color:var(--plum);}
+  .btn-ghost svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+
+  .hero-card{
+    background:var(--white);
+    border-radius:26px;
+    box-shadow:var(--shadow);
+    padding:38px 36px;
+    border:1px solid rgba(74,36,56,.07);
+  }
+  .hero-card h2{
+    font-family:var(--serif);font-size:1.5rem;color:var(--plum);
+    font-weight:600;margin-bottom:6px;
+  }
+  .hero-card .since{
+    font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--gold);font-weight:700;margin-bottom:20px;
+  }
+  .hero-card ul{list-style:none;}
+  .hero-card li{
+    display:flex;align-items:center;gap:12px;
+    padding:11px 0;border-bottom:1px solid #f3ebe8;
+    font-size:.95rem;color:var(--ink);
+  }
+  .hero-card li:last-child{border-bottom:none;}
+  .hero-card li svg{width:18px;height:18px;stroke:var(--plum-soft);flex:0 0 18px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+
+  /* ---------- Section shells ---------- */
+  section{padding:88px 0;}
+  .sec-head{max-width:640px;margin:0 auto 52px;text-align:center;}
+  .sec-eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-size:.7rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:14px;
+  }
+  .sec-eyebrow svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2;}
+  .sec-head h2{
+    font-family:var(--serif);
+    font-size:clamp(1.9rem,3.6vw,2.7rem);
+    font-weight:600;color:var(--plum);line-height:1.15;
+    margin-bottom:14px;
+  }
+  .sec-head p{color:#6a5e5c;font-size:1rem;}
+  .divider{
+    width:64px;height:2px;background:var(--blush-deep);
+    margin:18px auto 0;border-radius:2px;position:relative;
+  }
+  .divider::after{
+    content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:8px;height:8px;background:var(--plum);border-radius:50%;
+  }
+
+  /* ---------- Services ---------- */
+  .services{background:var(--white);}
+  .svc-grid{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:24px;
+  }
+  .svc-card{
+    background:var(--cream);
+    border:1px solid rgba(74,36,56,.08);
+    border-radius:var(--radius);
+    padding:34px 30px;
+    transition:transform .25s ease, box-shadow .25s ease;
+    display:flex;flex-direction:column;
+  }
+  .svc-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .svc-icon{
+    width:56px;height:56px;border-radius:16px;
+    background:linear-gradient(135deg,var(--blush),var(--blush-deep));
+    display:flex;align-items:center;justify-content:center;
+    margin-bottom:20px;
+  }
+  .svc-icon svg{width:28px;height:28px;stroke:var(--plum);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .svc-card h3{
+    font-family:var(--serif);font-size:1.4rem;font-weight:600;
+    color:var(--plum);margin-bottom:10px;
+  }
+  .svc-card p{font-size:.95rem;color:#6a5e5c;}
+  .svc-note{
+    margin-top:26px;
+    display:flex;gap:12px;align-items:flex-start;
+    background:var(--blush);border-radius:var(--radius);
+    padding:20px 24px;font-size:.92rem;color:var(--plum);
+  }
+  .svc-note svg{width:20px;height:20px;stroke:var(--plum);flex:0 0 20px;margin-top:2px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+  .svc-note strong{font-weight:700;}
+
+  /* ---------- About ---------- */
+  .about{background:linear-gradient(180deg,var(--cream) 0%, #f8efe9 100%);}
+  .about-grid{
+    display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center;
+  }
+  .about-visual{
+    background:linear-gradient(150deg,var(--plum) 0%, var(--plum-soft) 100%);
+    border-radius:28px;padding:52px 44px;color:#f4e6e2;
+    position:relative;overflow:hidden;
+  }
+  .about-visual::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(420px 260px at 110% 110%, rgba(246,231,228,.22) 0%, transparent 65%);
+    pointer-events:none;
+  }
+  .about-visual svg{width:44px;height:44px;stroke:#eecfc9;margin-bottom:22px;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
+  .about-visual .big-quote{
+    font-family:var(--serif);font-size:1.6rem;font-weight:500;
+    line-height:1.35;font-style:italic;margin-bottom:18px;
+  }
+  .about-visual .sig{
+    font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;
+    color:#d8b3ab;font-weight:700;
+  }
+  .about-copy h2{
+    font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,2.6rem);
+    color:var(--plum);font-weight:600;margin-bottom:8px;line-height:1.15;
+  }
+  .about-copy .since-line{
+    font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;
+    color:var(--gold);font-weight:700;margin-bottom:22px;display:block;
+  }
+  .about-copy p{color:#5d5351;margin-bottom:16px;}
+  .about-facts{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:28px;
+  }
+  .fact{
+    background:var(--white);border:1px solid rgba(74,36,56,.08);
+    border-radius:14px;padding:18px 20px;display:flex;gap:12px;align-items:center;
+  }
+  .fact svg{width:24px;height:24px;stroke:var(--plum-soft);flex:0 0 24px;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+  .fact .fact-t{font-family:var(--serif);font-size:1.2rem;color:var(--plum);font-weight:600;line-height:1.1;}
+  .fact .fact-s{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;}
+
+  /* ---------- Hours ---------- */
+  .hours{background:var(--white);}
+  .hours-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:760px;margin:0 auto;
+  }
+  .hours-card{
+    background:var(--cream);border:1px solid rgba(74,36,56,.08);
+    border-radius:var(--radius);padding:26px 28px;
+  }
+  .hours-card h3{
+    display:flex;align-items:center;gap:10px;
+    font-family:var(--serif);font-size:1.25rem;color:var(--plum);font-weight:600;
+    margin-bottom:14px;
+  }
+  .hours-card h3 svg{width:20px;height:20px;stroke:var(--plum-soft);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+  table.hours-table{width:100%;border-collapse:collapse;font-size:.95rem;}
+  table.hours-table td{padding:9px 0;border-bottom:1px dashed #e9dcd7;}
+  table.hours-table tr:last-child td{border-bottom:none;}
+  table.hours-table td:first-child{color:#5d5351;font-weight:600;}
+  table.hours-table td:last-child{text-align:right;color:var(--plum);font-weight:600;}
+  table.hours-table tr.closed td:last-child{color:var(--muted);font-weight:500;font-style:italic;}
+  .hours-badge{
+    max-width:760px;margin:22px auto 0;
+    display:flex;align-items:center;gap:12px;
+    font-size:.9rem;color:var(--plum);
+    background:var(--blush);border-radius:14px;padding:16px 22px;
+  }
+  .hours-badge svg{width:20px;height:20px;stroke:var(--plum);flex:0 0 20px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;}
+
+  /* ---------- Products / brands ---------- */
+  .brands{background:linear-gradient(180deg,#f8efe9,var(--cream));}
+  .brand-row{
+    display:flex;justify-content:center;align-items:stretch;gap:24px;flex-wrap:wrap;
+    max-width:860px;margin:0 auto;
+  }
+  .brand-card{
+    flex:1 1 300px;
+    background:var(--white);border:1px solid rgba(74,36,56,.08);
+    border-radius:var(--radius);padding:32px 30px;text-align:center;
+    display:flex;flex-direction:column;align-items:center;gap:14px;
+  }
+  .brand-card svg{width:34px;height:34px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .brand-card h3{font-family:var(--serif);font-size:1.3rem;color:var(--plum);font-weight:600;}
+  .brand-card p{font-size:.92rem;color:#6a5e5c;}
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--white);}
+  .contact-grid{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:960px;margin:0 auto;
+  }
+  .contact-card{
+    background:var(--cream);border:1px solid rgba(74,36,56,.08);
+    border-radius:var(--radius);padding:32px 28px;text-align:center;
+    display:flex;flex-direction:column;align-items:center;gap:8px;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .contact-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .contact-icon{
+    width:54px;height:54px;border-radius:50%;
+    background:linear-gradient(135deg,var(--plum),var(--plum-soft));
+    display:flex;align-items:center;justify-content:center;margin-bottom:10px;
+  }
+  .contact-icon svg{width:24px;height:24px;stroke:#f6e7e4;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+  .contact-card h3{font-family:var(--serif);font-size:1.3rem;color:var(--plum);font-weight:600;}
+  .contact-card p{font-size:.95rem;color:#6a5e5c;word-break:break-word;overflow-wrap:anywhere;}
+  .contact-card a{color:var(--plum);text-decoration:none;font-weight:600;}
+  .contact-card a:hover{text-decoration:underline;}
+  .contact-cta{
+    max-width:640px;margin:44px auto 0;text-align:center;
+    background:linear-gradient(135deg,var(--plum),var(--plum-soft));
+    border-radius:22px;padding:40px 34px;color:#f6e7e4;
+  }
+  .contact-cta h3{font-family:var(--serif);font-size:1.7rem;font-weight:600;margin-bottom:10px;}
+  .contact-cta p{font-size:.95rem;margin-bottom:22px;color:#e7d0cb;}
+  .btn-light{background:#fdf8f4;color:var(--plum);}
+  .btn-light:hover{background:#fff;transform:translateY(-2px);}
+
+  /* ---------- Footer ---------- */
+  footer{
+    background:var(--plum);color:#e9d5cf;
+    padding:52px 0 30px;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;
+    padding-bottom:34px;border-bottom:1px solid rgba(233,213,207,.18);
+  }
+  .foot-brand .brand-name{color:#f6e7e4;}
+  .foot-brand .brand-sub{color:#c9a3b0;}
+  .foot-brand p{font-size:.9rem;margin-top:14px;max-width:26rem;color:#d8bcb5;}
+  footer h4{
+    font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;
+    color:#d8a8b8;font-weight:700;margin-bottom:14px;
+  }
+  footer ul{list-style:none;}
+  footer li{margin-bottom:9px;font-size:.92rem;}
+  footer a{color:#ecdbd5;text-decoration:none;}
+  footer a:hover{color:#fff;text-decoration:underline;}
+  .foot-bottom{
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+    padding-top:24px;font-size:.8rem;color:#b98fa0;flex-wrap:wrap;
+  }
+  .foot-bottom .brand-name{font-size:1rem;}
+
+  /* ---------- Mobile nav ---------- */
+  .mobile-menu{
+    display:none;
+    background:var(--white);
+    border-top:1px solid rgba(74,36,56,.08);
+  }
+  .mobile-menu.open{display:block;}
+  .mobile-menu ul{list-style:none;padding:10px 24px 22px;}
+  .mobile-menu li{border-bottom:1px solid #f3ebe8;}
+  .mobile-menu li:last-child{border-bottom:none;}
+  .mobile-menu a{
+    display:block;padding:14px 4px;text-decoration:none;
+    color:var(--ink);font-size:.9rem;font-weight:600;
+    letter-spacing:.08em;text-transform:uppercase;
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:920px){
+    nav.desk{display:none;}
+    .burger{display:block;}
+    .hero{padding:64px 0 72px;}
+    .hero-inner{grid-template-columns:1fr;gap:40px;}
+    .about-grid{grid-template-columns:1fr;gap:36px;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:640px){
+    section{padding:64px 0;}
+    .wrap{padding:0 20px;}
+    .svc-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .hours-grid{grid-template-columns:1fr;}
+    .about-facts{grid-template-columns:1fr;}
+    .hero-card{padding:30px 26px;}
+    .about-visual{padding:40px 28px;}
+    .foot-grid{grid-template-columns:1fr;gap:28px;}
+    .brand-name{font-size:1.15rem;}
+    .brand-mark{width:38px;height:38px;flex:0 0 38px;}
+    .hero-actions .btn{width:100%;justify-content:center;}
+    .contact-cta{padding:32px 24px;}
+  }
+  @media (max-width:360px){
+    .brand-sub{display:none;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Total Makeover home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3c-2.5 3-5.5 4.5-5.5 8.5a5.5 5.5 0 0 0 11 0C17.5 7.5 14.5 6 12 3z"/>
+          <path d="M12 21v-4"/>
+        </svg>
+      </span>
+      <span class="brand-name">Total Makeover
+        <span class="brand-sub">Hair &amp; Beauty · Crewe</span>
+      </span>
+    </a>
+    <nav class="desk" aria-label="Main navigation">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cta" href="tel:01270215123">Call 01270 215123</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg id="burgerIcon" viewBox="0 0 24 24">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:01270215123">Call 01270 215123</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Welcome">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-2.5 3-5.5 4.5-5.5 8.5a5.5 5.5 0 0 0 11 0C17.5 7.5 14.5 6 12 3z"/></svg>
+          Family-run salon in Crewe
+        </span>
+        <h1>Your local salon for<br><em>hair &amp; beauty</em>, done with care</h1>
+        <p class="lede">Total Makeover has been welcoming guests on Underwood Lane since May 2005. From hair colouring and styling to nails and ear piercing, our family team is here to help you leave feeling your best.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:01270215123">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call the salon
+          </a>
+          <a class="btn btn-ghost" href="#services">
+            View our services
+            <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>At a glance</h2>
+        <div class="since">Established May 2005</div>
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            A warm, family-run welcome
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 10 14"/><path d="M8 14a5 5 0 1 0-5 5"/></svg>
+            Hair care, colouring &amp; hairstyle design
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 2c3 2 5 4.5 5 8a5 5 0 1 1-10 0c0-3.5 2-6 5-8z"/></svg>
+            Nails &amp; ear piercing
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M5 12v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+            Matrix &amp; Milk_shake professional products
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13"/><path d="M12 8c-2 0-4-1-4-3a2 2 0 0 1 4 0z"/><path d="M12 8c2 0 4-1 4-3a2 2 0 0 0-4 0z"/></svg>
+            Gift vouchers available
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 2 5 4.5 5 8a5 5 0 1 1-10 0c0-3.5 2-6 5-8z"/></svg>
+          What we offer
+        </span>
+        <h2>Our services</h2>
+        <p>Everything we do, delivered by a team that has looked after Crewe's hair and beauty needs for two decades.</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+      <div class="svc-grid">
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3>Hair Care &amp; Colouring</h3>
+          <p>From regular care and trims to full colour work, our stylists look after your hair using professional Matrix and Milk_shake products.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 10 14"/><path d="M8 14a5 5 0 1 0-5 5"/></svg>
+          </div>
+          <h3>Hairstyle Design</h3>
+          <p>Whether it's a fresh cut for everyday life or a special-occasion style, we design looks that suit you and fit the way you live.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2c3 2 5 4.5 5 8a5 5 0 1 1-10 0c0-3.5 2-6 5-8z"/><path d="M9 21h6"/><path d="M10 17c0-1.5 1-2 2-3 1 1 2 1.5 2 3"/></svg>
+          </div>
+          <h3>Nails</h3>
+          <p>Well-kept hands and feet make a quiet difference. Our nail treatments leave you polished, tidy and ready for anything.</p>
+        </article>
+        <article class="svc-card">
+          <div class="svc-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3v3"/><circle cx="19" cy="9" r="2"/><circle cx="5" cy="9" r="2"/><path d="M12 6a4 4 0 0 1 4 4c0 2.5-1.5 4-2.5 6.5"/><path d="M12 6a4 4 0 0 0-4 4c0 2.5 1.5 4 2.5 6.5"/><path d="M9 20h6"/></svg>
+          </div>
+          <h3>Ear Piercing</h3>
+          <p>A careful, friendly ear piercing service carried out by our experienced team — a popular first piercing for younger guests.</p>
+        </article>
+      </div>
+      <div class="svc-note">
+        <svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13"/><path d="M12 8c-2 0-4-1-4-3a2 2 0 0 1 4 0z"/><path d="M12 8c2 0 4-1 4-3a2 2 0 0 0-4 0z"/></svg>
+        <p><strong>Gift vouchers available.</strong> Treat someone to time in the salon — pop in or give us a call on 01270 215123 to arrange a voucher.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-visual">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-2.5 3-5.5 4.5-5.5 8.5a5.5 5.5 0 0 0 11 0C17.5 7.5 14.5 6 12 3z"/><path d="M12 21v-4"/></svg>
+        <p class="big-quote">"Twenty years on the same street, caring for the same families — and welcoming new faces every week."</p>
+        <span class="sig">The Total Makeover family team</span>
+      </div>
+      <div class="about-copy">
+        <h2>A family-run salon, since 2005</h2>
+        <span class="since-line">Established May 2005 · Crewe</span>
+        <p>Total Makeover opened its doors on Underwood Lane in May 2005, and has been family-run ever since. What began as a small local salon has grown into a trusted part of the neighbourhood.</p>
+        <p>We keep things simple: friendly service, honest advice, and proper care with every appointment. Many of our guests have been coming to us for years — some since our very first week — and we now look after generations of the same families.</p>
+        <p>Whether you are popping in for nails, booking a colour, or bringing a little one for their first ear piercing, you will always be met with the same warm welcome.</p>
+        <div class="about-facts">
+          <div class="fact">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <div><div class="fact-t">Since 2005</div><div class="fact-s">Family-run</div></div>
+          </div>
+          <div class="fact">
+            <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><div class="fact-t">Crewe</div><div class="fact-s">Underwood Lane</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hours -->
+  <section class="hours" id="hours">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Find us at the right time
+        </span>
+        <h2>Opening hours</h2>
+        <p>Late opening on Thursdays until 7pm — handy for after-work appointments.</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+      <div class="hours-grid">
+        <div class="hours-card">
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Weekdays
+          </h3>
+          <table class="hours-table">
+            <tr><td>Monday</td><td>9am – 4pm</td></tr>
+            <tr><td>Tuesday</td><td>9am – 4pm</td></tr>
+            <tr><td>Wednesday</td><td>9am – 4pm</td></tr>
+            <tr><td>Thursday</td><td>9am – 7pm</td></tr>
+            <tr><td>Friday</td><td>9am – 5pm</td></tr>
+          </table>
+        </div>
+        <div class="hours-card">
+          <h3>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Weekend
+          </h3>
+          <table class="hours-table">
+            <tr><td>Saturday</td><td>9am – 3pm</td></tr>
+            <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </div>
+      </div>
+      <div class="hours-badge">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <p>Appointments are best arranged by phone — call us on <a href="tel:01270215123" style="font-weight:700;color:var(--plum);">01270 215123</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="brands" id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M5 12v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+          Professional brands
+        </span>
+        <h2>Products we use &amp; recommend</h2>
+        <p>We work with trusted professional haircare brands, so your style keeps looking its best long after you leave the salon.</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+      <div class="brand-row">
+        <div class="brand-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-2.5 3-5.5 4.5-5.5 8.5a5.5 5.5 0 0 0 11 0C17.5 7.5 14.5 6 12 3z"/></svg>
+          <h3>Matrix</h3>
+          <p>Professional haircare, colour and styling ranges used in salons worldwide.</p>
+        </div>
+        <div class="brand-card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-2.5 3-5.5 4.5-5.5 8.5a5.5 5.5 0 0 0 11 0C17.5 7.5 14.5 6 12 3z"/><path d="M9 21h6"/></svg>
+          <h3>Milk_shake</h3>
+          <p>Nourishing haircare with naturally derived ingredients and sweet, signature scents.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Get in touch
+        </span>
+        <h2>Visit or contact us</h2>
+        <p>Call, email, or simply drop in — we are on Underwood Lane in Crewe, and we would love to hear from you.</p>
+        <div class="divider" aria-hidden="true"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Address</h3>
+          <p>183/185 Underwood Lane<br>Crewe<br>CW1 3SE</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <h3>Phone</h3>
+          <p><a href="tel:01270215123">01270 215123</a></p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </div>
+          <h3>Email</h3>
+          <p><a href="mailto:enquiries@totalmakeoverscrewe.co.uk">enquiries@totalmakeoverscrewe.co.uk</a></p>
+        </div>
+      </div>
+      <div class="contact-cta">
+        <h3>Ready for your makeover?</h3>
+        <p>Give us a call to book your appointment — or to arrange a gift voucher for someone special.</p>
+        <a class="btn btn-light" href="tel:01270215123">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call 01270 215123
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="brand-name">Total Makeover
+          <span class="brand-sub">Hair &amp; Beauty · Crewe</span>
+        </span>
+        <p>A family-run hair &amp; beauty salon on Underwood Lane, welcoming the people of Crewe since May 2005.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#hours">Opening hours</a></li>
+          <li><a href="#products">Products</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>183/185 Underwood Lane, Crewe CW1 3SE</li>
+          <li><a href="tel:01270215123">01270 215123</a></li>
+          <li><a href="mailto:enquiries@totalmakeoverscrewe.co.uk">enquiries@totalmakeoverscrewe.co.uk</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="brand-name" style="font-family:var(--serif);">Total Makeover</span>
+      <span>&copy; <span id="year">2027</span> Total Makeover, Crewe. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var burger = document.getElementById('burger');
+    var menu = document.getElementById('mobileMenu');
+    var icon = document.getElementById('burgerIcon');
+    var open = false;
+
+    function setIcon(){
+      if(open){
+        icon.innerHTML = '<line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/>';
+        burger.setAttribute('aria-expanded','true');
+      } else {
+        icon.innerHTML = '<line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>';
+        burger.setAttribute('aria-expanded','false');
+      }
+    }
+
+    burger.addEventListener('click', function(){
+      open = !open;
+      menu.classList.toggle('open', open);
+      setIcon();
+    });
+
+    menu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        open = false;
+        menu.classList.remove('open');
+        setIcon();
+      }
+    });
+
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && open){
+        open = false;
+        menu.classList.remove('open');
+        setIcon();
+      }
+    });
+
+    var yearEl = document.getElementById('year');
+    if(yearEl){ yearEl.textContent = new Date().getFullYear(); }
+  })();
+</script>
+
+</body>
+</html>
